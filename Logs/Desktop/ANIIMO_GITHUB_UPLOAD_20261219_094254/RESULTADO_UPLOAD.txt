@@ -1,0 +1,9 @@
+﻿ANIIMO - PUBLICACAO DE LOGS
+Inicio: 12/19/2026 09:42:54
+
+Git encontrado.
+GitHub CLI nao encontrado. Tentando instalar pelo WinGet...
+GitHub CLI encontrado.
+
+Verificando autenticacao GitHub...
+Primeiro acesso: abrindo autenticacao oficial no navegador.

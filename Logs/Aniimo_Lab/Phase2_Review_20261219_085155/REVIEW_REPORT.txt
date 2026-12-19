@@ -1,0 +1,12 @@
+﻿ANIIMO PHASE 2 REVIEW COLLECTOR
+Data: 2026-12-19 08:51:55
+Jogo: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+Laboratorio: E:\Aniimo_Lab
+Phase2 analisada: E:\Aniimo_Lab\Phase2_Review_20261219_085155
+Review: E:\Aniimo_Lab\Phase2_Review_20261219_085155
+
+OBJETIVO: inspecionar logs originais, confirmar ferramentas e selecionar os arquivos corretos de vegetacao/grama.
+Os arquivos originais do jogo sao somente lidos; testes e copias ficam nesta pasta.
+
+=== 1. FERRAMENTAS ===
+Auracomp encontrado: E:\Aniimo_Lab\Tools\Auracomp\auracomp.exe

@@ -1,0 +1,47 @@
+﻿
+ANIIMO LAB BUILDER - RESULTADO
+
+DATA: 12/19/2026 08:38:43
+INSTALACAO ORIGINAL: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+LABORATORIO: E:\Aniimo_Lab
+
+PROGRAMAS:
+7-Zip
+ImHex
+AssetRipper
+
+ARQUIVOS COLETADOS:
+Vegetation PACK: 437
+UAB: 159
+Manifestos: 21
+Voxel: 1170
+Total copiado: 1787
+
+DUMPS:
+Headers e hashes SHA256: 605
+Strings identificadas: 1159003
+Referencias no manifesto: 40177
+
+PASTAS:
+Samples\PACK
+Samples\UAB
+Samples\Metadata
+Samples\Voxel
+Dumps\Headers
+Dumps\Strings
+Dumps\Manifest
+Reports
+
+IMPORTANTE:
+O dump gerado registra cabecalhos, hashes e strings legiveis.
+Ele NAO representa descompactacao completa dos formatos proprietarios.
+O 7-Zip testa apenas formatos de arquivo que reconhece.
+O AssetRipper deve ser testado somente com recursos Unity compativeis.
+
+Nenhum arquivo original do Aniimo foi alterado.
+
+PROXIMA META:
+Identificar a estrutura interna dos pacotes UAB e PACK,
+relacionar recursos de vegetacao, materiais e shaders,
+e localizar variaveis numericas de densidade e renderizacao.
+

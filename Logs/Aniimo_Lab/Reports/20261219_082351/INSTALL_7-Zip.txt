@@ -1,0 +1,10 @@
+﻿Foi encontrado um pacote existente j├í instalado. Tentando atualizar o pacote instalado...
+Encontrado 7-Zip [7zip.7zip] Vers├úo 26.06
+Este aplicativo ├® licenciado para voc├¬ pelo propriet├írio.
+A Microsoft n├úo ├® respons├ível por, nem concede licen├ºas a pacotes de terceiros.
+Baixando https://github.com/ip7z/7zip/releases/download/26.06/7z2606-x64.exe
+Hash do instalador verificado com ├¬xito
+Iniciando a instala├º├úo do pacote...
+O instalador solicitar├í que voc├¬ execute como administrador. Espere uma solicita├º├úo.
+Instalado com ├¬xito
+

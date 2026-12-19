@@ -1,0 +1,46 @@
+﻿Error parsing file 'C:\\Users\\milto\\Downloads\\veg_original_backup\\ae_envi_vegetation_tree_1a556a87_tga_0_1237d4e1387fa74697ce887110be15a1.uab' as 1: Decompression failed: corrupt input or insufficient space in destination buffer. Error code: 135
+python : Traceback (most recent call last):
+No linha:24 caractere:88
++ ... ::UTF8); $txt = if ($uab) { python $pyFile $uab.FullName 2>&1 | Out-S ...
++                                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "C:\Users\milto\Downloads\uab_attack_work\inspect_uab.py", line 5, in <module>
+    env = UnityPy.load(p)
+          ^^^^^^^^^^^^^^^
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\environment.py", line 65, in 
+__init__
+    self.load_file(arg)
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\environment.py", line 154, in 
+load_file
+    f = parse_file(reader, self, name=stream_name, typ=typ, is_dependency=is_dependency)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\helpers\ImportHelper.py", 
+line 155, in parse_file
+    raise e
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\helpers\ImportHelper.py", 
+line 149, in parse_file
+    f = files.BundleFile(reader, parent, name=name, is_dependency=is_dependency)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\files\BundleFile.py", line 
+49, in __init__
+    m_DirectoryInfo, blocksReader = self.read_fs(reader)
+                                    ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\files\BundleFile.py", line 
+174, in read_fs
+    b"".join(
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\files\BundleFile.py", line 
+175, in <genexpr>
+    self.decompress_data(
+  File "C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\files\BundleFile.py", line 
+523, in decompress_data
+    CompressionHelper.DECOMPRESSION_MAP[comp_flag](compressed_data, uncompressed_size),
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\milto\AppData\Local\Programs\Python\Python311\Lib\site-packages\UnityPy\helpers\CompressionHelper.py", line 
+94, in decompress_lz4
+    return lz4.block.decompress(data, uncompressed_size)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_block.LZ4BlockError: Decompression failed: corrupt input or insufficient space in destination buffer. Error code: 135
+

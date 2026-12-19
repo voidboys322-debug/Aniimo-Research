@@ -1,0 +1,7 @@
+﻿Arquivo: ae_envi_vegetation_tree_1a556a87_tga_0_1237d4e1387fa74697ce887110be15a1.uab | Bytes: 842846
+CAB-7d6d76352044f594d9e896540d15b7dc @156
+m_Width @910
+CompleteImageSize @929
+m_MipsStripped @947
+Streaming @1043
+Bias @1128

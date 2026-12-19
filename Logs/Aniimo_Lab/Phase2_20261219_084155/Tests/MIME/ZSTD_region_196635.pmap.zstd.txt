@@ -1,0 +1,13 @@
+﻿----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Mime
+ Input: "E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_196635.pmap.zstd"
+
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+
+Completed successfully.
+

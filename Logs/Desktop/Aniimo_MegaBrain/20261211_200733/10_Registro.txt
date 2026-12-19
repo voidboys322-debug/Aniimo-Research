@@ -1,0 +1,26 @@
+﻿HKEY_CURRENT_USER\Software\Aniimo
+HKEY_CURRENT_USER\Software\Aniimo\Aniimo
+HKEY_CURRENT_USER\Software\Microsoft\DirectInput\ANIIMO.EXE6B09D121000A6180
+    Name    REG_SZ    ANIIMO.EXE
+    Name    REG_SZ    ANIIMO.EXE
+    Id    REG_SZ    ANIIMO.EXE6B09D121000A6180
+    (padrão)    REG_SZ    {2}.\\?\root#steamstreamingmicrophone#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\topology/00010002|\Device\HarddiskVolume8\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    (padrão)    REG_SZ    {2}.\\?\root#steamstreamingspeakers#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\topology/00010002|\Device\HarddiskVolume10\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    (padrão)    REG_SZ    {2}.\\?\root#steamstreamingmicrophone#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\topology/00010002|\Device\HarddiskVolume10\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    (padrão)    REG_SZ    {2}.\\?\intelaudio#func_01&ven_10ec&dev_0897&subsys_144dc195&rev_1004#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\rearlineouttoposst2/00010001|\Device\HarddiskVolume8\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    (padrão)    REG_SZ    {2}.\\?\root#steamstreamingspeakers#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\topology/00010002|\Device\HarddiskVolume8\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    (padrão)    REG_SZ    {2}.\\?\intelaudio#func_01&ven_10ec&dev_0897&subsys_144dc195&rev_1004#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\rearlineouttoposst2/00010001|\Device\HarddiskVolume10\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe%b{00000000-0000-0000-0000-000000000000}
+    E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe    REG_DWORD    0x2
+    FullScreenProcess    REG_SZ    Aniimo.exe
+HKEY_CURRENT_USER\Software\TRTC\Aniimo
+HKEY_CURRENT_USER\Software\TRTC\Aniimo\com.liteav.storage.global
+    Liteav.setting.log.path    REG_SZ    C:/Users/milto/AppData/LocalLow/Aniimo/Aniimo/GME_Voice/Log/
+    Name    REG_SZ    Aniimo
+    (padrão)    REG_SZ    E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe
+    (padrão)    REG_SZ    E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe
+    E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo.exe.FriendlyAppName    REG_SZ    Aniimo.exe
+    E:\Program Files (x86)\Steam\steamapps\common\Aniimo\UnityCrashHandler64.exe.FriendlyAppName    REG_SZ    UnityCrashHandler64.exe
+HKEY_LOCAL_MACHINE\Software\Microsoft\RADAR\HeapLeakDetection\DiagnosedApplications\Aniimo.exe
+    DisplayName    REG_SZ    Aniimo
+    InstallLocation    REG_SZ    E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+    URLInfoAbout    REG_SZ    https://www.aniimo.com/

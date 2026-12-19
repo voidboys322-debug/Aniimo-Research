@@ -1,0 +1,165 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 60 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+ac1b636991ae2112a86d.uab","ASCII","T_Tiling_Terrain_Grass_001_MOHR"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_63695430_n_grass_cc9f789b_tga_0_6659a96582853567b674abdc1a423958.uab","ASCII","?""xpt24_ae_text_63695430_n_grass_cc9f789b_tga_0.uabT"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_63695430_n_grass_cc9f789b_tga_0_6659a96582853567b674abdc1a423958.uab","ASCII","?Terrain/G|"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_6e57f606_n_grass_cc9f789b_tga_0_909c959f4dec54c6de4dbf260a5096d3.uab","ASCII","T_Tiling_Terrain_Grass_011_RNHN"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_beff40ac_n_grass_cc9f789b_tga_0_010f9da2cef0892b0c380079e90a27f6.uab","ASCII","T_Tiling_Terrain_Grass_011_CA"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_2f5a578beb3b23987ce622066f3305bd.uab","ASCII","?""xpt24_ae_text_e47f5b45_n_grass_cc9f789b_tga_0.uabT"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_2f5a578beb3b23987ce622066f3305bd.uab","ASCII","?Terrain/G|"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_7a95e1ab72840ad88e11615c45d348bf.uab","ASCII","T_Tiling_Terrain_Grass_001Dried_N"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_9521a1981b9a13573610633f45556fd7.uab","ASCII","?""xpt25_ae_text_1bb8293e_n_grass_cc9f789b_tga_0.uab_"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_9521a1981b9a13573610633f45556fd7.uab","ASCII","?Terrain/G?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab","ASCII","?!xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0.ua?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab","ASCII","?Terrain/G?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_e7c7aa67a7b9fa9ecd74f43b01c093e6.uab","ASCII","T_Tiling_Terrain_Grass?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_6535bb7bbe9d53c66533dd57c3d4c899.uab","ASCII","T_Tiling_Terrain_Grass?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab","ASCII","T_Tiling_Terrain_Moss_Water_001_N"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab","ASCII","?""xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0.uab?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab","ASCII","?""xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0.uabT"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab","ASCII","?Terrain/G|"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab","ASCII","T_Tiling_Terrain_Moss_Water_001_a"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab","ASCII","?!pt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0.uab?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab","ASCII","?""xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0.uabT"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab","ASCII","?Terrain/G|"
+
+==========================================================================================
+ARQUIVO: \06_Manifest_Grass.txt
+TAMANHO: 9023 bytes
+==========================================================================================
+LINHA 135: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Cull/GenerateBlockAABB.compute
+LINHA 136: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/DensityMap/CalculateAABB.compute
+LINHA 146: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/DensityMap/GeneratePointCloud.compute
+LINHA 222: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Cull/GenerateQuadTreeLeaf.compute
+LINHA 257: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Cull/BlockTreeCull.compute
+LINHA 258: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Cull/InstanceCull.compute
+LINHA 338: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Cull/ClearCullBuffer.compute
+LINHA 339: Packages/com.funplus.xrender/Shaders/Modules/Vegetation/CustomMesh/SegmentGrassInstanceDataGenerator.compute
+LINHA 556: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_Billboard.shader
+LINHA 557: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_VirtualBillboard.shader
+LINHA 558: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Grass_Billboard.shader
+LINHA 572: Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Grass_Billboard.shader
+LINHA 586: Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_Billboard.shader
+LINHA 587: Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_VirtualBillboard.shader
+LINHA 607: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage.shader
+LINHA 628: Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Foliage.shader
+LINHA 884: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_DissolveDither.shader
+LINHA 885: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_Impostor.shader
+LINHA 886: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_VirtualImpostor.shader
+LINHA 902: Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_FoliageDissolveDither.shader
+LINHA 934: Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_Impostor.shader
+LINHA 935: Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_VirtualImpostor.shader
+LINHA 953: Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Grass.shader
+LINHA 961: Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Grass.shader
+LINHA 12220: Assets/Res/Shader/MaterialLibrary/PC/M_EV_Foliage.mat
+LINHA 12221: Assets/Res/Shader/MaterialLibrary/PC/M_EV_Foliage_Billboard.mat
+LINHA 12223: Assets/Res/Shader/MaterialLibrary/PC/M_EV_Grass.mat
+LINHA 31080: Assets/Res/Common/Vegetation/GrassDecalProxy/M_EV_GrassVTDecal.mat
+LINHA 102894: Assets/Res/Shader/MaterialLibrary/PC/M_EV_Foliage_DissolveDither.mat
+LINHA 102895: Assets/Res/Shader/MaterialLibrary/PC/M_EV_Foliage_Impostor.mat
+LINHA 161689: Assets/Res_Export/Environment/Material/PC/MI_EV_Grass_01_058B7587_L0_C.mat
+LINHA 161690: Assets/Res_Export/Environment/Material/PC/MI_EV_Grass_01_058B7587_L1_C.mat
+LINHA 161691: Assets/Res_Export/Environment/Material/PC/MI_EV_Grass_02_058B924A_L0_C.mat
+LINHA 161692: Assets/Res_Export/Environment/Material/PC/MI_EV_Grass_02_058B924A_L1_C.mat
+LINHA 268839: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_C.tga
+LINHA 270070: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_001_C.tga
+LINHA 281417: Assets/Res_Export/Texture/Common/Environment/Level_FB_HelmonBox/Texture/T_Terrain_Grass_001_CA.tga
+LINHA 283743: Assets/Res_Export/Texture/Common/Environment/Level_FB_HelmonBox/Texture/T_Terrain_Grass_001_RNHN.tga
+LINHA 302582: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001_CA.tga
+LINHA 302583: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001_MOHR.tga
+LINHA 302584: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001_N.tga
+LINHA 302585: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001Dried_C.tga
+LINHA 302586: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001_Red_CA.tga
+LINHA 302587: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001_RNHN.tga
+LINHA 302588: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001Dried_001_C.tga
+LINHA 302589: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_004_MOHR.tga
+LINHA 302590: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001Dried_MOHR.tga
+LINHA 302591: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_011_CA.tga
+LINHA 302592: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_001Dried_N.tga
+LINHA 302593: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_002_C.tga
+LINHA 302594: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_002_MOHR.tga
+LINHA 302595: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_C_y_C.tga
+LINHA 302596: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_002_N.tga
+LINHA 302597: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_005_C.tga
+LINHA 302598: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_007_MOHR.tga
+LINHA 302599: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_007_N.tga
+LINHA 302600: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_010_C.tga
+LINHA 302601: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_003_CA.tga
+LINHA 302602: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_003_N.tga
+LINHA 302603: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_MOHR.tga
+LINHA 302604: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_003_MOHR.tga
+LINHA 302605: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_008_C.tga
+LINHA 302606: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_004_N.tga
+LINHA 302607: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_005_N.tga
+LINHA 302608: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_003_N.tga
+LINHA 302609: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_005_MOHR.tga
+LINHA 302610: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_007_C.tga
+LINHA 302611: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_009_C.tga
+LINHA 302612: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_011_RNHN.tga
+LINHA 302613: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_001_MOHR.tga
+LINHA 302614: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_001_N.tga
+LINHA 302615: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_N.tga
+LINHA 302616: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_002_C.tga
+LINHA 302617: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_Y_CA.tga
+LINHA 302618: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_002_CA.tga
+LINHA 302619: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Moss_002_Y_RNHN.tga
+LINHA 302620: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_002_MOHR.tga
+LINHA 302621: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_002_N.tga
+LINHA 302622: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_002_RNHN.tga
+LINHA 302623: Assets/Res_Export/Texture/Common/Environment/TilingCommonTexture/Terrain/Grass/T_Tiling_Terrain_Grass_Forest_003_MOHR.tga
+
+==========================================================================================
+ARQUIVO: \07_Buildin_Grass.txt
+TAMANHO: 7162 bytes
+==========================================================================================
+LINHA 370: ae_envi_vegetation_tree_1a556a87_tga_0_1237d4e1387fa74697ce887110be15a1.uab
+LINHA 371: ae_envi_vegetation_tree_1a556a87_tga_1_e8497714193c2bfdd3e329e568c844d3.uab
+LINHA 372: ae_envi_vegetation_tree_665fa233_tga_0_1b7b16ccc079ffdc5b020ce9e29c6661.uab
+LINHA 373: ae_envi_vegetation_tree_88eb374f_tga_0_4fc736a360d55d6826c7fd601e44352f.uab
+LINHA 374: ae_envi_vegetation_tree_92933a45_tga_0_92fe37b14f35f06b3e3569b478820cee.uab
+LINHA 375: ae_envi_vegetation_tree_92933a45_tga_1_bc27862d3d3de45b2853155f02300e41.uab
+LINHA 2346: ae_text_grass_textur_37885ce9_tga_0_b05e5aa5a7cda00bfb17cb094b1477f1.uab
+LINHA 2347: ae_text_grass_textur_726f660a_tga_0_317c7209283f3f7f95985c5f5986e31b.uab
+LINHA 2348: ae_text_grass_textur_726f660a_tga_1_e8b02fef354694f906a6064bdf5dcadf.uab
+LINHA 2349: ae_text_grass_textur_726f660a_tga_2_d54a2cdb3e31100848707933dacd2d3c.uab
+LINHA 2350: ae_text_grass_textur_726f660a_tga_4_f53e44ed50ab4a6c6e378a0f78574d2e.uab
+LINHA 2351: ae_text_grass_textur_904dc34c_tga_1_59215de03cf16aa6c3d2a5b51de15550.uab
+LINHA 2352: ae_text_grass_textur_904dc34c_tga_2_f07afa4439d04ec996f97deb4a4ed3c8.uab
+LINHA 2353: ae_text_grass_textur_bbf2d9ca_tga_0_960b4ed410c118940cb20352666bb001.uab
+LINHA 5632: ae_text_terrain_grass_cc9f789b_tga_0_c6206bb439def1da874b5120a189c8cd.uab
+LINHA 5633: ae_text_terrain_grass_cc9f789b_tga_1_7f13f46e116923d17e6ff70f684f7e86.uab
+LINHA 5634: ae_text_terrain_grass_cc9f789b_tga_2_4ac03d93d82113be29d90f0ccd92e7c8.uab
+LINHA 5635: ae_text_terrain_grass_cc9f789b_tga_3_f4536ab4f9bf5147f61f54cb18258a5c.uab
+LINHA 5636: ae_text_terrain_grass_cc9f789b_tga_4_b9c5e9a03a675f6ccc34e140f775f704.uab
+LINHA 5637: ae_text_terrain_grass_cc9f789b_tga_5_d6b138acdfec930bfdb7540e751904cd.uab
+LINHA 5638: ae_text_terrain_grass_cc9f789b_tga_6_7c1eb21bb0240b668fc4292843e92c59.uab
+LINHA 5639: ae_text_terrain_grass_cc9f789b_tga_7_e7881bd6ac7235d07f710c66dc276063.uab
+LINHA 5640: ae_text_terrain_grass_cc9f789b_tga_8_76ca11c34b6f62129eda5ffabaf2f0b9.uab
+LINHA 5641: ae_text_terrain_grass_cc9f789b_tga_9_1f5113a707648e654f15a0c38c0ae7cc.uab
+LINHA 5952: aexp_roguentlv_fb_roguelike_pve_tutorial_grass_uni_0_67f56bce538b842370eb79ada7215f26.uab
+LINHA 9199: ar_comm_vegetation_tree_24045ac8_tga_0_bbc6cd35065d4847066fd2f6bbd8cfe3.uab
+LINHA 9200: ar_comm_vegetation_tree_7d6bdf6e_tga_0_b8578cfdfc316800acc74e01bb2725f7.uab
+LINHA 9201: ar_comm_vegetation_tree_7dffc85a_tga_0_49d8408f325fce76d6a957599302b76d.uab
+LINHA 9202: ar_comm_vegetation_tree_b0a28c62_tga_0_7e7f5bd60ea7cc38bfb10acc05508b16.uab
+LINHA 9203: ar_comm_vegetation_tree_b0a28c62_tga_1_1fbb2f7d8e51f00b1da7881b88d42865.uab
+LINHA 9204: ar_comm_vegetation_tree_b0a28c62_tga_4_d41ce24606e457fd39bb03e44e1830fd.uab
+LINHA 9205: ar_comm_vegetation_tree_e84d24ae_tga_0_5ae6f5bef98fcf62c3cd685d101d4fb2.uab
+LINHA 9481: ar_pref_grassland_dandel_5b22ce35_pre_0_b983ba1855fced7a84ca1768a156f456.uab
+LINHA 9482: ar_pref_grassland_dandel_9eaa8bdf_pre_0_97ce9eb1c6f6eec9e052a2321d52239e.uab
+LINHA 9776: ar_pref_tintgrassd_textur_b870ad4e_tga_0_178a7c254abdf24f80a6947df3517e21.uab
+LINHA 9863: ar_rexp_chmesh_pc_parmon_parmon_10203_singgrass_ass_0_fe48f8a44ddbeb1f6419e7246bcb5170.uab
+LINHA 9864: ar_rexp_chmesh_pc_parmon_pa
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 60 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

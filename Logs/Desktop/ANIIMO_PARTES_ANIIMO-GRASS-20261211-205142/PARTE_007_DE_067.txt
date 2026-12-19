@@ -1,0 +1,768 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 7 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+=======================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_BuildForTeleport_Level_Boss_Water_02\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_BuildForTeleport_Level_Boss_Water_03\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_BuildForTeleport_Level_MiniGame_01\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 4.0,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_BuildForTeleport_Level_MiniGame_02\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 4.0,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_BuildForTeleport_Level_Prepare\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level0\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level1\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level11\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level12\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level13\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level2\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level21\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level22\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level23\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level3\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": false,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level41\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "fixedSnowThreshold": 0.5,
+  "weatherDataVersion": 2,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "waterFallCheckDepth": 3.0,
+  "waterFallMinThickness": 0.15,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "terrainThicknessRegions": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level42\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "fixedSnowThreshold": 0.5,
+  "weatherDataVersion": 2,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "waterFallCheckDepth": 3.0,
+  "waterFallMinThickness": 0.15,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "terrainThicknessRegions": [],
+  "regions": [
+    "0",
+    "1",
+    "131070",
+    "131071",
+    "4294836224",
+    "4294836225",
+    "4294901758",
+    "4294901759",
+    "4294901760",
+    "4294901761",
+    "4294967294",
+    "4294967295",
+    "65534",
+    "65535",
+    "65536",
+    "65537"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_BossRush_Level43\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "fixedSnowThreshold": 0.5,
+  "weatherDataVersion": 2,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "waterFallCheckDepth": 3.0,
+  "waterFallMinThickness": 0.15,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "ocean
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 7 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

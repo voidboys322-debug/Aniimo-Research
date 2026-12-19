@@ -1,0 +1,95 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 53 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+0-00-00-00-00-07-E5-E2-00-00-00-71-00-00-00-C1-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......??...q...?...C.............."
+"UAB","xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab","692280","0,66","84F36786430CF0351CD00986E7245D28","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-0A-90-38-00-00-00-76-00-00-00-CB-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......?8...v...?...C.............."
+"UAB","xpt25_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_e7c7aa67a7b9fa9ecd74f43b01c093e6.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_e7c7aa67a7b9fa9ecd74f43b01c093e6.uab","350188","0,334","E7C7AA67A7B9FA9ECD74F43B01C093E6","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-05-57-EC-00-00-00-64-00-00-00-AD-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......W?...d...?...C.............."
+"UAB","xpt25_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_6535bb7bbe9d53c66533dd57c3d4c899.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_6535bb7bbe9d53c66533dd57c3d4c899.uab","396450","0,378","6535BB7BBE9D53C66533DD57C3D4C899","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-06-0C-A2-00-00-00-6A-00-00-00-B7-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1........?...j...?...C.............."
+"UAB","xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab","297062","0,283","DA830B3E767DC823D4860E959912F762","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-04-88-66-00-00-00-67-00-00-00-AD-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......?f...g...?...C.............."
+"UAB","xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab","294241","0,281","52C01940D9646DD838EFF7042DA346F0","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-04-7D-61-00-00-00-67-00-00-00-AD-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......}a...g...?...C.............."
+"UAB","xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab","159061","0,152","BB16A24B867EC69CF0D65F484FE65CAB","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-02-6D-55-00-00-00-61-00-00-00-A3-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......mU...a...?...C.............."
+"UAB","xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab","151209","0,144","3617FAA622C5029DC102140B6E067F12","55-6E-69-74-79-46-53-00-00-00-00-08-35-2E-78-2E-78-00-32-30-32-32-2E-33-2E-36-32-66-31-00-00-00-00-00-00-02-4E-A9-00-00-00-61-00-00-00-A3-00-00-02-43-00-00-00-00-00-00-00-00-00-00-00-00-00-00","UnityFS.....5.x.x.2022.3.62f1.......N?...a...?...C.............."
+
+==========================================================================================
+ARQUIVO: \05_Binary_Strings.csv
+TAMANHO: 126653 bytes
+==========================================================================================
+"Type","File","Encoding","Text"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_37885ce9_tga_0_b05e5aa5a7cda00bfb17cb094b1477f1.uab","ASCII","T_Grass_Decal_Rock_001_Mask+"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_1_e8b02fef354694f906a6064bdf5dcadf.uab","ASCII","pT_Grass3"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_2_d54a2cdb3e31100848707933dacd2d3c.uab","ASCII","?T_Grass_Blue"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_4_f53e44ed50ab4a6c6e378a0f78574d2e.uab","ASCII","sT_Grass"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_1_59215de03cf16aa6c3d2a5b51de15550.uab","ASCII","?ae_text_grass"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_2_f07afa4439d04ec996f97deb4a4ed3c8.uab","ASCII","T_Grass_Short_01_DM"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_bbf2d9ca_tga_0_960b4ed410c118940cb20352666bb001.uab","ASCII","?ae_text_grass"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_0_c6206bb439def1da874b5120a189c8cd.uab","ASCII","T_Tiling_Terrain_Grass_007_MOHR"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_1_7f13f46e116923d17e6ff70f684f7e86.uab","ASCII","ae_text_terrain_grass_cc9f789b_tga_1.uab"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_2_4ac03d93d82113be29d90f0ccd92e7c8.uab","ASCII","T_Tiling_Terrain_Grass_005_N"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_3_f4536ab4f9bf5147f61f54cb18258a5c.uab","ASCII","T_Tiling_Terrain_Grass_004_MOHR"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_4_b9c5e9a03a675f6ccc34e140f775f704.uab","ASCII","ae_text_terrain_grass_cc9f789b_tga_4.uabK"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_5_d6b138acdfec930bfdb7540e751904cd.uab","ASCII","ae_text_terrain_grass_cc9f789b_tga_5.uab"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_6_7c1eb21bb0240b668fc4292843e92c59.uab","ASCII","T_Tiling_Terrain_Grass?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_7_e7881bd6ac7235d07f710c66dc276063.uab","ASCII","ae_text_terrain_grass_cc9f789b_tga_7.uab"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_8_76ca11c34b6f62129eda5ffabaf2f0b9.uab","ASCII","T_Tiling_Terrain_Grass_003_CA?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_9_1f5113a707648e654f15a0c38c0ae7cc.uab","ASCII","T_Tiling_Terrain_Grass_009_C"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","Shader"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","culling"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","}Densitym"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?TerrainEngine/\"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","Densityl"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","Hidden/TerrainEngine/PaintHeight?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?ShaderGUIt[,&?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","TerrainEngine/Cross>c?Neighbors??-"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","Density?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?ShaderGUIt"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?Material?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","e??gGIFoliageFillLMappingTod_LastMH""?`KR??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?c ??????????????????onicalGrassDithq"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","?ShaderInfoF"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","ASCII","IInstanceBuffer?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","ComputeShader"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMap"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?DensityCurve$#"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?:dx.shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMap?="
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMapd"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMap@"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?InstanceSlotMa?Y"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","}Shader1l"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMap("
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?!shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMapp+"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","InstanceSlotMapx"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?:dx.shader!"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","ASCII","?llshaders_cs_0?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","ComputeShader"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","?:dx.shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","_Flower_0_FoliageVoxel?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMap?J"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMap?"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","?llshaders_cs_1??Ctest"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","_0_FoliageVoxelz"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","????!shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMap?0"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","??!?!shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMapx"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMap,"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","ASCII","InstanceSlotMap"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","ASCII","ComputeShader"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","ASCII","InstanceSlotMapx"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","ASCII","?:dx.shaderModelS??"
+"UAB","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","ASCII","?DpInChunk%?"
+"UAB","
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 53 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

@@ -1,0 +1,14 @@
+ANIIMO PHASE 2 REVIEW COLLECTOR
+
+1) Extraia ANIIMO_PHASE2_REVIEW_0_1.zip.
+2) Clique com o botao direito em ANIIMO_PHASE2_REVIEW.ps1 e escolha Executar com PowerShell.
+   Se o Windows bloquear a execucao, abra o Windows PowerShell normal e execute:
+   Set-ExecutionPolicy -Scope Process Bypass -Force
+   & "CAMINHO_COMPLETO\ANIIMO_PHASE2_REVIEW.ps1"
+3) Aguarde o termino. O arquivo ZIP sera criado em E:\Aniimo_Lab com nome ANIIMO_PHASE2_REVIEW_ seguido do horario da coleta e extensao .zip.
+4) Anexe esse ZIP na conversa.
+
+O script escolhe a pasta Phase2_* mais recente, copia seus logs, testa o Zstandard caso encontre zstd.exe,
+seleciona .pack somente da pasta principal CountryOfTime\Vegetation\Chunk (sem Water), localiza UABs
+com grass/foliage/vegetation no nome e verifica se a varredura anterior realmente gerou arquivos.
+Os arquivos originais do Aniimo sao somente lidos.

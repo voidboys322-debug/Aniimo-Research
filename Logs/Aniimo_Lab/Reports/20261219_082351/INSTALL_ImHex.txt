@@ -1,0 +1,9 @@
+﻿Encontrado imhex [WerWolv.ImHex] Vers├úo 1.38.1
+Este aplicativo ├® licenciado para voc├¬ pelo propriet├írio.
+A Microsoft n├úo ├® respons├ível por, nem concede licen├ºas a pacotes de terceiros.
+Baixando https://github.com/WerWolv/ImHex/releases/download/v1.38.1/imhex-1.38.1-Windows-x86_64.msi
+Hash do instalador verificado com ├¬xito
+Iniciando a instala├º├úo do pacote...
+O instalador solicitar├í que voc├¬ execute como administrador. Espere uma solicita├º├úo.
+Instalado com ├¬xito
+

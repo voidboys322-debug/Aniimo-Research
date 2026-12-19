@@ -1,0 +1,27 @@
+﻿
+7-Zip 26.06 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-11-06
+
+Scanning the drive for archives:
+1 file, 153191 bytes (150 KiB)
+
+Listing archive: E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-11_10.pack
+
+--
+Path = E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-11_10.pack
+Type = zstd
+WARNINGS:
+There are data after the end of archive
+Offset = 303
+Physical Size = 50208
+Tail Size = 102680
+Streams = 1
+Blocks = 2
+Method = decoded: NO-XXH64 single-segments wnd-MAX:160039 content-size-frame-max:160039 content-size-total:160039
+
+----------
+Size = 160039
+Packed Size = 50208
+
+
+Warnings: 1
+

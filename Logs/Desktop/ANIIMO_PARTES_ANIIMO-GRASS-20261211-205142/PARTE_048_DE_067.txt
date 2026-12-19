@@ -1,0 +1,92 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 48 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+ata\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_1_e8b02fef354694f906a6064bdf5dcadf.uab","ae_text_grass_textur_726f660a_tga_1_e8b02fef354694f906a6064bdf5dcadf.uab","1361974"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_2_d54a2cdb3e31100848707933dacd2d3c.uab","ae_text_grass_textur_726f660a_tga_2_d54a2cdb3e31100848707933dacd2d3c.uab","528163"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_4_f53e44ed50ab4a6c6e378a0f78574d2e.uab","ae_text_grass_textur_726f660a_tga_4_f53e44ed50ab4a6c6e378a0f78574d2e.uab","234385"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_1_59215de03cf16aa6c3d2a5b51de15550.uab","ae_text_grass_textur_904dc34c_tga_1_59215de03cf16aa6c3d2a5b51de15550.uab","81676"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_2_f07afa4439d04ec996f97deb4a4ed3c8.uab","ae_text_grass_textur_904dc34c_tga_2_f07afa4439d04ec996f97deb4a4ed3c8.uab","730860"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_bbf2d9ca_tga_0_960b4ed410c118940cb20352666bb001.uab","ae_text_grass_textur_bbf2d9ca_tga_0_960b4ed410c118940cb20352666bb001.uab","288936"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_0_c6206bb439def1da874b5120a189c8cd.uab","ae_text_terrain_grass_cc9f789b_tga_0_c6206bb439def1da874b5120a189c8cd.uab","1000707"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_1_7f13f46e116923d17e6ff70f684f7e86.uab","ae_text_terrain_grass_cc9f789b_tga_1_7f13f46e116923d17e6ff70f684f7e86.uab","86062"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_2_4ac03d93d82113be29d90f0ccd92e7c8.uab","ae_text_terrain_grass_cc9f789b_tga_2_4ac03d93d82113be29d90f0ccd92e7c8.uab","929178"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_3_f4536ab4f9bf5147f61f54cb18258a5c.uab","ae_text_terrain_grass_cc9f789b_tga_3_f4536ab4f9bf5147f61f54cb18258a5c.uab","244533"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_4_b9c5e9a03a675f6ccc34e140f775f704.uab","ae_text_terrain_grass_cc9f789b_tga_4_b9c5e9a03a675f6ccc34e140f775f704.uab","226901"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_5_d6b138acdfec930bfdb7540e751904cd.uab","ae_text_terrain_grass_cc9f789b_tga_5_d6b138acdfec930bfdb7540e751904cd.uab","409367"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_6_7c1eb21bb0240b668fc4292843e92c59.uab","ae_text_terrain_grass_cc9f789b_tga_6_7c1eb21bb0240b668fc4292843e92c59.uab","709512"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_7_e7881bd6ac7235d07f710c66dc276063.uab","ae_text_terrain_grass_cc9f789b_tga_7_e7881bd6ac7235d07f710c66dc276063.uab","86652"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_8_76ca11c34b6f62129eda5ffabaf2f0b9.uab","ae_text_terrain_grass_cc9f789b_tga_8_76ca11c34b6f62129eda5ffabaf2f0b9.uab","723796"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_9_1f5113a707648e654f15a0c38c0ae7cc.uab","ae_text_terrain_grass_cc9f789b_tga_9_1f5113a707648e654f15a0c38c0ae7cc.uab","284785"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab","allshaders_8830f57397587ecfe3d7370eb5530169.uab","9146525"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","1140988"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab","275058"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab","106335"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_3_1f566d419b43deac1e58bda2d1408b17.uab","allshaders_cs_3_1f566d419b43deac1e58bda2d1408b17.uab","8838"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_4_f927641e12e7ba5828ed8404d65ed540.uab","allshaders_cs_4_f927641e12e7ba5828ed8404d65ed540.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_5_d28ee078e0e9c3b19e214a772e0a8858.uab","allshaders_cs_5_d28ee078e0e9c3b19e214a772e0a8858.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_6_b23a2d4b74ca39f4231739728cc10f4a.uab","allshaders_cs_6_b23a2d4b74ca39f4231739728cc10f4a.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_7_42713ecc81c0494670c402bdb9046ca0.uab","allshaders_cs_7_42713ecc81c0494670c402bdb9046ca0.uab","27970"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_8_4cbdc0b4ff7141faf00cce199acf3488.uab","allshaders_cs_8_4cbdc0b4ff7141faf00cce199acf3488.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_9_33d2346008a735fc08ba0f9e99ad368b.uab","allshaders_cs_9_33d2346008a735fc08ba0f9e99ad368b.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_a_4aaf1f8bc385aa2bb14fdfb9593d8724.uab","allshaders_cs_a_4aaf1f8bc385aa2bb14fdfb9593d8724.uab","52768"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_b_aa32c55fc0bd90a205c52c22839b9fd9.uab","allshaders_cs_b_aa32c55fc0bd90a205c52c22839b9fd9.uab","47076"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_c_5379c484f2a180cebf16210c22d561e3.uab","allshaders_cs_c_5379c484f2a180cebf16210c22d561e3.uab","20352"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_d_8ed00675284b15b04fedd7f5e49c24f6.uab","allshaders_cs_d_8ed00675284b15b04fedd7f5e49c24f6.uab","274264"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_e_6f0e9a641c90a9489aaff3bb81684028.uab","allshaders_cs_e_6f0e9a641c90a9489aaff3bb81684028.uab","2037752"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_f_c10fdf67848e94d5868d935869a50593.uab","allshaders_cs_f_c10fdf67848e94d5868d935869a50593.uab","11670"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_g_2feb527e9f11e497038c9807e9d52022.uab","allshaders_cs_g_2feb527e9f11e497038c9807e9d52022.uab","300256"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_h_9a18f1b304213dca20889474e13d4e5a.uab","allshaders_cs_h_9a18f1b304213dca20889474e13d4e5a.uab","655354"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_i_7203417e32e69f8318beedca04afcdc4.uab","allshaders_cs_i_7203417e32e69f8318beedca04afcdc4.uab","100937"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_j_5737a80fab3a631d804cd794507ade14.uab","allshaders_cs_j_5737a80fab3a631d804cd794507ade14.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_k_99bf646d8cf18969970c61604265dbca.uab","allshaders_cs_k_99bf646d8cf18969970c61604265dbca.uab","16895"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab","allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab","624506"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_m_5972b6b174ad93dca19d2b196cd69c62.uab","allshaders_cs_m_5972b6b174ad93dca19d2b196cd69c62.uab","171312"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_n_f1469089bdb491a6fcc1981a851bf48d.uab","allshaders_cs_n_f1469089bdb491a6fcc1981a851bf48d.uab","425443"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_o_918d96d9c52c2ff2590b67776ce0bc49.uab","allshaders_cs_o_918d96d9c52c2ff2590b67776ce0bc49.uab","291385"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_p_75a89e544cb5a5220dc9f99c1473a3ee.uab","allshaders_cs_p_75a89e544cb5a5220dc9f99c1473a3ee.uab","249429"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_q_bee9c1470bd94db0543fa1696782a067.uab","allshaders_cs_q_bee9c1470bd94db0543fa1696782a067.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab","allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab","763178"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_s_0c29e53fe3dc4bc1bcb8ea92bd5dd034.uab","allshaders_cs_s_0c29e53fe3dc4bc1bcb8ea92bd5dd034.uab","737253"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_t_b9575f7ff8962f5a9dc5e6fb24c468ec.uab","allshaders_cs_t_b9575f7ff8962f5a9dc5e6fb24c468ec.uab","1568967"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_u_9599e1b11df80aa38c296723c6128567.uab","allshaders_cs_u_9599e1b11df80aa38c296723c6128567.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_v_72d16f1f4861deda69313e5199b4b823.uab","allshaders_cs_v_72d16f1f4861deda69313e5199b4b823.uab","36456"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_w_e6ffb6e286ebb4d8d3719871dfb5c8d6.uab","allshaders_cs_w_e6ffb6e286ebb4d8d3719871dfb5c8d6.uab","100672"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_x_2541390c0b8d78d1e679d23f7dc796be.uab","allshaders_cs_x_2541390c0b8d78d1e679d23f7dc796be.uab","4981"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_y_67458ee11e33dc040d8260852a07b646.uab","allshaders_cs_y_67458ee11e33dc040d8260852a07b646.uab","179838"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_z_df5533ab65278231f094a2e6877fee29.uab","allshaders_cs_z_df5533ab65278231f094a2e6877fee29.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_0_70d40abc6e9d327bdc06fda9126ff291.uab","allshaders_sh_0_70d40abc6e9d327bdc06fda9126ff291.uab","2029786"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_1_083716277b0b578fadda8020a8bb1354.uab","allshaders_sh_1_083716277b0b578fadda8020a8bb1354.uab","163510"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_2_116176db5be062660a6f8febb26a1992.uab","allshaders_sh_2_116176db5be062660a6f8febb26a1992.uab","400520"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_3_b2d5b9a3771ede7c55bc9307a93e7056.uab","allshaders_sh_3_b2d5b9a3771ede7c55bc9307a93e7056.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_4_79c1e0ded924cad22c6d6b67720574ec.uab","allshaders_sh_4_79c1e0ded924cad22c6d6b67720574ec.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_5_39849aafd0f39b9384dcec074cacd45e.uab","allshaders_sh_5_39849aafd0f39b9384dcec074cacd45e.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_6_665262bc9376191b6749896ef7bfc91b.uab","allshaders_sh_6_665262bc9376191b6749896ef7bfc91b.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_7_a18721e4b2bc7d9cb2eaea3f8beb8cc9.uab","allshaders_sh_7_a18721e4b2bc7d9cb2eaea3f8beb8cc9.uab","1240"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_8_ca5e1e55da285b45e6e5508f0c211a7c.uab","allshaders_sh_8_ca5e1e55da285b45e6e5508f0c211a7c.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_9_2a4ddde0fa59e67cb54899a2dc009579.uab","allshaders_sh_9_2a4ddde0fa59e67cb54899a2dc009579.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_a_48b31c1ff94b070b1ee31c84c1722e40.uab","allshaders_sh_a_48b31c1ff94b070b1ee31c84c1722e40.uab","276972"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_b_9241b50dc2332c81615fb370267c4c3a.uab","allshaders_sh_b_9241b50dc2332c81615fb370267c4c3a.uab","116801"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_c_32bea1314c5994bd79bc6f7b783770f8.uab","allshaders_sh_c_32bea1314c5994bd79bc6f7b783770f8.uab","14586420"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab","allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab","3968223"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab","allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab","16639510"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_f_7f04a7101553eb0c0431ad4492fc3b67.uab","allshaders_sh_f_7f04a7101553eb0c0431ad4492fc3b67.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_g_a0047377ed836c8cbcc9f67dc4ef5eb7.uab","allshaders_sh_g_a0047377ed836c8cbcc9f67dc4ef5eb7.uab","829360"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_h_446e8c2ae1420ce06eb51b98f26a6ce6.uab","allshaders_sh_h_446e8c2ae1420ce06eb51b98f26a6ce6.uab","482650"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_i_f68f04d80b9322325c7cc087a17d8bb5.uab","allshaders_sh_i_f68f04d80b9322325c7cc087a17d8bb5.uab","917520"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_j_c4d833fedceac4ac5f037cbaa583c801.uab","allshaders_sh_j_c4d833fedceac4ac5f037cbaa583c801.uab","1246"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab","allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab","33657369"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_l_3df32dbafcbb94c11e821655054c4555.uab","allshaders_sh_l_3df32dbafcbb94c11e821655054c4555.uab","15310586"
+"E:\Program Files (x86)\Steam\steamapps\common
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 48 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

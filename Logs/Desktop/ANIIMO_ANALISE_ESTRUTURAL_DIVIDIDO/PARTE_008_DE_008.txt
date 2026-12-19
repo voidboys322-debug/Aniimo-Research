@@ -1,0 +1,92 @@
+﻿========== PARTE 8 DE 8 ==========
+155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin
+Tamanho: 96 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 3.588 bits/byte
+Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-10-00-00-00-28-94-A7-4B-DF-7F-95-29-CE-81-27-40-7D-03-B5-C6-04-00-00-00-00-00-00-00-F2-DB-57-C3-62-84-65-43-41-09-A0-C4-80-EF-DF-3F-00-34-0F-3F-00-3C-E4-3F-A8-5D-97-3F-A8-5D-97-3F
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x40: ??W?b?eCA
+  0x55: <???]???]??
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=0 | 0x04=0 | 0x08=0 | 0x0C=0 | 0x10=0 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=0 | 0x24=16 | 0x28=1269273640 | 0x2C=697663455 | 0x30=1076330958 | 0x34=3333751677 | 0x38=4 | 0x3C=0
+
+========== LOGS AURACOMP ==========
+
+LOG: SCAN_PACK_-2_-11.pack.txt
+[Found] Offset 0x1B - 0x64 (73 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-2_0.pack.txt
+[Found] Offset 0x17F0 - 0x1888 (152 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-2_1.pack.txt
+[Found] Offset 0x14A1 - 0x14C9 (40 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\0#RefPack_0x14A1-0x14C9.bin"
+[Found] Offset 0x1A5E - 0x1B62 (260 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin"
+[Found] Offset 0x349C - 0x36D9 (573 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\2#RefPack_0x349C-0x36D9.bin"
+[Found] Offset 0x5171 - 0x9391 (16928 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin"
+[Found] Offset 0xB904 - 0xBE81 (1405 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-3_8.pack.txt
+[Found] Offset 0x137 - 0x7AD59 (502818 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin"
+[Found] Offset 0x7ADE4 - 0x88950 (56172 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin"
+[Found] Offset 0x8907F - 0xA84F3 (128116 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin"
+[Found] Offset 0xAD6FB - 0xB1A8B (17296 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin"
+[Found] Offset 0xB22C1 - 0xB24F9 (568 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin"
+[Found] Offset 0xB2DE8 - 0xB36A9 (2241 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin"
+[Found] Offset 0xB3B6E - 0xB3BC8 (90 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_4_6.pack.txt
+[Found] Offset 0x258 - 0x1AACE (108662 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin"
+[Found] Offset 0x1B136 - 0x1B4F3 (957 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin"
+[Found] Offset 0x1BA35 - 0x1BA99 (100 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin"
+Completed successfully.
+
+========== FIM DO RELATORIO ==========
+Arquivos examinados: 54
+Relatorio: C:\Users\milto\Desktop\ANIIMO_ANALISE_ESTRUTURAL_20261219_091821.txt
+

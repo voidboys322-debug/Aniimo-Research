@@ -1,0 +1,18 @@
+﻿----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_0.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack"
+
+[Found] Offset 0x17F0 - 0x1888 (152 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin"
+
+
+Completed successfully.
+

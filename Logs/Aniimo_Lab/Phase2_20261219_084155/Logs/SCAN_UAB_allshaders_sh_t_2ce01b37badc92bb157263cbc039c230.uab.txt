@@ -1,0 +1,260 @@
+﻿----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab"
+
+[Found] Offset 0xD04 - 0x40D2C (262184 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\0#HUF20_0xD04-0x40D2C.bin"
+
+[Found] Offset 0x40EC4 - 0x385F66 (3428514 bytes)
+[Format] Nintendo RLE30
+ MIME: application/x-nintendo-rle30
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\1#RLE30_0x40EC4-0x385F66.bin"
+
+[Found] Offset 0x385FA6 - 0x482E46 (1035936 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\2#HUF20_0x385FA6-0x482E46.bin"
+
+[Found] Offset 0x482E56 - 0x8B16D0 (4384890 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\3#HUF20_0x482E56-0x8B16D0.bin"
+
+[Found] Offset 0x8B1707 - 0xC547D5 (3813582 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\4#HUF20_0x8B1707-0xC547D5.bin"
+
+[Found] Offset 0xC548CE - 0x1045264 (4131222 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\5#HUF20_0xC548CE-0x1045264.bin"
+
+[Found] Offset 0x10452B8 - 0x112A784 (939212 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\6#HUF20_0x10452B8-0x112A784.bin"
+
+[Found] Offset 0x112AD7D - 0x18E0551 (8083412 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\7#HUF20_0x112AD7D-0x18E0551.bin"
+
+[Found] Offset 0x18E061A - 0x1977ECE (620724 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\8#HUF20_0x18E061A-0x1977ECE.bin"
+
+[Found] Offset 0x197806B - 0x1CE95CB (3609952 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\9#HUF20_0x197806B-0x1CE95CB.bin"
+
+[Found] Offset 0x1CE95EC - 0x1DED8F4 (1065736 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\10#HUF20_0x1CE95EC-0x1DED8F4.bin"
+
+[Found] Offset 0x1DEDA6E - 0x1F3265A (1330156 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\11#HUF20_0x1DEDA6E-0x1F3265A.bin"
+
+[Found] Offset 0x1F32691 - 0x213438B (2104570 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\12#HUF20_0x1F32691-0x213438B.bin"
+
+[Found] Offset 0x213445A - 0x2165F68 (203534 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\13#HUF20_0x213445A-0x2165F68.bin"
+
+[Found] Offset 0x21662A5 - 0x2329277 (1847250 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\14#HUF20_0x21662A5-0x2329277.bin"
+
+[Found] Offset 0x232957A - 0x234A57C (135170 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\15#HUF20_0x232957A-0x234A57C.bin"
+
+[Found] Offset 0x234A669 - 0x2441091 (1010216 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\16#HUF20_0x234A669-0x2441091.bin"
+
+[Found] Offset 0x24410F2 - 0x24595A4 (99506 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\17#HUF20_0x24410F2-0x24595A4.bin"
+
+[Found] Offset 0x2459643 - 0x24D0247 (486404 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\18#HUF20_0x2459643-0x24D0247.bin"
+
+[Found] Offset 0x24D0258 - 0x256FA12 (653242 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\19#HUF20_0x24D0258-0x256FA12.bin"
+
+[Found] Offset 0x256FC3D - 0x27B3D8D (2376016 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\20#HUF20_0x256FC3D-0x27B3D8D.bin"
+
+[Found] Offset 0x27B3F66 - 0x28F5778 (1316882 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\21#HUF20_0x27B3F66-0x28F5778.bin"
+
+[Found] Offset 0x28F57A7 - 0x2AAA561 (1789370 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\22#HUF20_0x28F57A7-0x2AAA561.bin"
+
+[Found] Offset 0x2AAA75D - 0x2BD254F (1211890 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\23#HUF20_0x2AAA75D-0x2BD254F.bin"
+
+[Found] Offset 0x2BD32A8 - 0x2C0066E (185286 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\24#HUF20_0x2BD32A8-0x2C0066E.bin"
+
+[Found] Offset 0x2C00B3C - 0x2C50F78 (328764 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\25#HUF20_0x2C00B3C-0x2C50F78.bin"
+
+[Found] Offset 0x2C54B0F - 0x2C57FD4 (13509 bytes)
+[Format] Nintendo LZ60
+ MIME: application/x-nintendo-lz60
+ Extensions: .lz
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\26#LZ60_0x2C54B0F-0x2C57FD4.bin"
+
+[Found] Offset 0x2C58586 - 0x2C5F536 (28592 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\27#HUF20_0x2C58586-0x2C5F536.bin"
+
+[Found] Offset 0x2C5FB10 - 0x2C5FD2D (541 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\28#RefPack_0x2C5FB10-0x2C5FD2D.bin"
+
+[Found] Offset 0x2C5FDD4 - 0x2C629B1 (11229 bytes)
+[Format] Nintendo LZ40
+ MIME: application/x-nintendo-lz40
+ Extensions: .lz
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\29#LZ40_0x2C5FDD4-0x2C629B1.bin"
+
+[Found] Offset 0x2C63D85 - 0x2C63F23 (414 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\30#RefPack_0x2C63D85-0x2C63F23.bin"
+
+[Found] Offset 0x2C647C5 - 0x2C64D42 (1405 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\31#RefPack_0x2C647C5-0x2C64D42.bin"
+
+[Found] Offset 0x2C64F27 - 0x2C64FEC (197 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\32#RefPack_0x2C64F27-0x2C64FEC.bin"
+
+[Found] Offset 0x2C6A490 - 0x2C6AA41 (1457 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\33#RefPack_0x2C6A490-0x2C6AA41.bin"
+
+[Found] Offset 0x2C6C141 - 0x2C6C172 (49 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\34#RefPack_0x2C6C141-0x2C6C172.bin"
+
+[Found] Offset 0x2C6D15D - 0x2C6D39A (573 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\35#RefPack_0x2C6D15D-0x2C6D39A.bin"
+
+[Found] Offset 0x2C71413 - 0x2C717F1 (990 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\36#RefPack_0x2C71413-0x2C717F1.bin"
+
+
+Completed successfully.
+

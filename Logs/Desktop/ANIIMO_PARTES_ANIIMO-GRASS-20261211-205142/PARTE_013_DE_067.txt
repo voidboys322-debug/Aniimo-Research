@@ -1,0 +1,786 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 13 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+ "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "196602",
+    "196603",
+    "196604",
+    "196605",
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393210",
+    "393211",
+    "393212",
+    "393213"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20043\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327675",
+    "327676",
+    "327677",
+    "327678",
+    "393211",
+    "393212",
+    "393213",
+    "393214",
+    "458747",
+    "458748",
+    "458749",
+    "458750"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20044\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "327678",
+    "393210",
+    "393211",
+    "393212",
+    "393213",
+    "393214",
+    "458746",
+    "458747",
+    "458748",
+    "458749",
+    "458750",
+    "524282",
+    "524283",
+    "524284",
+    "524285",
+    "524286"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20045\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "131066",
+    "131067",
+    "131068",
+    "131069",
+    "196602",
+    "196603",
+    "196604",
+    "196605",
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393210",
+    "393211",
+    "393212",
+    "393213"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20046\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262136",
+    "262137",
+    "262138",
+    "262139",
+    "327672",
+    "327673",
+    "327674",
+    "327675",
+    "393208",
+    "393209",
+    "393210",
+    "393211",
+    "458744",
+    "458745",
+    "458746",
+    "458747"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20047\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327675",
+    "327676",
+    "327677",
+    "327678",
+    "393211",
+    "393212",
+    "393213",
+    "393214",
+    "458747",
+    "458748",
+    "458749",
+    "458750"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20048\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262135",
+    "262136",
+    "262137",
+    "262138",
+    "262139",
+    "327671",
+    "327672",
+    "327673",
+    "327674",
+    "327675",
+    "393207",
+    "393208",
+    "393209",
+    "393210",
+    "393211",
+    "458743",
+    "458744",
+    "458745",
+    "458746",
+    "458747"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20049\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262135",
+    "262136",
+    "262137",
+    "262138",
+    "262139",
+    "327671",
+    "327672",
+    "327673",
+    "327674",
+    "327675",
+    "393207",
+    "393208",
+    "393209",
+    "393210",
+    "393211",
+    "458743",
+    "458744",
+    "458745",
+    "458746",
+    "458747"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20050\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "196602",
+    "196603",
+    "196604",
+    "196605",
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393210",
+    "393211",
+    "393212",
+    "393213",
+    "458746",
+    "458747",
+    "458748",
+    "458749"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20051\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "196603",
+    "196604",
+    "196605",
+    "196606",
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327675",
+    "327676",
+    "327677",
+    "327678",
+    "393211",
+    "393212",
+    "393213",
+    "393214"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20052\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393210",
+    "393211",
+    "393212",
+    "393213",
+    "458746",
+    "458747",
+    "458748",
+    "458749"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20053\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262139",
+    "262140",
+    "262141",
+    "327675",
+    "327676",
+    "327677",
+    "393211",
+    "393212",
+    "393213",
+    "458747",
+    "458748",
+    "458749"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20054\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393210",
+    "393211",
+    "393212",
+    "393213",
+    "458746",
+    "458747",
+    "458748",
+    "458749",
+    "524282",
+    "524283",
+    "524284",
+    "524285"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20055\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "196603",
+    "196604",
+    "196605",
+    "196606",
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327675",
+    "327676",
+    "327677",
+    "327678"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20056\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262139",
+    "262140",
+    "262141",
+    "327675",
+    "327676",
+    "327677",
+    "393211",
+    "393212",
+    "393213"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20057\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262139",
+    "262140",
+    "262141",
+    "327675",
+    "327676",
+    "327677",
+    "393211",
+    "393212",
+    "393213",
+    "458747",
+    "458748",
+    "458749"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20058\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "262137",
+    "262138",
+    "262139",
+    "262140",
+    "262141",
+    "327673",
+    "327674",
+    "327675",
+    "327676",
+    "327677",
+    "393209",
+    "393210",
+    "393211",
+    "393212",
+    "393213",
+    "458745",
+    "458746",
+    "458747",
+    "458748",
+    "458749"
+  ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\Voxel\Level_FB_Random_Map_20059\info.json
+============================================================
+{
+  "shoalHeight": 1.2,
+  "threshhold": 0.0,
+  "scanGrass": true,
+  "disableSealFirstGround": true,
+  "grassRadius": 0.5,
+  "oceanThreshold": 1.0,
+  "useDefaultRegion": false,
+  "defaultRegionKey": "0",
+  "markWallEdge": false,
+  "wallEdgeHeight": 3.2,
+  "wallInterval": 1.5,
+  "enableOceanChange": false,
+  "oceanHighTexturePath": "",
+  "oceanLowTexturePath": "",
+  "oceanDropDistance": 4.0,
+  "oceanTryGroundMaxHeight": 10.0,
+  "compressionType": 1,
+  "highGrassList": [],
+  "bushList": [],
+  "regions": [
+    "196603",
+    "196604",
+    "196605",
+    "196606",
+    "262139",
+    "262140",
+    "262141",
+    "262142",
+    "327675",
+    "327676",
+    "327677",
+    "327678",
+    "393211",
+    "393212",
+    "393213",
+    "393214"
+  ]
+}
+
+======================================
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 13 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

@@ -1,0 +1,177 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 61 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+rmon_1020302_singgrass_ass_0_c4c92691cfbeac0f667ec2822e45daab.uab
+LINHA 9865: ar_rexp_chmesh_pc_parmon_parmon_10207_singgrass_ass_0_d37002f01eae7e4a769918595fe905ac.uab
+LINHA 10193: ar_time_tl_grass_p_ani_8bff33c3_fbx_0_d926554733d0f1d20de9fac635d4d56c.uab
+LINHA 10194: ar_time_tl_grass_p_ani_8d1a170b_fbx_0_1f7671a8630bf1b6fed2d5705bfb57f4.uab
+LINHA 10195: ar_time_tl_grass_p_ani_bf3d5f5d_fbx_0_16187e53a25b108c146a469008c97cbc.uab
+LINHA 10196: ar_time_tl_grass_p_ani_c34525cf_fbx_0_e704296e474bd2b380239de47c842c5a.uab
+LINHA 10197: ar_time_tl_grass_p_ani_c34525cf_fbx_1_e1f8ba07d086dc1e7e6ae2985cffe972.uab
+LINHA 10198: ar_time_tl_grass_p_ani_c34525cf_fbx_2_c184a14097521039760af43c21aa37db.uab
+LINHA 10199: ar_time_tl_grass_p_ani_c34525cf_fbx_3_64cf37dbc3f8e029301080e397de2a16.uab
+LINHA 10200: ar_time_tl_grass_p_ani_c34525cf_fbx_4_2e4ef4463dc482aacf470f84b3eeb91e.uab
+LINHA 10201: ar_time_tl_grass_p_ani_e199ee33_fbx_0_466585c95e59e82296ff43e771e81160.uab
+LINHA 10202: ar_time_tl_grass_p_ani_e199ee33_fbx_2_b5a2af8be59b7668bd2158bae420e8ca.uab
+LINHA 10203: ar_time_tl_grass_p_ani_e199ee33_fbx_3_4004d2c45dd6049b942e39f0b57e104e.uab
+LINHA 10204: ar_time_tl_grass_p_ani_e199ee33_fbx_4_f43c5b559104cac296116444dff68882.uab
+LINHA 11258: mexp_environment_vegetation_extga_0_fee0122bb0bf3674709eaad6c96caddf.uab
+LINHA 11259: mexp_environment_vegetation_extga_1_3a3b47670cff210618ee9bc0d78ef726.uab
+LINHA 11509: mres_common_vegetation_exasset_0_d197429e80828ca0191ec8b7d269ed0d.uab
+LINHA 11510: mres_common_vegetation_exmat_0_0674b2dd2e7066a8346aab516eb2161d.uab
+LINHA 11511: mres_common_vegetation_extga_0_eec3d44fe66b7b2b6273d07c3940192f.uab
+LINHA 11677: mres_timeline_tl_grass_exasset_0_daad5db33b162075c2686ac868a0f62d.uab
+LINHA 11678: mres_timeline_tl_grass_exfbx_0_798de7739b72d902d0b59e73dea34fa1.uab
+LINHA 11679: mres_timeline_tl_grass_explayable_0_ea5bfcc7ca81d7c4a1aa889088d7689e.uab
+LINHA 11801: mres_xparticle_foliagevoxel_exasset_0_41d2986c13cf7b578dd399b1202c98e2.uab
+LINHA 11802: mres_xparticle_foliagevoxel_exmat_0_294a0654304de280528e20bddb274294.uab
+LINHA 12153: xpt24_ae_text_01a52d99_n_grass_cc9f789b_tga_0_e6c22653b3b18ed327f1a4eb010f40cc.uab
+LINHA 12241: xpt24_ae_text_42ca84e2_n_grass_cc9f789b_tga_0_7cec0e06d3630747bc0471c35b1ae048.uab
+LINHA 12258: xpt24_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_531e52b3afa1ac1b636991ae2112a86d.uab
+LINHA 12293: xpt24_ae_text_63695430_n_grass_cc9f789b_tga_0_6659a96582853567b674abdc1a423958.uab
+LINHA 12307: xpt24_ae_text_6e57f606_n_grass_cc9f789b_tga_0_909c959f4dec54c6de4dbf260a5096d3.uab
+LINHA 12455: xpt24_ae_text_beff40ac_n_grass_cc9f789b_tga_0_010f9da2cef0892b0c380079e90a27f6.uab
+LINHA 12509: xpt24_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_2f5a578beb3b23987ce622066f3305bd.uab
+LINHA 12527: xpt24_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_7a95e1ab72840ad88e11615c45d348bf.uab
+LINHA 12613: xpt24_ar_rexp_d389143d__10201_singgrass_ass_0_e9080c6ae8403bd316c84e62e85d9cf0.uab
+LINHA 12893: xpt25_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_9521a1981b9a13573610633f45556fd7.uab
+LINHA 13094: xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab
+LINHA 13382: xpt25_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_e7c7aa67a7b9fa9ecd74f43b01c093e6.uab
+LINHA 13408: xpt25_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_6535bb7bbe9d53c66533dd57c3d4c899.uab
+LINHA 13462: xpt25_aexp_ro_45b0be5b_e_tutorial_grass_uni_0_7e97f21b3bb6c7c96900f3adfa3a5856.uab
+LINHA 13505: xpt25_ar_rexp_2cca7f43__10207_singgrass_ass_0_a3634e1b7541d50b2c9e0e131d4e9e5b.uab
+LINHA 13746: xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab
+LINHA 13885: xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab
+LINHA 13981: xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab
+LINHA 14194: xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab
+
+==========================================================================================
+ARQUIVO: \08_MD5_Vegetation.txt
+TAMANHO: 111468 bytes
+==========================================================================================
+1e79e4deb01c081a30ee1aab90f8f6bc,9746,AssetsExtra/raw/xrenderPC/Level_UI_PhotoStudio/Vegetation/Chunk/-10_14.pack
+863ce8cc89503ddcc8f6b9094ad53822,8751,AssetsExtra/raw/xrenderPC/Level_UI_PhotoStudio/Vegetation/Chunk/-11_15.pack
+d8c90ab2cf7b171e1d76d8db644afc49,1591,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/0_2.pack
+5877a45081a6c772be4e490e16f1a43d,10586,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/0_3.pack
+ca4f051da901c4dc9737eacc25bf6600,5826,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/0_4.pack
+6c0cab9968c871958d00ffab658fa747,2437,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/0_7.pack
+ef36fb47a0f62d0d2c9764ee516e8527,9528,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/0_8.pack
+678dc4b02021696c9f8b9707f0ee5b0f,1180,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/-1_1.pack
+e97c761650baabd046eac6392e842210,28500,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/-1_2.pack
+9cfecad91b7e7691db4a4b802b72a006,1381,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/1_3.pack
+7c51efb4d1653c1f117e679865261593,6400,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/-1_3.pack
+3275ac1c17307f79c5ca4b0bd8fe693a,2091,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/1_4.pack
+64588e2f27a0ac3d1ce491f0aaa35989,1956,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/-1_4.pack
+6cae65de53fa7fd408157baa53b9d0e9,1773,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_Ark/Vegetation/Chunk/-2_2.pack
+5523e6a1c77e372b1632a90d7363d0be,3331,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_0.pack
+d986a8361fbf7e795547f324c4ffcc73,4331,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_1.pack
+2369929e5f8d387c9bc1b0c538c12078,1676,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_10.pack
+98d40309d8b159aa49d483f650f28dc8,20422,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_12.pack
+5b9390c4dfcb65795b35cbdab14530ea,61193,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_13.pack
+d477985bea796053dfb655631825233b,60586,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_14.pack
+485ae168c2a424ec2fedd8f1cec8fdf1,298,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_15.pack
+2b0ec300de91b25e660d91da60934a3a,4061,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_2.pack
+b9db27aad94dab312782a4b0cf542d54,33422,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_3.pack
+4b94e4f11bfc3049968883de4f342e94,96119,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_4.pack
+d82c294c905b93e4d718778c492172cd,166357,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_5.pack
+f76220b41ef0509a584de0eae04de8ef,115704,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_6.pack
+70c9399f7bb96da8738d0a0bd9d5e4a4,94538,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_7.pack
+93e145a7e12230d86a2feb355ab8c044,34024,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_8.pack
+0163192360498612941fbed2a120581a,17566,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/0_9.pack
+8d6de1aba4cc602c6ded4663929d888d,44160,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_0.pack
+84fba8213852ee31e3dd03bf8dff12b9,161494,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_1.pack
+192a590fcc88d56c654848536f8b4997,30164,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_10.pack
+1d6e8ceb67469cd0cd39e2d60e15cc2e,2121,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_10.pack
+17227205254b6d3da589e730756ac6ae,70776,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_11.pack
+6e0324f67b646d76c4a856d7933b9653,70032,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_12.pack
+6763a1a18bf51920ebcaa3aabc01559c,6570,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_12.pack
+e069d667afd234552dca485259ed5a5e,86020,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_13.pack
+6f80b32a7154ba17660606666a2777d5,12039,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_13.pack
+e0ef14415581c153434b68d874e8be7d,65439,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_14.pack
+310c0dac2438d684eaa71f078e366f13,39093,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_14.pack
+2d8b4a035da5da1f18d82453fee37cf1,5818,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_15.pack
+59c430356d58cec171e46d03e14b7d6d,1645,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_15.pack
+72286f39470675b607fad61f9c2a68eb,25250,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_2.pack
+a8b38da6a6a9229d9fd49d6cedc824ef,1291,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_3.pack
+43406c8e09864d2beeea1020f6240793,186410,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_3.pack
+3514a8247a5ca883b418751c926b1cf0,26291,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_4.pack
+0671ef107ab71182860346fb505ddc55,121571,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_4.pack
+41838dc9513ca057df000111ed09f582,101492,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_5.pack
+7752cf5cbbdd9471935b6acc29cf062b,73854,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_5.pack
+2df96c33dd86e080c8d587f00233b2bd,132670,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_6.pack
+cca40aa80e57de4b48c932e76d326fe3,86919,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_6.pack
+5fb5c3d441895673da35462e860ed2aa,118231,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_7.pack
+cb835532baa143a69e44219547791bc4,79026,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_7.pack
+d9b55732cb7ab3df08111eae6c04c989,17049,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_8.pack
+7d73c5fbc47c43e3de0c2736d5ee4ca5,25200,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_8.pack
+9c5f75220619c2a56d36b6c50b466a63,18520,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/1_9.pack
+d14414be0fff67ed46ae89648707d51e,4728,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-1_9.pack
+612f33c0c979bddcb4c1ff3c37b93c0f,728,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/10_-1.pack
+cdde3431faf91e07e54a8b6080a460d2,109087,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_10.pack
+f9b68ecab8088d366691158899433d94,250314,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_11.pack
+301afad70c5ee4e0587a422607bba0ca,208957,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_12.pack
+15d984d6e94a4b328b9135634969ee5d,152161,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_13.pack
+1e79e4deb01c081a30ee1aab90f8f6bc,9746,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_14.pack
+be7871904eb1a1f8911e20bbf5a9f195,2473,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/10_-2.pack
+1f079886f125ca90650a2425eae042a0,502,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_2.pack
+2e5bc953afc70ab655e3ed45d8edd11c,34011,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_3.pack
+d0013b779fa3b1e9b45d42c7a79b3d99,40531,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_4.pack
+f8737d1cba2790dbd0a4a37180928fd9,156639,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_5.pack
+63ea7cadc6d0d21e138625b5e51d5b01,151610,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_6.pack
+43fc2554e6fa15517ac8233ff9a51d85,188358,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_7.pack
+64f691adfd6b499bcbcc3b9a84943fe6,122524,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_8.pack
+fba84c9cfc5f9267054919d089b35d12,108242,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-10_9.pack
+ea90645c142d14b77df9181657c995ea,153191,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_10.pack
+a8d95f405f537e2d803f2c0ae9f22754,308661,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_11.pack
+db7bcdc25f0df3db11c6412e387349b8,254229,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_12.pack
+23b3e61b6f327a23a1ef06b047935768,88395,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_13.pack
+c54d39d5f39b268ea784bd94d7b766cb,8288,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_15.pack
+cf47df8122ec7bd88a27c73104888fe2,64968,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_3.pack
+130001f5785e57e3e55de6a3614b4e8e,146660,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_4.pack
+4dbe6a872795e016f676ff7e832638d1,148985,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_5.pack
+819b9def09fc683263d5703e73a2bb7c,147239,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_6.pack
+f138a6f5040b3db187e46115b5495c4e,148940,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_7.pack
+c1ad754f46375a0a1871169c50487e4d,149088,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_8.pack
+68ccc53a7e591a45bdb2788c98c34d4c,165752,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-11_9.pack
+4b156fbe8d0e83fa23f44dbfc4412061,145293,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_10.pack
+c9fe8857fda151f48489be68206aa88b,268500,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_11.pack
+da624288e7bf4aa5dce6c4ad590ab74a,181412,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_12.pack
+7e4151dd6063109f0a4069146db29dfc,1592,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_13.pack
+2a2925689da2047d3d5233dc704a7390,13215,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_4.pack
+1bc2719d23c3df760a2838e2b041bca1,97565,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_5.pack
+5f42e17a9bfed723f1f8c1e33edd0259,176072,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_6.pack
+f0676a96044e856ace3d20f803c522a9,167240,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_7.pack
+13ca64941c9df79fad4163f6564abe41,123085,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_8.pack
+d570565ad2c6dc2642482f1a0fa19a45,139245,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-12_9.pack
+40d13e6823cd1cba8c3e77940865c879,98590,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_10.pack
+9bc89004e5bc1fdc057f8c1b83935305,221185,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_11.pack
+368ba73bc5814741391abb020095c9b5,69588,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_12.pack
+0e309c7a7fc99550bd6cb9f40194e089,6439,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_13.pack
+2d056d9fdae82e72cdde9d6793fb3680,1795,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_14.pack
+e57a9d754e89f236dd29475529a8506e,35514,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_3.pack
+437e6d71ebd799a1cb7d978ac616acda,46230,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_4.pack
+c66a1a1fee1a1ee2d9573cd9b1914d6b,85282,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_5.pack
+f44510890aff89ffd786d984ba30cff8,229974,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_6.pack
+6f7b8a39a410d02ba1092bad34f6a039,115095,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_7.pack
+4c1318c200bb84731b52652131abe3a4,146197,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_8.pack
+f51fff2b32e8c1937bd28a5abd11adc9,155290,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-13_9.pack
+fb3b9bfa05c9db9d38aac197aecd486c,40660,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_10.pack
+054f5de0eacd44d28db5ae487c3396be,32997,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_11.pack
+ea1bd6b362f033b45ab382020123da23,19449,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_12.pack
+4f4c29c58f80fbddb0c2f703d8bffb14,51081,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_3.pack
+6e4a1c61e3b15ea7e9fc0094e5bcb0ff,103873,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_4.pack
+ba56649277dc81785af4601f1077bf08,299225,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_5.pack
+e2785345a08376c5aec5b5054a1c562a,174912,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/Vegetation/Chunk/-14_6.
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 61 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

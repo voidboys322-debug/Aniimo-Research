@@ -1,0 +1,220 @@
+﻿========== PARTE 6 DE 8 ==========
+D-2E-2E-2E-FD-2E-FD-2E-FD-2E-2E-FD-2E-FD-2E-2E-FD-FD-2E-FD-2E-FD-2E-FD-FD-2E-FD-FD-FD-FD-2E-FD-FD-FD-FD-2E-FD-FD
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: .????...??.?.??...?...?.??...?..??.???..?.??......???????.?...?.?.?..?.?..??.?.?.??.????.????.???...?????...??.?..?.?..??..????.?..?????.?.?.???...???????.?......??.???.?.?.???...?
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=4261281070 | 0x04=774778621 | 0x08=4247715325 | 0x0C=788397358 | 0x10=788344366 | 0x14=788344366 | 0x18=774831613 | 0x1C=774831406 | 0x20=4247715325 | 0x24=774831613 | 0x28=4261228285 | 0x2C=774778414 | 0x30=4261228078 | 0x34=4261281277 | 0x38=788344573 | 0x3C=788344366
+
+------------------------------------------------------------
+ARQUIVO 37 / 54
+Nome: 0#HUF20_0xD04-0x40D2C.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\0#HUF20_0xD04-0x40D2C.bin
+Tamanho: 2097155 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 0.999 bits/byte
+Cabecalho HEX: 0C-0C-00-00-00-00-00-00-00-00-00-00-0C-0C-0C-0C-00-00-0C-00-00-00-00-00-00-00-00-00-00-00-00-00-0C-0C-00-0C-00-00-0C-0C-00-00-00-0C-0C-0C-0C-0C-00-00-00-00-0C-0C-00-00-00-00-00-00-00-00-00-00-00-00-00-0C-0C-0C-0C-0C-00-00-00-00-0C-0C-00-00-00-00-00-00-00-00-00-00-0C-0C-00-00-00-00-00-00
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  Nenhuma string ASCII longa.
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3084 | 0x04=0 | 0x08=0 | 0x0C=202116108 | 0x10=786432 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=201329676 | 0x24=202113024 | 0x28=201326592 | 0x2C=202116108 | 0x30=0 | 0x34=3084 | 0x38=0 | 0x3C=0
+
+------------------------------------------------------------
+ARQUIVO 38 / 54
+Nome: 8#HUF20_0x18E061A-0x1977ECE.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\8#HUF20_0x18E061A-0x1977ECE.bin
+Tamanho: 1674316 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.598 bits/byte
+Cabecalho HEX: FE-B1-9E-F1-B1-B1-F1-B1-B1-B1-B1-9E-B1-F1-B1-B1-B1-B1-B1-B1-FE-B1-F1-B1-B1-F1-B1-B1-FE-F1-B1-B1-B1-9E-9E-B1-F1-B1-B1-B1-B1-B1-B1-B1-F1-F1-9E-B1-B1-FE-B1-B1-F1-FE-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-B1-FE-F1-9E-B1-B1-F1-F1-F1-FE-B1-B1-9E-9E-B1-9E-9E-B1-B1-B1-B1-B1-B1-9E-F1-B1-B1-B1-B1-FE-9E-F1
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=4053709310 | 0x04=2985406897 | 0x08=2662445489 | 0x0C=2981228977 | 0x10=2981212593 | 0x14=2985406974 | 0x18=2981228977 | 0x1C=2981229054 | 0x20=2979962545 | 0x24=2981212657 | 0x28=2981212593 | 0x2C=2979983857 | 0x30=2981232305 | 0x34=2981232369 | 0x38=2981212593 | 0x3C=2981212593
+
+------------------------------------------------------------
+ARQUIVO 39 / 54
+Nome: 15#HUF20_0x232957A-0x234A57C.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\15#HUF20_0x232957A-0x234A57C.bin
+Tamanho: 1078329 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 0.996 bits/byte
+Cabecalho HEX: D1-D1-EE-EE-EE-EE-EE-D1-D1-EE-D1-D1-D1-D1-D1-EE-EE-EE-D1-D1-D1-EE-EE-EE-EE-D1-EE-EE-D1-D1-D1-D1-EE-D1-D1-EE-D1-D1-D1-D1-EE-EE-EE-D1-D1-D1-EE-EE-EE-EE-D1-EE-EE-D1-D1-D1-D1-D1-EE-EE-D1-EE-EE-D1-EE-EE-EE-D1-D1-D1-EE-EE-EE-EE-D1-EE-EE-D1-D1-D1-D1-EE-EE-EE-EE-D1-EE-D1-D1-EE-D1-EE-D1-EE-EE-D1
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=4008628689 | 0x04=3522096878 | 0x08=3520196305 | 0x0C=4006728145 | 0x10=3520196334 | 0x14=4008636113 | 0x18=4008628718 | 0x1C=3520188881 | 0x20=4006728174 | 0x24=3520188881 | 0x28=3522096878 | 0x2C=4008628689 | 0x30=4006735598 | 0x34=3520188910 | 0x38=4008628689 | 0x3C=3522096849
+
+------------------------------------------------------------
+ARQUIVO 40 / 54
+Nome: 24#HUF20_0x2BD32A8-0x2C0066E.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\24#HUF20_0x2BD32A8-0x2C0066E.bin
+Tamanho: 989209 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.495 bits/byte
+Cabecalho HEX: 90-04-24-90-90-90-90-04-90-24-24-24-24-24-24-90-90-04-24-24-24-04-24-24-24-24-04-04-04-24-24-90-90-90-90-04-90-90-24-24-24-90-24-04-04-04-04-90-90-24-90-24-90-04-04-04-04-90-04-90-90-04-04-90-24-24-24-24-24-90-24-04-24-24-24-24-04-90-04-24-24-90-90-90-90-90-04-04-90-90-04-04-04-90-04-24
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x8: ?$$$$$$??
+  0x3F: ?$$$$$?$
+  0x5F: $$$?$?$$$$
+  0x8E: $???????
+  0x97: ?$$???$$
+  0xA0: $$$$$$$?
+  0xA9: ????$??$??$??
+  0xC1: $$$$???$$?$
+  0xE2: $??$????????$?
+  0xF4: ???$$$$???$?$?$?
+  0x114: $$$$??$?$$$?
+  0x140: $?$$$$$?$$?
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=2418279568 | 0x04=76583056 | 0x08=606348432 | 0x0C=2418287652 | 0x10=606340240 | 0x14=606340132 | 0x18=67380260 | 0x1C=2418287620 | 0x20=76583056 | 0x24=606376080 | 0x28=69505060 | 0x2C=2416182276 | 0x30=613426320 | 0x34=67372176 | 0x38=2416218116 | 0x3C=2416182416
+
+------------------------------------------------------------
+ARQUIVO 41 / 54
+Nome: 0#HUF20_0x137-0x7AD59.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin
+Tamanho: 910333 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 3.704 bits/byte
+Cabecalho HEX: 67-E7-E4-E4-CC-E4-64-64-40-E4-40-70-64-64-64-64-64-E4-EC-67-64-46-64-C0-74-77-CC-67-64-64-CC-64-64-5B-74-DB-5B-64-64-F4-40-67-DC-06-E4-64-40-40-64-5B-67-E4-64-67-E4-46-DC-64-67-64-67-B0-70-F4-74-DC-CC-CC-67-5B-60-E4-40-CC-CC-64-8C-64-64-64-67-67-67-67-64-E4-40-E7-64-FC-F4-74-70-74-64-F4
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: g?????dd@?@pddddd??gdFd?tw?gdd?dd[t?[dd?@g?
+  0x2C: ?d@@d[g?dg?F?dgdg?p?t???g[`?@??d?dddggggd?@?d??tptd?td??Fw??????[?t??d?gdd??ddt@dt?ddtddg
+  0x86: g@gdd?d?[ddd?d???????dwd
+  0x9F: d{??dd?pgdgdddd?dtd[?dggtF?td??ddg?ddgg
+  0xC7: t@?ddF@???{?gg???dt
+  0xE3: dp?d@?t??d@?p@@??d@?d?d[gdg??d[??dg??
+  0x109: ??td?dd?tg?gFd@F?ddd?dgd?@ttdt@F?d?vtg@@dgddg???t@?d?[ddt?d??g?ddd
+  0x14C: @?ddd?t[?dtdd@?dFdt@????[dd??d?tdddddwpd@??d??dg???t?g@tF??gd?d?d@d??tdgdd@g??tdddgtd??f???ddd??dddddtpddw????d??dp
+  0x1C0: dd?dF@fd?
+  0x1D2: ?dd????d?tddd??g???g?{???dt
+  0x1F0: @@gddd?ddg?gF`?gtd`
+  0x204: t??t?d?@p?@?d?dddg?w?d@gd?gg?Fd??dtdg?g?ddd????t?d{?g???t??d
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3840206695 | 0x04=1684333772 | 0x08=1883300928 | 0x0C=1684300900 | 0x10=1743578212 | 0x14=3227797092 | 0x18=1741453172 | 0x1C=1691116644 | 0x20=3681835876 | 0x24=4100219995 | 0x28=115107648 | 0x2C=1077961956 | 0x30=3831978852 | 0x34=1189373796 | 0x38=1684497628 | 0x3C=4101025895
+
+------------------------------------------------------------
+ARQUIVO 42 / 54
+Nome: 13#HUF20_0x213445A-0x2165F68.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\13#HUF20_0x213445A-0x2165F68.bin
+Tamanho: 561352 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 2.363 bits/byte
+Cabecalho HEX: E0-E0-F0-E0-E0-EE-EE-EE-43-E0-E0-E0-EE-E0-E0-43-E0-E0-E0-E0-F0-43-73-E0-F0-F0-EE-EE-E0-E0-E0-73-F0-43-EE-E0-EE-EE-E0-E0-E0-F0-E0-EE-E0-EE-FE-EE-E0-E0-E0-E0-E0-F0-43-73-E0-43-E0-E0-EE-EE-EE-43-F0-E0-E0-E0-F0-E0-43-E0-E0-E0-E0-F0-43-73-E0-EE-E0-FE-43-E0-EE-E0-73-E0-E3-F0-EE-FE-E0-E0-73-E0
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ????????C??????C?????Cs????????s?C????????????????????Cs?C?????C??????C?????Cs????C???s???????s?????C?????????????s??C??C??????????????????????????????????C????????????C????s?????s
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3773882592 | 0x04=4008636128 | 0x08=3772833859 | 0x0C=1138811118 | 0x10=3772834016 | 0x14=3765650416 | 0x18=4008636656 | 0x1C=1944117472 | 0x20=3773711344 | 0x24=3772837614 | 0x28=4007719136 | 0x2C=4009684704 | 0x30=3772834016 | 0x34=1933832416 | 0x38=3772793824 | 0x3C=1139732206
+
+------------------------------------------------------------
+ARQUIVO 43 / 54
+Nome: 17#HUF20_0x24410F2-0x24595A4.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\17#HUF20_0x24410F2-0x24595A4.bin
+Tamanho: 546652 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.443 bits/byte
+Cabecalho HEX: 81-81-1D-01-01-01-1D-81-81-81-1D-81-1D-1D-81-81-81-81-01-1D-81-81-81-81-1D-81-81-81-81-01-1D-01-01-01-1D-81-81-81-1D-01-01-81-81-81-81-1D-01-1D-81-81-81-81-81-01-1D-01-1D-1D-81-01-81-81-81-1D-01-81-81-81-1D-81-81-81-01-01-1D-1D-1D-81-1D-01-81-81-81-01-1D-81-01-81-81-01-81-81-81-1D-01-1D
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x1C2: ????????
+  0x3C2: ????????
+  0x4F3: ?????????
+  0x626: ????????
+  0x6E9: ?????????
+  0x873: ????????
+  0x886: ?????????
+  0x8C1: ????????????
+  0xA61: ?????????
+  0xBD5: ?????????
+  0xCCE: ????????
+  0x1188: ????????
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=18710913 | 0x04=2166161665 | 0x08=2166194561 | 0x0C=2172722461 | 0x10=486637953 | 0x14=2172748161 | 0x18=2172748061 | 0x1C=18678145 | 0x20=2166161665 | 0x24=18710913 | 0x28=2172748033 | 0x2C=486612353 | 0x30=2172748161 | 0x34=18678145 | 0x38=25238813 | 0x3C=495026561
+
+------------------------------------------------------------
+ARQUIVO 44 / 54
+Nome: 2#HUF20_0x8907F-0xA84F3.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin
+Tamanho: 511885 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.506 bits/byte
+Cabecalho HEX: BB-BB-B2-B2-B2-AB-B2-AB-BB-BB-BB-BB-B2-AB-B2-B2-B2-B2-AB-AB-AB-B2-B2-AB-AB-B2-B2-B2-AB-B2-BB-B2-BB-BB-AB-B2-BB-AB-AB-B2-AB-BB-BB-AB-BB-AB-AB-BB-BB-B2-B2-B2-AB-B2-AB-B2-B2-B2-AB-B2-AB-B2-B2-B2-BB-B2-B2-AB-BB-BB-B2-B2-AB-AB-B2-AB-BB-B2-B2-AB-BB-AB-AB-AB-BB-B2-B2-BB-B2-B2-AB-B2-AB-B2-AB-AB
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????????
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=2998057915 | 0x04=2880613298 | 0x08=3149642683 | 0x0C=2998053810 | 0x10=2880156338 | 0x14=2880615083 | 0x18=2998055595 | 0x1C=2998645419 | 0x20=2997599163 | 0x24=2997595067 | 0x28=2881207211 | 0x2C=3148590011 | 0x30=2998055611 | 0x34=2997596843 | 0x38=2997596850 | 0x3C=2998055595
+
+------------------------------------------------------------
+ARQUIVO 45 / 54
+Nome: 1#HUF20_0x7ADE4-0x88950.bin
+Caminho: E:\Aniimo_Lab\Phas

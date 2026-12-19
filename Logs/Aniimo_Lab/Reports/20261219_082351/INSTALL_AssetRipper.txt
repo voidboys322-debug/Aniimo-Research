@@ -1,0 +1,12 @@
+﻿Encontrado AssetRipper [AssetRipper.AssetRipper] Vers├úo 2.0.0
+Este aplicativo ├® licenciado para voc├¬ pelo propriet├írio.
+A Microsoft n├úo ├® respons├ível por, nem concede licen├ºas a pacotes de terceiros.
+Baixando https://github.com/AssetRipper/AssetRipper/releases/download/2.0.0/AssetRipper_win_x64.zip
+Hash do instalador verificado com ├¬xito
+Extraindo arquivo...
+Arquivo extra├¡do com ├¬xito
+Iniciando a instala├º├úo do pacote...
+Vari├ível de ambiente do caminho modificada; reinicie seu shell para usar o novo valor.
+O alias da linha de comando foi adicionado: "AssetRipper.GUI.Free"
+Instalado com ├¬xito
+

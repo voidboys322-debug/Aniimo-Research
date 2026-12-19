@@ -1,0 +1,163 @@
+﻿ANIIMO - ANALISE ESTRUTURAL
+Data: 2026-12-19 09:18:04
+PowerShell: 5.1.26100.10248
+Laboratorio: E:\Aniimo_Lab
+Pasta analisada: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans
+
+OBJETIVO: identificar estruturas internas dos blocos extraidos dos PACK.
+Nenhum arquivo original sera alterado.
+
+========== INVENTARIO ==========
+Arquivos encontrados: 54
+Tamanho total: 2.679,91 MB
+
+2.087.961.099 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin
+ 373.904.938 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin
+  53.348.016 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin
+  16.523.440 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\5#HUF20_0xC548CE-0x1045264.bin
+  15.069.099 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\33#RefPack_0x2C6A490-0x2C6AA41.bin
+  14.654.068 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\2#RefPack_0x349C-0x36D9.bin
+  14.439.356 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\9#HUF20_0x197806B-0x1CE95CB.bin
+  14.002.643 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin
+  13.686.552 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\34#RefPack_0x2C6C141-0x2C6C172.bin
+  13.679.450 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\7#HUF20_0x112AD7D-0x18E0551.bin
+  13.461.074 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\32#RefPack_0x2C64F27-0x2C64FEC.bin
+  13.322.432 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\30#RefPack_0x2C63D85-0x2C63F23.bin
+  13.237.093 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\31#RefPack_0x2C647C5-0x2C64D42.bin
+  12.079.523 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\3#HUF20_0x482E56-0x8B16D0.bin
+  10.523.484 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\4#HUF20_0x8B1707-0xC547D5.bin
+   8.525.469 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\10#HUF20_0x1CE95EC-0x1DED8F4.bin
+   8.417.677 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\12#HUF20_0x1F32691-0x213438B.bin
+   8.323.406 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\26#LZ60_0x2C54B0F-0x2C57FD4.bin
+   8.285.862 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\2#HUF20_0x385FA6-0x482E46.bin
+   7.509.982 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\6#HUF20_0x10452B8-0x112A784.bin
+   7.387.176 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\14#HUF20_0x21662A5-0x2329277.bin
+   7.096.467 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\0#RefPack_0x14A1-0x14C9.bin
+   6.983.923 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\29#LZ40_0x2C5FDD4-0x2C629B1.bin
+   6.889.920 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\1#RLE30_0x40EC4-0x385F66.bin
+   5.640.486 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\35#RefPack_0x2C6D15D-0x2C6D39A.bin
+   5.319.681 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\11#HUF20_0x1DEDA6E-0x1F3265A.bin
+   5.266.579 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\21#HUF20_0x27B3F66-0x28F5778.bin
+   5.224.804 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\19#HUF20_0x24D0258-0x256FA12.bin
+   4.845.613 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\23#HUF20_0x2AAA75D-0x2BD254F.bin
+   4.721.124 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\22#HUF20_0x28F57A7-0x2AAA561.bin
+   4.226.288 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\20#HUF20_0x256FC3D-0x27B3D8D.bin
+   4.201.469 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\16#HUF20_0x234A669-0x2441091.bin
+   3.929.299 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\28#RefPack_0x2C5FB10-0x2C5FD2D.bin
+   2.657.408 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\36#RefPack_0x2C71413-0x2C717F1.bin
+   2.653.272 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\18#HUF20_0x2459643-0x24D0247.bin
+   2.627.928 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\25#HUF20_0x2C00B3C-0x2C50F78.bin
+   2.097.155 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\0#HUF20_0xD04-0x40D2C.bin
+   1.674.316 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\8#HUF20_0x18E061A-0x1977ECE.bin
+   1.078.329 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\15#HUF20_0x232957A-0x234A57C.bin
+     989.209 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\24#HUF20_0x2BD32A8-0x2C0066E.bin
+     910.333 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin
+     561.352 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\13#HUF20_0x213445A-0x2165F68.bin
+     546.652 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\17#HUF20_0x24410F2-0x24595A4.bin
+     511.885 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin
+     448.653 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin
+     433.450 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin
+     113.570 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\27#HUF20_0x2C58586-0x2C5F536.bin
+      69.825 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin
+      31.060 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin
+       1.836 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin
+         196 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin
+         136 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin
+         116 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin
+          96 bytes | E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin
+
+========== ANALISE INDIVIDUAL ==========
+
+------------------------------------------------------------
+ARQUIVO 1 / 54
+Nome: 4#RefPack_0xB22C1-0xB24F9.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin
+Tamanho: 2087961099 bytes
+ANALISE: ignorado por exceder 250 MB.
+
+------------------------------------------------------------
+ARQUIVO 2 / 54
+Nome: 5#RefPack_0xB2DE8-0xB36A9.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin
+Tamanho: 373904938 bytes
+ANALISE: ignorado por exceder 250 MB.
+
+------------------------------------------------------------
+ARQUIVO 3 / 54
+Nome: 1#RefPack_0x1A5E-0x1B62.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin
+Tamanho: 53348016 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+
+========== LOGS AURACOMP ==========
+
+LOG: SCAN_PACK_-2_-11.pack.txt
+[Found] Offset 0x1B - 0x64 (73 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-2_0.pack.txt
+[Found] Offset 0x17F0 - 0x1888 (152 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-2_1.pack.txt
+[Found] Offset 0x14A1 - 0x14C9 (40 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\0#RefPack_0x14A1-0x14C9.bin"
+[Found] Offset 0x1A5E - 0x1B62 (260 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin"
+[Found] Offset 0x349C - 0x36D9 (573 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\2#RefPack_0x349C-0x36D9.bin"
+[Found] Offset 0x5171 - 0x9391 (16928 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin"
+[Found] Offset 0xB904 - 0xBE81 (1405 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_-3_8.pack.txt
+[Found] Offset 0x137 - 0x7AD59 (502818 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin"
+[Found] Offset 0x7ADE4 - 0x88950 (56172 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin"
+[Found] Offset 0x8907F - 0xA84F3 (128116 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin"
+[Found] Offset 0xAD6FB - 0xB1A8B (17296 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin"
+[Found] Offset 0xB22C1 - 0xB24F9 (568 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin"
+[Found] Offset 0xB2DE8 - 0xB36A9 (2241 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin"
+[Found] Offset 0xB3B6E - 0xB3BC8 (90 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin"
+Completed successfully.
+
+LOG: SCAN_PACK_4_6.pack.txt
+[Found] Offset 0x258 - 0x1AACE (108662 bytes)
+[Format] Nintendo HUF20
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin"
+[Found] Offset 0x1B136 - 0x1B4F3 (957 bytes)
+[Format] RefPack
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin"
+[Found] Offset 0x1BA35 - 0x1BA99 (100 bytes)
+[Format] Zstandard
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin"
+Completed successfully.
+
+========== FIM DO RELATORIO ==========
+Arquivos examinados: 3
+Relatorio: C:\Users\milto\Desktop\ANIIMO_ANALISE_ESTRUTURAL_20261219_091803.txt
+

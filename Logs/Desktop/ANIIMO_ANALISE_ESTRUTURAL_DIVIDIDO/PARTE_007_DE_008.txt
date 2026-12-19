@@ -1,0 +1,231 @@
+﻿========== PARTE 7 DE 8 ==========
+e2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin
+Tamanho: 448653 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1 bits/byte
+Cabecalho HEX: 8F-77-77-8F-8F-8F-8F-8F-77-77-8F-77-8F-8F-77-8F-8F-8F-8F-77-77-77-8F-77-8F-8F-8F-8F-8F-8F-77-77-8F-77-77-8F-77-77-77-77-77-8F-77-77-77-77-77-8F-8F-77-77-77-77-77-8F-8F-77-77-8F-77-8F-77-8F-8F-77-8F-8F-8F-8F-77-8F-8F-77-77-8F-8F-8F-8F-8F-8F-77-77-8F-77-8F-77-8F-8F-8F-77-77-77-8F-8F-8F-77
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ?ww?????ww?w??w????www?w??????ww?ww?wwwww?wwwww??wwwww??ww?w?w??w????w??ww??????ww?w?w???www???w??w?w????ww??ww???wwwwwww?w?????w???w?ww??w??w?wwwwwww???w?w?w???w??w?????ww?wwwwww?
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=2406971279 | 0x04=2408550287 | 0x08=2005890935 | 0x0C=2406977423 | 0x10=2005897103 | 0x14=2005890935 | 0x18=2408550287 | 0x1C=2004324239 | 0x20=2406971279 | 0x24=2004318071 | 0x28=2004324215 | 0x2C=2406971255 | 0x30=2004318095 | 0x34=2408544119 | 0x38=2005890935 | 0x3C=2408544143
+
+------------------------------------------------------------
+ARQUIVO 46 / 54
+Nome: 0#HUF20_0x258-0x1AACE.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin
+Tamanho: 433450 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.999 bits/byte
+Cabecalho HEX: FF-F5-75-DF-75-FF-F5-75-75-DF-FF-75-F5-F5-DF-FF-75-F5-F5-F5-DF-DF-FF-FF-DF-DF-DF-F5-FF-FF-F5-F5-F5-FF-F5-F5-F5-75-FF-F5-F5-FF-F5-F5-DF-75-DF-FF-F5-DF-F5-F5-FF-FF-FF-F5-75-75-DF-DF-F5-75-75-FF-FF-F5-75-F5-F5-DF-DF-DF-75-FF-DF-F5-DF-FF-F5-DF-F5-75-DF-DF-F5-F5-75-FF-FF-75-DF-DF-DF-DF-F5-FF
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ??u?u??uu??u????u????????????????????u???????u??????????uu???uu???u?????u????????u????u??u???????u?u???u???u????uu????u?uuuuu???????uu??u??u???u?u????????u??uu??????u?????u????uu??
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3749049855 | 0x04=1979055989 | 0x08=1979703157 | 0x0C=4292867573 | 0x10=4126537077 | 0x14=4294959071 | 0x18=4125089759 | 0x1C=4126539775 | 0x20=4126539765 | 0x24=4127159797 | 0x28=4126539765 | 0x2C=4292834783 | 0x30=4126531573 | 0x34=4127195135 | 0x38=3755963765 | 0x3C=4285887989
+
+------------------------------------------------------------
+ARQUIVO 47 / 54
+Nome: 27#HUF20_0x2C58586-0x2C5F536.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\27#HUF20_0x2C58586-0x2C5F536.bin
+Tamanho: 113570 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.495 bits/byte
+Cabecalho HEX: F2-F2-F2-67-67-F2-F2-77-67-F2-F2-F2-F2-F2-F2-F2-67-77-F2-F2-F2-F2-F2-77-67-67-F2-67-77-67-F2-77-67-67-67-77-77-F2-F2-F2-77-F2-77-67-77-67-77-67-77-67-F2-77-77-F2-F2-77-F2-F2-F2-77-F2-F2-F2-77-F2-77-F2-77-F2-F2-77-F2-67-77-67-F2-67-F2-77-F2-F2-F2-77-67-F2-67-77-77-67-67-67-F2-77-F2-67-77
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: ???gg??wg???????gw?????wgg?gwg?wgggww???w?wgwgwgwg?ww??w???w???w?w?w??w?gwg?g?w???wg?gwwggg?w?gw???w??w?w?w?w?w?wggg?w??w??w?gw??ww??g?w??w???gwggw?ww??g?wg?w?gg??ggg?gwgg???w?wgg?
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=1743975154 | 0x04=2012410471 | 0x08=4076008039 | 0x0C=4076008178 | 0x10=4075976551 | 0x14=2012410610 | 0x18=1743939431 | 0x1C=2012374903 | 0x20=2003265383 | 0x24=4076008055 | 0x28=1735914103 | 0x2C=1735878519 | 0x30=2012374903 | 0x34=2012410487 | 0x38=2012410610 | 0x3C=2012410610
+
+------------------------------------------------------------
+ARQUIVO 48 / 54
+Nome: 3#HUF20_0x5171-0x9391.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin
+Tamanho: 69825 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 1.898 bits/byte
+Cabecalho HEX: 0E-D0-D0-D0-D0-7C-0E-7C-D0-7C-7C-7C-D0-7C-F3-0E-0E-7C-D0-7C-D0-7C-D0-D0-0E-F3-D0-D0-0E-D0-7C-0E-D0-7C-7C-7C-7C-7C-D0-7C-D0-7C-7C-7C-7C-7C-7C-0E-D0-D0-0E-D0-0E-7C-CA-D0-D0-7C-D0-D0-F3-7C-7C-7C-7C-F3-7C-D0-D0-0E-0E-D0-0E-CA-7C-D0-D0-D0-7C-7C-7C-7C-0E-7C-7C-D0-7C-82-7C-7C-0E-0E-D0-D0-7C-D0
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x7: |?|||?|?
+  0x20: ?|||||?|?||||||
+  0x35: |???|???||||?|??
+  0x49: ?|???||||
+  0x5C: ??|??|||?|||||?|?|?|
+  0x71: ||?|||||???|
+  0x7E: |???|???||??||||
+  0xA1: |||??|??|?|???||??||||??||||?|??|
+  0xCD: ||???????|||??
+  0xDC: ||????|??
+  0xE7: |??|?|?||??
+  0xF3: |||||||||
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3503345678 | 0x04=2081324240 | 0x08=2088533200 | 0x0C=250838224 | 0x10=2094038030 | 0x14=3503324368 | 0x18=3503354638 | 0x1C=243060750 | 0x20=2088533200 | 0x24=2094038140 | 0x28=2088533200 | 0x2C=243039356 | 0x30=3490631888 | 0x34=3502930958 | 0x38=3503324368 | 0x3C=2088533235
+
+------------------------------------------------------------
+ARQUIVO 49 / 54
+Nome: 3#HUF20_0xAD6FB-0xB1A8B.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin
+Tamanho: 31060 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 3.794 bits/byte
+Cabecalho HEX: 70-FD-E6-E6-A6-63-E6-A6-A3-FD-70-A6-E3-F6-E6-E6-90-E4-A6-E8-E6-B6-68-E4-FD-B6-E6-A6-E4-A6-A6-70-E6-70-E6-E6-7E-FD-E6-E6-63-68-30-A4-DE-E6-B6-A6-E6-E4-FD-78-E6-A6-63-E6-E6-68-E8-63-63-E6-E6-A3-A6-33-63-70-E6-E6-E6-FD-E6-68-63-F6-E6-F8-B6-A6-68-B4-23-E8-E6-A6-E6-63-A6-FD-A6-FD-DD-78-E6-30
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x0: p????c????p???????????h????????p?p??~???ch0????????x??c??h?cc????3cp?????hc?????h?#????c?????x?0h?03?p???c???????p?
+  0x79: ????pc?cp?c?c????3??3x~???h?php???P????x?????~??????c??h?#??hc?????h???
+  0xC1: ?????p????x?p?3?PPp?#???x?#h???c?????c???p????p??c?????p??????p?h?x???????????3h???????Pp?3~?ch?c?c????0ch?^??p?c????Pc??c????????0??p???ch?p3???hh??h
+  0x158: p?#???????
+  0x163: p?????????hp??~
+  0x177: ?0h???~c????c?x????
+  0x18B: ??~??c???#?h??????x#?????hp??hhP??????~?h????????0?h?ch???h??h3hh?c?c?pp??h??c?c???0xh???????p??~??0???c??????????c?h????hc?hh?
+  0x20B: ????c???3??c????ph??P3?h??p?????hh???cp?c?3?????3??????c???c???????c??~h??3??h??c????p?????
+  0x267: ????hp???
+  0x272: ??p????#?p?
+  0x27E: h????p????p
+  0x28A: ?0???????????????0??????c????c???hhp?hc?hp?p????h???h??ph??p??h??h???????c?0????chp?xp?h~?????#??????~??????????????????h?????p??c?p??h?xh????hh??x~??????cppc?????????c???pc???????
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=3873897840 | 0x04=2800116646 | 0x08=2792422819 | 0x0C=3873896163 | 0x10=3903251600 | 0x14=3832067814 | 0x18=2800137981 | 0x1C=1889969892 | 0x20=3873861862 | 0x24=3873897854 | 0x28=2754635875 | 0x2C=2797004510 | 0x30=2029905126 | 0x34=3865290470 | 0x38=1676175590 | 0x3C=2749818467
+
+------------------------------------------------------------
+ARQUIVO 50 / 54
+Nome: 4#Zstd_0xB904-0xBE81.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin
+Tamanho: 1836 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 6.31 bits/byte
+Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-80-05-00-00-91-94-D7-12-12-46-A8-C0-00-C0-20-40-00-40-8F-EB-E5-81-67-0B-CF-50-88-C1-03-C1-20-40-8D-03-AB-D0-51-80-C7-0F-A5-52-28-C4-E0-C1-20-40-A0-05-C6-D7-65-80-77-0E-38-54-E8-C6
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x4C: ?R(??? @?
+  0x71: ? @'A??[??
+  0x7C: ?b??K? @RBc????
+  0xA2: @I?????g
+  0xBD: i??0? @?A\?S??
+  0xE1: D @i?@?P??
+  0xEC: np???E @??????'
+  0xFC: ?p(??? @H??????
+  0x10C: ?p???? @Z
+  0x11C: <q??C? @
+  0x12C: ?q???? @
+  0x142: @(?????'
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=0 | 0x04=0 | 0x08=0 | 0x0C=0 | 0x10=0 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=0 | 0x24=1408 | 0x28=316118161 | 0x2C=3232253458 | 0x30=1075888128 | 0x34=3952033792 | 0x38=191332837 | 0x3C=3246936271
+
+------------------------------------------------------------
+ARQUIVO 51 / 54
+Nome: 0#Zstd_0x17F0-0x1888.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin
+Tamanho: 196 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 4.703 bits/byte
+Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-60-00-00-00-00-A6-47-2B-BD-25-B8-DB-9A-80-20-40-34-DE-36-80-D6-A5-F7-7F-7F-25-08-DB-23-C0-20-40-C0-00-6F-90-63-A5-37-19-4C-25-38-DA-A3-80-20-40-49-E3-21-80-CC-A4-37-14-46-25-A8-D9
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x29: ?G+?%???? @4?6????
+  0x4C: L%8??? @I?!???7
+  0x5C: F%???? @?
+  0x6C: ?%(??? @H?&?'?7P?%(?L? @?
+  0xA4: ?%5????Ab
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=0 | 0x04=0 | 0x08=0 | 0x0C=0 | 0x10=0 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=0 | 0x24=96 | 0x28=726115840 | 0x2C=3686278589 | 0x30=1075871898 | 0x34=2151079476 | 0x38=2146936278 | 0x3C=3674744191
+
+------------------------------------------------------------
+ARQUIVO 52 / 54
+Nome: 2#Zstd_0x1BA35-0x1BA99.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin
+Tamanho: 136 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 4.304 bits/byte
+Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-30-00-00-00-E1-36-49-93-BF-AA-19-ED-0C-C3-20-40-9C-DF-93-8C-13-3C-49-93-42-86-29-DB-0C-C3-20-40-9C-DF-93-8C-71-3C-F9-B8-19-88-C9-D6-20-92-20-40-76-B6-48-9C-0C-00-00-00-00-00-00-00
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x41: ? @????q<??
+  0x4D: ??? ? @v?H?
+  0x6E: ?A,?LD`?
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=0 | 0x04=0 | 0x08=0 | 0x0C=0 | 0x10=0 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=0 | 0x24=48 | 0x28=2471048929 | 0x2C=3977882303 | 0x30=1075888908 | 0x34=2358501276 | 0x38=2471050259 | 0x3C=3676931650
+
+------------------------------------------------------------
+ARQUIVO 53 / 54
+Nome: 6#Zstd_0xB3B6E-0xB3BC8.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin
+Tamanho: 116 bytes
+Assinatura: Nenhuma assinatura reconhecida no inicio
+Entropia: 3.989 bits/byte
+Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-20-00-00-00-BB-50-E7-42-E7-3F-BA-6B-17-28-24-40-4E-54-4F-53-14-51-77-3F-A4-3F-3A-77-1B-B0-24-40-93-AB-09-09-08-00-00-00-00-00-00-00-00-00-00-00-16-09-AF-C3-52-EE-0D-43-22-EE-8F-44
+
+STRINGS RELACIONADAS A VEGETACAO: 0
+  Nenhuma referencia direta encontrada.
+
+PRINCIPAIS STRINGS ASCII:
+  0x28: ?P?B???k
+  0x69: X????}?]???
+
+PRINCIPAIS STRINGS UTF16:
+  Nenhuma string UTF16 longa.
+
+PRIMEIROS UINT32 LITTLE-ENDIAN:
+  0x00=0 | 0x04=0 | 0x08=0 | 0x0C=0 | 0x10=0 | 0x14=0 | 0x18=0 | 0x1C=0 | 0x20=0 | 0x24=32 | 0x28=1122455739 | 0x2C=1807368167 | 0x30=1076111383 | 0x34=1397707854 | 0x38=1064784148 | 0x3C=2000306084
+
+------------------------------------------------------------
+ARQUIVO 54 / 54
+Nome: 0#Zstd_0x1B-0x64.bin
+Caminho: E:\Aniimo_Lab\Phase2_20261219_084

@@ -1,0 +1,12 @@
+﻿ANIIMO LAB BUILDER
+Data: 12/19/2026 08:32:40
+Jogo: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+Laboratorio: E:\Aniimo_Lab
+7-Zip: VERIFICAR - Codigo -1978335189
+ImHex: VERIFICAR - Codigo -1978335189
+AssetRipper: VERIFICAR - Codigo -1978335189
+Total de arquivos: 39797
+PACKS encontrados: 437
+UABs selecionados: 159
+Manifestos: 21
+Arquivos Voxel: 1170

@@ -1,0 +1,65 @@
+﻿=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\config\PSOConfig.json (51 B) ===
+forceWarmupWhenDiskCacheValidDX12
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\config\RawFileTest.txt (19 B) ===
+ver1000
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\config\XRendererEffectData.bytes (118089 B) ===
+Crystal_Turn_Red, MI_Item_Props_Crystal_Lamp_Blue9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_19BC6A39.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_19BC6A39_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_19BC6A39.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_19BC6A39_C.mat, Crystal_Turn_Blue, MI_Item_Props_Crystal_Lamp_Blue9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_6B042BAA.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_6B042BAA_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_6B042BAA.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_6B042BAA_C.mat, ConsoleTrigger_2P, MI_Item_Props_ConsoleTrigger_Purple9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_DE0DD22A.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_DE0DD22A_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_DE0DD22A.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_DE0DD22A_C.mat, ConsoleTrigger_2B, MI_Item_Props_ConsoleTrigger_Purple9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_0E50CB00.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_0E50CB00_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_0E50CB00.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_0E50CB00_C.mat, ConsoleTrigger_D_R2B, -MI_Item_Props_ConsoleTrigger_Decal_001_Purple9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_EFC13E26.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_EFC13E26_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_EFC13E26.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_EFC13E26_C.mat, ConsoleTrigger_D_B2R, -MI_Item_Props_ConsoleTrigger_Decal_001_Purple9Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_3652F226.mat, Assets/Res_Export/MaterialEffect/PC/MI_ME_PC_3652F226_C.mat9Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_3652F226.mat, Assets/Res_Export/MaterialEffect/MB/MI_ME_MB_3652F226_C.mat, MachineGate_4m_2B
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\ClientConfig.json (2336 B) ===
+B6AIN, r39ya3, D/4a9
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\buildhost.txt (348 B) ===
+10.8.43.189:8090, 10.8.43.49:8090, 10.8.42.133:8090, 10.8.43.130:8090, 10.8.43.66:8090, 10.8.43.163:8090, 10.8.43.117:8090, 10.8.43.94:8090, 10.8.43.154:8090, 10.8.43.203:8090, 10.8.43.98:8070, 10.8.43.229:8090, 10.8.43.89:8090, 10.8.43.209:8090
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_de_de.xpl (5216 B) ===
+J9KpF, mYF3P, jptaJ
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_en.xpl (4432 B) ===
+B-r-l, OSai23, x_Rpj, mD5wMw, -rurf, iSC8:y, pACZY
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_es_es.xpl (5056 B) ===
+27XB_
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_fr_fr.xpl (5360 B) ===
+6Jo5q, x7IT4
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_id_id.xpl (4768 B) ===
+or76U, UzmrP, sdfcm, NeBsd, rE4tL
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_ja_jp.xpl (6080 B) ===
+K15nr, nvj/B., vzUno, 6BpOH, lOG7g, hzhLr
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_ko_kr.xpl (5392 B) ===
+KIhyev, lbhCg
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_pt_pt.xpl (4880 B) ===
+2Civd, NaYuaP, SkiWQ, NAL2V, w98KT
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_ru_ru.xpl (7280 B) ===
+6t-YA, JJ4/o, fLlFR, Bhgto, :psR6, oOguQ, C:HXP, .qY6r, GydTb
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_th_th.xpl (9376 B) ===
+tbXg9K, Mx9eDi, EyXX8V, TK6nnPu, xWK1e, _idxB, aQyV0
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_vi_vn.xpl (5808 B) ===
+h0bdwc, 3HAJvy, QUzoI, pWKoi6j, tShTL, 4jHDU, -zM1U
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_zh_cn.xpl (4112 B) ===
+AHH.SR, Xm7x_T, leJr9, MP:xe, B-0XFoO, PvYrJ
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\data_zh_tw.xpl (4064 B) ===
+1UdTj, Rfurz
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\config\SwitchConfig.json (896 B) ===
+QzmKVZ
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\PackageManifest_assetxbt_DefaultPackage_4175311_tree.json (355 B) ===
+NumPath, 310870, NumNode, 22338, MaxSubDirs, MaxSubFiles, 20039, NumCol, ColPath, ColData, MD5Node, cb843ac7b7d5e25b0aa84147fd19afb4, MD5SIdx, e8e0ad732356679ee7c88f9310d72d2f, MD5STab, 7041bbaa8c9774c11de9b77168232542, MD5ATab, 1b3cb05ad8dea1ffbb95a359a55150ff
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\PackageManifest_DefaultPackage.version (7 B) ===
+4175311
+
+=== E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\PackageManifest_DefaultPackage_4175311.hash (32 B) ===
+cba183de9f813706ea4faaa522139861

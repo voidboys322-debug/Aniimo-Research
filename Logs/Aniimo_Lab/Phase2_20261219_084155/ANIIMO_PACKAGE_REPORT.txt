@@ -1,0 +1,69 @@
+﻿ANIIMO PACKAGE DIAGNOSTIC 0.2
+Data: 2026-12-19 08:41:56
+Jogo: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+Laboratorio: E:\Aniimo_Lab
+Sessao: E:\Aniimo_Lab\Phase2_20261219_084155
+
+SEGURANCA: os arquivos originais do jogo serao apenas lidos. Todas as copias, testes e extracoes vao para a pasta Phase2 desta sessao.
+
+Auracomp encontrado: E:\Aniimo_Lab\Tools\Auracomp\auracomp.exe
+CONTAGEM DAS AMOSTRAS EXISTENTES
+PACK: 437
+UAB: 159
+Voxel .zstd: 1169
+
+AMOSTRAS ESCOLHIDAS
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\Vegetation\Chunk\-2_-11.pack | 100 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_0.pack | 6280 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_1.pack | 48769 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\4_6.pack | 113305 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-3_8.pack | 736200 bytes
+UAB  | E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 46607124 bytes
+UAB  | E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab | 33657369 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_262171.pmap.zstd | 433220 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_196635.pmap.zstd | 341142 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_4293197832.pmap.zstd | 327793 bytes
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_458744.pmap.lzo | 361217 bytes (copiado da instalacao)
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_458744.pmap.lzo | 361217 bytes (copiado da instalacao)
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_393208.pmap.lzo | 360849 bytes (copiado da instalacao)
+
+RESULTADO DOS TESTES
+CHECK | MIME PACK -2_-11.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_-11.pack.txt
+OK | SCAN PACK -2_-11.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_-11.pack.txt
+CHECK | MIME PACK -2_0.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_0.pack.txt
+OK | SCAN PACK -2_0.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_0.pack.txt
+CHECK | MIME PACK -2_1.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_1.pack.txt
+OK | SCAN PACK -2_1.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_1.pack.txt
+CHECK | MIME PACK 4_6.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_4_6.pack.txt
+OK | SCAN PACK 4_6.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_4_6.pack.txt
+CHECK | MIME PACK -3_8.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-3_8.pack.txt
+OK | SCAN PACK -3_8.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-3_8.pack.txt
+CHECK | MIME UAB allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt
+OK | SCAN UAB allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt
+CHECK | MIME UAB allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab.txt
+CHECK | MIME ZSTD region_262171.pmap.zstd | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_262171.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_262171.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_262171.pmap.zstd.txt
+OK | MIME ZSTD region_196635.pmap.zstd | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_196635.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_196635.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_196635.pmap.zstd.txt
+CHECK | MIME ZSTD region_4293197832.pmap.zstd | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_4293197832.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_4293197832.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_4293197832.pmap.zstd.txt
+CHECK | MIME LZO region_458744.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_458744.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_458744.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_458744.pmap.lzo.txt
+CHECK | MIME LZO region_458744.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_458744.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_458744.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_458744.pmap.lzo.txt
+CHECK | MIME LZO region_393208.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_393208.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_393208.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_393208.pmap.lzo.txt
+
+ARQUIVOS GERADOS
+Relatorio: E:\Aniimo_Lab\Phase2_20261219_084155\ANIIMO_PACKAGE_REPORT.txt
+Assinaturas e hashes: E:\Aniimo_Lab\Phase2_20261219_084155\SAMPLE_SIGNATURES.csv
+Resultados CSV: E:\Aniimo_Lab\Phase2_20261219_084155\TEST_RESULTS.csv
+Inventario de extracao: E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_FILE_INVENTORY.csv
+Hits de configuracao/manifesto: E:\Aniimo_Lab\Phase2_20261219_084155\CONFIG_AND_MANIFEST_HITS.txt
+Hits dentro de arquivos extraidos: E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_KEYWORD_HITS.txt
+
+COMO INTERPRETAR
+MIME identifica o formato de compressao reconhecido; nao prova que o arquivo inteiro seja um container padrao.
+SCAN procura fluxos comprimidos conhecidos dentro do arquivo e tenta extrai-los; isso nao equivale a entender toda a estrutura proprietaria PACK/UAB.
+Um teste CHECK ou ERROR e informacao util: significa que o formato pode ter cabecalho proprio, outro algoritmo, dados sem compressao ou estrutura proprietaria.
+Nenhum arquivo original do jogo foi alterado.

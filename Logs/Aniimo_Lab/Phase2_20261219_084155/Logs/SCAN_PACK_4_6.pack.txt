@@ -1,0 +1,31 @@
+﻿----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\4_6.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack"
+
+[Found] Offset 0x258 - 0x1AACE (108662 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin"
+
+[Found] Offset 0x1B136 - 0x1B4F3 (957 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin"
+
+[Found] Offset 0x1BA35 - 0x1BA99 (100 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin"
+
+
+Completed successfully.
+

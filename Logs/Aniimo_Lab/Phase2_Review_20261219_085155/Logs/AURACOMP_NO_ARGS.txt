@@ -1,0 +1,3 @@
+﻿EXECUTABLE: E:\Aniimo_Lab\Tools\Auracomp\auracomp.exe
+ARGUMENTS: 
+

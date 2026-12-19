@@ -1,0 +1,205 @@
+﻿============================================================
+ANIIMO GRASS - LOTE DE ANALISE
+LOTE_ID: ANIIMO-GRASS-20261211-205142
+PARTE: 24 / 67
+
+INSTRUCAO PARA O CHATGPT:
+Este texto pertence a um lote dividido em varias partes.
+Identifique o LOTE_ID e o numero desta parte.
+Nao conclua a analise antes de receber a PARTE FINAL.
+Considere o conteudo desta parte junto com as demais.
+
+=== INICIO DO CONTEUDO ORIGINAL ===
+ame": "SM_Item_Build_Yiji_Pillar_5m_003_Collider_Conevx",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_CountryOfTime/ta_output/chunks/LD_GONGWENTING/chunk_x-7_y5.unity",
+            "Node": "XExport_DesignAssets/LD_GONGWENTING/P_Level_Temp_YellowForestRuins (1)/P_Item_Yiji_Pillar_6m_002_A/Prefab_Item_Build_Yiji_Pillar_4m_003/Collider/SM_Item_Build_Yiji_Pillar_5m_003_Collider_Conevx",
+            "ResID": "Assets/Res/Environment/Item/Build/Model/SM_Item_Build_Yiji_Pillar_5m_003.fbx[SM_Item_Build_Yiji_Pillar_5m_003_Collider_Conevx]",
+            "ComID": "Assets/Res/Level/LevelLayout/Level_BW_CountryOfTime/XRenderMeshData/CompressedMeshCollider/sm_item_build_yiji_pillar_5m_003_collider_conevx_4023286431.asset"
+        },
+        {
+            "AssetID": 15,
+            "Guid": "47ae10606004e1f47a51fca8b128d492",
+            "Path": "Assets/Res_Temp/Environment/Item/Build/Model/SM_Item_Build_Yiji_Ceilingcorner_twoside_A.fbx",
+            "Name": "SM_Item_Build_Yiji_Ceilingcorner_twoside_A_Collider_Conevx",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_CountryOfTime/ta_output/chunks/LD_GONGWENTING/chunk_x-7_y5.unity",
+            "Node": "XExport_DesignAssets/LD_GONGWENTING/P_Level_Temp_YellowForestRuins (1)/P_Item_Yiji_Pillar_6m_002_A/Prefab_Item_Build_Yiji_Ceilingcorner_twoside_A/Collider/SM_Item_Build_Yiji_Ceilingcorner_twoside_A_Collider_Conevx",
+            "ResID": "Assets/Res_Temp/Environment/Item/Build/Model/SM_Item_Build_Yiji_Ceilingcorner_twoside_A.fbx[SM_Item_Build_Yiji_Ceilingcorner_twoside_A_Collider_Conevx]",
+            "ComID": "Assets/Res/Level/LevelLayout/Level_BW_CountryOfTime/XRenderMeshData/CompressedMeshCollider/sm_item_build_yiji_ceilingcorner_twoside_a_collider_conevx_169405783.asset"
+        },
+        {
+            "AssetID": 16,
+            "Guid": "e06bc84de2172294c945cac158a8687d",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_LVT_Build_Temple_10_Bridge_03_Collider_Convex_1064150893.asset",
+            "Name": "SM_LVT_Build_Temple_10_Bridge_03_Collider_Convex_1064150893",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_CountryOfTime/ta_output/chunks/LD_CAOYINING/chunk_x-5_y12.unity",
+            "Node": "XExport_DesignAssets/LD_CAOYINING/P_Item_Level_Yongdaoqiu_3/Temple_Bridge_Builder8/Temple_Bridge_Builder8_output0_output0_1/TempleBridge_Instance1/EPrefab_LVT_Build_Temple_10_Bridge_03_Yellow_406989354/SM_LVT_Build_Temple_10_Bridge_03_Collider_Convex",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_LVT_Build_Temple_10_Bridge_03_Collider_Convex_1064150893.asset",
+            "ComID": ""
+        }
+    ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xstream\3002\Level_BW_Novice_asset.json
+============================================================
+{
+    "AssetCount": 3,
+    "AssetList": [
+        {
+            "AssetID": 0,
+            "Guid": "",
+            "Path": "",
+            "Name": "",
+            "Scene": "",
+            "Node": "",
+            "ResID": "",
+            "ComID": ""
+        },
+        {
+            "AssetID": 1,
+            "Guid": "25501befaf9e0b24c8e0443a65de1bc2",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_002_Collider_Mesh_1139248592.asset",
+            "Name": "SM_Tree_Branches_002_Collider_Mesh_1139248592",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_Novice/ta_output/chunks/VEGETATION/chunk_x-13_y6.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_002/Collider/SM_Tree_Branches_002_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_002_Collider_Mesh_1139248592.asset",
+            "ComID": ""
+        },
+        {
+            "AssetID": 2,
+            "Guid": "f2b0d23942f72114fa551a4f2dc53cac",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_004_Collider_Mesh_-40426320.asset",
+            "Name": "SM_Tree_Branches_004_Collider_Mesh_-40426320",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_Novice/ta_output/chunks/VEGETATION/chunk_x-14_y7.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_004 (4)/Collider/SM_Tree_Branches_004_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_004_Collider_Mesh_-40426320.asset",
+            "ComID": ""
+        }
+    ]
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xstream\3003\Level_BW_CountryOfTime_Water_asset.json
+============================================================
+{
+    "AssetCount": 0,
+    "AssetList": []
+}
+
+============================================================
+ARQUIVO: E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xstream\3004\Level_BW_GrabEggs_asset.json
+============================================================
+{
+    "AssetCount": 5,
+    "AssetList": [
+        {
+            "AssetID": 0,
+            "Guid": "",
+            "Path": "",
+            "Name": "",
+            "Scene": "",
+            "Node": "",
+            "ResID": "",
+            "ComID": ""
+        },
+        {
+            "AssetID": 1,
+            "Guid": "f2b0d23942f72114fa551a4f2dc53cac",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_004_Collider_Mesh_-40426320.asset",
+            "Name": "SM_Tree_Branches_004_Collider_Mesh_-40426320",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_GrabEggs/ta_output/chunks/VEGETATION/chunk_x-2_y-2.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_004/Collider/SM_Tree_Branches_004_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_004_Collider_Mesh_-40426320.asset",
+            "ComID": ""
+        },
+        {
+            "AssetID": 2,
+            "Guid": "0a539e51ae3df75429dd7d7a8b411221",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_001_Collider_Mesh_-1242633550.asset",
+            "Name": "SM_Tree_Branches_001_Collider_Mesh_-1242633550",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_GrabEggs/ta_output/chunks/VEGETATION/chunk_x-1_y0.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_001 (2)/Collider/SM_Tree_Branches_001_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_001_Collider_Mesh_-1242633550.asset",
+            "ComID": ""
+        },
+        {
+            "AssetID": 3,
+            "Guid": "e01f69cbfc530c54aba979c14a44bf8a",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_003_Collider_Mesh_-447085206.asset",
+            "Name": "SM_Tree_Branches_003_Collider_Mesh_-447085206",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_GrabEggs/ta_output/chunks/VEGETATION/chunk_x-1_y0.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_003/Collider/SM_Tree_Branches_003_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_003_Collider_Mesh_-447085206.asset",
+            "ComID": ""
+        },
+        {
+            "AssetID": 4,
+            "Guid": "25501befaf9e0b24c8e0443a65de1bc2",
+            "Path": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_002_Collider_Mesh_1139248592.asset",
+            "Name": "SM_Tree_Branches_002_Collider_Mesh_1139248592",
+            "Scene": "Assets/Res/Level/LevelLayout/Level_BW_GrabEggs/ta_output/chunks/VEGETATION/chunk_x-1_y0.unity",
+            "Node": "XExport_ArtAssets/Vegetation_Root/Prefab_Tree_Branches_002/Collider/SM_Tree_Branches_002_Collider_Mesh",
+            "ResID": "Assets/Res_Export/Environment/ColliderMesh/Common/SM_Tree_Branches_002_Collider_Mesh_1139248592.asset",
+            "ComID": ""
+        }
+    ]
+}
+
+=== CONCLUSAO ===
+Arquivos PACK examinados: 897
+Pacotes UAB examinados: 117
+Entradas de manifesto encontradas: 80
+Configuracoes Voxel: 237
+Strings binarias: 621
+
+Nenhum arquivo original do jogo foi alterado.
+Nenhuma textura ou pacote foi substituido.
+
+==========================================================================================
+ARQUIVO: \01_Pack_Directories.csv
+TAMANHO: 2660 bytes
+==========================================================================================
+"Directory","Files","TotalMB"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\Level_UI_PhotoStudio\Vegetation\Chunk","2","0,018"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk","12","0,07"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk","270","22,169"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\Vegetation\Chunk","167","7,398"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_GrabEggs\Vegetation\Chunk","83","0,901"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Novice\Vegetation\Chunk","252","11,305"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_BossCatch\Vegetation\Chunk","5","0,788"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_BossCatchFinal\Vegetation\Chunk","6","0,973"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Boss_Irily\Vegetation\Chunk","5","0,753"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Cave_001\Vegetation\Chunk","4","0,011"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Home_01\Vegetation\Chunk","59","0,165"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Pata_01\Vegetation\Chunk","7","0,113"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Pata_02\Vegetation\Chunk","4","0,045"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Pata_03\Vegetation\Chunk","5","0,07"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Pata_04\Vegetation\Chunk","7","0,142"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Pata_05\Vegetation\Chunk","5","0,038"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Studio_710100\Vegetation\Chunk","2","0,001"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Tutorial_Catch_1\Vegetation\Chunk","1","0,003"
+"E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Tutorial_Chem_1_Fire\Vegetation\Chunk","1","0,004"
+
+==========================================================================================
+ARQUIVO: \02_Pack_Headers_Hashes.csv
+TAMANHO: 419449 bytes
+==========================================================================================
+"Type","Name","Path","SizeBytes","SizeMB","MD5","HeaderHex","HeaderASCII"
+"PACK","-10_14.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\Level_UI_PhotoStudio\Vegetation\Chunk\-10_14.pack","9746","0,009","1E79E4DEB01C081A30EE1AAB90F8F6BC","FF-00-84-00-00-00-01-00-00-00-8A-00-00-00-BB-0A-00-00-02-00-00-00-45-0B-00-00-44-08-00-00-0D-00-00-00-EC-13-00-00-AE-00-00-00-2A-00-00-00-18-17-00-00-D1-00-00-00-58-00-00-00-E9-17-00-00-F5-06","?.?.......?...?.......E...D.......?...?...*.......?...X...?...?."
+"PACK","-11_15.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\Level_UI_PhotoStudio\Vegetation\Chunk\-11_15.pack","8751","0,008","863CE8CC89503DDCC8F6B9094AD53822","FF-00-78-00-00-00-01-00-00-00-7E-00-00-00-C1-16-00-00-0D-00-00-00-91-17-00-00-E0-03-00-00-13-00-00-00-71-1B-00-00-51-04-00-00-19-00-00-00-C2-1F-00-00-61-00-00-00-1A-00-00-00-23-20-00-00-B3-00","?.x.......~...?.......?...?.......q...Q.......?...a.......# ..?."
+"PACK","-1_1.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\-1_1.pack","1180","0,001","678DC4B02021696C9F8B9707F0EE5B0F","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-EB-02-00-00-1B-00-00-00-09-03-00-00-93-01-00-00-01-E2-02-00-00-38-05-00-00-28-B5-2F-FD-60-38-04-C5-16-00-E4-26-00-00-F0-03-00-00-6B-C9-C7-17-CB-77-98","?.............?...........?....?...8...(?/?`8.?..?&..?...k??.?w?"
+"PACK","-1_2.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\-1_2.pack","28500","0,027","E97C761650BAABD046EAC6392E842210","FF-00-48-00-00-00-16-00-00-00-74-0D-00-00-1B-5D-00-00-0C-00-00-00-D0-0C-00-00-52-00-00-00-13-00-00-00-22-0D-00-00-52-00-00-00-01-00-00-00-4E-00-00-00-9C-07-00-00-06-00-00-00-EA-07-00-00-E6-04","?.H.......t....]......?...R.......""...R.......N...?.......?...?."
+"PACK","-1_3.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\-1_3.pack","6400","0,006","7C51EFB4D1653C1F117E679865261593","FF-00-18-00-00-00-1B-00-00-00-FE-12-00-00-02-06-00-00-16-00-00-00-1E-00-00-00-E0-12-00-00-01-D7-12-00-00-28-24-00-00-28-B5-2F-FD-60-28-23-6D-96-00-9A-13-9D-40-54-20-06-4A-67-3A-50-AF-DE-C4-2B","?.........?...............?....?...($..(?/?`(#m?.?.?@T .Jg:P???+"
+"PACK","-1_4.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\-1_4.pack","1956","0,002","64588E2F27A0AC3D1CE491F0AAA35989","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-A8-05-00-00-1B-00-00-00-C6-05-00-00-DE-01-00-00-01-9F-05-00-00-D8-0A-00-00-28-B5-2F-FD-60-D8-09-AD-2C-00-8A-51-28-13-42-30-60-56-07-24-BC-7F-3C-8F-7C","?.............?.......?...?....?...?...(?/?`?.?,.?Q(.B0`V.$?.<?|"
+"PACK","-2_2.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\-2_2.pack","1773","0,002","6CAE65DE53FA7FD408157BAA53B9D0E9","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-30-05-00-00-1B-00-00-00-4E-05-00-00-9F-01-00-00-01-27-05-00-00-E8-09-00-00-28-B5-2F-FD-60-E8-08-ED-28-00-AA-47-54-11-43-40-E4-55-07-13-0A-D3-08-15-69","?.............0.......N...?....'...?...(?/?`?.?(.?GT.C@?U...?..i"
+"PACK","0_2.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\0_2.pack","1591","0,002","D8C90AB2CF7B171E1D76D8DB644AFC49","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-83-05-00-00-1B-00-00-00-A1-05-00-00-96-00-00-00-01-7A-05-00-00-FC-09-00-00-28-B5-2F-FD-60-FC-08-85-2B-00-EA-4E-8C-12-42-30-22-56-07-1B-45-AD-56-29-4D","?.............?.......?...?....z...?...(?/?`?.?+.?N?.B0""V..E?V)M"
+"PACK","0_3.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\0_3.pack","10586","0,01","5877A45081A6C772BE4E490E16F1A43D","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-55-21-00-00-1B-00-00-00-73-21-00-00-E7-07-00-00-01-4C-21-00-00-EC-3C-00-00-28-B5-2F-FD-60-EC-3B-15-0A-01-AA-E5-95-71-4B-10-10-A6-25-75-83-A0-41-C2-85","?.............U!......s!..?....L!..?<..(?/?`?;...???qK..?%u??A??"
+"PACK","0_4.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\0_4.pack","5826","0,006","CA4F051DA901C4DC9737EACC25BF6600","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-0A-13-00-00-1B-00-00-00-28-13-00-00-9A-03-00-00-01-01-13-00-00-08-26-00-00-28-B5-2F-FD-60-08-25-BD-97-00-2A-0D-0D-3F-4A-10-10-85-69-75-FB-08-43-E9-8B","?.....................(...?.........&..(?/?`.%??.*..?J..?iu?.C??"
+"PACK","0_7.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\0_7.pack","2437","0,002","6C0CAB9968C871958D00FFAB658FA747","FF-00-54-00-00-00-02-00-00-00-5A-00-00-00-52-00-00-00-16-00-00-00-F8-01-00-00-88-05-00-00-05-00-00-00-AC-00-00-00-A8-00-00-00-09-00-00-00-54-01-00-00-52-00-00-00-12-00-00-00-A6-01-00-00-52-00","?.T.......Z...R.......?...?.......?...?.......T...R.......?...R."
+"PACK","0_8.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\0_8.pack","9528","0,009","EF36FB47A0F62D0D2C9764EE516E8527","FF-00-84-00-00-00-02-00-00-00-8A-00-00-00-93-00-00-00-0C-00-00-00-52-02-00-00-A3-00-00-00-13-00-00-00-A4-03-00-00-52-00-00-00-1F-00-00-00-C9-24-00-00-6F-00-00-00-16-00-00-00-F6-03-00-00-A7-1E","?.?.......?...?.......R...?.......?...R.......?$..o.......?...?."
+"PACK","1_3.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\1_3.pack","1381","0,001","9CFECAD91B7E7691DB4A4B802B72A006","FF-00-18-00-00-00-16-00-00-00-1E-00-00-00-E8-03-00-00-1B-00-00-00-06-04-00-00-5F-01-00-00-01-DF-03-00-00-A4-07-00-00-28-B5-2F-FD-60-A4-06-AD-1E-00-86-77-D3-48-70-DC-55-63-0A-D5-B6-D4-07-F0-8E","?.............?..........._....?...?...(?/?`?.?..?w?Hp?Uc.???.??"
+"PACK","1_4.pack","E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Ark\Vegetation\Chunk\1_4.pack","2091","0,002","3275AC1C17307F79C5CA4B0BD8FE693A","FF-00-0C-00-00-00-16-00-00-00-12-00-00-00-19-08-00-00-01-10-08-00-00-A0-10-00-00-28
+=== FIM DO CONTEUDO ORIGINAL ===
+
+FIM DA PARTE 24 / 67
+AGUARDANDO AS DEMAIS PARTES DESTE LOTE.

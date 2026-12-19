@@ -1,0 +1,601 @@
+﻿ANIIMO - DIAGNOSTICO RAPIDO
+Data: 12/19/2026 09:10:38
+PowerShell: 5.1.26100.10248
+Laboratorio: E:\Aniimo_Lab
+
+========== DISCOS ==========
+C: | Nome:  | Livre: 45.81 GB | Total: 222.69 GB
+D: | Nome: EFI | Livre: 0.06 GB | Total: 0.09 GB
+E: | Nome:  | Livre: 69.55 GB | Total: 223.47 GB
+
+========== PROCESSOS POWERSHELL / CMD ==========
+
+   Id ProcessName CPU_segundos RAM_MB StartTime          
+   -- ----------- ------------ ------ ---------          
+15676 powershell           1,3   97,6 19/12/2026 09:09:50
+
+
+
+
+========== PASTAS DO LABORATORIO ==========
+
+Name                          LastWriteTime      
+----                          -------------      
+Phase2_Review_20261219_085203 19/12/2026 08:52:03
+Phase2_Review_20261219_085155 19/12/2026 08:51:55
+Phase2_20261219_084155        19/12/2026 08:45:06
+Reports                       19/12/2026 08:32:40
+Tools                         19/12/2026 08:31:13
+Dumps                         19/12/2026 08:23:52
+Samples                       19/12/2026 08:23:52
+
+
+
+
+========== SESSOES PHASE2 ==========
+
+SESSAO: E:\Aniimo_Lab\Phase2_Review_20261219_085203
+Ultima modificacao: 12/19/2026 08:52:03
+--- Arquivos em:  ---
+
+Name              Length LastWriteTime      
+----              ------ -------------      
+REVIEW_REPORT.txt    559 19/12/2026 08:52:03
+
+
+
+--- Arquivos em: Logs ---
+
+Name                 Length LastWriteTime      
+----                 ------ -------------      
+AURACOMP_NO_ARGS.txt     73 19/12/2026 08:52:03
+
+
+
+
+SESSAO: E:\Aniimo_Lab\Phase2_Review_20261219_085155
+Ultima modificacao: 12/19/2026 08:51:55
+--- Arquivos em:  ---
+
+Name              Length LastWriteTime      
+----              ------ -------------      
+REVIEW_REPORT.txt    559 19/12/2026 08:51:55
+
+
+
+--- Arquivos em: Logs ---
+
+Name                 Length LastWriteTime      
+----                 ------ -------------      
+AURACOMP_NO_ARGS.txt     73 19/12/2026 08:51:55
+
+
+
+
+SESSAO: E:\Aniimo_Lab\Phase2_20261219_084155
+Ultima modificacao: 12/19/2026 08:45:06
+--- Arquivos em:  ---
+
+Name                           Length LastWriteTime      
+----                           ------ -------------      
+ANIIMO_PACKAGE_REPORT.txt        6678 19/12/2026 08:45:06
+TEST_RESULTS.csv                 3290 19/12/2026 08:45:06
+EXTRACTED_KEYWORD_HITS.txt       1509 19/12/2026 08:45:06
+EXTRACTED_FILE_INVENTORY.csv    10525 19/12/2026 08:45:06
+CONFIG_AND_MANIFEST_HITS.txt 12383710 19/12/2026 08:45:05
+SAMPLE_SIGNATURES.csv            5375 19/12/2026 08:41:57
+
+
+
+--- Arquivos em: Logs ---
+
+Name                                                              Length LastWriteTime      
+----                                                              ------ -------------      
+DECOMPRESS_LZO_region_393208.pmap.lzo.txt                             51 19/12/2026 08:44:01
+DECOMPRESS_LZO_region_458744.pmap.lzo.txt                             51 19/12/2026 08:44:01
+DECOMPRESS_ZSTD_region_4293197832.pmap.zstd.txt                       51 19/12/2026 08:44:00
+DECOMPRESS_ZSTD_region_196635.pmap.zstd.txt                           82 19/12/2026 08:43:59
+DECOMPRESS_ZSTD_region_262171.pmap.zstd.txt                           51 19/12/2026 08:43:59
+SCAN_UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt  11104 19/12/2026 08:43:58
+SCAN_PACK_-3_8.pack.txt                                             2183 19/12/2026 08:42:40
+SCAN_PACK_4_6.pack.txt                                              1251 19/12/2026 08:42:09
+SCAN_PACK_-2_1.pack.txt                                             1657 19/12/2026 08:42:07
+SCAN_PACK_-2_0.pack.txt                                              807 19/12/2026 08:41:59
+SCAN_PACK_-2_-11.pack.txt                                            810 19/12/2026 08:41:57
+
+
+
+--- Arquivos em: Tests\MIME ---
+
+Name                                                         Length LastWriteTime      
+----                                                         ------ -------------      
+LZO_region_393208.pmap.lzo.txt                                  440 19/12/2026 08:44:01
+LZO_region_458744.pmap.lzo.txt                                  440 19/12/2026 08:44:00
+ZSTD_region_4293197832.pmap.zstd.txt                            465 19/12/2026 08:44:00
+ZSTD_region_196635.pmap.zstd.txt                                555 19/12/2026 08:43:59
+ZSTD_region_262171.pmap.zstd.txt                                461 19/12/2026 08:43:59
+UAB_allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab.txt    506 19/12/2026 08:43:59
+UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt    506 19/12/2026 08:42:40
+PACK_-3_8.pack.txt                                              478 19/12/2026 08:42:09
+PACK_4_6.pack.txt                                               477 19/12/2026 08:42:08
+PACK_-2_1.pack.txt                                              478 19/12/2026 08:41:59
+PACK_-2_0.pack.txt                                              478 19/12/2026 08:41:57
+PACK_-2_-11.pack.txt                                            486 19/12/2026 08:41:57
+
+
+
+
+========== CONTEUDO DOS RELATORIOS E LOGS ==========
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\ANIIMO_PACKAGE_REPORT.txt
+ANIIMO PACKAGE DIAGNOSTIC 0.2
+Data: 2026-12-19 08:41:56
+Jogo: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+Laboratorio: E:\Aniimo_Lab
+Sessao: E:\Aniimo_Lab\Phase2_20261219_084155
+
+SEGURANCA: os arquivos originais do jogo serao apenas lidos. Todas as copias, testes e extracoes vao para a pasta Phase2 desta sessao.
+
+Auracomp encontrado: E:\Aniimo_Lab\Tools\Auracomp\auracomp.exe
+CONTAGEM DAS AMOSTRAS EXISTENTES
+PACK: 437
+UAB: 159
+Voxel .zstd: 1169
+
+AMOSTRAS ESCOLHIDAS
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\Vegetation\Chunk\-2_-11.pack | 100 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_0.pack | 6280 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_1.pack | 48769 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\4_6.pack | 113305 bytes
+PACK | E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-3_8.pack | 736200 bytes
+UAB  | E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 46607124 bytes
+UAB  | E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab | 33657369 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_262171.pmap.zstd | 433220 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_196635.pmap.zstd | 341142 bytes
+ZSTD | E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\region_4293197832.pmap.zstd | 327793 bytes
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_458744.pmap.lzo | 361217 bytes (copiado da instalacao)
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_458744.pmap.lzo | 361217 bytes (copiado da instalacao)
+LZO  | E:\Aniimo_Lab\Phase2_20261219_084155\Samples\LZO\region_393208.pmap.lzo | 360849 bytes (copiado da instalacao)
+
+RESULTADO DOS TESTES
+CHECK | MIME PACK -2_-11.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_-11.pack.txt
+OK | SCAN PACK -2_-11.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_-11.pack.txt
+CHECK | MIME PACK -2_0.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_0.pack.txt
+OK | SCAN PACK -2_0.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_0.pack.txt
+CHECK | MIME PACK -2_1.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_1.pack.txt
+OK | SCAN PACK -2_1.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_1.pack.txt
+CHECK | MIME PACK 4_6.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_4_6.pack.txt
+OK | SCAN PACK 4_6.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_4_6.pack.txt
+CHECK | MIME PACK -3_8.pack | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-3_8.pack.txt
+OK | SCAN PACK -3_8.pack | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-3_8.pack.txt
+CHECK | MIME UAB allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt
+OK | SCAN UAB allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt
+CHECK | MIME UAB allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab.txt
+CHECK | MIME ZSTD region_262171.pmap.zstd | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_262171.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_262171.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_262171.pmap.zstd.txt
+OK | MIME ZSTD region_196635.pmap.zstd | exit=0 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_196635.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_196635.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_196635.pmap.zstd.txt
+CHECK | MIME ZSTD region_4293197832.pmap.zstd | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_4293197832.pmap.zstd.txt
+ERROR | DECOMPRESS ZSTD region_4293197832.pmap.zstd | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_4293197832.pmap.zstd.txt
+CHECK | MIME LZO region_458744.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_458744.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_458744.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_458744.pmap.lzo.txt
+CHECK | MIME LZO region_458744.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_458744.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_458744.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_458744.pmap.lzo.txt
+CHECK | MIME LZO region_393208.pmap.lzo | exit=-1 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_393208.pmap.lzo.txt
+ERROR | DECOMPRESS LZO region_393208.pmap.lzo | exit=-999 | log=E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_393208.pmap.lzo.txt
+
+ARQUIVOS GERADOS
+Relatorio: E:\Aniimo_Lab\Phase2_20261219_084155\ANIIMO_PACKAGE_REPORT.txt
+Assinaturas e hashes: E:\Aniimo_Lab\Phase2_20261219_084155\SAMPLE_SIGNATURES.csv
+Resultados CSV: E:\Aniimo_Lab\Phase2_20261219_084155\TEST_RESULTS.csv
+Inventario de extracao: E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_FILE_INVENTORY.csv
+Hits de configuracao/manifesto: E:\Aniimo_Lab\Phase2_20261219_084155\CONFIG_AND_MANIFEST_HITS.txt
+Hits dentro de arquivos extraidos: E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_KEYWORD_HITS.txt
+
+COMO INTERPRETAR
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_KEYWORD_HITS.txt
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_-11.pack.txt | L5 | Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\Vegetation\Chunk\-2_-11.pack"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_0.pack.txt | L5 | Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_0.pack"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_1.pack.txt | L5 | Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_1.pack"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-3_8.pack.txt | L5 | Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-3_8.pack"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_4_6.pack.txt | L5 | Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\4_6.pack"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab.txt | L5 | Input: "E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab"
+E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt | L5 | Input: "E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab"
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\EXTRACTED_FILE_INVENTORY.csv
+"FullName","Length","Extension","LastWriteTime"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Decompressed\ZSTD_region_196635.pmap.zstd.raw","0",".raw","19/12/2026 08:43:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_393208.pmap.lzo.txt","440",".txt","19/12/2026 08:44:01"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\LZO_region_458744.pmap.lzo.txt","440",".txt","19/12/2026 08:44:00"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_-11.pack.txt","486",".txt","19/12/2026 08:41:57"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_0.pack.txt","478",".txt","19/12/2026 08:41:57"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-2_1.pack.txt","478",".txt","19/12/2026 08:41:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_-3_8.pack.txt","478",".txt","19/12/2026 08:42:09"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\PACK_4_6.pack.txt","477",".txt","19/12/2026 08:42:08"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab.txt","506",".txt","19/12/2026 08:43:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt","506",".txt","19/12/2026 08:42:40"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_196635.pmap.zstd.txt","555",".txt","19/12/2026 08:43:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_262171.pmap.zstd.txt","461",".txt","19/12/2026 08:43:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\MIME\ZSTD_region_4293197832.pmap.zstd.txt","465",".txt","19/12/2026 08:44:00"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin","96",".bin","19/12/2026 08:41:57"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin","196",".bin","19/12/2026 08:41:59"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\0#RefPack_0x14A1-0x14C9.bin","7096467",".bin","19/12/2026 08:42:01"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin","53348016",".bin","19/12/2026 08:42:02"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\2#RefPack_0x349C-0x36D9.bin","14654068",".bin","19/12/2026 08:42:03"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin","69825",".bin","19/12/2026 08:42:05"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin","1836",".bin","19/12/2026 08:42:07"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin","910333",".bin","19/12/2026 08:42:09"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin","448653",".bin","19/12/2026 08:42:09"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin","511885",".bin","19/12/2026 08:42:10"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin","31060",".bin","19/12/2026 08:42:16"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin","2087961099",".bin","19/12/2026 08:42:32"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin","373904938",".bin","19/12/2026 08:42:39"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin","116",".bin","19/12/2026 08:42:39"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin","433450",".bin","19/12/2026 08:42:08"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin","14002643",".bin","19/12/2026 08:42:08"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin","136",".bin","19/12/2026 08:42:09"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\0#HUF20_0xD04-0x40D2C.bin","2097155",".bin","19/12/2026 08:43:09"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\1#RLE30_0x40EC4-0x385F66.bin","6889920",".bin","19/12/2026 08:43:10"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\10#HUF20_0x1CE95EC-0x1DED8F4.bin","8525469",".bin","19/12/2026 08:43:21"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\11#HUF20_0x1DEDA6E-0x1F3265A.bin","5319681",".bin","19/12/2026 08:43:22"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\12#HUF20_0x1F32691-0x213438B.bin","8417677",".bin","19/12/2026 08:43:23"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\13#HUF20_0x213445A-0x2165F68.bin","561352",".bin","19/12/2026 08:43:23"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\14#HUF20_0x21662A5-0x2329277.bin","7387176",".bin","19/12/2026 08:43:25"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\15#HUF20_0x232957A-0x234A57C.bin","1078329",".bin","19/12/2026 08:43:25"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\16#HUF20_0x234A669-0x2441091.bin","4201469",".bin","19/12/2026 08:43:26"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\17#HUF20_0x24410F2-0x24595A4.bin","546652",".bin","19/12/2026 08:43:26"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\18#HUF20_0x2459643-0x24D0247.bin","2653272",".bin","19/12/2026 08:43:26"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\19#HUF20_0x24D0258-0x256FA12.bin","5224804",".bin","19/12/2026 08:43:26"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\2#HUF20_0x385FA6-0x482E46.bin","8285862",".bin","19/12/2026 08:43:11"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\20#HUF20_0x256FC3D-0x27B3D8D.bin","4226288",".bin","19/12/2026 08:43:27"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\21#HUF20_0x27B3F66-0x28F5778.bin","5266579",".bin","19/12/2026 08:43:28"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\22#HUF20_0x28F57A7-0x2AAA561.bin","4721124",".bin","19/12/2026 08:43:29"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\23#HUF20_0x2AAA75D-0x2BD254F.bin","4845613",".bin","19/12/2026 08:43:30"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\24#HUF20_0x2BD32A8-0x2C0066E.bin","989209",".bin","19/12/2026 08:43:31"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\25#HUF20_0x2C00B3C-0x2C50F78.bin","2627928",".bin","19/12/2026 08:43:32"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\26#LZ60_0x2C54B0F-0x2C57FD4.bin","8323406",".bin","19/12/2026 08:43:37"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\27#HUF20_0x2C58586-0x2C5F536.bin","113570",".bin","19/12/2026 08:43:37"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\28#RefPack_0x2C5FB10-0x2C5FD2D.bin","3929299",".bin","19/12/2026 08:43:38"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\29#LZ40_0x2C5FDD4-0x2C629B1.bin","6983923",".bin","19/12/2026 08:43:39"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\3#HUF20_0x482E56-0x8B16D0.bin","12079523",".bin","19/12/2026 08:43:11"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\30#RefPack_0x2C63D85-0x2C63F23.bin","13322432",".bin","19/12/2026 08:43:42"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\31#RefPack_0x2C647C5-0x2C64D42.bin","13237093",".bin","19/12/2026 08:43:42"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\32#RefPack_0x2C64F27-0x2C64FEC.bin","13461074",".bin","19/12/2026 08:43:43"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\33#RefPack_0x2C6A490-0x2C6AA41.bin","15069099",".bin","19/12/2026 08:43:49"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\34#RefPack_0x2C6C141-0x2C6C172.bin","13686552",".bin","19/12/2026 08:43:51"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\35#RefPack_0x2C6D15D-0x2C6D39A.bin","5640486",".bin","19/12/2026 08:43:53"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\36#RefPack_0x2C71413-0x2C717F1.bin","2657408",".bin","19/12/2026 08:43:57"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\4#HUF20_0x8B1707-0xC547D5.bin","10523484",".bin","19/12/2026 08:43:13"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\5#HUF20_0xC548CE-0x1045264.bin","16523440",".bin","19/12/2026 08:43:15"
+"E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\6#HUF20_0x10452B8-0x112A784.bin","7509982",".bin","19/12/2026 08:43:16"
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\CONFIG_AND_MANIFEST_HITS.txt
+INFO JSON: E:\Aniimo_Lab\Samples\Voxel\AssetsExtra\Voxel\Level_BW_CountryOfTime\info.json
+L4: "scanGrass": true,
+L8: "grassRadius": 0.5,
+L23: "highGrassList": [
+L25: "highGrassPrfabName": "Prefab_Shrub_Reed_001_A",
+L26: "highGrassRadius": 0.8
+L29: "highGrassPrfabName": "Prefab_Shrub_Lavender_001",
+L30: "highGrassRadius": 0.5
+L33: "highGrassPrfabName": "Prefab_Shrub_Lavender_001_A",
+L34: "highGrassRadius": 0.5
+L40: "bushRadius": 1.2,
+L50: "bushRadius": 1.2,
+L60: "bushRadius": 1.2,
+MANIFEST md5list.txt | L330: 0c2a528e74967417fa60a3021b7424bd,45732154,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P1_SYH_Fox.mp4
+MANIFEST md5list.txt | L331: d412baffbeea8d6d2b0d22a4eb860a02,47014734,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P1_SYH_Lion.mp4
+MANIFEST md5list.txt | L332: 912f83a1d9d11bbc9cda259f8c03914d,24422708,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P2_SuniaPast.mp4
+MANIFEST md5list.txt | L333: 778fec15f4c0b3a152cad27afae0010b,14293592,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P3_SuniaBeiLue.mp4
+MANIFEST md5list.txt | L334: c2d1b67546099282da500b8cb134b52f,33532093,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P4_MeiMengDieDengChang.mp4
+MANIFEST md5list.txt | L335: 2e6b1c984c50b30b1201acb0085d2b79,22595817,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P5_IrisTectorumBossArena.mp4
+MANIFEST md5list.txt | L336: eda0d0a7ca415d8429097178ee2a21a5,60820200,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P6_IrisTectorumBossPostwar.mp4
+MANIFEST md5list.txt | L337: 73ffae703a015c443cdac3fe8e2f2ec8,93614818,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P7_IrisTectorumBossDance.mp4
+MANIFEST md5list.txt | L338: 16048488b6f94612c429b7685df5f112,17830237,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P8_ZhaoHuaXianLi.mp4
+MANIFEST md5list.txt | L339: 810b529cf7fc2d03bd8d97d99608edce,28168461,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P8_ZhaoHuaXianLi01.mp4
+MANIFEST md5list.txt | L340: 2d46af5223aaf69639aabbb99a1e2801,35031332,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P8_ZhaoHuaXianLi02.mp4
+MANIFEST md5list.txt | L341: 4ae117e6652ec7fa92fff254622c5914,11822474,AssetsExtra/raw/videoPC/Timeline/P_TL_Grass_P9_IrisTectorumBossDiscolor.mp4
+MANIFEST md5list.txt | L820: aff430619a17d962cdea2c9c764d417e,142797,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_01/MB/RL_Level_FB_BossRush_Level_Boss_Grass_01.bin
+MANIFEST md5list.txt | L821: 7317d3a428d6a1eb6b2e780f2a5f723c,222461,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_01/PC/RL_Level_FB_BossRush_Level_Boss_Grass_01.bin
+MANIFEST md5list.txt | L822: 75c758d6dcec1da3d8833836cfec7f57,106991,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_02/MB/RL_Level_FB_BossRush_Level_Boss_Grass_02.bin
+MANIFEST md5list.txt | L823: 428320d379612f8a1365f96800374107,264542,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_02/PC/RL_Level_FB_BossRush_Level_Boss_Grass_02.bin
+MANIFEST md5list.txt | L824: 0cc9fc310907923488134ddbc58b563c,165877,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_03/MB/RL_Level_FB_BossRush_Level_Boss_Grass_03.bin
+MANIFEST md5list.txt | L825: e87bc4d72adcae42e30220d0e6c925c0,406395,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_BossRush_Level_Boss_Grass_03/PC/RL_Level_FB_BossRush_Level_Boss_Grass_03.bin
+MANIFEST md5list.txt | L902: 99239c390b897589cb6e6c1df431696f,143753,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0/MB/RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0.bin
+MANIFEST md5list.txt | L903: e494dfb85cbdd858630960bfd81d1131,223413,AssetsExtra/raw/XDynamicChunk/RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0/PC/RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0.bin
+MANIFEST md5list.txt | L2505: c26ac7534395b0806d40696af60d64b3,147004,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/XReflectionProbe/GrasslandBoss_Reflection_Probe_01-MG.bytes
+MANIFEST md5list.txt | L2506: 40137219db0bb856b07e17b71685fc65,102584,AssetsExtra/raw/xrenderPC/RuntimeLevel_BW_CountryOfTime/XReflectionProbe/GrasslandBoss_Reflection_Probe_02-MG.bytes
+MANIFEST md5list.txt | L11626: d0775846c53f37684b6917e1664c5d6f,583,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/info.json
+MANIFEST md5list.txt | L11627: 9d68b5269e9eb8758bea9ff8b76d3221,168840,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_0.pmap.lzo
+MANIFEST md5list.txt | L11628: 43415d086ae5af5b7e374674fa06456b,41890,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_1.pmap.lzo
+MANIFEST md5list.txt | L11629: fc4a02054dff953e2361fbe423cf4996,41384,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_131070.pmap.lzo
+MANIFEST md5list.txt | L11630: 1de92363973462f6d2f86400f3d8143e,42220,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_131071.pmap.lzo
+MANIFEST md5list.txt | L11631: 71d7f64e662953ab680887440c4266ef,27552,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294836224.pmap.lzo
+MANIFEST md5list.txt | L11632: 6ecc17d8ee7540424cd56e4dc51ddfcf,42843,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294836225.pmap.lzo
+MANIFEST md5list.txt | L11633: 3356dd419a850cd52f3132636b611a88,23277,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294901758.pmap.lzo
+MANIFEST md5list.txt | L11634: 34bf46ff1218cb09d3df20a6029f4391,24866,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294901759.pmap.lzo
+MANIFEST md5list.txt | L11635: cc9206604b7c7e485bbc6b422ac49473,76069,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294901760.pmap.lzo
+MANIFEST md5list.txt | L11636: 75c8bde25ee2f098acf7aeda1b818b08,26972,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294901761.pmap.lzo
+MANIFEST md5list.txt | L11637: bc81bcb7aa206dea38f66613835a8ff1,22491,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294967294.pmap.lzo
+MANIFEST md5list.txt | L11638: a2bcf67fb2b204d1a17d100da389fbba,58832,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_4294967295.pmap.lzo
+MANIFEST md5list.txt | L11639: 2786e144677b61f2e71698923386a104,28005,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_65534.pmap.lzo
+MANIFEST md5list.txt | L11640: b243e41b0a0f7eed77017fb60df1c0b1,61830,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_65535.pmap.lzo
+MANIFEST md5list.txt | L11641: fab257a008b134620483a4f56d3900b9,29177,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_65536.pmap.lzo
+MANIFEST md5list.txt | L11642: 55d8b91a29b537dddeaf8bca18e472f9,39935,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_01/region_65537.pmap.lzo
+MANIFEST md5list.txt | L11643: d0775846c53f37684b6917e1664c5d6f,583,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/info.json
+MANIFEST md5list.txt | L11644: 6e26108664ce3352b3b0537e0a6cbafd,44909,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_0.pmap.lzo
+MANIFEST md5list.txt | L11645: 22c7362653aed440cd1fb4e8deb9ec6c,87183,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_1.pmap.lzo
+MANIFEST md5list.txt | L11646: 540fb5bb4bf2baa01888ad614ccb8dcd,42893,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_131070.pmap.lzo
+MANIFEST md5list.txt | L11647: 2a736c8ccd76c196c5d67239e641b12e,87594,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_131071.pmap.lzo
+MANIFEST md5list.txt | L11648: b6973d5cbf5bda259e32ef8e6e864c72,68795,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294836224.pmap.lzo
+MANIFEST md5list.txt | L11649: 1e803a2e8789dc264a5348bd317e56ea,56675,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294836225.pmap.lzo
+MANIFEST md5list.txt | L11650: 9196f1f4ac331bdac6d719e5fcd3fea6,56483,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294901758.pmap.lzo
+MANIFEST md5list.txt | L11651: 8f5b1d2a7c38a611f2aa9a8c52b1d82c,59785,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294901759.pmap.lzo
+MANIFEST md5list.txt | L11652: ab125f3ac27ab18bc4093743d04855bb,42951,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294901760.pmap.lzo
+MANIFEST md5list.txt | L11653: f09036335c1b369931a6a584ef83049f,73927,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294901761.pmap.lzo
+MANIFEST md5list.txt | L11654: 559487ad67f6e4238e0f786d552bf528,105486,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294967294.pmap.lzo
+MANIFEST md5list.txt | L11655: 91bc7f2c3e229fa718ee146ff39060f5,62783,AssetsExtra/Voxel/Level_FB_BossRush_BuildForTeleport_Level_Boss_Grass_02/region_4294967295.pmap.lzo
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_393208.pmap.lzo.txt
+No suitable decoder found for the file format!
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_LZO_region_458744.pmap.lzo.txt
+No suitable decoder found for the file format!
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_4293197832.pmap.zstd.txt
+No suitable decoder found for the file format!
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_196635.pmap.zstd.txt
+System.IndexOutOfRangeException: O índice estava fora dos limites da matriz.
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\DECOMPRESS_ZSTD_region_262171.pmap.zstd.txt
+No suitable decoder found for the file format!
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\UAB\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab"
+
+[Found] Offset 0xD04 - 0x40D2C (262184 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\0#HUF20_0xD04-0x40D2C.bin"
+
+[Found] Offset 0x40EC4 - 0x385F66 (3428514 bytes)
+[Format] Nintendo RLE30
+ MIME: application/x-nintendo-rle30
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\1#RLE30_0x40EC4-0x385F66.bin"
+
+[Found] Offset 0x385FA6 - 0x482E46 (1035936 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\2#HUF20_0x385FA6-0x482E46.bin"
+
+[Found] Offset 0x482E56 - 0x8B16D0 (4384890 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\3#HUF20_0x482E56-0x8B16D0.bin"
+
+[Found] Offset 0x8B1707 - 0xC547D5 (3813582 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\4#HUF20_0x8B1707-0xC547D5.bin"
+
+[Found] Offset 0xC548CE - 0x1045264 (4131222 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\5#HUF20_0xC548CE-0x1045264.bin"
+
+[Found] Offset 0x10452B8 - 0x112A784 (939212 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\6#HUF20_0x10452B8-0x112A784.bin"
+
+[Found] Offset 0x112AD7D - 0x18E0551 (8083412 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab\7#HUF20_0x112AD7D-0x18E0551.bin"
+
+[Found] Offset 0x18E061A - 0x1977ECE (620724 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-3_8.pack.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-3_8.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack"
+
+[Found] Offset 0x137 - 0x7AD59 (502818 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin"
+
+[Found] Offset 0x7ADE4 - 0x88950 (56172 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin"
+
+[Found] Offset 0x8907F - 0xA84F3 (128116 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin"
+
+[Found] Offset 0xAD6FB - 0xB1A8B (17296 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin"
+
+[Found] Offset 0xB22C1 - 0xB24F9 (568 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin"
+
+[Found] Offset 0xB2DE8 - 0xB36A9 (2241 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin"
+
+[Found] Offset 0xB3B6E - 0xB3BC8 (90 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin"
+
+
+Completed successfully.
+
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_4_6.pack.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\4_6.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack"
+
+[Found] Offset 0x258 - 0x1AACE (108662 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\0#HUF20_0x258-0x1AACE.bin"
+
+[Found] Offset 0x1B136 - 0x1B4F3 (957 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\1#RefPack_0x1B136-0x1B4F3.bin"
+
+[Found] Offset 0x1BA35 - 0x1BA99 (100 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_4_6.pack\2#Zstd_0x1BA35-0x1BA99.bin"
+
+
+Completed successfully.
+
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_1.pack.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_1.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack"
+
+[Found] Offset 0x14A1 - 0x14C9 (40 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\0#RefPack_0x14A1-0x14C9.bin"
+
+[Found] Offset 0x1A5E - 0x1B62 (260 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\1#RefPack_0x1A5E-0x1B62.bin"
+
+[Found] Offset 0x349C - 0x36D9 (573 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\2#RefPack_0x349C-0x36D9.bin"
+
+[Found] Offset 0x5171 - 0x9391 (16928 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\3#HUF20_0x5171-0x9391.bin"
+
+[Found] Offset 0xB904 - 0xBE81 (1405 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_1.pack\4#Zstd_0xB904-0xBE81.bin"
+
+
+Completed successfully.
+
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_0.pack.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-2_0.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack"
+
+[Found] Offset 0x17F0 - 0x1888 (152 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_0.pack\0#Zstd_0x17F0-0x1888.bin"
+
+
+Completed successfully.
+
+
+### E:\Aniimo_Lab\Phase2_20261219_084155\Logs\SCAN_PACK_-2_-11.pack.txt
+----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\Vegetation\Chunk\-2_-11.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack"
+
+[Found] Offset 0x1B - 0x64 (73 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-2_-11.pack\0#Zstd_0x1B-0x64.bin"
+
+
+Completed successfully.
+
+
+========== PACOTES ZIP ==========
+Nenhum ZIP na raiz do laboratorio.

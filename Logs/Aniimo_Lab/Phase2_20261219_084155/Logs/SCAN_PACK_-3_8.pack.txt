@@ -1,0 +1,58 @@
+﻿----------------------------------------------------------------------------------------------------
+AuroraLib.Compression v2.0.0.0      OS: Microsoft Windows 10.0.26300       Runtime: .NET Framework 4.8.10011.0
+----------------------------------------------------------------------------------------------------
+[Operation] Decompress
+ Input: "E:\Aniimo_Lab\Samples\PACK\AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\Vegetation\Chunk\-3_8.pack"
+ Output: "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack"
+
+[Found] Offset 0x137 - 0x7AD59 (502818 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\0#HUF20_0x137-0x7AD59.bin"
+
+[Found] Offset 0x7ADE4 - 0x88950 (56172 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\1#HUF20_0x7ADE4-0x88950.bin"
+
+[Found] Offset 0x8907F - 0xA84F3 (128116 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\2#HUF20_0x8907F-0xA84F3.bin"
+
+[Found] Offset 0xAD6FB - 0xB1A8B (17296 bytes)
+[Format] Nintendo HUF20
+ MIME: application/x-nintendo-huf20
+ Extensions: .huf
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\3#HUF20_0xAD6FB-0xB1A8B.bin"
+
+[Found] Offset 0xB22C1 - 0xB24F9 (568 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\4#RefPack_0xB22C1-0xB24F9.bin"
+
+[Found] Offset 0xB2DE8 - 0xB36A9 (2241 bytes)
+[Format] RefPack
+ MIME: application/x-ea-refpack
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\5#RefPack_0xB2DE8-0xB36A9.bin"
+
+[Found] Offset 0xB3B6E - 0xB3BC8 (90 bytes)
+[Format] Zstandard
+ MIME: application/zstd
+ Extensions: .zst
+ Identifier: (µ/ý
+
+[Saved] to "E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans\PACK_-3_8.pack\6#Zstd_0xB3B6E-0xB3BC8.bin"
+
+
+Completed successfully.
+

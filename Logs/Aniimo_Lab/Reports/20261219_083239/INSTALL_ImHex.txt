@@ -1,0 +1,4 @@
+﻿Foi encontrado um pacote existente j├í instalado. Tentando atualizar o pacote instalado...
+Nenhuma atualiza├º├úo dispon├¡vel foi encontrada.
+Nenhuma vers├úo de pacote mais recente est├í dispon├¡vel nas origens configuradas.
+

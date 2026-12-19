@@ -1,0 +1,94 @@
+﻿=== PSOWarmupMetadata.txt ===
+version=1
+descriptorVersion=5
+collectionSignature=2385192312
+renderer=18
+psoCount=7883
+knownFailureCount=0
+knownFailureSignature=2166136261
+completed=1
+diskCachePath=C:/Users/milto/AppData/LocalLow/Aniimo/Aniimo/D3D12PSOCache_V32902_D39497_S3247772749_R1.blob
+
+=== PLAYER.LOG HITS ===
+    VRAM:     3957 MB
+[1.6190][Log]|Odin Serializer detected whitelisted runtime platform WindowsPlayer and memory read test succeeded; enabling all unaligned memory read/writes.
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XRenderCompatibility:PrintCompatibilityInfo()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+[1.8451][Log]|s_ShouldEnableVulkanPsoLru: False
+XRender.Pipeline.Settings.XRenderCompatibility:PrintCompatibilityInfo()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+
+=== PLAYER-PREV.LOG HITS ===
+    VRAM:     3957 MB
+[2.1613][Log]|Odin Serializer detected whitelisted runtime platform WindowsPlayer and memory read test succeeded; enabling all unaligned memory read/writes.
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+XRender.Pipeline.Settings.XRenderCompatibility:PrintCompatibilityInfo()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()
+XRender.Runtime.Interface.XRenderRuntimeInitializeOnLoad:XRenderRuntimeInitializeOnLoadMethod()
+[2.3648][Log]|s_ShouldEnableVulkanPsoLru: False
+XRender.Pipeline.Settings.XRenderCompatibility:PrintCompatibilityInfo()
+XRender.Pipeline.Settings.XPlatformSupport:Initialize()

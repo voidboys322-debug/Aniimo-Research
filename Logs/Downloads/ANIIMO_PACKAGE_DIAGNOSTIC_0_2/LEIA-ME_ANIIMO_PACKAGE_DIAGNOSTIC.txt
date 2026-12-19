@@ -1,0 +1,12 @@
+ANIIMO PACKAGE DIAGNOSTIC 0.2
+
+1. Extraia todos os arquivos deste ZIP para uma pasta no computador.
+2. Confira se ANIIMO_PACKAGE_DIAGNOSTIC_0_2.ps1 e RUN_ANIIMO_PACKAGE_DIAGNOSTIC.cmd estao juntos na mesma pasta.
+3. De dois cliques em RUN_ANIIMO_PACKAGE_DIAGNOSTIC.cmd.
+4. O script usa a coleta existente em E:\Aniimo_Lab e cria uma nova pasta E:\Aniimo_Lab\Phase2_<data_hora>.
+5. Ao terminar, o relatorio ANIIMO_PACKAGE_REPORT.txt abre no Bloco de Notas.
+6. Anexe esse relatorio aqui. Se possivel, anexe tambem TEST_RESULTS.csv e SAMPLE_SIGNATURES.csv que ficam na mesma pasta Phase2.
+
+Requisitos: Windows PowerShell 5.1 e conexao com a internet para baixar o AuroraLib auracomp oficial caso ainda nao exista no laboratorio.
+
+Seguranca: o script nao modifica arquivos originais do Aniimo. Copia somente algumas amostras .lzo para o laboratorio e grava diagnosticos/extracoes na nova pasta Phase2.

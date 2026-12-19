@@ -1,0 +1,24 @@
+﻿Total matches: 22
+.text
+B.text
+__preserve_none
+__restrict
+restrict
+atexit
+fpsh_unity_v001
+WindowsPlayer
+WindowsPlayer_player_Master_il2cpp_x64.pdb
+WindowsPlayer.exe
+AmdPowerXpressRequestHighPerformance
+RtlCaptureContext
+IsDebuggerPresent
+IsProcessorFeaturePresent
+GetProcAddress
+Microsoft.Windows.Common-Controls
+Windows
+windowsSettings
+http://schemas.microsoft.com/SMI/2005/WindowsSettings
+http://schemas.microsoft.com/SMI/2016/WindowsSettings
+/windowsSettings
+Responder
+

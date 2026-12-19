@@ -1,0 +1,109 @@
+﻿========== ANIIMO - RUNTIME COMPATIBILITY ==========
+Data: 2026-12-19 10:31:16
+PowerShell: 5.1.26100.10248
+Jogo: E:\Program Files (x86)\Steam\steamapps\common\Aniimo
+Laboratorio Git: E:\Aniimo_Lab\GitHubUpload
+
+========== ARQUIVOS PRINCIPAIS ==========
+Aniimo.exe | EXISTE | 0.65 MB | Versao: 2022.3.62.1016137 | x64 AMD64
+UnityPlayer.dll | EXISTE | 26.48 MB | Versao: 2022.3.62.1016137 | x64 AMD64
+GameAssembly.dll | EXISTE | 121.93 MB | x64 AMD64
+Aniimo_Data\globalgamemanagers | EXISTE | 0.77 MB
+Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat | EXISTE | 30.29 MB
+Aniimo_Data\Managed\UnityEngine.CoreModule.dll | NAO ENCONTRADO
+
+========== IDENTIFICACAO DO RUNTIME ==========
+Resultado: IL2CPP - EVIDENCIA FORTE
+GameAssembly.dll: True
+global-metadata.dat: True
+Pasta Managed: False
+
+========== VERSAO DO UNITY ==========
+Versao Unity encontrada: 2022.3.62f1
+
+========== FRAMEWORKS DE MOD ==========
+BepInEx | AUSENTE
+MelonLoader | AUSENTE
+Mods | AUSENTE
+UserLibs | AUSENTE
+
+========== PLAYER.LOG ==========
+LOG: C:\Users\milto\AppData\LocalLow\Aniimo\Aniimo\Player.log
+Modificado: 12/19/2026 01:03:14
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.Logger:LogFormat(LogType, String, Object[])
+  UnityEngine.Debug:LogFormat(String, Object[])
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  [ABDIAG] cached scene paths name='xpt21_mres_exunity_0.uab' count=1
+  [ABDIAG] cached scene paths name='xpt22_mres_exunity_0.uab' count=1
+  [ABDIAG] cached scene paths name='xpt26_mres_exunity_0.uab' count=1
+  UnityEngine.Application:Internal_ApplicationQuit()
+LOG: C:\Users\milto\AppData\LocalLow\KishMish Games\Deep Corp\Player.log
+Modificado: 06/12/2026 21:03:27
+  UnityEngine.Debug:Log(Object)
+  VContainer.Unity.TickableLoopItem:MoveNext()
+  VContainer.Unity.PlayerLoopRunner:Run()
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  VContainer.Unity.TickableLoopItem:MoveNext()
+  VContainer.Unity.PlayerLoopRunner:Run()
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  VContainer.Unity.TickableLoopItem:MoveNext()
+  VContainer.Unity.PlayerLoopRunner:Run()
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  VContainer.Unity.TickableLoopItem:MoveNext()
+  VContainer.Unity.PlayerLoopRunner:Run()
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  VContainer.Unity.TickableLoopItem:MoveNext()
+  VContainer.Unity.PlayerLoopRunner:Run()
+  [ALLOC_TEMP_UnityGfxDeviceWorker]
+Versao Unity adicional pelo log: 2022.3.62f2
+LOG: C:\Users\milto\AppData\LocalLow\Lost Maxim\Forage Wizard\Player.log
+Modificado: 05/09/2026 17:55:59
+  UnityEngine.Rendering.RenderPipelineAsset:InternalCreatePipeline()
+  UnityEngine.Rendering.RenderPipelineManager:TryPrepareRenderPipeline(RenderPipelineAsset)
+  UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+  UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+  UnityEngine.Logger:LogFormat(LogType, Object, String, Object[])
+  UnityEngine.Debug:LogWarningFormat(Object, String, Object[])
+  UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:LogWarning(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+  UnityEngine.DebugLogHandler:Internal_Log(LogType, LogOption, String, Object)
+  UnityEngine.Logger:Log(LogType, Object)
+  UnityEngine.Debug:Log(Object)
+  UnityEngine.SetupCoroutine:InvokeMoveNext(IEnumerator, IntPtr)
+Versao Unity adicional pelo log: 6000.2.6f2
+
+========== RESUMO ==========
+Arquivos principais encontrados: 5/6
+Arquivos ausentes: 1
+Runtime: IL2CPP - EVIDENCIA FORTE
+Versoes Unity identificadas: 2022.3.62f1, 2022.3.62f2, 6000.2.6f2
+
+========== SEGURANCA ==========
+Nenhum arquivo original do jogo foi alterado.
+Nenhum mod ou loader foi instalado.
+Este procedimento foi somente de leitura.

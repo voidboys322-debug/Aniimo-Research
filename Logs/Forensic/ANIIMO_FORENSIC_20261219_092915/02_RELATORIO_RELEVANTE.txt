@@ -1,0 +1,230 @@
+﻿ANIIMO - EXTRATOS DO RELATORIO FORENSIC
+Origem: C:\Users\milto\Desktop\ANIIMO_FORENSIC_20261219_092915\ANIIMO_FORENSIC_REPORT.txt
+Tamanho original: 109720101 bytes
+Gerado em: 2026-12-19 10:05:22
+
+CABECALHO L1: ============================================================
+CABECALHO L2: ANIIMO - BIN FORENSIC ANALYZER 1.0
+CABECALHO L3: Data: 12/19/2026 09:29:16
+CABECALHO L4: Origem: E:\Aniimo_Lab\Phase2_20261219_084155\Tests\Scans
+CABECALHO L5: ============================================================
+CABECALHO L6: 
+CABECALHO L7: TOTAL DE ARQUIVOS BIN: 54
+CABECALHO L8: 
+CABECALHO L9: 
+CABECALHO L10: ============================================================
+CABECALHO L11: ARQUIVO 1 / 54
+CABECALHO L12: Nome: 0#Zstd_0x1B-0x64.bin
+CABECALHO L13: Origem: PACK_-2_-11.pack
+CABECALHO L14: Tamanho: 96 bytes
+CABECALHO L15: Entropia: 3.5882
+CABECALHO L16: Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-10-00-00-00-28-94-A7-4B-DF-7F-95-29-CE-81-27-40-7D-03-B5-C6-04-00-00-00-00-00-00-00
+CABECALHO L17: Assinaturas reconhecidas:
+CABECALHO L18:   Nenhuma assinatura conhecida encontrada.
+CABECALHO L19: 
+CABECALHO L20: STRINGS RELACIONADAS A RECURSOS:
+CABECALHO L21:   Nenhuma encontrada.
+CABECALHO L22: 
+CABECALHO L23: PRINCIPAIS STRINGS ASCII:
+CABECALHO L24:   (??K?
+CABECALHO L25:   ?)??'@}
+CABECALHO L26:   ??W?b?eCA
+CABECALHO L27:   ??????
+CABECALHO L28:   <???]???]??
+CABECALHO L29: 
+CABECALHO L30: PRINCIPAIS STRINGS UTF16:
+CABECALHO L31: 
+CABECALHO L32: ANALISE NUMERICA EXPLORATORIA:
+CABECALHO L33:   Floats entre 0 e 1: 14
+CABECALHO L34:   Floats entre -1000 e 1000: 21
+CABECALHO L35:   Amostras:
+CABECALHO L36:     0x0=0
+CABECALHO L37:     0x4=0
+CABECALHO L38:     0x8=0
+CABECALHO L39:     0xC=0
+CABECALHO L40:     0x10=0
+CABECALHO L41:     0x14=0
+CABECALHO L42:     0x18=0
+CABECALHO L43:     0x1C=0
+CABECALHO L44:     0x20=0
+CABECALHO L45:     0x24=0
+CABECALHO L46:     0x2C=0
+CABECALHO L47:     0x30=2,617298
+CABECALHO L48:     0x38=0
+CABECALHO L49:     0x3C=0
+CABECALHO L50:     0x40=-215,859161
+CABECALHO L51:     0x44=229,51712
+CABECALHO L52:     0x4C=1,749496
+CABECALHO L53:     0x50=0,559387
+CABECALHO L54:     0x54=1,783081
+CABECALHO L55:     0x58=1,182546
+CABECALHO L56: 
+CABECALHO L57: STATUS: ANALISADO
+CABECALHO L58: 
+CABECALHO L59: ============================================================
+CABECALHO L60: ARQUIVO 2 / 54
+CABECALHO L61: Nome: 0#Zstd_0x17F0-0x1888.bin
+CABECALHO L62: Origem: PACK_-2_0.pack
+CABECALHO L63: Tamanho: 196 bytes
+CABECALHO L64: Entropia: 4.7026
+CABECALHO L65: Cabecalho HEX: 00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-00-60-00-00-00-00-A6-47-2B-BD-25-B8-DB-9A-80-20-40-34-DE-36-80-D6-A5-F7-7F-7F-25-08-DB
+CABECALHO L66: Assinaturas reconhecidas:
+CABECALHO L67:   Nenhuma assinatura conhecida encontrada.
+CABECALHO L68: 
+CABECALHO L69: STRINGS RELACIONADAS A RECURSOS:
+CABECALHO L70:   Nenhuma encontrada.
+CABECALHO L71: 
+CABECALHO L72: PRINCIPAIS STRINGS ASCII:
+CABECALHO L73:   ?G+?%???? @4?6????
+CABECALHO L74:   ?#? @?
+CABECALHO L75:   o?c?7
+CABECALHO L76:   L%8??? @I?!???7
+CABECALHO L77:   F%???? @?
+CABECALHO L78:   ?%(??? @H?&?'?7P?%(?L? @?
+CABECALHO L79:   ?%5????Ab
+CABECALHO L80:   l???U?>
+CABECALHO L81:   ?,?%?Q>
+CABECALHO L82: 
+CABECALHO L83: PRINCIPAIS STRINGS UTF16:
+CABECALHO L84: 
+CABECALHO L85: ANALISE NUMERICA EXPLORATORIA:
+CABECALHO L86:   Floats entre 0 e 1: 24
+CABECALHO L87:   Floats entre -1000 e 1000: 40
+CABECALHO L88:   Amostras:
+CABECALHO L89:     0x0=0
+CABECALHO L90:     0x4=0
+CABECALHO L91:     0x8=0
+CABECALHO L92:     0xC=0
+CABECALHO L93:     0x10=0
+CABECALHO L94:     0x14=0
+CABECALHO L95:     0x18=0
+CABECALHO L96:     0x1C=0
+CABECALHO L97:     0x20=0
+CABECALHO L98:     0x24=0
+CABECALHO L99:     0x28=0
+CABECALHO L100:     0x30=2,507849
+TRECHO L114: Nome: 0#RefPack_0x14A1-0x14C9.bin
+TRECHO L170: Nome: 1#RefPack_0x1A5E-0x1B62.bin
+TRECHO L226: Nome: 2#RefPack_0x349C-0x36D9.bin
+TRECHO L282: Nome: 3#HUF20_0x5171-0x9391.bin
+TRECHO L338: Nome: 4#Zstd_0xB904-0xBE81.bin
+TRECHO L394: Nome: 0#HUF20_0x137-0x7AD59.bin
+TRECHO L450: Nome: 1#HUF20_0x7ADE4-0x88950.bin
+TRECHO L495: Nome: 2#HUF20_0x8907F-0xA84F3.bin
+TRECHO L540: Nome: 3#HUF20_0xAD6FB-0xB1A8B.bin
+TRECHO L596: Nome: 4#RefPack_0xB22C1-0xB24F9.bin
+TRECHO L603: Nome: 5#RefPack_0xB2DE8-0xB36A9.bin
+TRECHO L610: Nome: 6#Zstd_0xB3B6E-0xB3BC8.bin
+TRECHO L661: Nome: 0#HUF20_0x258-0x1AACE.bin
+TRECHO L686: Nome: 1#RefPack_0x1B136-0x1B4F3.bin
+TRECHO L742: Nome: 2#Zstd_0x1BA35-0x1BA99.bin
+TRECHO L793: Nome: 0#HUF20_0xD04-0x40D2C.bin
+TRECHO L794: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L837: Nome: 1#RLE30_0x40EC4-0x385F66.bin
+TRECHO L838: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L847:   Density@
+TRECHO L849:   SurfaceShaderMeta
+TRECHO L853:   _SurfaceShaderMeta
+TRECHO L855:   S_Cull
+TRECHO L863:   _SuraceShaderMeta
+TRECHO L864:   OCull?
+TRECHO L869:   OCullT
+TRECHO L870:   Density?
+TRECHO L925: Nome: 10#HUF20_0x1CE95EC-0x1DED8F4.bin
+TRECHO L926: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L950: Nome: 11#HUF20_0x1DEDA6E-0x1F3265A.bin
+TRECHO L951: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1006: Nome: 12#HUF20_0x1F32691-0x213438B.bin
+TRECHO L1007: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1051: Nome: 13#HUF20_0x213445A-0x2165F68.bin
+TRECHO L1052: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1096: Nome: 14#HUF20_0x21662A5-0x2329277.bin
+TRECHO L1097: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1121: Nome: 15#HUF20_0x232957A-0x234A57C.bin
+TRECHO L1122: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1146: Nome: 16#HUF20_0x234A669-0x2441091.bin
+TRECHO L1147: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1191: Nome: 17#HUF20_0x24410F2-0x24595A4.bin
+TRECHO L1192: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1247: Nome: 18#HUF20_0x2459643-0x24D0247.bin
+TRECHO L1248: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1303: Nome: 19#HUF20_0x24D0258-0x256FA12.bin
+TRECHO L1304: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1359: Nome: 2#HUF20_0x385FA6-0x482E46.bin
+TRECHO L1360: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1384: Nome: 20#HUF20_0x256FC3D-0x27B3D8D.bin
+TRECHO L1385: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1440: Nome: 21#HUF20_0x27B3F66-0x28F5778.bin
+TRECHO L1441: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1465: Nome: 22#HUF20_0x28F57A7-0x2AAA561.bin
+TRECHO L1466: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1510: Nome: 23#HUF20_0x2AAA75D-0x2BD254F.bin
+TRECHO L1511: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1555: Nome: 24#HUF20_0x2BD32A8-0x2C0066E.bin
+TRECHO L1556: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1611: Nome: 25#HUF20_0x2C00B3C-0x2C50F78.bin
+TRECHO L1612: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1657: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1712: Nome: 27#HUF20_0x2C58586-0x2C5F536.bin
+TRECHO L1713: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1737: Nome: 28#RefPack_0x2C5FB10-0x2C5FD2D.bin
+TRECHO L1738: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1746:   Density?
+TRECHO L1749:   9OCull
+TRECHO L1799: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1854: Nome: 3#HUF20_0x482E56-0x8B16D0.bin
+TRECHO L1855: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1899: Nome: 30#RefPack_0x2C63D85-0x2C63F23.bin
+TRECHO L1900: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L1955: Nome: 31#RefPack_0x2C647C5-0x2C64D42.bin
+TRECHO L1956: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2011: Nome: 32#RefPack_0x2C64F27-0x2C64FEC.bin
+TRECHO L2012: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2067: Nome: 33#RefPack_0x2C6A490-0x2C6AA41.bin
+TRECHO L2068: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2123: Nome: 34#RefPack_0x2C6C141-0x2C6C172.bin
+TRECHO L2124: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2179: Nome: 35#RefPack_0x2C6D15D-0x2C6D39A.bin
+TRECHO L2180: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2235: Nome: 36#RefPack_0x2C71413-0x2C717F1.bin
+TRECHO L2236: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2291: Nome: 4#HUF20_0x8B1707-0xC547D5.bin
+TRECHO L2292: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2347: Nome: 5#HUF20_0xC548CE-0x1045264.bin
+TRECHO L2348: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2372: Nome: 6#HUF20_0x10452B8-0x112A784.bin
+TRECHO L2373: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2417: Nome: 7#HUF20_0x112AD7D-0x18E0551.bin
+TRECHO L2418: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2473: Nome: 8#HUF20_0x18E061A-0x1977ECE.bin
+TRECHO L2474: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2518: Nome: 9#HUF20_0x197806B-0x1CE95CB.bin
+TRECHO L2519: Origem: UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+TRECHO L2567: 1#RLE30_0x40EC4-0x385F66.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 6889920 bytes | Entropia 7,9796 | Strings relevantes 31
+TRECHO L2568: 28#RefPack_0x2C5FB10-0x2C5FD2D.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 3929299 bytes | Entropia 6,0935 | Strings relevantes 6
+TRECHO L2569: 31#RefPack_0x2C647C5-0x2C64D42.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 13237093 bytes | Entropia 6,4236 | Strings relevantes 1
+TRECHO L2570: 30#RefPack_0x2C63D85-0x2C63F23.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 13322432 bytes | Entropia 6,497 | Strings relevantes 1
+TRECHO L2571: 26#LZ60_0x2C54B0F-0x2C57FD4.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 8323406 bytes | Entropia 5,9213 | Strings relevantes 0
+TRECHO L2572: 27#HUF20_0x2C58586-0x2C5F536.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 113570 bytes | Entropia 1,4948 | Strings relevantes 0
+TRECHO L2573: 29#LZ40_0x2C5FDD4-0x2C629B1.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 6983923 bytes | Entropia 6,2254 | Strings relevantes 0
+TRECHO L2574: 25#HUF20_0x2C00B3C-0x2C50F78.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 2627928 bytes | Entropia 0,9992 | Strings relevantes 0
+TRECHO L2575: 21#HUF20_0x27B3F66-0x28F5778.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 5266579 bytes | Entropia 1,5174 | Strings relevantes 0
+TRECHO L2576: 20#HUF20_0x256FC3D-0x27B3D8D.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 4226288 bytes | Entropia 3,6973 | Strings relevantes 0
+TRECHO L2577: 2#HUF20_0x385FA6-0x482E46.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 8285862 bytes | Entropia 0,9991 | Strings relevantes 0
+TRECHO L2578: 24#HUF20_0x2BD32A8-0x2C0066E.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 989209 bytes | Entropia 1,4948 | Strings relevantes 0
+TRECHO L2579: 23#HUF20_0x2AAA75D-0x2BD254F.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 4845613 bytes | Entropia 1,4797 | Strings relevantes 0
+TRECHO L2580: 22#HUF20_0x28F57A7-0x2AAA561.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 4721124 bytes | Entropia 1,7006 | Strings relevantes 0
+TRECHO L2581: 5#HUF20_0xC548CE-0x1045264.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 16523440 bytes | Entropia 1,4656 | Strings relevantes 0
+TRECHO L2582: 4#HUF20_0x8B1707-0xC547D5.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 10523484 bytes | Entropia 2,7827 | Strings relevantes 0
+TRECHO L2583: 36#RefPack_0x2C71413-0x2C717F1.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 2657408 bytes | Entropia 5,2647 | Strings relevantes 0
+TRECHO L2584: 8#HUF20_0x18E061A-0x1977ECE.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 1674316 bytes | Entropia 1,5985 | Strings relevantes 0
+TRECHO L2585: 7#HUF20_0x112AD7D-0x18E0551.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 13679450 bytes | Entropia 3,5303 | Strings relevantes 0
+TRECHO L2586: 6#HUF20_0x10452B8-0x112A784.bin | UAB_allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab | 7509982 bytes | Entropia 0,9983 | Strings relevantes 0
+
+========== ESTATISTICAS ==========
+Linhas examinadas: 2586
+Linhas com palavras-chave: 117
+Linhas preservadas: 217
+Bytes aproximados do extrato: 12862
+Limite de extracao: 750000 bytes
+

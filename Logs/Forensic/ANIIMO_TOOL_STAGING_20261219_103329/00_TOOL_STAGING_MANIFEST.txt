@@ -1,0 +1,165 @@
+﻿========== ANIIMO TOOL STAGING ==========
+Data: 2026-12-19 10:33:30
+PowerShell: 5.1.26100.10248
+Unity confirmado: 2022.3.62f1
+Runtime: IL2CPP x64
+Repositorio: E:\Aniimo_Lab\GitHubUpload
+Staging: E:\Aniimo_Lab\ToolStaging\ANIIMO_TOOL_STAGING_20261219_103329
+
+
+========== 01_BepInEx_BE794_IL2CPP_x64 ==========
+Funcao: Loader base IL2CPP x64
+Origem: https://builds.bepinex.dev/projects/bepinex_be/794/BepInEx-Unity.IL2CPP-win-x64-6.0.0-be.794%2B54792c7.zip
+Baixando...
+Download OK
+Tamanho: 38.59 MB
+SHA256: 0DB23E255F957D8C8E1EB5FA4C3A02487B14B9440EB2864ABF30E9EC76CA1F60
+Entradas no ZIP: 234
+DLLs encontradas: 218
+DLL: winhttp.dll
+DLL: BepInEx\core\0Harmony.dll
+DLL: BepInEx\core\AsmResolver.dll
+DLL: BepInEx\core\AsmResolver.DotNet.dll
+DLL: BepInEx\core\AsmResolver.PE.dll
+DLL: BepInEx\core\AsmResolver.PE.File.dll
+DLL: BepInEx\core\AssetRipper.CIL.dll
+DLL: BepInEx\core\AssetRipper.Primitives.dll
+DLL: BepInEx\core\BepInEx.Core.dll
+DLL: BepInEx\core\BepInEx.Preloader.Core.dll
+DLL: BepInEx\core\BepInEx.Unity.Common.dll
+DLL: BepInEx\core\BepInEx.Unity.IL2CPP.dll
+DLL: BepInEx\core\Cpp2IL.Core.dll
+DLL: BepInEx\core\Disarm.dll
+DLL: BepInEx\core\dobby.dll
+DLL: BepInEx\core\Gee.External.Capstone.dll
+DLL: BepInEx\core\Iced.dll
+DLL: BepInEx\core\Il2CppInterop.Common.dll
+DLL: BepInEx\core\Il2CppInterop.Generator.dll
+DLL: BepInEx\core\Il2CppInterop.HarmonySupport.dll
+DLL: BepInEx\core\Il2CppInterop.Runtime.dll
+DLL: BepInEx\core\LibCpp2IL.dll
+DLL: BepInEx\core\Mono.Cecil.dll
+DLL: BepInEx\core\Mono.Cecil.Mdb.dll
+DLL: BepInEx\core\Mono.Cecil.Pdb.dll
+DLL: BepInEx\core\Mono.Cecil.Rocks.dll
+DLL: BepInEx\core\MonoMod.Backports.dll
+DLL: BepInEx\core\MonoMod.ILHelpers.dll
+DLL: BepInEx\core\MonoMod.RuntimeDetour.dll
+DLL: BepInEx\core\MonoMod.Utils.dll
+DLL: BepInEx\core\SemanticVersioning.dll
+DLL: BepInEx\core\StableNameDotNet.dll
+DLL: BepInEx\core\TerraFX.Interop.Windows.dll
+DLL: BepInEx\core\WasmDisassembler.dll
+DLL: dotnet\clretwrc.dll
+ZIP: BepInEx/
+ZIP: dotnet/
+ZIP: winhttp.dll
+ZIP: doorstop_config.ini
+ZIP: changelog.txt
+ZIP: .doorstop_version
+ZIP: BepInEx/patchers/
+ZIP: BepInEx/core/
+ZIP: BepInEx/plugins/
+ZIP: dotnet/Microsoft.Extensions.DependencyInjection.dll
+ZIP: dotnet/System.Globalization.Extensions.dll
+ZIP: dotnet/Microsoft.VisualBasic.Core.dll
+ZIP: dotnet/System.IO.Pipes.dll
+ZIP: dotnet/System.Net.Http.Json.dll
+ZIP: dotnet/Microsoft.Extensions.Logging.dll
+ZIP: dotnet/System.Resources.Writer.dll
+ZIP: dotnet/System.Formats.Asn1.dll
+ZIP: dotnet/System.Security.Principal.Windows.dll
+ZIP: dotnet/System.Diagnostics.TextWriterTraceListener.dll
+ZIP: dotnet/System.Net.Http.dll
+ZIP: dotnet/System.Security.Cryptography.Encoding.dll
+ZIP: dotnet/System.AppContext.dll
+ZIP: dotnet/System.Collections.Immutable.dll
+ZIP: dotnet/System.IO.Compression.FileSystem.dll
+ZIP: dotnet/System.Diagnostics.TraceSource.dll
+ZIP: dotnet/System.Threading.Timer.dll
+ZIP: dotnet/System.Reflection.Emit.dll
+ZIP: dotnet/System.Text.Json.dll
+ZIP: dotnet/System.ServiceProcess.dll
+ZIP: dotnet/System.Threading.Tasks.Extensions.dll
+ZIP: dotnet/System.Linq.Parallel.dll
+ZIP: dotnet/System.Windows.dll
+ZIP: dotnet/System.Private.Xml.Linq.dll
+ZIP: dotnet/System.Linq.Queryable.dll
+ZIP: dotnet/System.Reflection.Primitives.dll
+ZIP: dotnet/.version
+ZIP: dotnet/System.Diagnostics.Tools.dll
+ZIP: dotnet/System.Data.Common.dll
+ZIP: dotnet/System.ComponentModel.Primitives.dll
+ZIP: dotnet/System.Reflection.Metadata.dll
+ZIP: dotnet/dbgshim.dll
+ZIP: dotnet/System.Net.Quic.dll
+ZIP: dotnet/netstandard.dll
+ZIP: dotnet/System.Threading.Tasks.Dataflow.dll
+ZIP: dotnet/System.Reflection.TypeExtensions.dll
+... outras 189 entradas omitidas.
+STATUS: BAIXADO E EXTRAIDO
+
+========== 02_Yukieiji_UnityExplorer_4.13.1_IL2CPP ==========
+Funcao: Inspecao de objetos, componentes e campos Unity
+Origem: https://github.com/yukieiji/UnityExplorer/releases/latest/download/UnityExplorer.BepInEx.Unity.IL2CPP.CoreCLR.zip
+Baixando...
+Download OK
+Tamanho: 3.27 MB
+SHA256: DEE2C456C0120CA90A0DB9D677ABE710B082AD1DD5C1004E956DC545230ECE95
+Entradas no ZIP: 2
+DLLs encontradas: 2
+DLL: plugins\sinai-dev-UnityExplorer\UnityExplorer.BIE.Unity.IL2CPP.CoreCLR.dll
+DLL: plugins\sinai-dev-UnityExplorer\UniverseLib.BIE.IL2CPP.Interop.dll
+ZIP: plugins/sinai-dev-UnityExplorer/UnityExplorer.BIE.Unity.IL2CPP.CoreCLR.dll
+ZIP: plugins/sinai-dev-UnityExplorer/UniverseLib.BIE.IL2CPP.Interop.dll
+STATUS: BAIXADO E EXTRAIDO
+
+========== 03_FPSCounter_3.3.2_BepInEx6_IL2CPP ==========
+Funcao: Medicao de frame time e desempenho
+Origem: https://github.com/ManlyMarco/FPSCounter/releases/download/v3.3.2/FPSCounter_Bep6_IL2CPP_v3.3.2.zip
+Baixando...
+Download OK
+Tamanho: 0.04 MB
+SHA256: 477E7E168C798A3278E1497D8076F30AB97C3A9A76EE00B42251AD274CB12BE5
+Entradas no ZIP: 3
+DLLs encontradas: 1
+DLL: BepInEx\plugins\FPSCounter\FPSCounter_IL2CPP.dll
+ZIP: BepInEx/plugins/FPSCounter/FPSCounter_IL2CPP.dll
+ZIP: BepInEx/plugins/FPSCounter/LICENSE
+ZIP: BepInEx/plugins/FPSCounter/README.md
+STATUS: BAIXADO E EXTRAIDO
+
+========== 04_RuntimeUnityEditor_6.3.2.2_IL2CPP ==========
+Funcao: Alternativa de inspetor; suporte IL2CPP beta
+Origem: https://github.com/ManlyMarco/RuntimeUnityEditor/releases/download/v6.3.2.2/RuntimeUnityEditor.Bepin6.IL2CPP_v6.3.2.2.zip
+Baixando...
+Download OK
+Tamanho: 0.69 MB
+SHA256: 8254714ADBFFD2B1BE87DEEF7AC530FA55D2FA99D4440118B2EE91568683EF3B
+Entradas no ZIP: 7
+DLLs encontradas: 3
+DLL: BepInEx\plugins\RuntimeUnityEditor\mcs.dll
+DLL: BepInEx\plugins\RuntimeUnityEditor\RuntimeUnityEditor.Bepin6.IL2CPP.dll
+DLL: BepInEx\plugins\RuntimeUnityEditor\RuntimeUnityEditor.Core.IL2CPP.dll
+ZIP: BepInEx/plugins/RuntimeUnityEditor/LICENSE
+ZIP: BepInEx/plugins/RuntimeUnityEditor/mcs.dll
+ZIP: BepInEx/plugins/RuntimeUnityEditor/README.md
+ZIP: BepInEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Bepin6.IL2CPP.dll
+ZIP: BepInEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Bepin6.IL2CPP.xml
+ZIP: BepInEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Core.IL2CPP.dll
+ZIP: BepInEx/plugins/RuntimeUnityEditor/RuntimeUnityEditor.Core.IL2CPP.xml
+STATUS: BAIXADO E EXTRAIDO
+
+========== RESUMO DO STAGING ==========
+ZIPs baixados: 4/4
+Pacotes extraidos: 4/4
+PACOTE: 01_BepInEx_BE794_IL2CPP_x64.zip | 38.59 MB
+PACOTE: 02_Yukieiji_UnityExplorer_4.13.1_IL2CPP.zip | 3.27 MB
+PACOTE: 03_FPSCounter_3.3.2_BepInEx6_IL2CPP.zip | 0.04 MB
+PACOTE: 04_RuntimeUnityEditor_6.3.2.2_IL2CPP.zip | 0.69 MB
+
+IMPORTANTE:
+Os arquivos foram mantidos fora da pasta do Aniimo.
+Nenhum loader foi instalado.
+Nenhum arquivo original do jogo foi alterado.
+Os ZIPs nao serao enviados ao GitHub.

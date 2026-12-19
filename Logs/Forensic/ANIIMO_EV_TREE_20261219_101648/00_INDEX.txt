@@ -1,0 +1,7 @@
+﻿ANIIMO - EV / TREE INVESTIGATION
+Data: 12/19/2026 10:16:54
+Ocorrencias registradas: 25
+Arquivos examinados: 2
+01_EV_TREE_CONTEXT.txt
+02_EV_TREE_STRINGS.csv
+00_INDEX.txt

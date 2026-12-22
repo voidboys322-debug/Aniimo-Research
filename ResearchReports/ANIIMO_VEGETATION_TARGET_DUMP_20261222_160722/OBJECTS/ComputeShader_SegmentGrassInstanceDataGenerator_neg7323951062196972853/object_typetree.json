@@ -1,0 +1,679 @@
+{
+  "m_Name": "SegmentGrassInstanceDataGenerator",
+  "variants": [
+    {
+      "targetRenderer": 2,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "GenerateInstanceDataGlobal",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "CustomTransformDataBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceData",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 1736,
+                "sha256": "98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataPerFrame",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "InstanceDataGlobalBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceDataPerFrame",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 624,
+                "sha256": "9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataGlobal",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "CustomTransformDataBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceData",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 1736,
+                "sha256": "98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataPerFrame",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "InstanceDataGlobalBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceDataPerFrame",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 624,
+                "sha256": "9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 96,
+          "params": [
+            {
+              "name": "OverallColor1",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 3
+            },
+            {
+              "name": "OverallColor2",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 3
+            },
+            {
+              "name": "ColorDither",
+              "type": 0,
+              "offset": 28,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "WidthRange",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "BendRange",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "RotationRange",
+              "type": 0,
+              "offset": 64,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "GenerateCount",
+              "type": 1,
+              "offset": 92,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "$Globals",
+          "byteSize": 96,
+          "params": [
+            {
+              "name": "WindDirection",
+              "type": 0,
+              "offset": 80,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 2
+            },
+            {
+              "name": "WindStrength",
+              "type": 0,
+              "offset": 88,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "GenerateCount",
+              "type": 1,
+              "offset": 92,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    },
+    {
+      "targetRenderer": 18,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "GenerateInstanceDataGlobal",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "CustomTransformDataBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceData",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 3372,
+                "sha256": "2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataPerFrame",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "InstanceDataGlobalBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceDataPerFrame",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 2400,
+                "sha256": "5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataGlobal",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "CustomTransformDataBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceData",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 3372,
+                "sha256": "2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "GenerateInstanceDataPerFrame",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "InstanceDataGlobalBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "OutInstanceDataPerFrame",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 2400,
+                "sha256": "5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b"
+              },
+              "threadGroupSize": [
+                32,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 96,
+          "params": [
+            {
+              "name": "OverallColor1",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 3
+            },
+            {
+              "name": "OverallColor2",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 3
+            },
+            {
+              "name": "ColorDither",
+              "type": 0,
+              "offset": 28,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "WidthRange",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "BendRange",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "RotationRange",
+              "type": 0,
+              "offset": 64,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "GenerateCount",
+              "type": 1,
+              "offset": 92,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "$Globals",
+          "byteSize": 96,
+          "params": [
+            {
+              "name": "WindDirection",
+              "type": 0,
+              "offset": 80,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 2
+            },
+            {
+              "name": "WindStrength",
+              "type": 0,
+              "offset": 88,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "GenerateCount",
+              "type": 1,
+              "offset": 92,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    }
+  ]
+}

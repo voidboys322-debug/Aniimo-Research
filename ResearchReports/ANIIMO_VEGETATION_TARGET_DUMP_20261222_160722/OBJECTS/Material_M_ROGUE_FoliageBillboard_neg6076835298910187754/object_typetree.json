@@ -1,0 +1,301 @@
+{
+  "m_Name": "M_ROGUE_FoliageBillboard",
+  "m_Shader": {
+    "m_FileID": 7,
+    "m_PathID": 6006442555003703486
+  },
+  "m_ValidKeywords": [
+    "MATERIAL_ENUM_TINTTYPE_ONLYLOCAL"
+  ],
+  "m_InvalidKeywords": [
+    "MATERIAL_ENABLE_DEFERRED",
+    "MATERIAL_ENUM_MODEL_DEFAULT",
+    "MATERIAL_ENUM_MODEL_DEFAULTLIT",
+    "MATERIAL_RECEIVE_DECAL",
+    "MATERIAL_USE_DOUBLE_SIDED",
+    "MV0000"
+  ],
+  "m_LightmapFlags": 0,
+  "m_EnableInstancingVariants": true,
+  "m_UseCustomShadowCasterPass": false,
+  "m_EnablePerMaterialBinding": true,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": 2490,
+  "stringTagMap": [
+    [
+      "RenderType",
+      "TransparentCutout"
+    ]
+  ],
+  "disabledShaderPasses": [
+    "Distortion"
+  ],
+  "m_SavedProperties": {
+    "m_TexEnvs": [
+      [
+        "_Albedo",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_LocalTintPalette",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_Normals",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_TintPalette",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ]
+    ],
+    "m_Ints": [
+      [
+        "_EvWeather_Mask",
+        2
+      ],
+      [
+        "_MVState",
+        0
+      ],
+      [
+        "_MotionVectorsStencilMask",
+        8
+      ],
+      [
+        "_MotionVectorsStencilRef",
+        8
+      ],
+      [
+        "_RogueLikeTeleport_CullingID",
+        0
+      ],
+      [
+        "_RogueLikeTeleport_Mask",
+        1
+      ],
+      [
+        "_ValidationSnapshot",
+        -1057195994
+      ],
+      [
+        "_VirtualBillboardID",
+        -1
+      ]
+    ],
+    "m_Floats": [
+      [
+        "_AlphaCutoff",
+        0.5
+      ],
+      [
+        "_CustomEnum",
+        0.0
+      ],
+      [
+        "_DecalLayer",
+        7.0
+      ],
+      [
+        "_DepthSize",
+        1.0
+      ],
+      [
+        "_DoubleSidedNormalEnable",
+        1.0
+      ],
+      [
+        "_DoubleSidedNormalMode",
+        0.0
+      ],
+      [
+        "_EvWeather_FoliageHeightOffset",
+        0.0
+      ],
+      [
+        "_EvWeather_FoliageMask",
+        1.0
+      ],
+      [
+        "_EvWeather_FoliageTangentOffset",
+        0.0
+      ],
+      [
+        "_EvWeather_UseFoliageHeightFieldShadow",
+        1.0
+      ],
+      [
+        "_EvWeather_UseWeather",
+        1.0
+      ],
+      [
+        "_EvWeather_UseWorldSpaceUV",
+        1.0
+      ],
+      [
+        "_ImpostorSize",
+        1.0
+      ],
+      [
+        "_Parallax",
+        1.0
+      ],
+      [
+        "_StaticMeshCompression",
+        0.0
+      ],
+      [
+        "_StencilRef",
+        200.0
+      ],
+      [
+        "_Surface",
+        0.0
+      ],
+      [
+        "_SurfaceShaderHash",
+        0.0
+      ],
+      [
+        "_SurfaceShaderMeta",
+        0.0
+      ],
+      [
+        "_TintAOHeightRatio",
+        0.5
+      ],
+      [
+        "_TintScale",
+        0.25999999046325684
+      ],
+      [
+        "_TintValue",
+        0.0
+      ],
+      [
+        "_ZTest",
+        3.0
+      ],
+      [
+        "_ZTestMobile",
+        3.0
+      ],
+      [
+        "_ZWrite",
+        0.0
+      ],
+      [
+        "_ZWriteMobile",
+        0.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_DoubleSidedNormalModeConstants",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_EvWeather_StaticWorldPosition",
+        {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_HeightRemap",
+        {
+          "r": 0.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_LocalTintColor",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Offset",
+        {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_SubsurfaceColor",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ]
+    ]
+  }
+}

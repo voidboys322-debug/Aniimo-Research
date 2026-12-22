@@ -1,0 +1,1367 @@
+ANIIMO - VEGETATION TARGET DUMP
+DATE=2026-12-22T16:07:24
+UNITYPY=1.25.4
+ROOT=E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage
+BUNDLES_TARGETED=11
+
+==============================================================================
+BUNDLE=allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab
+SIZE=624506
+SHA256_BEFORE=a4a8946494236540f49d553e53df01aaebb518a9022c5812925d7fd456989283
+OBJECTS_IN_BUNDLE=19
+
+OBJECT=ComputeShader_VegetationUtil_5565090540497225706
+TYPE=ComputeShader
+PATH_ID=5565090540497225706
+EXPECTED_NAME=VegetationUtil
+PEEK_NAME=VegetationUtil
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=255688
+RAW_SHA256=bb039cb6f87e3d4751ba9287037cc2f93a2623ff7614842d00b75c51ea1a3a12
+BINARY_FIELDS_EXTRACTED=80
+KERNELS_WITH_CODE=80
+KERNEL | name=CopyInstanceData | path=$.variants[0].kernels[0].uniqueVariants[0] | code_bytes=3204 | threads=[256,1,1] | cbs=1 | in=1 | out=3 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceDataWithDyeing | path=$.variants[0].kernels[1].uniqueVariants[0] | code_bytes=3664 | threads=[256,1,1] | cbs=1 | in=2 | out=3 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeing | path=$.variants[0].kernels[2].uniqueVariants[0] | code_bytes=1116 | threads=[256,1,1] | cbs=1 | in=2 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeingForCertainVegetation | path=$.variants[0].kernels[3].uniqueVariants[0] | code_bytes=1028 | threads=[256,1,1] | cbs=1 | in=1 | out=1 | textures=1 | samplers=1
+KERNEL | name=ClearInstanceData | path=$.variants[0].kernels[4].uniqueVariants[0] | code_bytes=304 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDynamicBuffer | path=$.variants[0].kernels[5].uniqueVariants[0] | code_bytes=292 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateSafeDistance | path=$.variants[0].kernels[6].uniqueVariants[0] | code_bytes=2824 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibility | path=$.variants[0].kernels[7].uniqueVariants[0] | code_bytes=8160 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHiz | path=$.variants[0].kernels[8].uniqueVariants[0] | code_bytes=3880 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibilityNoDisCull | path=$.variants[0].kernels[9].uniqueVariants[0] | code_bytes=6688 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHizAndDis | path=$.variants[0].kernels[10].uniqueVariants[0] | code_bytes=2300 | threads=[128,1,1] | cbs=2 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments | path=$.variants[0].kernels[11].uniqueVariants[0] | code_bytes=348 | threads=[128,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments2 | path=$.variants[0].kernels[12].uniqueVariants[0] | code_bytes=300 | threads=[128,1,1] | cbs=1 | in=0 | out=2 | textures=0 | samplers=0
+KERNEL | name=CopyArguments | path=$.variants[0].kernels[13].uniqueVariants[0] | code_bytes=756 | threads=[128,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyArgumentsCountOffset | path=$.variants[0].kernels[14].uniqueVariants[0] | code_bytes=1012 | threads=[128,1,1] | cbs=1 | in=4 | out=2 | textures=0 | samplers=0
+KERNEL | name=UpdateBatchCount | path=$.variants[0].kernels[15].uniqueVariants[0] | code_bytes=2236 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=CalculateBatchOffset | path=$.variants[0].kernels[16].uniqueVariants[0] | code_bytes=792 | threads=[128,1,1] | cbs=1 | in=1 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillVisibility | path=$.variants[0].kernels[17].uniqueVariants[0] | code_bytes=3024 | threads=[128,1,1] | cbs=1 | in=5 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillCullMap | path=$.variants[0].kernels[18].uniqueVariants[0] | code_bytes=2672 | threads=[16,16,1] | cbs=1 | in=2 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDirtyTiles | path=$.variants[0].kernels[19].uniqueVariants[0] | code_bytes=3668 | threads=[8,8,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceData | path=$.variants[0].kernels[20].uniqueVariants[0] | code_bytes=3204 | threads=[256,1,1] | cbs=1 | in=1 | out=3 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceDataWithDyeing | path=$.variants[0].kernels[21].uniqueVariants[0] | code_bytes=3664 | threads=[256,1,1] | cbs=1 | in=2 | out=3 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeing | path=$.variants[0].kernels[22].uniqueVariants[0] | code_bytes=1116 | threads=[256,1,1] | cbs=1 | in=2 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeingForCertainVegetation | path=$.variants[0].kernels[23].uniqueVariants[0] | code_bytes=1028 | threads=[256,1,1] | cbs=1 | in=1 | out=1 | textures=1 | samplers=1
+KERNEL | name=ClearInstanceData | path=$.variants[0].kernels[24].uniqueVariants[0] | code_bytes=304 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDynamicBuffer | path=$.variants[0].kernels[25].uniqueVariants[0] | code_bytes=292 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateSafeDistance | path=$.variants[0].kernels[26].uniqueVariants[0] | code_bytes=2824 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibility | path=$.variants[0].kernels[27].uniqueVariants[0] | code_bytes=8160 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHiz | path=$.variants[0].kernels[28].uniqueVariants[0] | code_bytes=3880 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibilityNoDisCull | path=$.variants[0].kernels[29].uniqueVariants[0] | code_bytes=6688 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHizAndDis | path=$.variants[0].kernels[30].uniqueVariants[0] | code_bytes=2300 | threads=[128,1,1] | cbs=2 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments | path=$.variants[0].kernels[31].uniqueVariants[0] | code_bytes=348 | threads=[128,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments2 | path=$.variants[0].kernels[32].uniqueVariants[0] | code_bytes=300 | threads=[128,1,1] | cbs=1 | in=0 | out=2 | textures=0 | samplers=0
+KERNEL | name=CopyArguments | path=$.variants[0].kernels[33].uniqueVariants[0] | code_bytes=756 | threads=[128,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyArgumentsCountOffset | path=$.variants[0].kernels[34].uniqueVariants[0] | code_bytes=1012 | threads=[128,1,1] | cbs=1 | in=4 | out=2 | textures=0 | samplers=0
+KERNEL | name=UpdateBatchCount | path=$.variants[0].kernels[35].uniqueVariants[0] | code_bytes=2236 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=CalculateBatchOffset | path=$.variants[0].kernels[36].uniqueVariants[0] | code_bytes=792 | threads=[128,1,1] | cbs=1 | in=1 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillVisibility | path=$.variants[0].kernels[37].uniqueVariants[0] | code_bytes=3024 | threads=[128,1,1] | cbs=1 | in=5 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillCullMap | path=$.variants[0].kernels[38].uniqueVariants[0] | code_bytes=2672 | threads=[16,16,1] | cbs=1 | in=2 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDirtyTiles | path=$.variants[0].kernels[39].uniqueVariants[0] | code_bytes=3668 | threads=[8,8,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceData | path=$.variants[1].kernels[0].uniqueVariants[0] | code_bytes=3332 | threads=[256,1,1] | cbs=1 | in=1 | out=3 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceDataWithDyeing | path=$.variants[1].kernels[1].uniqueVariants[0] | code_bytes=4080 | threads=[256,1,1] | cbs=1 | in=2 | out=3 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeing | path=$.variants[1].kernels[2].uniqueVariants[0] | code_bytes=2800 | threads=[256,1,1] | cbs=1 | in=2 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeingForCertainVegetation | path=$.variants[1].kernels[3].uniqueVariants[0] | code_bytes=2784 | threads=[256,1,1] | cbs=1 | in=1 | out=1 | textures=1 | samplers=1
+KERNEL | name=ClearInstanceData | path=$.variants[1].kernels[4].uniqueVariants[0] | code_bytes=1744 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDynamicBuffer | path=$.variants[1].kernels[5].uniqueVariants[0] | code_bytes=1748 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateSafeDistance | path=$.variants[1].kernels[6].uniqueVariants[0] | code_bytes=3140 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibility | path=$.variants[1].kernels[7].uniqueVariants[0] | code_bytes=6928 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHiz | path=$.variants[1].kernels[8].uniqueVariants[0] | code_bytes=4020 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibilityNoDisCull | path=$.variants[1].kernels[9].uniqueVariants[0] | code_bytes=6392 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHizAndDis | path=$.variants[1].kernels[10].uniqueVariants[0] | code_bytes=3264 | threads=[128,1,1] | cbs=2 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments | path=$.variants[1].kernels[11].uniqueVariants[0] | code_bytes=1756 | threads=[128,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments2 | path=$.variants[1].kernels[12].uniqueVariants[0] | code_bytes=1800 | threads=[128,1,1] | cbs=1 | in=0 | out=2 | textures=0 | samplers=0
+KERNEL | name=CopyArguments | path=$.variants[1].kernels[13].uniqueVariants[0] | code_bytes=2088 | threads=[128,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyArgumentsCountOffset | path=$.variants[1].kernels[14].uniqueVariants[0] | code_bytes=2484 | threads=[128,1,1] | cbs=1 | in=4 | out=2 | textures=0 | samplers=0
+KERNEL | name=UpdateBatchCount | path=$.variants[1].kernels[15].uniqueVariants[0] | code_bytes=3052 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=CalculateBatchOffset | path=$.variants[1].kernels[16].uniqueVariants[0] | code_bytes=2588 | threads=[128,1,1] | cbs=1 | in=1 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillVisibility | path=$.variants[1].kernels[17].uniqueVariants[0] | code_bytes=3600 | threads=[128,1,1] | cbs=1 | in=5 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillCullMap | path=$.variants[1].kernels[18].uniqueVariants[0] | code_bytes=2860 | threads=[16,16,1] | cbs=1 | in=2 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDirtyTiles | path=$.variants[1].kernels[19].uniqueVariants[0] | code_bytes=3872 | threads=[8,8,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceData | path=$.variants[1].kernels[20].uniqueVariants[0] | code_bytes=3332 | threads=[256,1,1] | cbs=1 | in=1 | out=3 | textures=0 | samplers=0
+KERNEL | name=CopyInstanceDataWithDyeing | path=$.variants[1].kernels[21].uniqueVariants[0] | code_bytes=4080 | threads=[256,1,1] | cbs=1 | in=2 | out=3 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeing | path=$.variants[1].kernels[22].uniqueVariants[0] | code_bytes=2800 | threads=[256,1,1] | cbs=1 | in=2 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateDyeingForCertainVegetation | path=$.variants[1].kernels[23].uniqueVariants[0] | code_bytes=2784 | threads=[256,1,1] | cbs=1 | in=1 | out=1 | textures=1 | samplers=1
+KERNEL | name=ClearInstanceData | path=$.variants[1].kernels[24].uniqueVariants[0] | code_bytes=1744 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDynamicBuffer | path=$.variants[1].kernels[25].uniqueVariants[0] | code_bytes=1748 | threads=[256,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateSafeDistance | path=$.variants[1].kernels[26].uniqueVariants[0] | code_bytes=3140 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibility | path=$.variants[1].kernels[27].uniqueVariants[0] | code_bytes=6928 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHiz | path=$.variants[1].kernels[28].uniqueVariants[0] | code_bytes=4020 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=UpdateVisibilityNoDisCull | path=$.variants[1].kernels[29].uniqueVariants[0] | code_bytes=6392 | threads=[128,1,1] | cbs=3 | in=6 | out=1 | textures=1 | samplers=1
+KERNEL | name=UpdateVisibilityNoHizAndDis | path=$.variants[1].kernels[30].uniqueVariants[0] | code_bytes=3264 | threads=[128,1,1] | cbs=2 | in=6 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments | path=$.variants[1].kernels[31].uniqueVariants[0] | code_bytes=1756 | threads=[128,1,1] | cbs=1 | in=0 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearArguments2 | path=$.variants[1].kernels[32].uniqueVariants[0] | code_bytes=1800 | threads=[128,1,1] | cbs=1 | in=0 | out=2 | textures=0 | samplers=0
+KERNEL | name=CopyArguments | path=$.variants[1].kernels[33].uniqueVariants[0] | code_bytes=2088 | threads=[128,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=CopyArgumentsCountOffset | path=$.variants[1].kernels[34].uniqueVariants[0] | code_bytes=2484 | threads=[128,1,1] | cbs=1 | in=4 | out=2 | textures=0 | samplers=0
+KERNEL | name=UpdateBatchCount | path=$.variants[1].kernels[35].uniqueVariants[0] | code_bytes=3052 | threads=[128,1,1] | cbs=1 | in=4 | out=1 | textures=0 | samplers=0
+KERNEL | name=CalculateBatchOffset | path=$.variants[1].kernels[36].uniqueVariants[0] | code_bytes=2588 | threads=[128,1,1] | cbs=1 | in=1 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillVisibility | path=$.variants[1].kernels[37].uniqueVariants[0] | code_bytes=3600 | threads=[128,1,1] | cbs=1 | in=5 | out=2 | textures=0 | samplers=0
+KERNEL | name=FillCullMap | path=$.variants[1].kernels[38].uniqueVariants[0] | code_bytes=2860 | threads=[16,16,1] | cbs=1 | in=2 | out=1 | textures=0 | samplers=0
+KERNEL | name=ClearDirtyTiles | path=$.variants[1].kernels[39].uniqueVariants[0] | code_bytes=3872 | threads=[8,8,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+CONSTANT_BUFFERS=36
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"ChunkIndex","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AABB_P1","type":0,"offset":20,"arraySize":0,"rowCount":1,"colCount":3},{"name":"AABB_P2","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":3}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"ChunkIndex","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AABB_P1","type":0,"offset":20,"arraySize":0,"rowCount":1,"colCount":3},{"name":"AABB_P2","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":3},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"Movement","type":0,"offset":84,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"TanHalfFov","type":0,"offset":92,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CameraPosition","type":0,"offset":96,"arraySize":0,"rowCount":1,"colCount":3}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_HizMaxMipLevel","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_HizBufferSize","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4}]
+CB | name=_VegetationVisibility | bytes=64 | params=[{"name":"VegetationVisibility","type":5,"offset":0,"arraySize":4,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"IndirectArgsCountDst","type":1,"offset":116,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"LodArgsCount","type":1,"offset":120,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"TemplateIndirectArgsCount","type":1,"offset":108,"arraySize":0,"rowCount":1,"colCount":1},{"name":"IndirectArgsCountDst","type":1,"offset":116,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"TemplateIndirectArgsCount","type":1,"offset":108,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1},{"name":"LodArgsCount","type":1,"offset":120,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VisibilityBufferCount","type":5,"offset":124,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VisibilityBufferCount","type":5,"offset":124,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"VisibleCullDataCount","type":1,"offset":44,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DirtyTileCount","type":1,"offset":48,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"ChunkIndex","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AABB_P1","type":0,"offset":20,"arraySize":0,"rowCount":1,"colCount":3},{"name":"AABB_P2","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":3}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"ChunkIndex","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AABB_P1","type":0,"offset":20,"arraySize":0,"rowCount":1,"colCount":3},{"name":"AABB_P2","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":3},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VegetationIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"DyeingTexture_ST","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DstOffset","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CopyCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"Movement","type":0,"offset":84,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"TanHalfFov","type":0,"offset":92,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CameraPosition","type":0,"offset":96,"arraySize":0,"rowCount":1,"colCount":3}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_HizMaxMipLevel","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_HizBufferSize","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4}]
+CB | name=_VegetationVisibility | bytes=64 | params=[{"name":"VegetationVisibility","type":5,"offset":0,"arraySize":4,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=128 | params=[{"name":"IndirectArgsCountDst","type":1,"offset":116,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"LodArgsCount","type":1,"offset":120,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"TemplateIndirectArgsCount","type":1,"offset":108,"arraySize":0,"rowCount":1,"colCount":1},{"name":"IndirectArgsCountDst","type":1,"offset":116,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"TemplateIndirectArgsCount","type":1,"offset":108,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1},{"name":"LodArgsCount","type":1,"offset":120,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VisibilityBufferCount","type":5,"offset":124,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"InstanceCount","type":1,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"CullCount","type":1,"offset":80,"arraySize":0,"rowCount":1,"colCount":1},{"name":"InstanceOffset","type":1,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"AllLodCount","type":1,"offset":112,"arraySize":0,"rowCount":1,"colCount":1},{"name":"VisibilityBufferCount","type":5,"offset":124,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"VisibleCullDataCount","type":1,"offset":44,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=128 | params=[{"name":"DirtyTileCount","type":1,"offset":48,"arraySize":0,"rowCount":1,"colCount":1}]
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=3204 | sha256=9e31c85fbe513e77fcb1720f59e1770ff2f1091ad1622726cccd60248380931e
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=3664 | sha256=0d83edad5c40516605a5cc25e14ad35864ccdbab6536fb272e6297b889525fcd
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=1116 | sha256=3556924f59fc09f69adeba5224d1824acd54a942b347b3506e578a8638724bff
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=1028 | sha256=9dee2cf001f1a2752ca437dfafb192174d2ba060a95ecce9882b36b61b133cd7
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_005_variants_0_.kernels_4_.uniqueVariants_0_.code.bin | bytes=304 | sha256=4e5b36d80b273cbf29abe5e9ff5508a621cedc48edb3301d22e5ade972b3cbc2
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_006_variants_0_.kernels_5_.uniqueVariants_0_.code.bin | bytes=292 | sha256=0fba6aa358378e9737207eef5bd76fb2f99f30728f60f1ea0eb1e0f3be30ff5c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_007_variants_0_.kernels_6_.uniqueVariants_0_.code.bin | bytes=2824 | sha256=436447bba79b37f5e625a29272c46d7d949fd97a8ecad08910cd5e1e4e121214
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_008_variants_0_.kernels_7_.uniqueVariants_0_.code.bin | bytes=8160 | sha256=ec17fdd0fc4e196f23f885e94534879db100609021715d57c9970bbc801e4781
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_009_variants_0_.kernels_8_.uniqueVariants_0_.code.bin | bytes=3880 | sha256=cab1912ab06697a649bb329bff8d483753395dc87514d8f6bf4728e7322fbe68
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_010_variants_0_.kernels_9_.uniqueVariants_0_.code.bin | bytes=6688 | sha256=4e173f6d18466bc62b6181f0acc52bc4725a05e45dd985eafcda84d6e710cec5
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_011_variants_0_.kernels_10_.uniqueVariants_0_.code.bin | bytes=2300 | sha256=d276d113afd55e1c4cc7fdbe87406a8d032bbc2363f6e6fd7f50c02b69022734
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_012_variants_0_.kernels_11_.uniqueVariants_0_.code.bin | bytes=348 | sha256=5c2b0e0697d23f2d3ccde5a30673b5ffae1fce755afdf7cad9d53bb560b9b435
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_013_variants_0_.kernels_12_.uniqueVariants_0_.code.bin | bytes=300 | sha256=e34c3d0bcc692a3cd5a1065f5363624c5fba704d343bb644db4cb76e948a3973
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_014_variants_0_.kernels_13_.uniqueVariants_0_.code.bin | bytes=756 | sha256=f8bbcb4c5a43814b9185257087547eb0909b4cfcb0f023e985eb5c960034d44d
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_015_variants_0_.kernels_14_.uniqueVariants_0_.code.bin | bytes=1012 | sha256=5356802b022b0a56233a12d848586f42592336234eb104112de7c52aba546b7b
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_016_variants_0_.kernels_15_.uniqueVariants_0_.code.bin | bytes=2236 | sha256=070cd2c1aa9babad8af7b4a2cc6ae6e448e037ae14ce054f4eceabd4dad1188c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_017_variants_0_.kernels_16_.uniqueVariants_0_.code.bin | bytes=792 | sha256=445f41e3f592fd0bea8bef9fe8d36adbd59ff6ec79503bd4f67c65945d42f0ef
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_018_variants_0_.kernels_17_.uniqueVariants_0_.code.bin | bytes=3024 | sha256=ee17b321cc8f81b74986f7fc18a757898973f2cfded52d6b5b97c1acb4e2532e
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_019_variants_0_.kernels_18_.uniqueVariants_0_.code.bin | bytes=2672 | sha256=314f16391120e70f728bfcc8a0bedfb3dc4135bfde1772b4335b90286ba06921
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_020_variants_0_.kernels_19_.uniqueVariants_0_.code.bin | bytes=3668 | sha256=329253f6e2ef826c286fbad06db32205c79009b5eb9747c0cd431a4e9ca7c069
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_021_variants_0_.kernels_20_.uniqueVariants_0_.code.bin | bytes=3204 | sha256=9e31c85fbe513e77fcb1720f59e1770ff2f1091ad1622726cccd60248380931e
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_022_variants_0_.kernels_21_.uniqueVariants_0_.code.bin | bytes=3664 | sha256=0d83edad5c40516605a5cc25e14ad35864ccdbab6536fb272e6297b889525fcd
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_023_variants_0_.kernels_22_.uniqueVariants_0_.code.bin | bytes=1116 | sha256=3556924f59fc09f69adeba5224d1824acd54a942b347b3506e578a8638724bff
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_024_variants_0_.kernels_23_.uniqueVariants_0_.code.bin | bytes=1028 | sha256=9dee2cf001f1a2752ca437dfafb192174d2ba060a95ecce9882b36b61b133cd7
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_025_variants_0_.kernels_24_.uniqueVariants_0_.code.bin | bytes=304 | sha256=4e5b36d80b273cbf29abe5e9ff5508a621cedc48edb3301d22e5ade972b3cbc2
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_026_variants_0_.kernels_25_.uniqueVariants_0_.code.bin | bytes=292 | sha256=0fba6aa358378e9737207eef5bd76fb2f99f30728f60f1ea0eb1e0f3be30ff5c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_027_variants_0_.kernels_26_.uniqueVariants_0_.code.bin | bytes=2824 | sha256=436447bba79b37f5e625a29272c46d7d949fd97a8ecad08910cd5e1e4e121214
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_028_variants_0_.kernels_27_.uniqueVariants_0_.code.bin | bytes=8160 | sha256=ec17fdd0fc4e196f23f885e94534879db100609021715d57c9970bbc801e4781
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_029_variants_0_.kernels_28_.uniqueVariants_0_.code.bin | bytes=3880 | sha256=cab1912ab06697a649bb329bff8d483753395dc87514d8f6bf4728e7322fbe68
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_030_variants_0_.kernels_29_.uniqueVariants_0_.code.bin | bytes=6688 | sha256=4e173f6d18466bc62b6181f0acc52bc4725a05e45dd985eafcda84d6e710cec5
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_031_variants_0_.kernels_30_.uniqueVariants_0_.code.bin | bytes=2300 | sha256=d276d113afd55e1c4cc7fdbe87406a8d032bbc2363f6e6fd7f50c02b69022734
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_032_variants_0_.kernels_31_.uniqueVariants_0_.code.bin | bytes=348 | sha256=5c2b0e0697d23f2d3ccde5a30673b5ffae1fce755afdf7cad9d53bb560b9b435
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_033_variants_0_.kernels_32_.uniqueVariants_0_.code.bin | bytes=300 | sha256=e34c3d0bcc692a3cd5a1065f5363624c5fba704d343bb644db4cb76e948a3973
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_034_variants_0_.kernels_33_.uniqueVariants_0_.code.bin | bytes=756 | sha256=f8bbcb4c5a43814b9185257087547eb0909b4cfcb0f023e985eb5c960034d44d
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_035_variants_0_.kernels_34_.uniqueVariants_0_.code.bin | bytes=1012 | sha256=5356802b022b0a56233a12d848586f42592336234eb104112de7c52aba546b7b
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_036_variants_0_.kernels_35_.uniqueVariants_0_.code.bin | bytes=2236 | sha256=070cd2c1aa9babad8af7b4a2cc6ae6e448e037ae14ce054f4eceabd4dad1188c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_037_variants_0_.kernels_36_.uniqueVariants_0_.code.bin | bytes=792 | sha256=445f41e3f592fd0bea8bef9fe8d36adbd59ff6ec79503bd4f67c65945d42f0ef
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_038_variants_0_.kernels_37_.uniqueVariants_0_.code.bin | bytes=3024 | sha256=ee17b321cc8f81b74986f7fc18a757898973f2cfded52d6b5b97c1acb4e2532e
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_039_variants_0_.kernels_38_.uniqueVariants_0_.code.bin | bytes=2672 | sha256=314f16391120e70f728bfcc8a0bedfb3dc4135bfde1772b4335b90286ba06921
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_040_variants_0_.kernels_39_.uniqueVariants_0_.code.bin | bytes=3668 | sha256=329253f6e2ef826c286fbad06db32205c79009b5eb9747c0cd431a4e9ca7c069
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_041_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=3332 | sha256=e4ed747b9267e8a56a020ae1b2040179a485a7fda2cb4601d131c57f08c52bd8
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_042_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=4080 | sha256=ad6d8403f6516848e78a3b738869f42cbc1aeb4e1956e041253b23d6281d9f35
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_043_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=2800 | sha256=0a9fff1d07fe7aa2a689f640c4ffca605b7590c6f8b304169525b9b45dd700f0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_044_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=2784 | sha256=c8b1c3ad79abc32d033d33da4607599a75964674501062747d061d2ecb68fe53
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_045_variants_1_.kernels_4_.uniqueVariants_0_.code.bin | bytes=1744 | sha256=b27a73d5bc4e6d9633e14c564afbb27ac53efe3dc2dfefa02069c979802de1fa
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_046_variants_1_.kernels_5_.uniqueVariants_0_.code.bin | bytes=1748 | sha256=4e570e1651cce0f40bb46ab0c9ce694c09f916c0b972f195e51856f3857e6cc0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_047_variants_1_.kernels_6_.uniqueVariants_0_.code.bin | bytes=3140 | sha256=00a406d65cba074a36cf8923b8c1b7ef69f272a6cae97cbc6b866b492724b3c3
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_048_variants_1_.kernels_7_.uniqueVariants_0_.code.bin | bytes=6928 | sha256=a91b8c391f4b1601687a564718091babb76b7fc364fd23f18325acfa2d7dba1a
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_049_variants_1_.kernels_8_.uniqueVariants_0_.code.bin | bytes=4020 | sha256=d143c6eb6c136e5921868c03086b48b4ba0e47ac81b1766f31229a1756fb89cd
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_050_variants_1_.kernels_9_.uniqueVariants_0_.code.bin | bytes=6392 | sha256=0ca31a6a38ffa722233836117843ec72ebe50dcca59c759211cc87c3858808bb
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_051_variants_1_.kernels_10_.uniqueVariants_0_.code.bin | bytes=3264 | sha256=bf130737bd937322e18bedd6295351952a218905fb74e90fa1a08bcac013ce56
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_052_variants_1_.kernels_11_.uniqueVariants_0_.code.bin | bytes=1756 | sha256=7a21a51bf718b9da5ce4e46c0b25912a207c16e0fc089f9dbf7ab9e445e0d065
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_053_variants_1_.kernels_12_.uniqueVariants_0_.code.bin | bytes=1800 | sha256=711e356777e0f0751c21dce754de39c58163301c0c3a9eb103cd908359aa882c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_054_variants_1_.kernels_13_.uniqueVariants_0_.code.bin | bytes=2088 | sha256=83b5a141002cc57587c23cd2538503cc989e4de8958048cd21ecdd9e08c02bf0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_055_variants_1_.kernels_14_.uniqueVariants_0_.code.bin | bytes=2484 | sha256=0c3fec426afaaf2223f940302e9a67d90720aa5b8b84372565692b1e98b339b9
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_056_variants_1_.kernels_15_.uniqueVariants_0_.code.bin | bytes=3052 | sha256=914a24c163c3034ddd64a941b1f5d2ada410859efd2259163c6e0fbe7bac70b7
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_057_variants_1_.kernels_16_.uniqueVariants_0_.code.bin | bytes=2588 | sha256=1f3ed95be136a724fda74c3299e43e629aea632f37569af6f4aca8cf023826de
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_058_variants_1_.kernels_17_.uniqueVariants_0_.code.bin | bytes=3600 | sha256=e0102becb9668d79d07e918df813526c71468a6daf359e14e9a39d79a9515c07
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_059_variants_1_.kernels_18_.uniqueVariants_0_.code.bin | bytes=2860 | sha256=74d759033c3da483de42cf85c7718404eb5a1aabdcb388e390c4eedeafe8d5ed
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_060_variants_1_.kernels_19_.uniqueVariants_0_.code.bin | bytes=3872 | sha256=54aa80cbf11d3e7ac25a3002d4b6f7b18f4285d6c06bb5a7a65ebce7fea5a8d2
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_061_variants_1_.kernels_20_.uniqueVariants_0_.code.bin | bytes=3332 | sha256=e4ed747b9267e8a56a020ae1b2040179a485a7fda2cb4601d131c57f08c52bd8
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_062_variants_1_.kernels_21_.uniqueVariants_0_.code.bin | bytes=4080 | sha256=ad6d8403f6516848e78a3b738869f42cbc1aeb4e1956e041253b23d6281d9f35
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_063_variants_1_.kernels_22_.uniqueVariants_0_.code.bin | bytes=2800 | sha256=0a9fff1d07fe7aa2a689f640c4ffca605b7590c6f8b304169525b9b45dd700f0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_064_variants_1_.kernels_23_.uniqueVariants_0_.code.bin | bytes=2784 | sha256=c8b1c3ad79abc32d033d33da4607599a75964674501062747d061d2ecb68fe53
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_065_variants_1_.kernels_24_.uniqueVariants_0_.code.bin | bytes=1744 | sha256=b27a73d5bc4e6d9633e14c564afbb27ac53efe3dc2dfefa02069c979802de1fa
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_066_variants_1_.kernels_25_.uniqueVariants_0_.code.bin | bytes=1748 | sha256=4e570e1651cce0f40bb46ab0c9ce694c09f916c0b972f195e51856f3857e6cc0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_067_variants_1_.kernels_26_.uniqueVariants_0_.code.bin | bytes=3140 | sha256=00a406d65cba074a36cf8923b8c1b7ef69f272a6cae97cbc6b866b492724b3c3
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_068_variants_1_.kernels_27_.uniqueVariants_0_.code.bin | bytes=6928 | sha256=a91b8c391f4b1601687a564718091babb76b7fc364fd23f18325acfa2d7dba1a
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_069_variants_1_.kernels_28_.uniqueVariants_0_.code.bin | bytes=4020 | sha256=d143c6eb6c136e5921868c03086b48b4ba0e47ac81b1766f31229a1756fb89cd
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_070_variants_1_.kernels_29_.uniqueVariants_0_.code.bin | bytes=6392 | sha256=0ca31a6a38ffa722233836117843ec72ebe50dcca59c759211cc87c3858808bb
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_071_variants_1_.kernels_30_.uniqueVariants_0_.code.bin | bytes=3264 | sha256=bf130737bd937322e18bedd6295351952a218905fb74e90fa1a08bcac013ce56
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_072_variants_1_.kernels_31_.uniqueVariants_0_.code.bin | bytes=1756 | sha256=7a21a51bf718b9da5ce4e46c0b25912a207c16e0fc089f9dbf7ab9e445e0d065
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_073_variants_1_.kernels_32_.uniqueVariants_0_.code.bin | bytes=1800 | sha256=711e356777e0f0751c21dce754de39c58163301c0c3a9eb103cd908359aa882c
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_074_variants_1_.kernels_33_.uniqueVariants_0_.code.bin | bytes=2088 | sha256=83b5a141002cc57587c23cd2538503cc989e4de8958048cd21ecdd9e08c02bf0
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_075_variants_1_.kernels_34_.uniqueVariants_0_.code.bin | bytes=2484 | sha256=0c3fec426afaaf2223f940302e9a67d90720aa5b8b84372565692b1e98b339b9
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_076_variants_1_.kernels_35_.uniqueVariants_0_.code.bin | bytes=3052 | sha256=914a24c163c3034ddd64a941b1f5d2ada410859efd2259163c6e0fbe7bac70b7
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_077_variants_1_.kernels_36_.uniqueVariants_0_.code.bin | bytes=2588 | sha256=1f3ed95be136a724fda74c3299e43e629aea632f37569af6f4aca8cf023826de
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_078_variants_1_.kernels_37_.uniqueVariants_0_.code.bin | bytes=3600 | sha256=e0102becb9668d79d07e918df813526c71468a6daf359e14e9a39d79a9515c07
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_079_variants_1_.kernels_38_.uniqueVariants_0_.code.bin | bytes=2860 | sha256=74d759033c3da483de42cf85c7718404eb5a1aabdcb388e390c4eedeafe8d5ed
+BINARY | BINARY/ComputeShader_VegetationUtil_5565090540497225706_080_variants_1_.kernels_39_.uniqueVariants_0_.code.bin | bytes=3872 | sha256=54aa80cbf11d3e7ac25a3002d4b6f7b18f4285d6c06bb5a7a65ebce7fea5a8d2
+OBJECT_FOLDER=OBJECTS\ComputeShader_VegetationUtil_5565090540497225706
+
+OBJECT=ComputeShader_VegetationCull_6726514711603263213
+TYPE=ComputeShader
+PATH_ID=6726514711603263213
+EXPECTED_NAME=VegetationCull
+PEEK_NAME=VegetationCull
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=107544
+RAW_SHA256=f8b50fd97a5349cedf6f4a58208e1bc9a50fbc37eff2f56d1b0446884b0f620a
+BINARY_FIELDS_EXTRACTED=16
+KERNELS_WITH_CODE=16
+KERNEL | name=Cull | path=$.variants[0].kernels[0].uniqueVariants[0] | code_bytes=4140 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=FrustumCull | path=$.variants[0].kernels[1].uniqueVariants[0] | code_bytes=7444 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=HiZFrustumCull | path=$.variants[0].kernels[2].uniqueVariants[0] | code_bytes=9512 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=ShadowFrustumCull | path=$.variants[0].kernels[3].uniqueVariants[0] | code_bytes=5928 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=Cull | path=$.variants[0].kernels[4].uniqueVariants[0] | code_bytes=4140 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=FrustumCull | path=$.variants[0].kernels[5].uniqueVariants[0] | code_bytes=7444 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=HiZFrustumCull | path=$.variants[0].kernels[6].uniqueVariants[0] | code_bytes=9512 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=ShadowFrustumCull | path=$.variants[0].kernels[7].uniqueVariants[0] | code_bytes=5928 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=Cull | path=$.variants[1].kernels[0].uniqueVariants[0] | code_bytes=4344 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=FrustumCull | path=$.variants[1].kernels[1].uniqueVariants[0] | code_bytes=5592 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=HiZFrustumCull | path=$.variants[1].kernels[2].uniqueVariants[0] | code_bytes=7136 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=ShadowFrustumCull | path=$.variants[1].kernels[3].uniqueVariants[0] | code_bytes=4900 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=Cull | path=$.variants[1].kernels[4].uniqueVariants[0] | code_bytes=4344 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=FrustumCull | path=$.variants[1].kernels[5].uniqueVariants[0] | code_bytes=5592 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=HiZFrustumCull | path=$.variants[1].kernels[6].uniqueVariants[0] | code_bytes=7136 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=ShadowFrustumCull | path=$.variants[1].kernels[7].uniqueVariants[0] | code_bytes=4900 | threads=[128,1,1] | cbs=3 | in=1 | out=4 | textures=0 | samplers=0
+CONSTANT_BUFFERS=14
+CB | name=$Globals | bytes=48 | params=[{"name":"_FadeCurve","type":0,"offset":0,"arraySize":2,"rowCount":1,"colCount":4},{"name":"_DensityScale","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_LodInfos","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ClipDistance","type":0,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_HizMaxMipLevel","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ClipDistance","type":0,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_HizBufferSize","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=48 | params=[{"name":"_FadeCurve","type":0,"offset":0,"arraySize":2,"rowCount":1,"colCount":4},{"name":"_DensityScale","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_LodInfos","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ClipDistance","type":0,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_HizMaxMipLevel","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ClipDistance","type":0,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_HizBufferSize","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_HZBCB | bytes=304 | params=[{"name":"_InstanceCount","type":1,"offset":0,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CameraPos","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_ViewMatrix","type":0,"offset":48,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_ProjectionMatrix","type":0,"offset":112,"arraySize":0,"rowCount":4,"colCount":4},{"name":"_BoundsCorner","type":0,"offset":176,"arraySize":8,"rowCount":1,"colCount":4}]
+CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=4140 | sha256=61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=7444 | sha256=3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=9512 | sha256=ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=5928 | sha256=c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_005_variants_0_.kernels_4_.uniqueVariants_0_.code.bin | bytes=4140 | sha256=61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_006_variants_0_.kernels_5_.uniqueVariants_0_.code.bin | bytes=7444 | sha256=3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_007_variants_0_.kernels_6_.uniqueVariants_0_.code.bin | bytes=9512 | sha256=ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_008_variants_0_.kernels_7_.uniqueVariants_0_.code.bin | bytes=5928 | sha256=c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_009_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=4344 | sha256=a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_010_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=5592 | sha256=c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_011_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=7136 | sha256=b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_012_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=4900 | sha256=30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_013_variants_1_.kernels_4_.uniqueVariants_0_.code.bin | bytes=4344 | sha256=a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_014_variants_1_.kernels_5_.uniqueVariants_0_.code.bin | bytes=5592 | sha256=c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_015_variants_1_.kernels_6_.uniqueVariants_0_.code.bin | bytes=7136 | sha256=b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9
+BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_016_variants_1_.kernels_7_.uniqueVariants_0_.code.bin | bytes=4900 | sha256=30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd
+OBJECT_FOLDER=OBJECTS\ComputeShader_VegetationCull_6726514711603263213
+TARGET_OBJECTS_FOUND=2/2
+SHA256_AFTER=a4a8946494236540f49d553e53df01aaebb518a9022c5812925d7fd456989283
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab
+SIZE=763178
+SHA256_BEFORE=018474cbda8f739078aa1a653b8746f215b365e197266c9d7bb52e75567480bc
+OBJECTS_IN_BUNDLE=36
+
+OBJECT=ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853
+TYPE=ComputeShader
+PATH_ID=-7323951062196972853
+EXPECTED_NAME=SegmentGrassInstanceDataGenerator
+PEEK_NAME=SegmentGrassInstanceDataGenerator
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=19036
+RAW_SHA256=aab6dd79d639e7aceb51f3da9f2e9e7429ad9123d189865082f184e287001ed2
+BINARY_FIELDS_EXTRACTED=8
+KERNELS_WITH_CODE=8
+KERNEL | name=GenerateInstanceDataGlobal | path=$.variants[0].kernels[0].uniqueVariants[0] | code_bytes=1736 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataPerFrame | path=$.variants[0].kernels[1].uniqueVariants[0] | code_bytes=624 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataGlobal | path=$.variants[0].kernels[2].uniqueVariants[0] | code_bytes=1736 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataPerFrame | path=$.variants[0].kernels[3].uniqueVariants[0] | code_bytes=624 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataGlobal | path=$.variants[1].kernels[0].uniqueVariants[0] | code_bytes=3372 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataPerFrame | path=$.variants[1].kernels[1].uniqueVariants[0] | code_bytes=2400 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataGlobal | path=$.variants[1].kernels[2].uniqueVariants[0] | code_bytes=3372 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+KERNEL | name=GenerateInstanceDataPerFrame | path=$.variants[1].kernels[3].uniqueVariants[0] | code_bytes=2400 | threads=[32,1,1] | cbs=1 | in=1 | out=1 | textures=0 | samplers=0
+CONSTANT_BUFFERS=4
+CB | name=$Globals | bytes=96 | params=[{"name":"OverallColor1","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":3},{"name":"OverallColor2","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":3},{"name":"ColorDither","type":0,"offset":28,"arraySize":0,"rowCount":1,"colCount":1},{"name":"WidthRange","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"BendRange","type":0,"offset":48,"arraySize":0,"rowCount":1,"colCount":4},{"name":"RotationRange","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4},{"name":"GenerateCount","type":1,"offset":92,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=96 | params=[{"name":"WindDirection","type":0,"offset":80,"arraySize":0,"rowCount":1,"colCount":2},{"name":"WindStrength","type":0,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"GenerateCount","type":1,"offset":92,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=96 | params=[{"name":"OverallColor1","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":3},{"name":"OverallColor2","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":3},{"name":"ColorDither","type":0,"offset":28,"arraySize":0,"rowCount":1,"colCount":1},{"name":"WidthRange","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":4},{"name":"BendRange","type":0,"offset":48,"arraySize":0,"rowCount":1,"colCount":4},{"name":"RotationRange","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":4},{"name":"GenerateCount","type":1,"offset":92,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=96 | params=[{"name":"WindDirection","type":0,"offset":80,"arraySize":0,"rowCount":1,"colCount":2},{"name":"WindStrength","type":0,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"GenerateCount","type":1,"offset":92,"arraySize":0,"rowCount":1,"colCount":1}]
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=1736 | sha256=98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=624 | sha256=9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=1736 | sha256=98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=624 | sha256=9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=3372 | sha256=2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=2400 | sha256=5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=3372 | sha256=2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84
+BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=2400 | sha256=5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b
+OBJECT_FOLDER=OBJECTS\ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853
+TARGET_OBJECTS_FOUND=1/1
+SHA256_AFTER=018474cbda8f739078aa1a653b8746f215b365e197266c9d7bb52e75567480bc
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab
+SIZE=1140988
+SHA256_BEFORE=2b6fc663f8b412cd318d0dfd1b247420efacd93ecb9339b0193faa15a1ac3d5a
+OBJECTS_IN_BUNDLE=70
+
+OBJECT=ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898
+TYPE=ComputeShader
+PATH_ID=-573603403298850898
+EXPECTED_NAME=Update_Grass_0_FoliageVoxelParticles_0
+PEEK_NAME=Update_Grass_0_FoliageVoxelParticles_0
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=78744
+RAW_SHA256=60c76810cfee6326688e53be1d08288efa578e944d44dee1c8217a35020d832e
+BINARY_FIELDS_EXTRACTED=8
+KERNELS_WITH_CODE=8
+KERNEL | name=Update | path=$.variants[0].kernels[0].uniqueVariants[0] | code_bytes=10136 | threads=[64,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=UpdateBatched | path=$.variants[0].kernels[1].uniqueVariants[0] | code_bytes=10716 | threads=[64,1,1] | cbs=1 | in=4 | out=4 | textures=1 | samplers=1
+KERNEL | name=Update | path=$.variants[0].kernels[2].uniqueVariants[0] | code_bytes=10136 | threads=[64,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=UpdateBatched | path=$.variants[0].kernels[3].uniqueVariants[0] | code_bytes=10716 | threads=[64,1,1] | cbs=1 | in=4 | out=4 | textures=1 | samplers=1
+KERNEL | name=Update | path=$.variants[1].kernels[0].uniqueVariants[0] | code_bytes=7928 | threads=[64,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=UpdateBatched | path=$.variants[1].kernels[1].uniqueVariants[0] | code_bytes=8220 | threads=[64,1,1] | cbs=1 | in=4 | out=4 | textures=1 | samplers=1
+KERNEL | name=Update | path=$.variants[1].kernels[2].uniqueVariants[0] | code_bytes=7928 | threads=[64,1,1] | cbs=3 | in=1 | out=4 | textures=1 | samplers=1
+KERNEL | name=UpdateBatched | path=$.variants[1].kernels[3].uniqueVariants[0] | code_bytes=8220 | threads=[64,1,1] | cbs=1 | in=4 | out=4 | textures=1 | samplers=1
+CONSTANT_BUFFERS=8
+CB | name=$Globals | bytes=160 | params=[{"name":"_FoliageVoxel_VoxelBufferCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_MaxNumberOfParticles","type":1,"offset":148,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_XParticlesParameters | bytes=80 | params=[{"name":"_FoliageVoxel_GrassDuration","type":0,"offset":56,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_PerCamera | bytes=1728 | params=[{"name":"_DeltaTime","type":0,"offset":1568,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=16 | params=[{"name":"_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount","type":5,"offset":0,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=160 | params=[{"name":"_FoliageVoxel_VoxelBufferCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_MaxNumberOfParticles","type":1,"offset":148,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_XParticlesParameters | bytes=80 | params=[{"name":"_FoliageVoxel_GrassDuration","type":0,"offset":56,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=_PerCamera | bytes=1728 | params=[{"name":"_DeltaTime","type":0,"offset":1568,"arraySize":0,"rowCount":1,"colCount":4}]
+CB | name=$Globals | bytes=16 | params=[{"name":"_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount","type":5,"offset":0,"arraySize":0,"rowCount":1,"colCount":1}]
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=10136 | sha256=5d2d960dcfbeb8e808711c5d930231c1a782b24a0b4fe0f92889f5b598a5cefa
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=10716 | sha256=346a5c1410db89415fa99af2e26361978854a6307b65ea26daf4940ab912566a
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=10136 | sha256=5d2d960dcfbeb8e808711c5d930231c1a782b24a0b4fe0f92889f5b598a5cefa
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=10716 | sha256=346a5c1410db89415fa99af2e26361978854a6307b65ea26daf4940ab912566a
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=7928 | sha256=80202ab5fe97a82a1e583db3c5c84c4919a4f0b91a1b41d16491fe003348bf92
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=8220 | sha256=e5ee87217e8acbb23bf65d866cfb6b3273f1caedd138a472b2c7843bde007fa2
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=7928 | sha256=80202ab5fe97a82a1e583db3c5c84c4919a4f0b91a1b41d16491fe003348bf92
+BINARY | BINARY/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=8220 | sha256=e5ee87217e8acbb23bf65d866cfb6b3273f1caedd138a472b2c7843bde007fa2
+OBJECT_FOLDER=OBJECTS\ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898
+
+OBJECT=ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151
+TYPE=ComputeShader
+PATH_ID=5450669085432269151
+EXPECTED_NAME=Initialize_Grass_0_FoliageVoxelParticles_0
+PEEK_NAME=Initialize_Grass_0_FoliageVoxelParticles_0
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=53156
+RAW_SHA256=f6fca674cf5bf3d48fbe6d2befd140b807bbf6758bcf444cd009e26970a587e6
+BINARY_FIELDS_EXTRACTED=8
+KERNELS_WITH_CODE=8
+KERNEL | name=Initialize | path=$.variants[0].kernels[0].uniqueVariants[0] | code_bytes=5464 | threads=[64,1,1] | cbs=2 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=InitializeBatched | path=$.variants[0].kernels[1].uniqueVariants[0] | code_bytes=7100 | threads=[64,1,1] | cbs=1 | in=8 | out=4 | textures=0 | samplers=0
+KERNEL | name=Initialize | path=$.variants[0].kernels[2].uniqueVariants[0] | code_bytes=5464 | threads=[64,1,1] | cbs=2 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=InitializeBatched | path=$.variants[0].kernels[3].uniqueVariants[0] | code_bytes=7100 | threads=[64,1,1] | cbs=1 | in=8 | out=4 | textures=0 | samplers=0
+KERNEL | name=Initialize | path=$.variants[1].kernels[0].uniqueVariants[0] | code_bytes=5188 | threads=[64,1,1] | cbs=2 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=InitializeBatched | path=$.variants[1].kernels[1].uniqueVariants[0] | code_bytes=6136 | threads=[64,1,1] | cbs=1 | in=8 | out=4 | textures=0 | samplers=0
+KERNEL | name=Initialize | path=$.variants[1].kernels[2].uniqueVariants[0] | code_bytes=5188 | threads=[64,1,1] | cbs=2 | in=1 | out=4 | textures=0 | samplers=0
+KERNEL | name=InitializeBatched | path=$.variants[1].kernels[3].uniqueVariants[0] | code_bytes=6136 | threads=[64,1,1] | cbs=1 | in=8 | out=4 | textures=0 | samplers=0
+CONSTANT_BUFFERS=6
+CB | name=$Globals | bytes=192 | params=[{"name":"_FoliageVoxel_VoxelBufferCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_SpawnCount","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CurrentSpawnIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_XParticlesPlayRandomSeed","type":5,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ObjectTransform","type":0,"offset":32,"arraySize":0,"rowCount":4,"colCount":4}]
+CB | name=_XParticlesParameters | bytes=80 | params=[{"name":"_FoliageVoxel_Size","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_FoliageVoxel_GrassParticlesPerVoxel","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_GrassPosNoise","type":0,"offset":36,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_GrassDuration","type":0,"offset":56,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_VoxelCount","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=32 | params=[{"name":"_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount","type":5,"offset":0,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=192 | params=[{"name":"_FoliageVoxel_VoxelBufferCount","type":1,"offset":4,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_SpawnCount","type":1,"offset":8,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_CurrentSpawnIndex","type":1,"offset":12,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_XParticlesPlayRandomSeed","type":5,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_ObjectTransform","type":0,"offset":32,"arraySize":0,"rowCount":4,"colCount":4}]
+CB | name=_XParticlesParameters | bytes=80 | params=[{"name":"_FoliageVoxel_Size","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_FoliageVoxel_GrassParticlesPerVoxel","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_GrassPosNoise","type":0,"offset":36,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_GrassDuration","type":0,"offset":56,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_FoliageVoxel_VoxelCount","type":0,"offset":64,"arraySize":0,"rowCount":1,"colCount":1}]
+CB | name=$Globals | bytes=32 | params=[{"name":"_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount","type":5,"offset":0,"arraySize":0,"rowCount":1,"colCount":1}]
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=5464 | sha256=71c7843afcf3f66bd23ccbe26bc90939853154a67b7ef94cf3ad5cf6b5ec21c4
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=7100 | sha256=1f318aae43d98f3f602d653558034c02d52d25ed61824a896294ea5aef73d9b9
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=5464 | sha256=71c7843afcf3f66bd23ccbe26bc90939853154a67b7ef94cf3ad5cf6b5ec21c4
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=7100 | sha256=1f318aae43d98f3f602d653558034c02d52d25ed61824a896294ea5aef73d9b9
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=5188 | sha256=43a4b3181a3043820cd77a38f33e0e6c4b0d9cf1ac61f9558f6f44f95f1aca1f
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=6136 | sha256=22cc3f3ce30c3cdf5f77d99931d181993d705465eec5d63637807c9282cfacc8
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=5188 | sha256=43a4b3181a3043820cd77a38f33e0e6c4b0d9cf1ac61f9558f6f44f95f1aca1f
+BINARY | BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=6136 | sha256=22cc3f3ce30c3cdf5f77d99931d181993d705465eec5d63637807c9282cfacc8
+OBJECT_FOLDER=OBJECTS\ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151
+TARGET_OBJECTS_FOUND=2/2
+SHA256_AFTER=2b6fc663f8b412cd318d0dfd1b247420efacd93ecb9339b0193faa15a1ac3d5a
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_s_dcfa571b93d9614ada3b4da8ada6dda4.uab
+SIZE=4070597
+SHA256_BEFORE=cbbca594d49ef2abc38d309a8cd8d1ddbf1e24e99e3f1ae4e05d5633b3c84329
+OBJECTS_IN_BUNDLE=40
+
+OBJECT=Shader_XRender_Environment_EV_HomeGrass_neg5123599135408323996
+TYPE=Shader
+PATH_ID=-5123599135408323996
+EXPECTED_NAME=XRender/Environment/EV_HomeGrass
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=321068
+RAW_SHA256=c54c8e94e7a723540714e3ec5115fa6c56caf759db83ee98c5ab9f6d349f3c88
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=64
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_TransQueue','idt':0,'ds':'BuiltinEnum','dsp':'云,写深度,前置透明(远景),常规透明,待删,景深后,折射后','dsv':'1,2,3,4,5,6,7','tp':'','hc':'0 == 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoffEnable','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_AlphaCutoffEnable != 1','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowDistance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TiltingStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindInteractionIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Collider Interaction','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ForceIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_Enable','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin ECS Burnt Input','hc':'_ECSBurntGrassPluginModel_Enable == 0','co':false,'pm':'ECSBurntGrassPluginModel'} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_PivotSample','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_GradientRange','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_BurntColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_BurntRoughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'HomeGrass','hc':'','co':false,'pm':'HomeGrass'} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-1678762456 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _SSShadowIntensity | type=3 | desc=接触阴影强度 | default=[null,null,null,null]
+PROPERTY | _SSShadowDistance | type=3 | desc=接触阴影接受距离 | default=[null,null,null,null]
+PROPERTY | _TiltingStrength | type=3 | desc=相机压倒强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _ForceIntensity | type=3 | desc=交互受力强度 | default=[null,null,null,null]
+PROPERTY | _WindInteractionIntensity | type=3 | desc=风场交互强度 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_Mask | type=5 | desc=_ECSBurntGrassPluginModel_Mask | default=[null,null,null,null]
+PROPERTY | _HomeGrass_Mask | type=5 | desc=_HomeGrass_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_Enable | type=2 | desc=ECSBurntGrassPluginModel Toggle | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_PivotSample | type=2 | desc=Sample RT By Pivot | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_GradientRange | type=1 | desc=Gradient Range | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_BurntColor | type=0 | desc=Burnt Color | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_BurntRoughness | type=3 | desc=Burnt Roughness | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _TransQueue | type=2 | desc=Transparent Queue | default=[null,null,null,null]
+PROPERTY | _AlphaCutoffEnable | type=2 | desc=Alpha Clip | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _Cull | type=2 | desc=Cull Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_EV_HomeGrass_neg5123599135408323996
+
+OBJECT=Shader_XRender_Environment_ROGUE_Grass_neg3317264885997573965
+TYPE=Shader
+PATH_ID=-3317264885997573965
+EXPECTED_NAME=XRender/Environment/ROGUE_Grass
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=239372
+RAW_SHA256=c1bb6c66f8ca7705ea9314636cab25fcfd49510ca6a4ff163e6edd7b3ca74482
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=51
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_TransQueue','idt':0,'ds':'BuiltinEnum','dsp':'云,写深度,前置透明(远景),常规透明,待删,景深后,折射后','dsv':'1,2,3,4,5,6,7','tp':'','hc':'0 == 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoffEnable','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_AlphaCutoffEnable != 1','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowDistance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TiltingStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindInteractionIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Collider Interaction','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ForceIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'RogueLike Teleport','hc':'','co':false,'pm':'RogueLikeTeleport'} {StyleSheetProperty}{'n':'_RogueLikeTeleport_CullingID','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-677087140 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _SSShadowIntensity | type=3 | desc=接触阴影强度 | default=[null,null,null,null]
+PROPERTY | _SSShadowDistance | type=3 | desc=接触阴影接受距离 | default=[null,null,null,null]
+PROPERTY | _TiltingStrength | type=3 | desc=相机压倒强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _ForceIntensity | type=3 | desc=交互受力强度 | default=[null,null,null,null]
+PROPERTY | _WindInteractionIntensity | type=3 | desc=风场交互强度 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_Mask | type=5 | desc=_RogueLikeTeleport_Mask | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_CullingID | type=5 | desc=Culling ID | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _TransQueue | type=2 | desc=Transparent Queue | default=[null,null,null,null]
+PROPERTY | _AlphaCutoffEnable | type=2 | desc=Alpha Clip | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _Cull | type=2 | desc=Cull Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_ROGUE_Grass_neg3317264885997573965
+
+OBJECT=Shader_XRender_Environment_EV_Grass_neg375056108487215714
+TYPE=Shader
+PATH_ID=-375056108487215714
+EXPECTED_NAME=XRender/Environment/EV_Grass
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=272448
+RAW_SHA256=227a310bd7a234d7f8294db3f83457d19e0da81f3450258d00e69751285e76dc
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=64
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_TransQueue','idt':0,'ds':'BuiltinEnum','dsp':'云,写深度,前置透明(远景),常规透明,待删,景深后,折射后','dsv':'1,2,3,4,5,6,7','tp':'','hc':'0 == 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowDistance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TiltingStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindInteractionIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Collider Interaction','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ForceIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_Enable','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin ECS Burnt Input','hc':'_ECSBurntGrassPluginModel_Enable == 0','co':false,'pm':'ECSBurntGrassPluginModel'} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_PivotSample','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_GradientRange','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_BurntColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ECSBurntGrassPluginModel_BurntRoughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin Base Input','hc':'','co':false,'pm':'Desaturate'} {StyleSheetProperty}{'n':'_Desaturate_DesaturateTint','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-1038550089 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _SSShadowIntensity | type=3 | desc=接触阴影强度 | default=[null,null,null,null]
+PROPERTY | _SSShadowDistance | type=3 | desc=接触阴影接受距离 | default=[null,null,null,null]
+PROPERTY | _TiltingStrength | type=3 | desc=相机压倒强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _ForceIntensity | type=3 | desc=交互受力强度 | default=[null,null,null,null]
+PROPERTY | _WindInteractionIntensity | type=3 | desc=风场交互强度 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_Mask | type=5 | desc=_ECSBurntGrassPluginModel_Mask | default=[null,null,null,null]
+PROPERTY | _Desaturate_Mask | type=5 | desc=_Desaturate_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_Enable | type=2 | desc=ECSBurntGrassPluginModel Toggle | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_PivotSample | type=2 | desc=Sample RT By Pivot | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_GradientRange | type=1 | desc=Gradient Range | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_BurntColor | type=0 | desc=Burnt Color | default=[null,null,null,null]
+PROPERTY | _ECSBurntGrassPluginModel_BurntRoughness | type=3 | desc=Burnt Roughness | default=[null,null,null,null]
+PROPERTY | _Desaturate_DesaturateTint | type=0 | desc=去色效果后Tint | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _TransQueue | type=2 | desc=Transparent Queue | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _Cull | type=2 | desc=Cull Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_EV_Grass_neg375056108487215714
+TARGET_OBJECTS_FOUND=3/3
+SHA256_AFTER=cbbca594d49ef2abc38d309a8cd8d1ddbf1e24e99e3f1ae4e05d5633b3c84329
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab
+SIZE=16639510
+SHA256_BEFORE=ba96bb3537965ddfe0e8714ee539f4da55999037da07f9b71477f1272e8f7304
+OBJECTS_IN_BUNDLE=86
+
+OBJECT=Shader_XRender_Environment_EV_Foliage_neg1162248835363858650
+TYPE=Shader
+PATH_ID=-1162248835363858650
+EXPECTED_NAME=XRender/Environment/EV_Foliage
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=287728
+RAW_SHA256=bf82f5e5a4f699be750e0fe5ebb1d80c3fd168bd5cf6728a91cfb3cacd53c021
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=52
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption0','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_BaseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_NormalMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':1} {StyleSheetProperty}{'n':'_NormalScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColorSaturate','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ReflectanceScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ThicknessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_VertexAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio== 1','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintHeightContrast','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio == 0','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_MaxBendAngle','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_SwayIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ToTrunkMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_SwayIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_FlutterTipIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FlutterTipFrequency','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_FlutterTipIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TreeHeight','idt':0,'ds':'Height','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=1166386256 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _BaseMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _NormalMap | type=4 | desc=法线-Thickness-粗糙度贴图 | default=[null,null,null,null]
+PROPERTY | _NormalScale | type=3 | desc=Normal Scale | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Alpha Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColor | type=0 | desc=SSS Tint | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColorSaturate | type=3 | desc=SSS 饱和度增加 | default=[null,null,null,null]
+PROPERTY | _RoughnessScale | type=3 | desc=粗糙度大小 | default=[null,null,null,null]
+PROPERTY | _ReflectanceScale | type=3 | desc=高光强度 | default=[null,null,null,null]
+PROPERTY | _ThicknessScale | type=3 | desc=Thickness Scale | default=[null,null,null,null]
+PROPERTY | _VertexAORemap | type=1 | desc=顶点AO重映射 | default=[null,null,null,null]
+PROPERTY | _TintPalette | type=4 | desc=全局染色色条 | default=[null,null,null,null]
+PROPERTY | _LocalTintPalette | type=4 | desc=局部染色色条 | default=[null,null,null,null]
+PROPERTY | _TintValue | type=3 | desc=染色条值 | default=[null,null,null,null]
+PROPERTY | _TintScale | type=3 | desc=局部染色强度 | default=[null,null,null,null]
+PROPERTY | _LocalTintColor | type=0 | desc=局部染色颜色(叠加) | default=[null,null,null,null]
+PROPERTY | _TintAOHeightRatio | type=3 | desc=AO/高度 权重 | default=[null,null,null,null]
+PROPERTY | _TintAORemap | type=1 | desc=AO重映射 | default=[null,null,null,null]
+PROPERTY | _TintHeightContrast | type=3 | desc=高度对比度 | default=[null,null,null,null]
+PROPERTY | _TreeHeight | type=2 | desc=树高度 | default=[null,null,null,null]
+PROPERTY | _MaxBendAngle | type=3 | desc=倒伏幅度 | default=[null,null,null,null]
+PROPERTY | _SwayIntensity | type=3 | desc=摇晃幅度 | default=[null,null,null,null]
+PROPERTY | _FlutterTipFrequency | type=3 | desc=叶片抖动频率 | default=[null,null,null,null]
+PROPERTY | _FlutterTipIntensity | type=3 | desc=叶片抖动幅度 | default=[null,null,null,null]
+PROPERTY | _ToTrunkMaskPow | type=3 | desc=到主干距离Mask对比度 | default=[null,null,null,null]
+PROPERTY | _CustomEnum | type=2 | desc=Enum TintType | default=[null,null,null,null]
+PROPERTY | _CustomOption0 | type=2 | desc=UseBakedNormals | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_EV_Foliage_neg1162248835363858650
+
+OBJECT=Shader_XRender_Environment_ROGUE_Foliage_8856751309553070966
+TYPE=Shader
+PATH_ID=8856751309553070966
+EXPECTED_NAME=XRender/Environment/ROGUE_Foliage
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=210028
+RAW_SHA256=f2bdeb4ca540304b219216ed35e8d918c220cce9a0a2f7ebc0c674af017336d9
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=46
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption0','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_BaseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_NormalMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':1} {StyleSheetProperty}{'n':'_NormalScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColorSaturate','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ReflectanceScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ThicknessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_VertexAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio== 1','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintHeightContrast','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio == 0','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_MaxBendAngle','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_SwayIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ToTrunkMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_SwayIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_FlutterTipIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FlutterTipFrequency','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_FlutterTipIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TreeHeight','idt':0,'ds':'Height','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'RogueLike Teleport','hc':'','co':false,'pm':'RogueLikeTeleport'} {StyleSheetProperty}{'n':'_RogueLikeTeleport_CullingID','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-1483935831 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _BaseMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _NormalMap | type=4 | desc=法线-Thickness-粗糙度贴图 | default=[null,null,null,null]
+PROPERTY | _NormalScale | type=3 | desc=Normal Scale | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Alpha Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColor | type=0 | desc=SSS Tint | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColorSaturate | type=3 | desc=SSS 饱和度增加 | default=[null,null,null,null]
+PROPERTY | _RoughnessScale | type=3 | desc=粗糙度大小 | default=[null,null,null,null]
+PROPERTY | _ReflectanceScale | type=3 | desc=高光强度 | default=[null,null,null,null]
+PROPERTY | _ThicknessScale | type=3 | desc=Thickness Scale | default=[null,null,null,null]
+PROPERTY | _VertexAORemap | type=1 | desc=顶点AO重映射 | default=[null,null,null,null]
+PROPERTY | _TintPalette | type=4 | desc=全局染色色条 | default=[null,null,null,null]
+PROPERTY | _LocalTintPalette | type=4 | desc=局部染色色条 | default=[null,null,null,null]
+PROPERTY | _TintValue | type=3 | desc=染色条值 | default=[null,null,null,null]
+PROPERTY | _TintScale | type=3 | desc=局部染色强度 | default=[null,null,null,null]
+PROPERTY | _LocalTintColor | type=0 | desc=局部染色颜色(叠加) | default=[null,null,null,null]
+PROPERTY | _TintAOHeightRatio | type=3 | desc=AO/高度 权重 | default=[null,null,null,null]
+PROPERTY | _TintAORemap | type=1 | desc=AO重映射 | default=[null,null,null,null]
+PROPERTY | _TintHeightContrast | type=3 | desc=高度对比度 | default=[null,null,null,null]
+PROPERTY | _TreeHeight | type=2 | desc=树高度 | default=[null,null,null,null]
+PROPERTY | _MaxBendAngle | type=3 | desc=倒伏幅度 | default=[null,null,null,null]
+PROPERTY | _SwayIntensity | type=3 | desc=摇晃幅度 | default=[null,null,null,null]
+PROPERTY | _FlutterTipFrequency | type=3 | desc=叶片抖动频率 | default=[null,null,null,null]
+PROPERTY | _FlutterTipIntensity | type=3 | desc=叶片抖动幅度 | default=[null,null,null,null]
+PROPERTY | _ToTrunkMaskPow | type=3 | desc=到主干距离Mask对比度 | default=[null,null,null,null]
+PROPERTY | _CustomEnum | type=2 | desc=Enum TintType | default=[null,null,null,null]
+PROPERTY | _CustomOption0 | type=2 | desc=UseBakedNormals | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_Mask | type=5 | desc=_RogueLikeTeleport_Mask | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_CullingID | type=5 | desc=Culling ID | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_ROGUE_Foliage_8856751309553070966
+TARGET_OBJECTS_FOUND=2/2
+SHA256_AFTER=ba96bb3537965ddfe0e8714ee539f4da55999037da07f9b71477f1272e8f7304
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab
+SIZE=3968223
+SHA256_BEFORE=b5f5a1d8aab41f93eb6683a9a6187fa2956efea8113aca016e7cb75d3e4285eb
+OBJECTS_IN_BUNDLE=56
+
+OBJECT=Shader_XRender_Environment_Grass_Billboard_neg5214568107387113787
+TYPE=Shader
+PATH_ID=-5214568107387113787
+EXPECTED_NAME=XRender/Environment/Grass_Billboard
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=147684
+RAW_SHA256=9e5eb928e448db908936bad1f4eae9d64fdef4e5690b822bc9f6337c3fdc1081
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=49
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TLNormalWeight','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Billboard','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_BillboardPitchLimit','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=494903861 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _TLNormalWeight | type=3 | desc=地形法线强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _BillboardPitchLimit | type=3 | desc=Billboard俯仰限制 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_Grass_Billboard_neg5214568107387113787
+
+OBJECT=Shader_XRender_Environment_Foliage_VirtualBillboard_4698187432147682930
+TYPE=Shader
+PATH_ID=4698187432147682930
+EXPECTED_NAME=XRender/Environment/Foliage_VirtualBillboard
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=66876
+RAW_SHA256=638159eed3df62fa487af0ae6c415989f06e0f90c843cb250de592e1bf0c8d47
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=26
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'true','dc':'false','inl':-1}<sp><sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=569157335 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _DecalLayer | type=2 | desc=Decal Layer | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_Foliage_VirtualBillboard_4698187432147682930
+
+OBJECT=Shader_XRender_Environment_Foliage_Billboard_5161647980613385628
+TYPE=Shader
+PATH_ID=5161647980613385628
+EXPECTED_NAME=XRender/Environment/Foliage_Billboard
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=163976
+RAW_SHA256=c7dafc75a22427ce7062dbd9260e5cbda7feeffa6e1c529017047b0fe1a5e9cd
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=42
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'true','dc':'false','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_Albedo','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Normals','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'BillBoard','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ImpostorSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Offset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Parallax','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DepthSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightRemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=1503787776 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _Albedo | type=4 | desc=Color Alpha | default=[null,null,null,null]
+PROPERTY | _Normals | type=4 | desc=Normal Depth | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColor | type=0 | desc=SSS Tint | default=[null,null,null,null]
+PROPERTY | _TintPalette | type=4 | desc=全局染色色条 | default=[null,null,null,null]
+PROPERTY | _LocalTintPalette | type=4 | desc=局部染色色条 | default=[null,null,null,null]
+PROPERTY | _TintValue | type=3 | desc=染色条值 | default=[null,null,null,null]
+PROPERTY | _TintScale | type=3 | desc=局部染色强度 | default=[null,null,null,null]
+PROPERTY | _LocalTintColor | type=0 | desc=局部染色颜色(叠加) | default=[null,null,null,null]
+PROPERTY | _TintAOHeightRatio | type=3 | desc=AO/高度 权重 | default=[null,null,null,null]
+PROPERTY | _ImpostorSize | type=2 | desc=Impostor Size | default=[null,null,null,null]
+PROPERTY | _Offset | type=1 | desc=Offset | default=[null,null,null,null]
+PROPERTY | _Parallax | type=3 | desc=Parallax | default=[null,null,null,null]
+PROPERTY | _DepthSize | type=2 | desc=DepthSize | default=[null,null,null,null]
+PROPERTY | _HeightRemap | type=1 | desc=高度映射 | default=[null,null,null,null]
+PROPERTY | _VirtualBillboardID | type=5 | desc=VirtualBillboardID | default=[null,null,null,null]
+PROPERTY | _CustomEnum | type=2 | desc=Enum TintType | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _DecalLayer | type=2 | desc=Decal Layer | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_Foliage_Billboard_5161647980613385628
+
+OBJECT=Shader_XRender_Environment_ROGUE_FoliageBillboard_6006442555003703486
+TYPE=Shader
+PATH_ID=6006442555003703486
+EXPECTED_NAME=XRender/Environment/ROGUE_FoliageBillboard
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=145032
+RAW_SHA256=ae526e055c687be1ff98d300539ec25eb7191994746f7fc2a8bb895d8d093908
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=44
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'true','dc':'false','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_Albedo','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Normals','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'BillBoard','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ImpostorSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Offset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Parallax','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DepthSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightRemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'RogueLike Teleport','hc':'','co':false,'pm':'RogueLikeTeleport'} {StyleSheetProperty}{'n':'_RogueLikeTeleport_CullingID','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-107618754 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _Albedo | type=4 | desc=Color Alpha | default=[null,null,null,null]
+PROPERTY | _Normals | type=4 | desc=Normal Depth | default=[null,null,null,null]
+PROPERTY | _SubsurfaceColor | type=0 | desc=SSS Tint | default=[null,null,null,null]
+PROPERTY | _TintPalette | type=4 | desc=全局染色色条 | default=[null,null,null,null]
+PROPERTY | _LocalTintPalette | type=4 | desc=局部染色色条 | default=[null,null,null,null]
+PROPERTY | _TintValue | type=3 | desc=染色条值 | default=[null,null,null,null]
+PROPERTY | _TintScale | type=3 | desc=局部染色强度 | default=[null,null,null,null]
+PROPERTY | _LocalTintColor | type=0 | desc=局部染色颜色(叠加) | default=[null,null,null,null]
+PROPERTY | _TintAOHeightRatio | type=3 | desc=AO/高度 权重 | default=[null,null,null,null]
+PROPERTY | _ImpostorSize | type=2 | desc=Impostor Size | default=[null,null,null,null]
+PROPERTY | _Offset | type=1 | desc=Offset | default=[null,null,null,null]
+PROPERTY | _Parallax | type=3 | desc=Parallax | default=[null,null,null,null]
+PROPERTY | _DepthSize | type=2 | desc=DepthSize | default=[null,null,null,null]
+PROPERTY | _HeightRemap | type=1 | desc=高度映射 | default=[null,null,null,null]
+PROPERTY | _VirtualBillboardID | type=5 | desc=VirtualBillboardID | default=[null,null,null,null]
+PROPERTY | _CustomEnum | type=2 | desc=Enum TintType | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_Mask | type=5 | desc=_RogueLikeTeleport_Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_Mask | type=5 | desc=_EvWeather_Mask | default=[null,null,null,null]
+PROPERTY | _RogueLikeTeleport_CullingID | type=5 | desc=Culling ID | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWeather | type=2 | desc=Use Weather | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseWorldSpaceUV | type=2 | desc=Use WorldSpace UV | default=[null,null,null,null]
+PROPERTY | _EvWeather_UseFoliageHeightFieldShadow | type=2 | desc=Use Height Field Shadow | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageHeightOffset | type=3 | desc=Foliage Height Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageMask | type=3 | desc=Foliage Mask | default=[null,null,null,null]
+PROPERTY | _EvWeather_FoliageTangentOffset | type=3 | desc=Foliage Tangent Offset | default=[null,null,null,null]
+PROPERTY | _EvWeather_StaticWorldPosition | type=1 | desc=Set Static World Position | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _DecalLayer | type=2 | desc=Decal Layer | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_XRender_Environment_ROGUE_FoliageBillboard_6006442555003703486
+TARGET_OBJECTS_FOUND=4/4
+SHA256_AFTER=b5f5a1d8aab41f93eb6683a9a6187fa2956efea8113aca016e7cb75d3e4285eb
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_0_70d40abc6e9d327bdc06fda9126ff291.uab
+SIZE=2029786
+SHA256_BEFORE=3ca9fbe20d46cc0ca69d01f8f878dcf650f0ebaa430b29d13f1a72c6dabe589e
+OBJECTS_IN_BUNDLE=54
+
+OBJECT=Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_XRender_VFX_neg3898464496530590199
+TYPE=Shader
+PATH_ID=-3898464496530590199
+EXPECTED_NAME=Hidden/XParticles/FoliageVoxelParticles/0/0/XRender/VFX/Foliage
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=83304
+RAW_SHA256=aef07c1b31bc3b9d41a06ee9eddfc0a0b4bb9e257172d4dd845072409e10324f
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=57
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowDistance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TiltingStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindInteractionIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Collider Interaction','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ForceIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_Enable','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Dissolve Input','hc':'_VFXDissolvePluginModel_Enable == 0','co':false,'pm':'VFXDissolvePluginModel'} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_Progress','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMap_ST','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMask_ST','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_MaskIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeSoftness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeWidth','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=2130577983 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _SSShadowIntensity | type=3 | desc=接触阴影强度 | default=[null,null,null,null]
+PROPERTY | _SSShadowDistance | type=3 | desc=接触阴影接受距离 | default=[null,null,null,null]
+PROPERTY | _TiltingStrength | type=3 | desc=相机压倒强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _ForceIntensity | type=3 | desc=交互受力强度 | default=[null,null,null,null]
+PROPERTY | _WindInteractionIntensity | type=3 | desc=风场交互强度 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Mask | type=5 | desc=_VFXDissolvePluginModel_Mask | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Enable | type=2 | desc=VFXDissolvePluginModel Toggle | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Progress | type=2 | desc=Dissolve Progress | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMap | type=4 | desc=Dissolve Map | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMap_ST | type=1 | desc=Dissolve Map Tilling Offset | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMask | type=4 | desc=Dissolve Mask | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMask_ST | type=1 | desc=Dissolve Mask Tilling Offset | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_MaskIntensity | type=3 | desc=Mask-Intensity | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeSoftness | type=3 | desc=Edge-Softness | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeColor | type=0 | desc=Edge-Tint | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeWidth | type=3 | desc=Edge-Width | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_XRender_VFX_neg3898464496530590199
+TARGET_OBJECTS_FOUND=1/1
+SHA256_AFTER=3ca9fbe20d46cc0ca69d01f8f878dcf650f0ebaa430b29d13f1a72c6dabe589e
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_b_9241b50dc2332c81615fb370267c4c3a.uab
+SIZE=116801
+SHA256_BEFORE=8bdee19e5b9ff18f5f8a04a1d533085cc20953c35f29084d1286d156ae1858e6
+OBJECTS_IN_BUNDLE=5
+
+OBJECT=Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_MB_XRender__neg1188024191113650906
+TYPE=Shader
+PATH_ID=-1188024191113650906
+EXPECTED_NAME=Hidden/XParticles/FoliageVoxelParticles/0/0_MB/XRender/MobileTerminal/VFX/Foliage
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=83216
+RAW_SHA256=068f9b8769ee0202547c77a774a3ecf05f26d984ee99ade22b75d6cfeb804dc8
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=57
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SSShadowDistance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TiltingStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindInteractionIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Collider Interaction','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ForceIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Plugin Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_Enable','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Dissolve Input','hc':'_VFXDissolvePluginModel_Enable == 0','co':false,'pm':'VFXDissolvePluginModel'} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_Progress','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMap_ST','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_DissolveMask_ST','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_MaskIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeSoftness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VFXDissolvePluginModel_EdgeWidth','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=-68106917 | default=[null,null,null,null]
+PROPERTY | _ValidationSnapshot | type=5 | desc=_ValidationSnapshot | default=[null,null,null,null]
+PROPERTY | _AlphaMap | type=4 | desc=Base Map | default=[null,null,null,null]
+PROPERTY | _AlphaIncrease | type=3 | desc=Alpha随距离系数 | default=[null,null,null,null]
+PROPERTY | _BaseColorTip | type=0 | desc=尖部Base叠加 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=基准Base | default=[null,null,null,null]
+PROPERTY | _TipMaskPow | type=3 | desc=尖部范围调整 | default=[null,null,null,null]
+PROPERTY | _Roughness | type=3 | desc=粗糙度 | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=Specualr | default=[null,null,null,null]
+PROPERTY | _Reflectance | type=3 | desc=Reflectance | default=[null,null,null,null]
+PROPERTY | _HeightAO | type=3 | desc=AO 强度 | default=[null,null,null,null]
+PROPERTY | _HeightAOFallOff | type=3 | desc=AO 衰减 | default=[null,null,null,null]
+PROPERTY | _SSShadowIntensity | type=3 | desc=接触阴影强度 | default=[null,null,null,null]
+PROPERTY | _SSShadowDistance | type=3 | desc=接触阴影接受距离 | default=[null,null,null,null]
+PROPERTY | _TiltingStrength | type=3 | desc=相机压倒强度 | default=[null,null,null,null]
+PROPERTY | _SSSIntensity | type=3 | desc=基础SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelIntensity | type=3 | desc=边缘SSS强度 | default=[null,null,null,null]
+PROPERTY | _FresnelNoVRemap | type=1 | desc=Fresnel NoV Remap | default=[null,null,null,null]
+PROPERTY | _GroundFadeIntensity | type=3 | desc=地表融合基准强度 | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity01 | type=3 | desc=R 强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity02 | type=3 | desc=G 强度 | default=[null,null,null,null]
+PROPERTY | _Variation01Height | type=3 | desc=R 高低 | default=[null,null,null,null]
+PROPERTY | _Variation02Height | type=3 | desc=G 高低 | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindHeightMask | type=3 | desc=风力作用域草尖对比度 | default=[null,null,null,null]
+PROPERTY | _WindStrength | type=3 | desc=风力强度 | default=[null,null,null,null]
+PROPERTY | _WindNormalStrength | type=3 | desc=风力法线强度 | default=[null,null,null,null]
+PROPERTY | _ForceIntensity | type=3 | desc=交互受力强度 | default=[null,null,null,null]
+PROPERTY | _WindInteractionIntensity | type=3 | desc=风场交互强度 | default=[null,null,null,null]
+PROPERTY | _MVState | type=5 | desc=_MVState | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Mask | type=5 | desc=_VFXDissolvePluginModel_Mask | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Enable | type=2 | desc=VFXDissolvePluginModel Toggle | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_Progress | type=2 | desc=Dissolve Progress | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMap | type=4 | desc=Dissolve Map | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMap_ST | type=1 | desc=Dissolve Map Tilling Offset | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMask | type=4 | desc=Dissolve Mask | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_DissolveMask_ST | type=1 | desc=Dissolve Mask Tilling Offset | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_MaskIntensity | type=3 | desc=Mask-Intensity | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeSoftness | type=3 | desc=Edge-Softness | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeColor | type=0 | desc=Edge-Tint | default=[null,null,null,null]
+PROPERTY | _VFXDissolvePluginModel_EdgeWidth | type=3 | desc=Edge-Width | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _ZTest | type=2 | desc=ZTest Mode | default=[null,null,null,null]
+PROPERTY | _ZTestMobile | type=2 | desc=ZTest Mobile Mode | default=[null,null,null,null]
+PROPERTY | _ZWrite | type=2 | desc=ZWrite | default=[null,null,null,null]
+PROPERTY | _ZWriteMobile | type=2 | desc=ZWrite Mobile | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilMask | type=5 | desc=Motion Vectors Stencil Mask | default=[null,null,null,null]
+PROPERTY | _MotionVectorsStencilRef | type=5 | desc=Motion Vectors  Stencil Ref | default=[null,null,null,null]
+PROPERTY | _StaticMeshCompression | type=2 | desc=Static Mesh Compression | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_MB_XRender__neg1188024191113650906
+TARGET_OBJECTS_FOUND=1/1
+SHA256_AFTER=8bdee19e5b9ff18f5f8a04a1d533085cc20953c35f29084d1286d156ae1858e6
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=allshaders_sh_y_90110401354ec757041c71dac7ad7b9e.uab
+SIZE=2695734
+SHA256_BEFORE=773385b8db3134f439fc20824d26b02403470ff0ceb9733a988e4ce7e0246034
+OBJECTS_IN_BUNDLE=24
+
+OBJECT=Shader_Hidden_XRender_Debug_VegetationChunkTreeVisibility_neg1442873115223864067
+TYPE=Shader
+PATH_ID=-1442873115223864067
+EXPECTED_NAME=Hidden/XRender/Debug/VegetationChunkTreeVisibility
+PEEK_NAME=
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=18428
+RAW_SHA256=0cce39b9fc9d965cd81d21a983337f489d39edfda0eb6847b4ea087a09aad647
+BINARY_FIELDS_EXTRACTED=0
+SHADER_PROPERTIES=54
+PROPERTY | _SurfaceShaderMeta | type=2 | desc={StyleSheetGroup}{'n':'Surface Options','hc':'','co':false} {StyleSheetProperty}{'n':'_Surface','idt':0,'ds':'BuiltinEnum','dsp':'Opaque,Transparent','dsv':'0,1','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoffEnable','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_AlphaCutoffEnable != 1','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SupportDecal','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'false','dc':'_SupportDecal == 0','inl':-1}<sp>{StyleSheetGroup}{'n':'Color','hc':'','co':false} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TransmissionColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RampTexture','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Fade Distance','hc':'','co':false} {StyleSheetProperty}{'n':'_FadeDistance','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FadeUV','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FarRoughnessAdd','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Roughness','hc':'','co':false} {StyleSheetProperty}{'n':'_RoughnessButtom','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroovePow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessGrooveOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Specular','hc':'','co':false} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SpecularFar','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Normal','hc':'','co':false} {StyleSheetProperty}{'n':'_RoundNormal','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NormalMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NormalScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ModifyNormalToUpward','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ModifyNormalToUpwardFar','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Occlusion','hc':'','co':false} {StyleSheetProperty}{'n':'_OcclusionButtom','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_OcclusionTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_OcclusionPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false} {StyleSheetProperty}{'n':'_VariationIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationTipPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Pow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Pow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Global Noise movement','hc':'','co':false} {StyleSheetProperty}{'n':'_WindNoise','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseScale1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseFrequency1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindBendIntensity1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseScale2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseFrequency2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindBendIntensity2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Frequency','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Intensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} | default=[null,null,null,null]
+PROPERTY | _SurfaceShaderHash | type=2 | desc=759010392 | default=[null,null,null,null]
+PROPERTY | _BaseColor | type=0 | desc=全局 Tint | default=[null,null,null,null]
+PROPERTY | _TransmissionColor | type=0 | desc=SSS 颜色 | default=[null,null,null,null]
+PROPERTY | _RampTexture | type=4 | desc=RampTexture | default=[null,null,null,null]
+PROPERTY | _FadeDistance | type=1 | desc=远近过渡距离 | default=[null,null,null,null]
+PROPERTY | _FadeUV | type=3 | desc=远景减少垂直变化的细节 | default=[null,null,null,null]
+PROPERTY | _FarRoughnessAdd | type=3 | desc=远景增加粗糙度 | default=[null,null,null,null]
+PROPERTY | _RoughnessButtom | type=3 | desc=根部粗糙度 | default=[null,null,null,null]
+PROPERTY | _RoughnessTip | type=3 | desc=尖部粗糙度 | default=[null,null,null,null]
+PROPERTY | _RoughnessPow | type=3 | desc=粗糙度Pow | default=[null,null,null,null]
+PROPERTY | _GroovePow | type=3 | desc=草叶中间垂直区域Pow | default=[null,null,null,null]
+PROPERTY | _RoughnessGrooveOffset | type=3 | desc=中间粗糙度Offset(距离消隐) | default=[null,null,null,null]
+PROPERTY | _OcclusionButtom | type=3 | desc=根部 Occlusion | default=[null,null,null,null]
+PROPERTY | _OcclusionTip | type=3 | desc=尖部 Occlusion | default=[null,null,null,null]
+PROPERTY | _OcclusionPow | type=3 | desc=Occlusion Pow | default=[null,null,null,null]
+PROPERTY | _Specular | type=3 | desc=近处Specualr 强度 | default=[null,null,null,null]
+PROPERTY | _SpecularFar | type=3 | desc=远处Specualr 强度 | default=[null,null,null,null]
+PROPERTY | _RoundNormal | type=3 | desc=草片法线圆度 | default=[null,null,null,null]
+PROPERTY | _NormalMap | type=4 | desc=Normal Map | default=[null,null,null,null]
+PROPERTY | _NormalScale | type=3 | desc=法线强度 | default=[null,null,null,null]
+PROPERTY | _ModifyNormalToUpward | type=3 | desc=近处法线向上强度 | default=[null,null,null,null]
+PROPERTY | _ModifyNormalToUpwardFar | type=3 | desc=远处法线向上强度 | default=[null,null,null,null]
+PROPERTY | _VariationIntensity | type=3 | desc=噪声染色强度 | default=[null,null,null,null]
+PROPERTY | _VariationTipPow | type=3 | desc=染色作用草尖Pow | default=[null,null,null,null]
+PROPERTY | _NoiseMap | type=4 | desc=噪声贴图 | default=[null,null,null,null]
+PROPERTY | _Variation01Pow | type=3 | desc=R 通道权重Pow | default=[null,null,null,null]
+PROPERTY | _Variation02Pow | type=3 | desc=G 通道权重Pow | default=[null,null,null,null]
+PROPERTY | _Variation01 | type=0 | desc=R 通道染色 | default=[null,null,null,null]
+PROPERTY | _Variation02 | type=0 | desc=G 通道染色 | default=[null,null,null,null]
+PROPERTY | _WindNoise | type=4 | desc=风力噪声图 | default=[null,null,null,null]
+PROPERTY | _WindNoiseScale1 | type=3 | desc=第一层噪声缩放程度 | default=[null,null,null,null]
+PROPERTY | _WindNoiseScale2 | type=3 | desc=第二层噪声缩放程度 | default=[null,null,null,null]
+PROPERTY | _WindBendIntensity1 | type=3 | desc=第一层风力大小 | default=[null,null,null,null]
+PROPERTY | _WindBendIntensity2 | type=3 | desc=第二层风力大小 | default=[null,null,null,null]
+PROPERTY | _WindNoiseFrequency1 | type=3 | desc=第一层噪声移动速度 | default=[null,null,null,null]
+PROPERTY | _WindNoiseFrequency2 | type=3 | desc=第二层噪声移动速度 | default=[null,null,null,null]
+PROPERTY | _Frequency | type=3 | desc=左右晃动频率 | default=[null,null,null,null]
+PROPERTY | _Intensity | type=3 | desc=左右晃动强度 | default=[null,null,null,null]
+PROPERTY | _Surface | type=2 | desc=Surface Type | default=[null,null,null,null]
+PROPERTY | _BlendMode | type=2 | desc=Blend Mode | default=[null,null,null,null]
+PROPERTY | _SrcBlend | type=2 | desc=__SrcBlend | default=[null,null,null,null]
+PROPERTY | _DstBlend | type=2 | desc=__DstBlend | default=[null,null,null,null]
+PROPERTY | _AlphaSrcBlend | type=2 | desc=__AlphaSrcBlend | default=[null,null,null,null]
+PROPERTY | _AlphaDstBlend | type=2 | desc=__AlphaDstBlend | default=[null,null,null,null]
+PROPERTY | _AlphaCutoffEnable | type=2 | desc=Alpha Clip | default=[null,null,null,null]
+PROPERTY | _AlphaCutoff | type=3 | desc=Alpha Clip Threshold | default=[null,null,null,null]
+PROPERTY | _Cull | type=2 | desc=Cull Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalEnable | type=2 | desc=Double Sided Normal Enable | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalMode | type=2 | desc=Double Sided Normal Mode | default=[null,null,null,null]
+PROPERTY | _DoubleSidedNormalModeConstants | type=1 | desc=__DoubleSidedNormalModeConstants | default=[null,null,null,null]
+PROPERTY | _SupportDecal | type=2 | desc=Receive Decal | default=[null,null,null,null]
+PROPERTY | _DecalLayer | type=2 | desc=Decal Layer | default=[null,null,null,null]
+PROPERTY | _StencilRef | type=2 | desc=Stencil Ref | default=[null,null,null,null]
+OBJECT_FOLDER=OBJECTS\Shader_Hidden_XRender_Debug_VegetationChunkTreeVisibility_neg1442873115223864067
+TARGET_OBJECTS_FOUND=1/1
+SHA256_AFTER=773385b8db3134f439fc20824d26b02403470ff0ceb9733a988e4ce7e0246034
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab
+SIZE=60049
+SHA256_BEFORE=dae99b62eecfbc55a2db3e23c798474858c065c74725966c0470595680cf79df
+OBJECTS_IN_BUNDLE=101
+
+OBJECT=Material_M_ROGUE_FoliageBillboard_neg6076835298910187754
+TYPE=Material
+PATH_ID=-6076835298910187754
+EXPECTED_NAME=M_ROGUE_FoliageBillboard
+PEEK_NAME=M_ROGUE_FoliageBillboard
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=1672
+RAW_SHA256=cb7a2da248cc191d01cb780b1046a63797335c4431d95ea9286a179e87eda319
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_ROGUE_FoliageBillboard_neg6076835298910187754
+
+OBJECT=Material_M_ROGUE_Foliage_115902760800675571
+TYPE=Material
+PATH_ID=115902760800675571
+EXPECTED_NAME=M_ROGUE_Foliage
+PEEK_NAME=M_ROGUE_Foliage
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=1720
+RAW_SHA256=1bb8d149d7c8fbb8f77945807db75b72ebf56abaa46154725174b4d4fc300bdc
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_ROGUE_Foliage_115902760800675571
+
+OBJECT=Material_M_VFX_Foliage_627566332361117197
+TYPE=Material
+PATH_ID=627566332361117197
+EXPECTED_NAME=M_VFX_Foliage
+PEEK_NAME=M_VFX_Foliage
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=2056
+RAW_SHA256=cb3578c14c16ec88af27d4b9ea64c3aef216dcbfd2017264ebaecbd0e36920f7
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_VFX_Foliage_627566332361117197
+
+OBJECT=Material_M_ROGUE_Grass_3846314852216217125
+TYPE=Material
+PATH_ID=3846314852216217125
+EXPECTED_NAME=M_ROGUE_Grass
+PEEK_NAME=M_ROGUE_Grass
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=1752
+RAW_SHA256=d7979d97def71b37f138e57794117f941b6b546019920dba41f4cdb84b1b0e3a
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_ROGUE_Grass_3846314852216217125
+
+OBJECT=Material_M_EV_Foliage_DissolveDither_5420240995246184960
+TYPE=Material
+PATH_ID=5420240995246184960
+EXPECTED_NAME=M_EV_Foliage_DissolveDither
+PEEK_NAME=M_EV_Foliage_DissolveDither
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=2184
+RAW_SHA256=9b11f5be42b1683cce6074ce25ce0b8471cb5dd59065af06bc3779fa258e590c
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_EV_Foliage_DissolveDither_5420240995246184960
+
+OBJECT=Material_M_EV_HomeGrass_8573865314218472288
+TYPE=Material
+PATH_ID=8573865314218472288
+EXPECTED_NAME=M_EV_HomeGrass
+PEEK_NAME=M_EV_HomeGrass
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=2304
+RAW_SHA256=db0c0c1c8649a96d190f2ce8190334ed75afcb08f3f139ead12fc757c9102b84
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_EV_HomeGrass_8573865314218472288
+
+OBJECT=Material_M_EV_Foliage_Impostor_9077945374047542989
+TYPE=Material
+PATH_ID=9077945374047542989
+EXPECTED_NAME=M_EV_Foliage_Impostor
+PEEK_NAME=M_EV_Foliage_Impostor
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=1608
+RAW_SHA256=d426032338f9b207c3f1807005b71febfa3d3fd9ec0e61e89ce6bfa687866681
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_M_EV_Foliage_Impostor_9077945374047542989
+TARGET_OBJECTS_FOUND=7/7
+SHA256_AFTER=dae99b62eecfbc55a2db3e23c798474858c065c74725966c0470595680cf79df
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+BUNDLE=mres_xparticle_foliagevoxel_exmat_0_294a0654304de280528e20bddb274294.uab
+SIZE=4678
+SHA256_BEFORE=a9493870afaf7ab9c5540238b4fee1a1278fe053942fd7b65d19d02099c32ffa
+OBJECTS_IN_BUNDLE=4
+
+OBJECT=Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_neg3797695040869160565
+TYPE=Material
+PATH_ID=-3797695040869160565
+EXPECTED_NAME=Output_Grass_0_0_FoliageVoxelParticles_0_0
+PEEK_NAME=Output_Grass_0_0_FoliageVoxelParticles_0_0
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=2348
+RAW_SHA256=a368c7fd71160cd5ba70e7c32feb1b42a137aa8450725c2370430a594a25c88b
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_neg3797695040869160565
+
+OBJECT=Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_MB_1442586566616958787
+TYPE=Material
+PATH_ID=1442586566616958787
+EXPECTED_NAME=Output_Grass_0_0_FoliageVoxelParticles_0_0_MB
+PEEK_NAME=Output_Grass_0_0_FoliageVoxelParticles_0_0_MB
+TYPE_MATCH=True
+PARSE_STATUS=OK
+RAW_SIZE=2352
+RAW_SHA256=38a954e25afcca4b75be2246f80201a31732c65868299fb7b5dadff1482e9a2f
+BINARY_FIELDS_EXTRACTED=0
+OBJECT_FOLDER=OBJECTS\Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_MB_1442586566616958787
+TARGET_OBJECTS_FOUND=2/2
+SHA256_AFTER=a9493870afaf7ab9c5540238b4fee1a1278fe053942fd7b65d19d02099c32ffa
+ORIGINAL_UNCHANGED=True
+
+==============================================================================
+FINAL SUMMARY
+OBJECTS_FOUND=26
+BINARY_FIELDS_EXTRACTED=120
+KERNELS_WITH_CODE=120
+ERRORS=0
+
+NOTES:
+- Nenhum arquivo UAB original foi editado.
+- object_original.raw.bin guarda os bytes originais do objeto.
+- object_typetree.json guarda os campos estruturados.
+- Campos code/m_SubProgramBlob foram extraídos separadamente quando eram sequências de bytes.
+- Os binários extraídos ainda não foram descompilados.
+- O relatório não presume semântica para campos cujo significado não está documentado.

@@ -1,0 +1,2434 @@
+{
+  "kernels": [
+    {
+      "path": "$.variants[0].kernels[0].uniqueVariants[0]",
+      "name": "CopyInstanceData",
+      "code_size": 3204,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 3,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[1].uniqueVariants[0]",
+      "name": "CopyInstanceDataWithDyeing",
+      "code_size": 3664,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 3,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[2].uniqueVariants[0]",
+      "name": "UpdateDyeing",
+      "code_size": 1116,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[3].uniqueVariants[0]",
+      "name": "UpdateDyeingForCertainVegetation",
+      "code_size": 1028,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[4].uniqueVariants[0]",
+      "name": "ClearInstanceData",
+      "code_size": 304,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[5].uniqueVariants[0]",
+      "name": "ClearDynamicBuffer",
+      "code_size": 292,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[6].uniqueVariants[0]",
+      "name": "UpdateSafeDistance",
+      "code_size": 2824,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[7].uniqueVariants[0]",
+      "name": "UpdateVisibility",
+      "code_size": 8160,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[8].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHiz",
+      "code_size": 3880,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[9].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoDisCull",
+      "code_size": 6688,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[10].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHizAndDis",
+      "code_size": 2300,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[11].uniqueVariants[0]",
+      "name": "ClearArguments",
+      "code_size": 348,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[12].uniqueVariants[0]",
+      "name": "ClearArguments2",
+      "code_size": 300,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[13].uniqueVariants[0]",
+      "name": "CopyArguments",
+      "code_size": 756,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[14].uniqueVariants[0]",
+      "name": "CopyArgumentsCountOffset",
+      "code_size": 1012,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[15].uniqueVariants[0]",
+      "name": "UpdateBatchCount",
+      "code_size": 2236,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[16].uniqueVariants[0]",
+      "name": "CalculateBatchOffset",
+      "code_size": 792,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[17].uniqueVariants[0]",
+      "name": "FillVisibility",
+      "code_size": 3024,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 5,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[18].uniqueVariants[0]",
+      "name": "FillCullMap",
+      "code_size": 2672,
+      "threadGroupSize": [
+        16,
+        16,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[19].uniqueVariants[0]",
+      "name": "ClearDirtyTiles",
+      "code_size": 3668,
+      "threadGroupSize": [
+        8,
+        8,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[20].uniqueVariants[0]",
+      "name": "CopyInstanceData",
+      "code_size": 3204,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 3,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[21].uniqueVariants[0]",
+      "name": "CopyInstanceDataWithDyeing",
+      "code_size": 3664,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 3,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[22].uniqueVariants[0]",
+      "name": "UpdateDyeing",
+      "code_size": 1116,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[23].uniqueVariants[0]",
+      "name": "UpdateDyeingForCertainVegetation",
+      "code_size": 1028,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[24].uniqueVariants[0]",
+      "name": "ClearInstanceData",
+      "code_size": 304,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[25].uniqueVariants[0]",
+      "name": "ClearDynamicBuffer",
+      "code_size": 292,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[26].uniqueVariants[0]",
+      "name": "UpdateSafeDistance",
+      "code_size": 2824,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[27].uniqueVariants[0]",
+      "name": "UpdateVisibility",
+      "code_size": 8160,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[28].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHiz",
+      "code_size": 3880,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[29].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoDisCull",
+      "code_size": 6688,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[30].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHizAndDis",
+      "code_size": 2300,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[31].uniqueVariants[0]",
+      "name": "ClearArguments",
+      "code_size": 348,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[32].uniqueVariants[0]",
+      "name": "ClearArguments2",
+      "code_size": 300,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[33].uniqueVariants[0]",
+      "name": "CopyArguments",
+      "code_size": 756,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[34].uniqueVariants[0]",
+      "name": "CopyArgumentsCountOffset",
+      "code_size": 1012,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[35].uniqueVariants[0]",
+      "name": "UpdateBatchCount",
+      "code_size": 2236,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[36].uniqueVariants[0]",
+      "name": "CalculateBatchOffset",
+      "code_size": 792,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[37].uniqueVariants[0]",
+      "name": "FillVisibility",
+      "code_size": 3024,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 5,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[38].uniqueVariants[0]",
+      "name": "FillCullMap",
+      "code_size": 2672,
+      "threadGroupSize": [
+        16,
+        16,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[39].uniqueVariants[0]",
+      "name": "ClearDirtyTiles",
+      "code_size": 3668,
+      "threadGroupSize": [
+        8,
+        8,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[0].uniqueVariants[0]",
+      "name": "CopyInstanceData",
+      "code_size": 3332,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 3,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[1].uniqueVariants[0]",
+      "name": "CopyInstanceDataWithDyeing",
+      "code_size": 4080,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 3,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[2].uniqueVariants[0]",
+      "name": "UpdateDyeing",
+      "code_size": 2800,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[3].uniqueVariants[0]",
+      "name": "UpdateDyeingForCertainVegetation",
+      "code_size": 2784,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[4].uniqueVariants[0]",
+      "name": "ClearInstanceData",
+      "code_size": 1744,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[5].uniqueVariants[0]",
+      "name": "ClearDynamicBuffer",
+      "code_size": 1748,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[6].uniqueVariants[0]",
+      "name": "UpdateSafeDistance",
+      "code_size": 3140,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[7].uniqueVariants[0]",
+      "name": "UpdateVisibility",
+      "code_size": 6928,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[8].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHiz",
+      "code_size": 4020,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[9].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoDisCull",
+      "code_size": 6392,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[10].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHizAndDis",
+      "code_size": 3264,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[11].uniqueVariants[0]",
+      "name": "ClearArguments",
+      "code_size": 1756,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[12].uniqueVariants[0]",
+      "name": "ClearArguments2",
+      "code_size": 1800,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[13].uniqueVariants[0]",
+      "name": "CopyArguments",
+      "code_size": 2088,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[14].uniqueVariants[0]",
+      "name": "CopyArgumentsCountOffset",
+      "code_size": 2484,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[15].uniqueVariants[0]",
+      "name": "UpdateBatchCount",
+      "code_size": 3052,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[16].uniqueVariants[0]",
+      "name": "CalculateBatchOffset",
+      "code_size": 2588,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[17].uniqueVariants[0]",
+      "name": "FillVisibility",
+      "code_size": 3600,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 5,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[18].uniqueVariants[0]",
+      "name": "FillCullMap",
+      "code_size": 2860,
+      "threadGroupSize": [
+        16,
+        16,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[19].uniqueVariants[0]",
+      "name": "ClearDirtyTiles",
+      "code_size": 3872,
+      "threadGroupSize": [
+        8,
+        8,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[20].uniqueVariants[0]",
+      "name": "CopyInstanceData",
+      "code_size": 3332,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 3,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[21].uniqueVariants[0]",
+      "name": "CopyInstanceDataWithDyeing",
+      "code_size": 4080,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 3,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[22].uniqueVariants[0]",
+      "name": "UpdateDyeing",
+      "code_size": 2800,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[23].uniqueVariants[0]",
+      "name": "UpdateDyeingForCertainVegetation",
+      "code_size": 2784,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[24].uniqueVariants[0]",
+      "name": "ClearInstanceData",
+      "code_size": 1744,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[25].uniqueVariants[0]",
+      "name": "ClearDynamicBuffer",
+      "code_size": 1748,
+      "threadGroupSize": [
+        256,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[26].uniqueVariants[0]",
+      "name": "UpdateSafeDistance",
+      "code_size": 3140,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[27].uniqueVariants[0]",
+      "name": "UpdateVisibility",
+      "code_size": 6928,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[28].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHiz",
+      "code_size": 4020,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[29].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoDisCull",
+      "code_size": 6392,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[30].uniqueVariants[0]",
+      "name": "UpdateVisibilityNoHizAndDis",
+      "code_size": 3264,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 6,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[31].uniqueVariants[0]",
+      "name": "ClearArguments",
+      "code_size": 1756,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[32].uniqueVariants[0]",
+      "name": "ClearArguments2",
+      "code_size": 1800,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 0,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[33].uniqueVariants[0]",
+      "name": "CopyArguments",
+      "code_size": 2088,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[34].uniqueVariants[0]",
+      "name": "CopyArgumentsCountOffset",
+      "code_size": 2484,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[35].uniqueVariants[0]",
+      "name": "UpdateBatchCount",
+      "code_size": 3052,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 4,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[36].uniqueVariants[0]",
+      "name": "CalculateBatchOffset",
+      "code_size": 2588,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[37].uniqueVariants[0]",
+      "name": "FillVisibility",
+      "code_size": 3600,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 5,
+      "output_buffers": 2,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[38].uniqueVariants[0]",
+      "name": "FillCullMap",
+      "code_size": 2860,
+      "threadGroupSize": [
+        16,
+        16,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 2,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[39].uniqueVariants[0]",
+      "name": "ClearDirtyTiles",
+      "code_size": 3872,
+      "threadGroupSize": [
+        8,
+        8,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    }
+  ],
+  "constant_buffers": [
+    {
+      "path": "$.variants[0].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "ChunkIndex",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AABB_P1",
+          "type": 0,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "AABB_P2",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[1]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "ChunkIndex",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AABB_P1",
+          "type": 0,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "AABB_P2",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[2]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[3]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[4]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[5]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "Movement",
+          "type": 0,
+          "offset": 84,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "TanHalfFov",
+          "type": 0,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CameraPosition",
+          "type": 0,
+          "offset": 96,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[6]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[7]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_HizMaxMipLevel",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_HizBufferSize",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[8]",
+      "name": "_VegetationVisibility",
+      "byteSize": 64,
+      "params": [
+        {
+          "name": "VegetationVisibility",
+          "type": 5,
+          "offset": 0,
+          "arraySize": 4,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[9]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[10]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "IndirectArgsCountDst",
+          "type": 1,
+          "offset": 116,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[11]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "LodArgsCount",
+          "type": 1,
+          "offset": 120,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[12]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "TemplateIndirectArgsCount",
+          "type": 1,
+          "offset": 108,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "IndirectArgsCountDst",
+          "type": 1,
+          "offset": 116,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[13]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "TemplateIndirectArgsCount",
+          "type": 1,
+          "offset": 108,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "LodArgsCount",
+          "type": 1,
+          "offset": 120,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VisibilityBufferCount",
+          "type": 5,
+          "offset": 124,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[14]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[15]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VisibilityBufferCount",
+          "type": 5,
+          "offset": 124,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[16]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "VisibleCullDataCount",
+          "type": 1,
+          "offset": 44,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[17]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DirtyTileCount",
+          "type": 1,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "ChunkIndex",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AABB_P1",
+          "type": 0,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "AABB_P2",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[1]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "ChunkIndex",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AABB_P1",
+          "type": 0,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "AABB_P2",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[2]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[3]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VegetationIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "DyeingTexture_ST",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[4]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DstOffset",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CopyCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[5]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "Movement",
+          "type": 0,
+          "offset": 84,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "TanHalfFov",
+          "type": 0,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CameraPosition",
+          "type": 0,
+          "offset": 96,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[6]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[7]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_HizMaxMipLevel",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_HizBufferSize",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[8]",
+      "name": "_VegetationVisibility",
+      "byteSize": 64,
+      "params": [
+        {
+          "name": "VegetationVisibility",
+          "type": 5,
+          "offset": 0,
+          "arraySize": 4,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[9]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[10]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "IndirectArgsCountDst",
+          "type": 1,
+          "offset": 116,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[11]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "LodArgsCount",
+          "type": 1,
+          "offset": 120,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[12]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "TemplateIndirectArgsCount",
+          "type": 1,
+          "offset": 108,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "IndirectArgsCountDst",
+          "type": 1,
+          "offset": 116,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[13]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "TemplateIndirectArgsCount",
+          "type": 1,
+          "offset": 108,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "LodArgsCount",
+          "type": 1,
+          "offset": 120,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VisibilityBufferCount",
+          "type": 5,
+          "offset": 124,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[14]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[15]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "InstanceCount",
+          "type": 1,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "CullCount",
+          "type": 1,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "InstanceOffset",
+          "type": 1,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "AllLodCount",
+          "type": 1,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "VisibilityBufferCount",
+          "type": 5,
+          "offset": 124,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[16]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "VisibleCullDataCount",
+          "type": 1,
+          "offset": 44,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[17]",
+      "name": "$Globals",
+      "byteSize": 128,
+      "params": [
+        {
+          "name": "DirtyTileCount",
+          "type": 1,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    }
+  ]
+}

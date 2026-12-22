@@ -1,0 +1,2175 @@
+{
+  "m_Name": "VegetationCull",
+  "variants": [
+    {
+      "targetRenderer": 2,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "Cull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4140,
+                "sha256": "61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "FrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                3,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7444,
+                "sha256": "3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "HiZFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                4,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [
+                {
+                  "name": "_HizBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": 2
+                }
+              ],
+              "builtinSamplers": [
+                {
+                  "sampler": 84,
+                  "bindPoint": 0
+                }
+              ],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 9512,
+                "sha256": "ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "ShadowFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                5,
+                6
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5928,
+                "sha256": "c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "Cull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_005_variants_0_.kernels_4_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4140,
+                "sha256": "61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "FrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                3,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_006_variants_0_.kernels_5_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7444,
+                "sha256": "3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "HiZFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                4,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [
+                {
+                  "name": "_HizBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": 2
+                }
+              ],
+              "builtinSamplers": [
+                {
+                  "sampler": 84,
+                  "bindPoint": 0
+                }
+              ],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_007_variants_0_.kernels_6_.uniqueVariants_0_.code.bin",
+                "size_bytes": 9512,
+                "sha256": "ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "ShadowFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                5,
+                6
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_008_variants_0_.kernels_7_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5928,
+                "sha256": "c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 48,
+          "params": [
+            {
+              "name": "_FadeCurve",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 2,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_DensityScale",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_VegetationCullCB",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_LodInfos",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_CullDistance",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_LodCount",
+              "type": 1,
+              "offset": 20,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ClipDistance",
+              "type": 0,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_HizMaxMipLevel",
+              "type": 1,
+              "offset": 4,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ClipDistance",
+              "type": 0,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_HizBufferSize",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_VegetationCullCB",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_CullDistance",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_LodCount",
+              "type": 1,
+              "offset": 20,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    },
+    {
+      "targetRenderer": 18,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "Cull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_009_variants_1_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4344,
+                "sha256": "a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "FrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                3,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_010_variants_1_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5592,
+                "sha256": "c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "HiZFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                4,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [
+                {
+                  "name": "_HizBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": 2
+                }
+              ],
+              "builtinSamplers": [
+                {
+                  "sampler": 84,
+                  "bindPoint": 0
+                }
+              ],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_011_variants_1_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7136,
+                "sha256": "b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "ShadowFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                5,
+                6
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_012_variants_1_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4900,
+                "sha256": "30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "Cull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_013_variants_1_.kernels_4_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4344,
+                "sha256": "a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "FrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                3,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_014_variants_1_.kernels_5_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5592,
+                "sha256": "c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "HiZFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                4,
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [
+                {
+                  "name": "_HizBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": 2
+                }
+              ],
+              "builtinSamplers": [
+                {
+                  "sampler": 84,
+                  "bindPoint": 0
+                }
+              ],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_015_variants_1_.kernels_6_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7136,
+                "sha256": "b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "ShadowFrustumCull",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                5,
+                6
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_HZBCB",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_VegetationCullCB",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_InstanceBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "_DrawInstanceBufferLod0",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod1",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod2",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_DrawInstanceBufferLod3",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_016_variants_1_.kernels_7_.uniqueVariants_0_.code.bin",
+                "size_bytes": 4900,
+                "sha256": "30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd"
+              },
+              "threadGroupSize": [
+                128,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 48,
+          "params": [
+            {
+              "name": "_FadeCurve",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 2,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_DensityScale",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_VegetationCullCB",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_LodInfos",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_CullDistance",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_LodCount",
+              "type": 1,
+              "offset": 20,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ClipDistance",
+              "type": 0,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_HizMaxMipLevel",
+              "type": 1,
+              "offset": 4,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ClipDistance",
+              "type": 0,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_HizBufferSize",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_HZBCB",
+          "byteSize": 304,
+          "params": [
+            {
+              "name": "_InstanceCount",
+              "type": 1,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CameraPos",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_ViewMatrix",
+              "type": 0,
+              "offset": 48,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_ProjectionMatrix",
+              "type": 0,
+              "offset": 112,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            },
+            {
+              "name": "_BoundsCorner",
+              "type": 0,
+              "offset": 176,
+              "arraySize": 8,
+              "rowCount": 1,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_VegetationCullCB",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_CullDistance",
+              "type": 0,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_LodCount",
+              "type": 1,
+              "offset": 20,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    }
+  ]
+}

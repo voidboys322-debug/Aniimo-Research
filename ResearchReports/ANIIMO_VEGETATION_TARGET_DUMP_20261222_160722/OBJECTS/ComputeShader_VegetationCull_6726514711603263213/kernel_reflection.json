@@ -1,0 +1,840 @@
+{
+  "kernels": [
+    {
+      "path": "$.variants[0].kernels[0].uniqueVariants[0]",
+      "name": "Cull",
+      "code_size": 4140,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[1].uniqueVariants[0]",
+      "name": "FrustumCull",
+      "code_size": 7444,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[2].uniqueVariants[0]",
+      "name": "HiZFrustumCull",
+      "code_size": 9512,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[3].uniqueVariants[0]",
+      "name": "ShadowFrustumCull",
+      "code_size": 5928,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[4].uniqueVariants[0]",
+      "name": "Cull",
+      "code_size": 4140,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[5].uniqueVariants[0]",
+      "name": "FrustumCull",
+      "code_size": 7444,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[6].uniqueVariants[0]",
+      "name": "HiZFrustumCull",
+      "code_size": 9512,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[0].kernels[7].uniqueVariants[0]",
+      "name": "ShadowFrustumCull",
+      "code_size": 5928,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[0].uniqueVariants[0]",
+      "name": "Cull",
+      "code_size": 4344,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[1].uniqueVariants[0]",
+      "name": "FrustumCull",
+      "code_size": 5592,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[2].uniqueVariants[0]",
+      "name": "HiZFrustumCull",
+      "code_size": 7136,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[3].uniqueVariants[0]",
+      "name": "ShadowFrustumCull",
+      "code_size": 4900,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[4].uniqueVariants[0]",
+      "name": "Cull",
+      "code_size": 4344,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[5].uniqueVariants[0]",
+      "name": "FrustumCull",
+      "code_size": 5592,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[6].uniqueVariants[0]",
+      "name": "HiZFrustumCull",
+      "code_size": 7136,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 1,
+      "builtin_samplers": 1
+    },
+    {
+      "path": "$.variants[1].kernels[7].uniqueVariants[0]",
+      "name": "ShadowFrustumCull",
+      "code_size": 4900,
+      "threadGroupSize": [
+        128,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 3,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    }
+  ],
+  "constant_buffers": [
+    {
+      "path": "$.variants[0].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 48,
+      "params": [
+        {
+          "name": "_FadeCurve",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 2,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_DensityScale",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[1]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[2]",
+      "name": "_VegetationCullCB",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_LodInfos",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_CullDistance",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_LodCount",
+          "type": 1,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[3]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ClipDistance",
+          "type": 0,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[4]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_HizMaxMipLevel",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ClipDistance",
+          "type": 0,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_HizBufferSize",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[5]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[6]",
+      "name": "_VegetationCullCB",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_CullDistance",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_LodCount",
+          "type": 1,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 48,
+      "params": [
+        {
+          "name": "_FadeCurve",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 2,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_DensityScale",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[1]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[2]",
+      "name": "_VegetationCullCB",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_LodInfos",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_CullDistance",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_LodCount",
+          "type": 1,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[3]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ClipDistance",
+          "type": 0,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[4]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_HizMaxMipLevel",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ClipDistance",
+          "type": 0,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_HizBufferSize",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[5]",
+      "name": "_HZBCB",
+      "byteSize": 304,
+      "params": [
+        {
+          "name": "_InstanceCount",
+          "type": 1,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CameraPos",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_ViewMatrix",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_ProjectionMatrix",
+          "type": 0,
+          "offset": 112,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        },
+        {
+          "name": "_BoundsCorner",
+          "type": 0,
+          "offset": 176,
+          "arraySize": 8,
+          "rowCount": 1,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[6]",
+      "name": "_VegetationCullCB",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_CullDistance",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_LodCount",
+          "type": 1,
+          "offset": 20,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    }
+  ]
+}

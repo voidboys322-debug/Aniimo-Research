@@ -1,0 +1,322 @@
+{
+  "kernels": [
+    {
+      "path": "$.variants[0].kernels[0].uniqueVariants[0]",
+      "name": "GenerateInstanceDataGlobal",
+      "code_size": 1736,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[1].uniqueVariants[0]",
+      "name": "GenerateInstanceDataPerFrame",
+      "code_size": 624,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[2].uniqueVariants[0]",
+      "name": "GenerateInstanceDataGlobal",
+      "code_size": 1736,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[3].uniqueVariants[0]",
+      "name": "GenerateInstanceDataPerFrame",
+      "code_size": 624,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[0].uniqueVariants[0]",
+      "name": "GenerateInstanceDataGlobal",
+      "code_size": 3372,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[1].uniqueVariants[0]",
+      "name": "GenerateInstanceDataPerFrame",
+      "code_size": 2400,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[2].uniqueVariants[0]",
+      "name": "GenerateInstanceDataGlobal",
+      "code_size": 3372,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[3].uniqueVariants[0]",
+      "name": "GenerateInstanceDataPerFrame",
+      "code_size": 2400,
+      "threadGroupSize": [
+        32,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 1,
+      "output_buffers": 1,
+      "textures": 0,
+      "builtin_samplers": 0
+    }
+  ],
+  "constant_buffers": [
+    {
+      "path": "$.variants[0].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 96,
+      "params": [
+        {
+          "name": "OverallColor1",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "OverallColor2",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "ColorDither",
+          "type": 0,
+          "offset": 28,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "WidthRange",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "BendRange",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "RotationRange",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "GenerateCount",
+          "type": 1,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[1]",
+      "name": "$Globals",
+      "byteSize": 96,
+      "params": [
+        {
+          "name": "WindDirection",
+          "type": 0,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 2
+        },
+        {
+          "name": "WindStrength",
+          "type": 0,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "GenerateCount",
+          "type": 1,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 96,
+      "params": [
+        {
+          "name": "OverallColor1",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "OverallColor2",
+          "type": 0,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 3
+        },
+        {
+          "name": "ColorDither",
+          "type": 0,
+          "offset": 28,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "WidthRange",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "BendRange",
+          "type": 0,
+          "offset": 48,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "RotationRange",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "GenerateCount",
+          "type": 1,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[1]",
+      "name": "$Globals",
+      "byteSize": 96,
+      "params": [
+        {
+          "name": "WindDirection",
+          "type": 0,
+          "offset": 80,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 2
+        },
+        {
+          "name": "WindStrength",
+          "type": 0,
+          "offset": 88,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "GenerateCount",
+          "type": 1,
+          "offset": 92,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    }
+  ]
+}

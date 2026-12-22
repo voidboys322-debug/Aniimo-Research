@@ -1,0 +1,590 @@
+[
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderMeta",
+    "description": "{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColorTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TipMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroundFadeIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_Roughness','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Reflectance','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TLNormalWeight','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAO','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightAOFallOff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_HeightAO < 0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetGroup}{'n':'Fresnel','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_SSSIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FresnelNoVRemap','idt':0,'ds':'MinMaxSlider','dsp':' 0.5, 1','dsv':'','tp':'','hc':'_FresnelIntensity < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity01 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationIntensity02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Height','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_VariationIntensity02 < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_WindStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNormalStrength','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindHeightMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_WindStrength < 0.01','dc':'','inl':-1} {StyleSheetGroup}{'n':'Billboard','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_BillboardPitchLimit','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderHash",
+    "description": "494903861",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ValidationSnapshot",
+    "description": "_ValidationSnapshot",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaMap",
+    "description": "Base Map",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BaseColorTip",
+    "description": "尖部Base叠加",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BaseColor",
+    "description": "基准Base",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TipMaskPow",
+    "description": "尖部范围调整",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Roughness",
+    "description": "粗糙度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Specular",
+    "description": "Specualr",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Reflectance",
+    "description": "Reflectance",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_HeightAO",
+    "description": "AO 强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_HeightAOFallOff",
+    "description": "AO 衰减",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TLNormalWeight",
+    "description": "地形法线强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SSSIntensity",
+    "description": "基础SSS强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FresnelIntensity",
+    "description": "边缘SSS强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FresnelNoVRemap",
+    "description": "Fresnel NoV Remap",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_GroundFadeIntensity",
+    "description": "地表融合基准强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NoiseMap",
+    "description": "噪声贴图",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VariationIntensity01",
+    "description": "R 强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VariationIntensity02",
+    "description": "G 强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation01Height",
+    "description": "R 高低",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation02Height",
+    "description": "G 高低",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation01",
+    "description": "R 通道染色",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation02",
+    "description": "G 通道染色",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindHeightMask",
+    "description": "风力作用域草尖对比度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindStrength",
+    "description": "风力强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNormalStrength",
+    "description": "风力法线强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BillboardPitchLimit",
+    "description": "Billboard俯仰限制",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MVState",
+    "description": "_MVState",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_Mask",
+    "description": "_EvWeather_Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseWeather",
+    "description": "Use Weather",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseWorldSpaceUV",
+    "description": "Use WorldSpace UV",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseFoliageHeightFieldShadow",
+    "description": "Use Height Field Shadow",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageHeightOffset",
+    "description": "Foliage Height Offset",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageMask",
+    "description": "Foliage Mask",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageTangentOffset",
+    "description": "Foliage Tangent Offset",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_StaticWorldPosition",
+    "description": "Set Static World Position",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Surface",
+    "description": "Surface Type",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTest",
+    "description": "ZTest Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTestMobile",
+    "description": "ZTest Mobile Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWrite",
+    "description": "ZWrite",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWriteMobile",
+    "description": "ZWrite Mobile",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaCutoff",
+    "description": "Alpha Clip Threshold",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalEnable",
+    "description": "Double Sided Normal Enable",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalModeConstants",
+    "description": "__DoubleSidedNormalModeConstants",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StencilRef",
+    "description": "Stencil Ref",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilMask",
+    "description": "Motion Vectors Stencil Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilRef",
+    "description": "Motion Vectors  Stencil Ref",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StaticMeshCompression",
+    "description": "Static Mesh Compression",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

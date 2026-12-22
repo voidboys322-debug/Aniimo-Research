@@ -1,0 +1,554 @@
+[
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderMeta",
+    "description": "{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption0','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_BaseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_NormalMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':1} {StyleSheetProperty}{'n':'_NormalScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':0} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColorSaturate','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ReflectanceScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ThicknessScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_VertexAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum<0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAORemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio== 1','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintHeightContrast','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_TintAOHeightRatio == 0','dc':'','inl':-1} {StyleSheetGroup}{'n':'Wind Settings','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_MaxBendAngle','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_SwayIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ToTrunkMaskPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_SwayIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_FlutterTipIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FlutterTipFrequency','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_FlutterTipIntensity<0.01','dc':'','inl':-1} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_TreeHeight','idt':0,'ds':'Height','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'RogueLike Teleport','hc':'','co':false,'pm':'RogueLikeTeleport'} {StyleSheetProperty}{'n':'_RogueLikeTeleport_CullingID','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderHash",
+    "description": "-1483935831",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ValidationSnapshot",
+    "description": "_ValidationSnapshot",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BaseMap",
+    "description": "Base Map",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NormalMap",
+    "description": "法线-Thickness-粗糙度贴图",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NormalScale",
+    "description": "Normal Scale",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaMap",
+    "description": "Alpha Map",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaIncrease",
+    "description": "Alpha随距离系数",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SubsurfaceColor",
+    "description": "SSS Tint",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SubsurfaceColorSaturate",
+    "description": "SSS 饱和度增加",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoughnessScale",
+    "description": "粗糙度大小",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ReflectanceScale",
+    "description": "高光强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ThicknessScale",
+    "description": "Thickness Scale",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VertexAORemap",
+    "description": "顶点AO重映射",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintPalette",
+    "description": "全局染色色条",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_LocalTintPalette",
+    "description": "局部染色色条",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintValue",
+    "description": "染色条值",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintScale",
+    "description": "局部染色强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_LocalTintColor",
+    "description": "局部染色颜色(叠加)",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintAOHeightRatio",
+    "description": "AO/高度 权重",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintAORemap",
+    "description": "AO重映射",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintHeightContrast",
+    "description": "高度对比度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TreeHeight",
+    "description": "树高度",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MaxBendAngle",
+    "description": "倒伏幅度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SwayIntensity",
+    "description": "摇晃幅度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FlutterTipFrequency",
+    "description": "叶片抖动频率",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FlutterTipIntensity",
+    "description": "叶片抖动幅度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ToTrunkMaskPow",
+    "description": "到主干距离Mask对比度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_CustomEnum",
+    "description": "Enum TintType",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_CustomOption0",
+    "description": "UseBakedNormals",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MVState",
+    "description": "_MVState",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RogueLikeTeleport_Mask",
+    "description": "_RogueLikeTeleport_Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RogueLikeTeleport_CullingID",
+    "description": "Culling ID",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Surface",
+    "description": "Surface Type",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTest",
+    "description": "ZTest Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTestMobile",
+    "description": "ZTest Mobile Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWrite",
+    "description": "ZWrite",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWriteMobile",
+    "description": "ZWrite Mobile",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaCutoff",
+    "description": "Alpha Clip Threshold",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalEnable",
+    "description": "Double Sided Normal Enable",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalMode",
+    "description": "Double Sided Normal Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalModeConstants",
+    "description": "__DoubleSidedNormalModeConstants",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StencilRef",
+    "description": "Stencil Ref",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilMask",
+    "description": "Motion Vectors Stencil Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilRef",
+    "description": "Motion Vectors  Stencil Ref",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StaticMeshCompression",
+    "description": "Static Mesh Compression",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

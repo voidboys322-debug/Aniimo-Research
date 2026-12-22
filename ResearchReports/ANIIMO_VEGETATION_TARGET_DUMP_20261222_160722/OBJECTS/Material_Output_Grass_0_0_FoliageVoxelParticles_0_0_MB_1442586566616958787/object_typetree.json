@@ -1,0 +1,379 @@
+{
+  "m_Name": "Output_Grass_0_0_FoliageVoxelParticles_0_0_MB",
+  "m_Shader": {
+    "m_FileID": 6,
+    "m_PathID": -1188024191113650906
+  },
+  "m_ValidKeywords": [
+    "USE_PM_VFXDISSOLVEPLUGINMODEL"
+  ],
+  "m_InvalidKeywords": [
+    "MATERIAL_ENABLE_DEFERRED",
+    "MATERIAL_ENUM_TINTTYPE_ONLYLOCAL",
+    "MATERIAL_RECEIVE_DECAL",
+    "MATERIAL_USE_ALPHATEST",
+    "MATERIAL_USE_CUSTOM_OPTION0",
+    "MATERIAL_USE_CUSTOM_OPTION1",
+    "MATERIAL_USE_DOUBLE_SIDED",
+    "MV0000",
+    "XPARTICLES_ATTRIBUTES_COMPRESSED",
+    "_VFXDISSOLVEPLUGINMODEL_ENABLE_ON"
+  ],
+  "m_LightmapFlags": 0,
+  "m_EnableInstancingVariants": true,
+  "m_UseCustomShadowCasterPass": false,
+  "m_EnablePerMaterialBinding": true,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": 2490,
+  "stringTagMap": [
+    [
+      "RenderType",
+      "TransparentCutout"
+    ]
+  ],
+  "disabledShaderPasses": [],
+  "m_SavedProperties": {
+    "m_TexEnvs": [
+      [
+        "_AlphaMap",
+        {
+          "m_Texture": {
+            "m_FileID": 4,
+            "m_PathID": -7813396475645459391
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_NoiseMap",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_VFXDissolvePluginModel_DissolveMap",
+        {
+          "m_Texture": {
+            "m_FileID": 3,
+            "m_PathID": -4393167758944077164
+          },
+          "m_Scale": {
+            "x": 3.0,
+            "y": 3.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_VFXDissolvePluginModel_DissolveMask",
+        {
+          "m_Texture": {
+            "m_FileID": 5,
+            "m_PathID": -6846526508059966514
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ]
+    ],
+    "m_Ints": [
+      [
+        "_MVState",
+        0
+      ],
+      [
+        "_MotionVectorsStencilMask",
+        8
+      ],
+      [
+        "_MotionVectorsStencilRef",
+        8
+      ],
+      [
+        "_VFXDissolvePluginModel_Mask",
+        1
+      ],
+      [
+        "_ValidationSnapshot",
+        847726597
+      ]
+    ],
+    "m_Floats": [
+      [
+        "_AlphaCutoff",
+        0.5
+      ],
+      [
+        "_AlphaIncrease",
+        1.0
+      ],
+      [
+        "_DoubleSidedNormalEnable",
+        1.0
+      ],
+      [
+        "_DoubleSidedNormalMode",
+        0.0
+      ],
+      [
+        "_ForceIntensity",
+        0.20000000298023224
+      ],
+      [
+        "_FresnelIntensity",
+        1.0
+      ],
+      [
+        "_GroundFadeIntensity",
+        0.20000000298023224
+      ],
+      [
+        "_HeightAO",
+        0.5
+      ],
+      [
+        "_HeightAOFallOff",
+        35.0
+      ],
+      [
+        "_Reflectance",
+        0.20000000298023224
+      ],
+      [
+        "_Roughness",
+        0.699999988079071
+      ],
+      [
+        "_SSSIntensity",
+        0.18000000715255737
+      ],
+      [
+        "_SSShadowDistance",
+        130.0
+      ],
+      [
+        "_SSShadowIntensity",
+        1.0
+      ],
+      [
+        "_Specular",
+        0.6000000238418579
+      ],
+      [
+        "_StaticMeshCompression",
+        0.0
+      ],
+      [
+        "_StencilRef",
+        32.0
+      ],
+      [
+        "_Surface",
+        0.0
+      ],
+      [
+        "_SurfaceShaderHash",
+        0.0
+      ],
+      [
+        "_SurfaceShaderMeta",
+        0.0
+      ],
+      [
+        "_TiltingStrength",
+        0.800000011920929
+      ],
+      [
+        "_TipMaskPow",
+        3.0
+      ],
+      [
+        "_VFXDissolvePluginModel_EdgeSoftness",
+        1.0
+      ],
+      [
+        "_VFXDissolvePluginModel_EdgeWidth",
+        0.05000000074505806
+      ],
+      [
+        "_VFXDissolvePluginModel_Enable",
+        1.0
+      ],
+      [
+        "_VFXDissolvePluginModel_MaskIntensity",
+        0.5
+      ],
+      [
+        "_VFXDissolvePluginModel_Progress",
+        0.0
+      ],
+      [
+        "_Variation01Height",
+        0.5
+      ],
+      [
+        "_Variation02Height",
+        0.5
+      ],
+      [
+        "_VariationIntensity01",
+        0.0
+      ],
+      [
+        "_VariationIntensity02",
+        0.0
+      ],
+      [
+        "_WindHeightMask",
+        1.0
+      ],
+      [
+        "_WindInteractionIntensity",
+        0.20000000298023224
+      ],
+      [
+        "_WindNormalStrength",
+        1.0
+      ],
+      [
+        "_WindStrength",
+        0.0
+      ],
+      [
+        "_ZTest",
+        3.0
+      ],
+      [
+        "_ZTestMobile",
+        3.0
+      ],
+      [
+        "_ZWrite",
+        0.0
+      ],
+      [
+        "_ZWriteMobile",
+        0.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_BaseColor",
+        {
+          "r": 0.17763158679008484,
+          "g": 0.30000001192092896,
+          "b": 0.09078946709632874,
+          "a": 1.0
+        }
+      ],
+      [
+        "_BaseColorTip",
+        {
+          "r": 2.268354654312134,
+          "g": 2.4000000953674316,
+          "b": 1.681012749671936,
+          "a": 1.0
+        }
+      ],
+      [
+        "_DoubleSidedNormalModeConstants",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_FresnelNoVRemap",
+        {
+          "r": 0.6859999895095825,
+          "g": 0.800000011920929,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_NoiseMap_ST",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_VFXDissolvePluginModel_DissolveMap_ST",
+        {
+          "r": 3.0,
+          "g": 3.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_VFXDissolvePluginModel_DissolveMask_ST",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_VFXDissolvePluginModel_EdgeColor",
+        {
+          "r": 0.0418848916888237,
+          "g": 3.999999523162842,
+          "b": 0.6218963265419006,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Variation01",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_Variation02",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ]
+    ]
+  }
+}

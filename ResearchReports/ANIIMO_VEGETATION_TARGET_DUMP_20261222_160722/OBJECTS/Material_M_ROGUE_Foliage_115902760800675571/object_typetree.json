@@ -1,0 +1,327 @@
+{
+  "m_Name": "M_ROGUE_Foliage",
+  "m_Shader": {
+    "m_FileID": 14,
+    "m_PathID": 8856751309553070966
+  },
+  "m_ValidKeywords": [
+    "MATERIAL_ENUM_TINTTYPE_ONLYLOCAL"
+  ],
+  "m_InvalidKeywords": [
+    "MATERIAL_ENABLE_DEFERRED",
+    "MATERIAL_ENUM_FOLIAGETYPE_USEBAKEDNORMALS",
+    "MATERIAL_RECEIVE_DECAL",
+    "MATERIAL_USE_ALPHATEST",
+    "MATERIAL_USE_DOUBLE_SIDED",
+    "MV0000",
+    "_USESPHERENORMAL_ON"
+  ],
+  "m_LightmapFlags": 0,
+  "m_EnableInstancingVariants": true,
+  "m_UseCustomShadowCasterPass": false,
+  "m_EnablePerMaterialBinding": true,
+  "m_DoubleSidedGI": false,
+  "m_CustomRenderQueue": 2495,
+  "stringTagMap": [
+    [
+      "RenderType",
+      "TransparentCutout"
+    ]
+  ],
+  "disabledShaderPasses": [
+    "Distortion"
+  ],
+  "m_SavedProperties": {
+    "m_TexEnvs": [
+      [
+        "_AlphaMap",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_BaseMap",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_LocalTintPalette",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_NormalMap",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ],
+      [
+        "_TintPalette",
+        {
+          "m_Texture": {
+            "m_FileID": 0,
+            "m_PathID": 0
+          },
+          "m_Scale": {
+            "x": 1.0,
+            "y": 1.0
+          },
+          "m_Offset": {
+            "x": 0.0,
+            "y": 0.0
+          }
+        }
+      ]
+    ],
+    "m_Ints": [
+      [
+        "_MVState",
+        0
+      ],
+      [
+        "_MotionVectorsStencilMask",
+        8
+      ],
+      [
+        "_MotionVectorsStencilRef",
+        8
+      ],
+      [
+        "_RogueLikeTeleport_CullingID",
+        0
+      ],
+      [
+        "_RogueLikeTeleport_Mask",
+        1
+      ],
+      [
+        "_ValidationSnapshot",
+        -1390711747
+      ]
+    ],
+    "m_Floats": [
+      [
+        "_AlphaCutoff",
+        0.5
+      ],
+      [
+        "_AlphaIncrease",
+        0.4000000059604645
+      ],
+      [
+        "_CustomEnum",
+        0.0
+      ],
+      [
+        "_CustomOption0",
+        0.0
+      ],
+      [
+        "_DoubleSidedNormalEnable",
+        1.0
+      ],
+      [
+        "_DoubleSidedNormalMode",
+        0.0
+      ],
+      [
+        "_FlutterTipFrequency",
+        0.4000000059604645
+      ],
+      [
+        "_FlutterTipIntensity",
+        6.0
+      ],
+      [
+        "_MaxBendAngle",
+        0.05999999865889549
+      ],
+      [
+        "_NormalScale",
+        1.0
+      ],
+      [
+        "_ReflectanceScale",
+        0.5
+      ],
+      [
+        "_RoughnessScale",
+        1.0
+      ],
+      [
+        "_StaticMeshCompression",
+        0.0
+      ],
+      [
+        "_StencilRef",
+        205.0
+      ],
+      [
+        "_SubsurfaceColorSaturate",
+        0.6000000238418579
+      ],
+      [
+        "_Surface",
+        0.0
+      ],
+      [
+        "_SurfaceShaderHash",
+        0.0
+      ],
+      [
+        "_SurfaceShaderMeta",
+        0.0
+      ],
+      [
+        "_SwayIntensity",
+        0.5
+      ],
+      [
+        "_ThicknessScale",
+        1.0
+      ],
+      [
+        "_TintAOHeightRatio",
+        0.5
+      ],
+      [
+        "_TintHeightContrast",
+        10.0
+      ],
+      [
+        "_TintScale",
+        1.0
+      ],
+      [
+        "_TintValue",
+        0.0
+      ],
+      [
+        "_ToTrunkMaskPow",
+        1.0
+      ],
+      [
+        "_TreeHeight",
+        25.0
+      ],
+      [
+        "_ZTest",
+        3.0
+      ],
+      [
+        "_ZTestMobile",
+        3.0
+      ],
+      [
+        "_ZWrite",
+        0.0
+      ],
+      [
+        "_ZWriteMobile",
+        0.0
+      ]
+    ],
+    "m_Colors": [
+      [
+        "_BaseMap_ST",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_DoubleSidedNormalModeConstants",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_LocalTintColor",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_SubsurfaceColor",
+        {
+          "r": 1.0,
+          "g": 1.0,
+          "b": 1.0,
+          "a": 1.0
+        }
+      ],
+      [
+        "_TintAORemap",
+        {
+          "r": 0.0,
+          "g": 0.9999999403953552,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ],
+      [
+        "_VertexAORemap",
+        {
+          "r": 0.0,
+          "g": 1.0,
+          "b": 0.0,
+          "a": 0.0
+        }
+      ]
+    ]
+  }
+}

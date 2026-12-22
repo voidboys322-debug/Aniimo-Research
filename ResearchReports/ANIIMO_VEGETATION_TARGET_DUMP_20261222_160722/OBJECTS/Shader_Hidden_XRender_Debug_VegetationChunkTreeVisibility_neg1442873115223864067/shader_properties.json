@@ -1,0 +1,650 @@
+[
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderMeta",
+    "description": "{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false} {StyleSheetProperty}{'n':'_Surface','idt':0,'ds':'BuiltinEnum','dsp':'Opaque,Transparent','dsv':'0,1','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoffEnable','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_AlphaCutoffEnable != 1','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SupportDecal','idt':0,'ds':'BuiltinToggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'false','dc':'_SupportDecal == 0','inl':-1}<sp>{StyleSheetGroup}{'n':'Color','hc':'','co':false} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TransmissionColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RampTexture','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Fade Distance','hc':'','co':false} {StyleSheetProperty}{'n':'_FadeDistance','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FadeUV','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_FarRoughnessAdd','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Roughness','hc':'','co':false} {StyleSheetProperty}{'n':'_RoughnessButtom','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_GroovePow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_RoughnessGrooveOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Specular','hc':'','co':false} {StyleSheetProperty}{'n':'_Specular','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SpecularFar','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Normal','hc':'','co':false} {StyleSheetProperty}{'n':'_RoundNormal','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NormalMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NormalScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ModifyNormalToUpward','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_ModifyNormalToUpwardFar','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Occlusion','hc':'','co':false} {StyleSheetProperty}{'n':'_OcclusionButtom','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_OcclusionTip','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_OcclusionPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Noise Color','hc':'','co':false} {StyleSheetProperty}{'n':'_VariationIntensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_VariationTipPow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_NoiseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01Pow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation01','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02Pow','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Variation02','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Global Noise movement','hc':'','co':false} {StyleSheetProperty}{'n':'_WindNoise','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseScale1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseFrequency1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindBendIntensity1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseScale2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindNoiseFrequency2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_WindBendIntensity2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Frequency','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Intensity','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderHash",
+    "description": "759010392",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BaseColor",
+    "description": "全局 Tint",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TransmissionColor",
+    "description": "SSS 颜色",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RampTexture",
+    "description": "RampTexture",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FadeDistance",
+    "description": "远近过渡距离",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FadeUV",
+    "description": "远景减少垂直变化的细节",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_FarRoughnessAdd",
+    "description": "远景增加粗糙度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoughnessButtom",
+    "description": "根部粗糙度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoughnessTip",
+    "description": "尖部粗糙度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoughnessPow",
+    "description": "粗糙度Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_GroovePow",
+    "description": "草叶中间垂直区域Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoughnessGrooveOffset",
+    "description": "中间粗糙度Offset(距离消隐)",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_OcclusionButtom",
+    "description": "根部 Occlusion",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_OcclusionTip",
+    "description": "尖部 Occlusion",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_OcclusionPow",
+    "description": "Occlusion Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Specular",
+    "description": "近处Specualr 强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SpecularFar",
+    "description": "远处Specualr 强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_RoundNormal",
+    "description": "草片法线圆度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NormalMap",
+    "description": "Normal Map",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NormalScale",
+    "description": "法线强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ModifyNormalToUpward",
+    "description": "近处法线向上强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ModifyNormalToUpwardFar",
+    "description": "远处法线向上强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VariationIntensity",
+    "description": "噪声染色强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VariationTipPow",
+    "description": "染色作用草尖Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_NoiseMap",
+    "description": "噪声贴图",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation01Pow",
+    "description": "R 通道权重Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation02Pow",
+    "description": "G 通道权重Pow",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation01",
+    "description": "R 通道染色",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Variation02",
+    "description": "G 通道染色",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNoise",
+    "description": "风力噪声图",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNoiseScale1",
+    "description": "第一层噪声缩放程度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNoiseScale2",
+    "description": "第二层噪声缩放程度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindBendIntensity1",
+    "description": "第一层风力大小",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindBendIntensity2",
+    "description": "第二层风力大小",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNoiseFrequency1",
+    "description": "第一层噪声移动速度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_WindNoiseFrequency2",
+    "description": "第二层噪声移动速度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Frequency",
+    "description": "左右晃动频率",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Intensity",
+    "description": "左右晃动强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Surface",
+    "description": "Surface Type",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_BlendMode",
+    "description": "Blend Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SrcBlend",
+    "description": "__SrcBlend",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DstBlend",
+    "description": "__DstBlend",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaSrcBlend",
+    "description": "__AlphaSrcBlend",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaDstBlend",
+    "description": "__AlphaDstBlend",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaCutoffEnable",
+    "description": "Alpha Clip",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaCutoff",
+    "description": "Alpha Clip Threshold",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Cull",
+    "description": "Cull Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalEnable",
+    "description": "Double Sided Normal Enable",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalMode",
+    "description": "Double Sided Normal Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalModeConstants",
+    "description": "__DoubleSidedNormalModeConstants",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SupportDecal",
+    "description": "Receive Decal",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DecalLayer",
+    "description": "Decal Layer",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StencilRef",
+    "description": "Stencil Ref",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

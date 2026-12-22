@@ -1,0 +1,352 @@
+{
+  "kernels": [
+    {
+      "path": "$.variants[0].kernels[0].uniqueVariants[0]",
+      "name": "Initialize",
+      "code_size": 5464,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[1].uniqueVariants[0]",
+      "name": "InitializeBatched",
+      "code_size": 7100,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 8,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[2].uniqueVariants[0]",
+      "name": "Initialize",
+      "code_size": 5464,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[0].kernels[3].uniqueVariants[0]",
+      "name": "InitializeBatched",
+      "code_size": 7100,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 8,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[0].uniqueVariants[0]",
+      "name": "Initialize",
+      "code_size": 5188,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[1].uniqueVariants[0]",
+      "name": "InitializeBatched",
+      "code_size": 6136,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 8,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[2].uniqueVariants[0]",
+      "name": "Initialize",
+      "code_size": 5188,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 2,
+      "input_buffers": 1,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    },
+    {
+      "path": "$.variants[1].kernels[3].uniqueVariants[0]",
+      "name": "InitializeBatched",
+      "code_size": 6136,
+      "threadGroupSize": [
+        64,
+        1,
+        1
+      ],
+      "requirements": 50241,
+      "constant_resources": 1,
+      "input_buffers": 8,
+      "output_buffers": 4,
+      "textures": 0,
+      "builtin_samplers": 0
+    }
+  ],
+  "constant_buffers": [
+    {
+      "path": "$.variants[0].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 192,
+      "params": [
+        {
+          "name": "_FoliageVoxel_VoxelBufferCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_SpawnCount",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CurrentSpawnIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_XParticlesPlayRandomSeed",
+          "type": 5,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ObjectTransform",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[1]",
+      "name": "_XParticlesParameters",
+      "byteSize": 80,
+      "params": [
+        {
+          "name": "_FoliageVoxel_Size",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_FoliageVoxel_GrassParticlesPerVoxel",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_GrassPosNoise",
+          "type": 0,
+          "offset": 36,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_GrassDuration",
+          "type": 0,
+          "offset": 56,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_VoxelCount",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[0].constantBuffers[2]",
+      "name": "$Globals",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount",
+          "type": 5,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[0]",
+      "name": "$Globals",
+      "byteSize": 192,
+      "params": [
+        {
+          "name": "_FoliageVoxel_VoxelBufferCount",
+          "type": 1,
+          "offset": 4,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_SpawnCount",
+          "type": 1,
+          "offset": 8,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_CurrentSpawnIndex",
+          "type": 1,
+          "offset": 12,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_XParticlesPlayRandomSeed",
+          "type": 5,
+          "offset": 16,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_ObjectTransform",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 4,
+          "colCount": 4
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[1]",
+      "name": "_XParticlesParameters",
+      "byteSize": 80,
+      "params": [
+        {
+          "name": "_FoliageVoxel_Size",
+          "type": 0,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 4
+        },
+        {
+          "name": "_FoliageVoxel_GrassParticlesPerVoxel",
+          "type": 0,
+          "offset": 32,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_GrassPosNoise",
+          "type": 0,
+          "offset": 36,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_GrassDuration",
+          "type": 0,
+          "offset": 56,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        },
+        {
+          "name": "_FoliageVoxel_VoxelCount",
+          "type": 0,
+          "offset": 64,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    },
+    {
+      "path": "$.variants[1].constantBuffers[2]",
+      "name": "$Globals",
+      "byteSize": 32,
+      "params": [
+        {
+          "name": "_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount",
+          "type": 5,
+          "offset": 0,
+          "arraySize": 0,
+          "rowCount": 1,
+          "colCount": 1
+        }
+      ]
+    }
+  ]
+}

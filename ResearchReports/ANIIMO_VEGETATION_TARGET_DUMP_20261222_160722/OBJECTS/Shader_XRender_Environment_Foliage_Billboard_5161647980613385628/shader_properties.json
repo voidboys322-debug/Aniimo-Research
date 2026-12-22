@@ -1,0 +1,506 @@
+[
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderMeta",
+    "description": "{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DecalLayer','idt':0,'ds':'DecalStencilLayerDrawer','dsp':'Layer7,Layer6,Layer5,Layer4,Layer3,Layer2,Layer1','dsv':'1,2,3,4,5,6,7','tp':'','hc':'true','dc':'false','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Base Layer','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_Albedo','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Normals','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_SubsurfaceColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'Tint','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'Global Tint','url':''} {StyleSheetProperty}{'n':'_TintValue','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum != 1.0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetLabel}{'n':'Local Tint','url':''} {StyleSheetProperty}{'n':'_TintScale','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintPalette','idt':0,'ds':'RampMap','dsp':'','dsv':'','tp':'','hc':'_CustomEnum < 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_LocalTintColor','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'_CustomEnum > 0.5','dc':'','inl':-1} {StyleSheetProperty}{'n':'_TintAOHeightRatio','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetGroup}{'n':'BillBoard','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_ImpostorSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Offset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Parallax','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DepthSize','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_HeightRemap','idt':0,'ds':'MinMaxSlider','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Weather','hc':'','co':false,'pm':'EvWeather'} {StyleSheetProperty}{'n':'_EvWeather_UseWeather','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseWorldSpaceUV','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_UseFoliageHeightFieldShadow','idt':0,'ds':'Toggle','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageHeightOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageMask','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_FoliageTangentOffset','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_EvWeather_StaticWorldPosition','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SurfaceShaderHash",
+    "description": "1503787776",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ValidationSnapshot",
+    "description": "_ValidationSnapshot",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Albedo",
+    "description": "Color Alpha",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Normals",
+    "description": "Normal Depth",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_SubsurfaceColor",
+    "description": "SSS Tint",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintPalette",
+    "description": "全局染色色条",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_LocalTintPalette",
+    "description": "局部染色色条",
+    "type": 4,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintValue",
+    "description": "染色条值",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintScale",
+    "description": "局部染色强度",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_LocalTintColor",
+    "description": "局部染色颜色(叠加)",
+    "type": 0,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_TintAOHeightRatio",
+    "description": "AO/高度 权重",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ImpostorSize",
+    "description": "Impostor Size",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Offset",
+    "description": "Offset",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Parallax",
+    "description": "Parallax",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DepthSize",
+    "description": "DepthSize",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_HeightRemap",
+    "description": "高度映射",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_VirtualBillboardID",
+    "description": "VirtualBillboardID",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_CustomEnum",
+    "description": "Enum TintType",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MVState",
+    "description": "_MVState",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_Mask",
+    "description": "_EvWeather_Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseWeather",
+    "description": "Use Weather",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseWorldSpaceUV",
+    "description": "Use WorldSpace UV",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_UseFoliageHeightFieldShadow",
+    "description": "Use Height Field Shadow",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageHeightOffset",
+    "description": "Foliage Height Offset",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageMask",
+    "description": "Foliage Mask",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_FoliageTangentOffset",
+    "description": "Foliage Tangent Offset",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_EvWeather_StaticWorldPosition",
+    "description": "Set Static World Position",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_Surface",
+    "description": "Surface Type",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTest",
+    "description": "ZTest Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZTestMobile",
+    "description": "ZTest Mobile Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWrite",
+    "description": "ZWrite",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_ZWriteMobile",
+    "description": "ZWrite Mobile",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_AlphaCutoff",
+    "description": "Alpha Clip Threshold",
+    "type": 3,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalEnable",
+    "description": "Double Sided Normal Enable",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalMode",
+    "description": "Double Sided Normal Mode",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DoubleSidedNormalModeConstants",
+    "description": "__DoubleSidedNormalModeConstants",
+    "type": 1,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_DecalLayer",
+    "description": "Decal Layer",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StencilRef",
+    "description": "Stencil Ref",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilMask",
+    "description": "Motion Vectors Stencil Mask",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_MotionVectorsStencilRef",
+    "description": "Motion Vectors  Stencil Ref",
+    "type": 5,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  {
+    "path": "$.m_ParsedForm.m_PropInfo.m_Props",
+    "name": "_StaticMeshCompression",
+    "description": "Static Mesh Compression",
+    "type": 2,
+    "default": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+]

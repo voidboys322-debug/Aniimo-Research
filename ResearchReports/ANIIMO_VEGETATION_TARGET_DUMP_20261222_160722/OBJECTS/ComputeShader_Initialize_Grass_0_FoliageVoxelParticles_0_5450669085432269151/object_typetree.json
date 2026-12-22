@@ -1,0 +1,1103 @@
+{
+  "m_Name": "Initialize_Grass_0_FoliageVoxelParticles_0",
+  "variants": [
+    {
+      "targetRenderer": 2,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "Initialize",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XParticlesParameters",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5464,
+                "sha256": "71c7843afcf3f66bd23ccbe26bc90939853154a67b7ef94cf3ad5cf6b5ec21c4"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "InitializeBatched",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_XParticlesParamsBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_BatchedDispatchArgs",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_InstanceSlotMap",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnPrefixSum",
+                  "generatedName": "",
+                  "bindPoint": 4,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnCounts",
+                  "generatedName": "",
+                  "bindPoint": 5,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_CurrentSpawnIndices",
+                  "generatedName": "",
+                  "bindPoint": 6,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_PlayRandomSeeds",
+                  "generatedName": "",
+                  "bindPoint": 7,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7100,
+                "sha256": "1f318aae43d98f3f602d653558034c02d52d25ed61824a896294ea5aef73d9b9"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "Initialize",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XParticlesParameters",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5464,
+                "sha256": "71c7843afcf3f66bd23ccbe26bc90939853154a67b7ef94cf3ad5cf6b5ec21c4"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "InitializeBatched",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_XParticlesParamsBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_BatchedDispatchArgs",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_InstanceSlotMap",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnPrefixSum",
+                  "generatedName": "",
+                  "bindPoint": 4,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnCounts",
+                  "generatedName": "",
+                  "bindPoint": 5,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_CurrentSpawnIndices",
+                  "generatedName": "",
+                  "bindPoint": 6,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_PlayRandomSeeds",
+                  "generatedName": "",
+                  "bindPoint": 7,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 7100,
+                "sha256": "1f318aae43d98f3f602d653558034c02d52d25ed61824a896294ea5aef73d9b9"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 192,
+          "params": [
+            {
+              "name": "_FoliageVoxel_VoxelBufferCount",
+              "type": 1,
+              "offset": 4,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_SpawnCount",
+              "type": 1,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CurrentSpawnIndex",
+              "type": 1,
+              "offset": 12,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_XParticlesPlayRandomSeed",
+              "type": 5,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ObjectTransform",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_XParticlesParameters",
+          "byteSize": 80,
+          "params": [
+            {
+              "name": "_FoliageVoxel_Size",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_FoliageVoxel_GrassParticlesPerVoxel",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_GrassPosNoise",
+              "type": 0,
+              "offset": 36,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_GrassDuration",
+              "type": 0,
+              "offset": 56,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_VoxelCount",
+              "type": 0,
+              "offset": 64,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "$Globals",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount",
+              "type": 5,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    },
+    {
+      "targetRenderer": 18,
+      "targetLevel": 0,
+      "kernels": [
+        {
+          "name": "Initialize",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XParticlesParameters",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5188,
+                "sha256": "43a4b3181a3043820cd77a38f33e0e6c4b0d9cf1ac61f9558f6f44f95f1aca1f"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "InitializeBatched",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_XParticlesParamsBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_BatchedDispatchArgs",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_InstanceSlotMap",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnPrefixSum",
+                  "generatedName": "",
+                  "bindPoint": 4,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnCounts",
+                  "generatedName": "",
+                  "bindPoint": 5,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_CurrentSpawnIndices",
+                  "generatedName": "",
+                  "bindPoint": 6,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_PlayRandomSeeds",
+                  "generatedName": "",
+                  "bindPoint": 7,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin",
+                "size_bytes": 6136,
+                "sha256": "22cc3f3ce30c3cdf5f77d99931d181993d705465eec5d63637807c9282cfacc8"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "Initialize",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                0,
+                1
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XParticlesParameters",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin",
+                "size_bytes": 5188,
+                "sha256": "43a4b3181a3043820cd77a38f33e0e6c4b0d9cf1ac61f9558f6f44f95f1aca1f"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        },
+        {
+          "name": "InitializeBatched",
+          "uniqueVariants": [
+            {
+              "cbVariantIndices": [
+                2
+              ],
+              "cbs": [
+                {
+                  "name": "$Globals",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "textures": [],
+              "builtinSamplers": [],
+              "inBuffers": [
+                {
+                  "name": "_XParticlesParamsBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_FoliageVoxel_VoxelBufferBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_BatchedDispatchArgs",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_InstanceSlotMap",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnPrefixSum",
+                  "generatedName": "",
+                  "bindPoint": 4,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_SpawnCounts",
+                  "generatedName": "",
+                  "bindPoint": 5,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_CurrentSpawnIndices",
+                  "generatedName": "",
+                  "bindPoint": 6,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "_XP_PlayRandomSeeds",
+                  "generatedName": "",
+                  "bindPoint": 7,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "outBuffers": [
+                {
+                  "name": "attributesBuffer",
+                  "generatedName": "",
+                  "bindPoint": 0,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "prevRenderStateBuffer",
+                  "generatedName": "",
+                  "bindPoint": 1,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeListBuffer",
+                  "generatedName": "",
+                  "bindPoint": 2,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                },
+                {
+                  "name": "freeCountBuffer",
+                  "generatedName": "",
+                  "bindPoint": 3,
+                  "samplerBindPoint": -1,
+                  "texDimension": -1
+                }
+              ],
+              "code": {
+                "__binary_file": "BINARY/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin",
+                "size_bytes": 6136,
+                "sha256": "22cc3f3ce30c3cdf5f77d99931d181993d705465eec5d63637807c9282cfacc8"
+              },
+              "threadGroupSize": [
+                64,
+                1,
+                1
+              ],
+              "requirements": 50241
+            }
+          ],
+          "variantIndices": [
+            [
+              "",
+              0
+            ]
+          ],
+          "globalKeywords": [],
+          "localKeywords": [],
+          "dynamicKeywords": []
+        }
+      ],
+      "constantBuffers": [
+        {
+          "name": "$Globals",
+          "byteSize": 192,
+          "params": [
+            {
+              "name": "_FoliageVoxel_VoxelBufferCount",
+              "type": 1,
+              "offset": 4,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_SpawnCount",
+              "type": 1,
+              "offset": 8,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_CurrentSpawnIndex",
+              "type": 1,
+              "offset": 12,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_XParticlesPlayRandomSeed",
+              "type": 5,
+              "offset": 16,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_ObjectTransform",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 4,
+              "colCount": 4
+            }
+          ]
+        },
+        {
+          "name": "_XParticlesParameters",
+          "byteSize": 80,
+          "params": [
+            {
+              "name": "_FoliageVoxel_Size",
+              "type": 0,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 4
+            },
+            {
+              "name": "_FoliageVoxel_GrassParticlesPerVoxel",
+              "type": 0,
+              "offset": 32,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_GrassPosNoise",
+              "type": 0,
+              "offset": 36,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_GrassDuration",
+              "type": 0,
+              "offset": 56,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            },
+            {
+              "name": "_FoliageVoxel_VoxelCount",
+              "type": 0,
+              "offset": 64,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        },
+        {
+          "name": "$Globals",
+          "byteSize": 32,
+          "params": [
+            {
+              "name": "_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount",
+              "type": 5,
+              "offset": 0,
+              "arraySize": 0,
+              "rowCount": 1,
+              "colCount": 1
+            }
+          ]
+        }
+      ],
+      "resourcesResolved": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+﻿ANIIMO DXBC SINGLE KERNEL TEST
+DATE=2026-12-22T16:37:22
+EXECUTABLE=E:\Aniimo_Lab\Tools\HLSLDecompiler\Release_0.2\HLSLDecompiler\cmd_Decompiler.exe
+INPUT=C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc
+MAGIC=DXBC
+SIZE=4140
+SHA256=61964011AF0361690996E60281CE11A377C9767D9B6142BFBE2F0DD769C462EF
+
+TEST=00_HELP EXIT=1
+STDOUT=
+STDERR=usage: E:\Aniimo_Lab\Tools\HLSLDecompiler\Release_0.2\HLSLDecompiler\cmd_Decompiler.exe [OPTION] FILE...
+
+  -D, --decompile
+			Decompile binary shaders with 3DMigoto's decompiler
+  -d, --disassemble, --disassemble-flugan
+			Disassemble binary shaders with Flugan's disassembler
+  --disassemble-ms
+			Disassemble binary shaders with Microsoft's disassembler
+  -a, --assemble
+			Assemble shaders with Flugan's assembler
+  -V, --validate
+			Run a validation pass after decompilation / disassembly
+  -S, --stop-on-failure
+			Stop processing files if an error occurs
+  -v, --verbose
+			Verbose debugging output
+
+TEST=01_FLUGAN EXIT=0
+STDOUT=
+STDERR=Disassembling (Flugan) C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc...
+  -> C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.asm
+
+TEST=02_MICROSOFT EXIT=0
+STDOUT=
+STDERR=Disassembling (MS) C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc...
+  -> C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.msasm
+
+TEST=03_HLSL EXIT=0
+STDOUT=
+STDERR=Decompiling C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc...
+    creating HLSL representation
+  -> C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.hlsl
+
+GENERATED_FILES=3
+FILE=vegetationcull_cull.asm SIZE=5643
+FILE=vegetationcull_cull.hlsl SIZE=7736
+FILE=vegetationcull_cull.msasm SIZE=5656

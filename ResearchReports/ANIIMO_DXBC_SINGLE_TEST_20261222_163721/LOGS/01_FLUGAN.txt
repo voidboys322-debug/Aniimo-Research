@@ -1,0 +1,11 @@
+﻿TEST=01_FLUGAN
+ARGUMENTS=-d "C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc"
+EXIT_CODE=0
+
+===== STDOUT =====
+
+
+===== STDERR =====
+Disassembling (Flugan) C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc...
+  -> C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.asm
+

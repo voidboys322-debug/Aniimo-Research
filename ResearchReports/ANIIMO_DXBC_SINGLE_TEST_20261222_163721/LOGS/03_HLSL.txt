@@ -1,0 +1,12 @@
+﻿TEST=03_HLSL
+ARGUMENTS=-D "C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc"
+EXIT_CODE=0
+
+===== STDOUT =====
+
+
+===== STDERR =====
+Decompiling C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.dxbc...
+    creating HLSL representation
+  -> C:\Users\milto\Desktop\ANIIMO_DXBC_SINGLE_TEST_20261222_163721\INPUT\vegetationcull_cull.hlsl
+

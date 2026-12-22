@@ -1,0 +1,4275 @@
+ANIIMO - XRENDER CHUNK DATA SCAN
+UNITYPY=1.25.4
+ROOT=E:\Program Files (x86)\Steam\steamapps\common\Aniimo\Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage
+BUNDLES_FOUND=63
+
+================================================================================
+BUNDLE=ae_xren_xrendermes_pc_50315076_ass_0_1cb20deeb5a4b95fb867ebeadb30986e.uab
+SIZE=336812
+OBJECT_COUNT=2
+
+OBJECT=ae_xren_xrendermes_pc_50315076_ass_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ae_xren_xrendermes_pc_50315076_ass_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res_Export/XRenderMeshData/PC/CompressedMeshDirtyInfo.asset
+HIT STRING_VALUE $.m_AssetBundleName = ae_xren_xrendermes_pc_50315076_ass_0.uab
+OBJECTS_PARSED=2
+OBJECT_ERRORS=0
+MATCHED_FIELDS=3
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_0c6450d0_pre_0_5d895e3c1544125203b3dbf06ba41408.uab
+SIZE=531929
+OBJECT_COUNT=14400
+
+OBJECT=940_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8763958141128295274
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 940_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=54_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7470515686199018346
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 54_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=310_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-6490434815624233834
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 310_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4243_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-5876311876873372522
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4243_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=939_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5376229409748370282
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 939_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4246_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-4672076688316711786
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4246_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=3525_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-2965319129687016298
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3525_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=3521_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-2855198755418030954
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3521_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=1778_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-2404636666130547562
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1778_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=3216_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-797409659983577962
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3216_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=ar_leve_xrenderdat_xchunk_0c6450d0_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_0c6450d0_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_29999/XRenderData/XChunk/Level_FB_Random_Map_29999_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_0c6450d0_pre_0.uab
+
+OBJECT=4480_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=386759426203696278
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4480_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=3520_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=859170354467880086
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3520_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=2779_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=2201624606058724502
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2779_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=3091_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=3224408103059438742
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3091_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=2998_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+TYPE=GameObject
+PATH_ID=4736374992428186774
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2998_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+
+OBJECT=4242_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=4836023644882189462
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4242_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=3519_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=4937500178715950230
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3519_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=182_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6345767997664705686
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 182_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+OBJECTS_PARSED=4801
+OBJECT_ERRORS=0
+MATCHED_FIELDS=21
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_0d6edbf3_pre_0_81ceb32d7d1b9151945e5a8b3d765c09.uab
+SIZE=1310394
+OBJECT_COUNT=35460
+
+OBJECT=11174_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-8321963278421062016
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11174_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=6447_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-8016943110976893312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6447_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=6442_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-7969716605999313280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6442_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=7751_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7888821901413773696
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7751_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9668_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7682928378720743808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9668_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6444_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-7527587257805107584
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6444_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=4302_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7188074764333805952
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4302_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6439_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+TYPE=GameObject
+PATH_ID=-6556494630787740032
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6439_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+
+OBJECT=6437_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+TYPE=GameObject
+PATH_ID=-5986312676833096064
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6437_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+
+OBJECT=10320_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4144331174273675648
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10320_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4301_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-3931954288010326400
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4301_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=8471_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3737672908875231616
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8471_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4605_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-3253295760111628672
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4605_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=1040_SM_Tree_Branches_001_Collider_Mesh_-610590766
+TYPE=GameObject
+PATH_ID=-2779091500900741504
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1040_SM_Tree_Branches_001_Collider_Mesh_-610590766
+
+OBJECT=6434_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+TYPE=GameObject
+PATH_ID=-2630166424002687360
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6434_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+
+OBJECT=6924_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+TYPE=GameObject
+PATH_ID=-2379597872116593024
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6924_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+
+OBJECT=9987_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2247375138087760256
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9987_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=206_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2001012926275449216
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 206_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6934_SM_LVGE_Tree_Giant_03_CM_-1550462428
+TYPE=GameObject
+PATH_ID=-1566833526282908032
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6934_SM_LVGE_Tree_Giant_03_CM_-1550462428
+
+OBJECT=6436_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+TYPE=GameObject
+PATH_ID=-897688869635879296
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6436_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+
+OBJECT=6449_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-730372432990564736
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6449_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=6440_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=-693342064064917888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6440_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=205_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-526391677175460224
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 205_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4604_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-518646854801027456
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4604_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6441_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=-404291551363264896
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6441_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=ar_leve_xrenderdat_xchunk_0d6edbf3_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_0d6edbf3_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20061/XRenderData/XChunk/Level_FB_Random_Map_20061_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_0d6edbf3_pre_0.uab
+
+OBJECT=3666_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=642879249543073408
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3666_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=7750_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=993865313131236992
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7750_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10984_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=1242565981883534976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10984_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6443_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=1562715281544056448
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6443_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=6435_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+TYPE=GameObject
+PATH_ID=1831977492532891264
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6435_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+
+OBJECT=6919_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=2905462445778079360
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6919_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=6446_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=3528302666021277312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6446_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=3665_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=5544001887526391424
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3665_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=6448_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=6552373948159495808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6448_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=8687_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7320461817757437568
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8687_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6438_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+TYPE=GameObject
+PATH_ID=7525515557961272960
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6438_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+
+OBJECT=6445_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=7630840356487237248
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6445_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=6920_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=8179796071563660928
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6920_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=7121_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8699195093545127552
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7121_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9467_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8848541600293326464
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9467_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+OBJECTS_PARSED=11821
+OBJECT_ERRORS=0
+MATCHED_FIELDS=43
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_183f1590_pre_0_41a3f54dd6104a1fe3b092c111fba78a.uab
+SIZE=1484297
+OBJECT_COUNT=40257
+
+OBJECT=3865_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-9204826607342994494
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3865_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=11324_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8326026018690778174
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11324_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10049_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+TYPE=GameObject
+PATH_ID=-8313830155096507454
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10049_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+
+OBJECT=9574_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-8047655822631912510
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9574_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=7017_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8004049519922267198
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7017_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9565_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=-7944452271943009342
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9565_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=4989_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7764603967377785918
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4989_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9569_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-7554640512414204990
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9569_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=9560_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+TYPE=GameObject
+PATH_ID=-7399148005259101246
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9560_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+
+OBJECT=12949_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-7209944066893235262
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12949_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=12060_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-7071223708014560318
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12060_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=9563_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+TYPE=GameObject
+PATH_ID=-7060005222444581950
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9563_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+
+OBJECT=11492_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-6047149630694376510
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11492_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=11461_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-5568505630532715582
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11461_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9561_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+TYPE=GameObject
+PATH_ID=-4670955576425727038
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9561_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+
+OBJECT=12950_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-4017194988592251966
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12950_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=12951_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-3932738184031061054
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12951_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=4988_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3823536260966335550
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4988_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9567_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-3373945512138851390
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9567_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=2487_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2604146514168136766
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2487_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9570_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=-2344643779930768446
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9570_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=3675_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-1763663874937865278
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3675_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=11563_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-927492802121843774
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11563_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9566_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=-336667988157875262
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9566_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=9564_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+TYPE=GameObject
+PATH_ID=-327833162231137342
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9564_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+
+OBJECT=ar_leve_xrenderdat_xchunk_183f1590_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_183f1590_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20062/XRenderData/XChunk/Level_FB_Random_Map_20062_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_183f1590_pre_0.uab
+
+OBJECT=11122_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=429799115028478914
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11122_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9572_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=666204638589991874
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9572_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=12952_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=1298148986151680962
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12952_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=10783_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1461051242763238338
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10783_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9562_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+TYPE=GameObject
+PATH_ID=1563302739693976514
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9562_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+
+OBJECT=54_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=1696688175328902082
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 54_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9559_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+TYPE=GameObject
+PATH_ID=1830940428831341506
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9559_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+
+OBJECT=12059_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=3376289594168884162
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12059_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=11564_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=3528974440850373570
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11564_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9573_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=3535189266452102082
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9573_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=9568_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=3958295716733369282
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9568_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=2488_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4490939105846868930
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2488_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9571_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=5196993680894639042
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9571_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=10059_SM_LVGE_Tree_Giant_03_CM_-1550462428
+TYPE=GameObject
+PATH_ID=5359056667015166914
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10059_SM_LVGE_Tree_Giant_03_CM_-1550462428
+
+OBJECT=10044_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=7873467624088189890
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10044_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=7611_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8260905196802522050
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7611_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10045_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=8884928467167001538
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10045_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=7612_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=9018192324842929090
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7612_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=13420
+OBJECT_ERRORS=0
+MATCHED_FIELDS=46
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_22769ce8_pre_0_71cf76a4ebe57a7e6010d3e84ba0d05d.uab
+SIZE=1463061
+OBJECT_COUNT=39483
+
+OBJECT=10796_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-6077092763173312328
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10796_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10668_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4045822285349508936
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10668_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8137_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-581769647964477256
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8137_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=ar_leve_xrenderdat_xchunk_22769ce8_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_22769ce8_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20079/XRenderData/XChunk/Level_FB_Random_Map_20079_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_22769ce8_pre_0.uab
+
+OBJECT=11107_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1794452944716441784
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11107_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10667_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=2415324967493314744
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10667_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10795_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=2726052999405840568
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10795_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=7358_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=4678648713173412024
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7358_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=11106_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8943195896108558520
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11106_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=13162
+OBJECT_ERRORS=0
+MATCHED_FIELDS=11
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_238e10b8_pre_0_444934eacabd16b257fb084b6dccec8a.uab
+SIZE=1891340
+OBJECT_COUNT=51375
+
+OBJECT=10278_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-6402732514952902375
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10278_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=15864_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5354225764253988583
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15864_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10507_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4167355137863022311
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10507_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=10462_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4094054557443913447
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10462_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9856_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3575056996492539623
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9856_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=13870_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3432615180862125799
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13870_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=12730_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-2771946685593056999
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12730_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9857_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2677571160779290343
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9857_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8951_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-1693466850831005415
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8951_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=13869_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-1371976003778410215
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13869_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_238e10b8_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_238e10b8_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20040/XRenderData/XChunk/Level_FB_Random_Map_20040_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_238e10b8_pre_0.uab
+
+OBJECT=12427_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=400128334090766617
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12427_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=12731_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=974633922442856729
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12731_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=201_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1061792944560965913
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 201_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8950_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1462574600811677977
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8950_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=17340_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=1761418988584667417
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17340_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=16161_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=2196420582647433497
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16161_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=12428_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=2617318916651125017
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12428_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=2224_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=6038091014263114009
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2224_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=17583_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6238457091267528985
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17583_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8321_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6340005393406462233
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8321_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=17346_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6571604443788839193
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17346_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10277_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6999103970539309337
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10277_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=200_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7581011685244045593
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 200_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=17339_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7637464739298380057
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17339_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=13930_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7717907277351651609
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13930_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=17338_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=7738914368530123033
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17338_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+OBJECTS_PARSED=17126
+OBJECT_ERRORS=0
+MATCHED_FIELDS=29
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_2e73b5c3_pre_0_75abc9803b96c6d65f97a8a5fb3bbe97.uab
+SIZE=1465194
+OBJECT_COUNT=39390
+
+OBJECT=7345_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-9201101460712804548
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7345_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9468_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5051983465184252100
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9468_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9597_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4804005582636273860
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9597_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9469_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4756408329770848452
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9469_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9344_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2981792201956872388
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9344_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2433_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-829415216027750596
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2433_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=ar_leve_xrenderdat_xchunk_2e73b5c3_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_2e73b5c3_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20072/XRenderData/XChunk/Level_FB_Random_Map_20072_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_2e73b5c3_pre_0.uab
+
+OBJECT=9596_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=44471095621562172
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9596_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9706_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=1285145963502939964
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9706_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=10485_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=2066756037919354684
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10485_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=7346_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4294683984748523324
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7346_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9345_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=5858202605019639612
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9345_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2432_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6785342341366591292
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2432_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+OBJECTS_PARSED=13131
+OBJECT_ERRORS=0
+MATCHED_FIELDS=15
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_306cc3a0_pre_0_c6cc22a4c5bd2b60563343972adb94d9.uab
+SIZE=1537548
+OBJECT_COUNT=41259
+
+OBJECT=6396_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-8014614453017407789
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6396_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9002_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7974731712091418925
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9002_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1987_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-6553406541480554797
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1987_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9126_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3101848448423981357
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9126_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10418_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=-2565460046329966893
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10418_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=9253_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-1771828674688479533
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9253_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9001_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-812001149157667117
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9001_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_306cc3a0_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_306cc3a0_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20071/XRenderData/XChunk/Level_FB_Random_Map_20071_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_306cc3a0_pre_0.uab
+
+OBJECT=1986_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=224931887048003283
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1986_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5747_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=288783092471598803
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5747_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6395_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=983464619427532499
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6395_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9254_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1067231506616717011
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9254_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=11197_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=1169344013293883091
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11197_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=5748_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4296548246845099731
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5748_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9125_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=9124571504334376659
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9125_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=13754
+OBJECT_ERRORS=0
+MATCHED_FIELDS=17
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_325bb45a_pre_0_ea1c5e8b774427b2b7f880893f785bed.uab
+SIZE=671233
+OBJECT_COUNT=18117
+
+OBJECT=2004_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8559937990379572081
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2004_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=896_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-8239914103227681649
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 896_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=2132_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5848581841872685937
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2132_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2131_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3332017329477389169
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2131_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5754_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2847707364126231409
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5754_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_325bb45a_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_325bb45a_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20060/XRenderData/XChunk/Level_FB_Random_Map_20060_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_325bb45a_pre_0.uab
+
+OBJECT=1092_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1005810743630230671
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1092_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2003_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=3944081659561637007
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2003_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4538_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=5231511820314211471
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4538_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4796_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=5331633987388503183
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4796_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=3630_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6303016478238897295
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3630_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=1093_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6835738878388663439
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1093_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4583_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7587471869251351695
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4583_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=3833_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7681826221516846223
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3833_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=6040
+OBJECT_ERRORS=0
+MATCHED_FIELDS=16
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_3762982a_pre_0_bd81eb7c916fe1338ce6e7d13f32b71c.uab
+SIZE=1083398
+OBJECT_COUNT=29373
+
+OBJECT=4754_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7746859538060279301
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4754_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4882_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5927310049612332549
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4882_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5192_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4140096531317325317
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5192_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5193_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-1569633009677499909
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5193_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4883_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-825703327141789189
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4883_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_3762982a_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_3762982a_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20073/XRenderData/XChunk/Level_FB_Random_Map_20073_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_3762982a_pre_0.uab
+
+OBJECT=4755_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=5018465619402162683
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4755_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=9792
+OBJECT_ERRORS=0
+MATCHED_FIELDS=9
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_4471986f_pre_0_01a3a1d404269825005aef904905748f.uab
+SIZE=926517
+OBJECT_COUNT=25104
+
+OBJECT=1257_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-9036340962242748250
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1257_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8819542437217918810
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4731_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-6091992497608417114
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4731_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6057_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-5880753102080663386
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6057_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=4036_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-5720860397461397338
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4036_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6830_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-2628212196529758042
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6830_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=3154_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-1056570674970976090
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3154_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=ar_leve_xrenderdat_xchunk_4471986f_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_4471986f_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20047/XRenderData/XChunk/Level_FB_Random_Map_20047_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_4471986f_pre_0.uab
+
+OBJECT=8499_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1219446770184462502
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8499_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6056_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=1236037993669173414
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6056_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6055_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1437510464983310502
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6055_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1578897827955253414
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4408_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4404846137664184486
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4408_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4732_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7505702863836717222
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4732_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6640_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7657749048695627942
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6640_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=3153_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=7963183748553744550
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3153_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=4453_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8105664174887837862
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4453_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4035_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=8444046717175898278
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4035_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+OBJECTS_PARSED=8369
+OBJECT_ERRORS=0
+MATCHED_FIELDS=20
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_4b26d9a1_pre_0_cc31fda079559e1390cbd72bce7d3563.uab
+SIZE=2203795
+OBJECT_COUNT=60105
+
+OBJECT=6059_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8316586809121532093
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6059_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=18980_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7721166565784512701
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18980_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=18879_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7525779318966806717
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18879_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=17006_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7414516493004204221
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17006_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6430_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=-6309001839739103421
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6430_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=6419_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+TYPE=GameObject
+PATH_ID=-5772282982923200701
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6419_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+
+OBJECT=6432_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-3451656978899429565
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6432_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=6425_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=-3447863298136828093
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6425_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=16216_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-3420261555488450749
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16216_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=6060_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2950373667524536509
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6060_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=17005_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-2373757245631654077
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17005_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6909_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+TYPE=GameObject
+PATH_ID=-1969725731039373501
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6909_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+
+OBJECT=6426_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=-271743156767975613
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6426_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=6424_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+TYPE=GameObject
+PATH_ID=-39542591157594301
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6424_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+
+OBJECT=ar_leve_xrenderdat_xchunk_4b26d9a1_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_4b26d9a1_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20063/XRenderData/XChunk/Level_FB_Random_Map_20063_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_4b26d9a1_pre_0.uab
+
+OBJECT=17004_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=521463596929423171
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17004_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=17205_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=1270052382816245571
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17205_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6420_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+TYPE=GameObject
+PATH_ID=1338295437414668099
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6420_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+
+OBJECT=18878_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=1657688746553481027
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18878_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6422_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+TYPE=GameObject
+PATH_ID=1798004536544040771
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6422_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+
+OBJECT=6905_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=2203938767418005315
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6905_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=6431_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=2279541381350332227
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6431_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=6427_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=2559432578479134531
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6427_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=17431_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=2717824888065136451
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17431_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=18213_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=2951378867770660675
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18213_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=6421_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+TYPE=GameObject
+PATH_ID=3538733709832918851
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6421_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+
+OBJECT=6433_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=3964485031548196675
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6433_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=6904_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=4357914003899455299
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6904_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=6919_SM_LVGE_Tree_Giant_03_CM_-1550462428
+TYPE=GameObject
+PATH_ID=4646233945631266627
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6919_SM_LVGE_Tree_Giant_03_CM_-1550462428
+
+OBJECT=6428_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=5485616500659099459
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6428_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=6429_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=6699583492224161603
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6429_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=20139_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7231373778334619459
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 20139_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6434_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=7297893768544425795
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6434_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=18981_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8416376571056985923
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18981_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=17003_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8776896663703164739
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17003_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6423_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+TYPE=GameObject
+PATH_ID=9016452338605987651
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6423_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+OBJECTS_PARSED=20036
+OBJECT_ERRORS=0
+MATCHED_FIELDS=38
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_4d11af52_pre_0_2d9b92fed0d83e4d6e906421ef57981a.uab
+SIZE=1588738
+OBJECT_COUNT=43101
+
+OBJECT=10763_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-9212516299227736172
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10763_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=7547_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-9075170063863982188
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7547_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10037_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-8694548405024335980
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10037_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=11297_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-8087319906008967276
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11297_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=372_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=-7777671850338166892
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 372_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=2281_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7682589453454878828
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2281_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=10995_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7260675919595710572
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10995_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=8101_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-7035998590831765612
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8101_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=1701_SM_Tree_Branches_001_Collider_Mesh_-610590766
+TYPE=GameObject
+PATH_ID=-6084755345060800620
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1701_SM_Tree_Branches_001_Collider_Mesh_-610590766
+
+OBJECT=360_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+TYPE=GameObject
+PATH_ID=-5319939986800912492
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 360_SM_Tree_BranchFlower_001_A_Collider_Mesh_03_-430434428
+
+OBJECT=370_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=-5175423618155817068
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 370_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=8335_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3838548713890326636
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8335_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=368_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-3730473448025368684
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 368_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=843_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-3286577657712879724
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 843_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=8102_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-3189823756376811628
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8102_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=10819_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-2825264595950053484
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10819_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=371_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-2076789476134955116
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 371_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=358_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+TYPE=GameObject
+PATH_ID=-1815244347041720428
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 358_SM_Tree_BranchFlower_001_A_Collider_Mesh_01_732364986
+
+OBJECT=9732_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-1743274629981284460
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9732_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=10759_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-1552192463951112300
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10759_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=373_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+TYPE=GameObject
+PATH_ID=-859743004967970924
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 373_SM_Tree_BranchFlower_001_B__Collider_Mesh_05_265095015
+
+OBJECT=9514_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+TYPE=GameObject
+PATH_ID=-551956389856749676
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9514_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+
+OBJECT=366_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+TYPE=GameObject
+PATH_ID=-527991501584083052
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 366_SM_Tree_BranchFlower_001_B__Collider_Mesh_03_265095021
+
+OBJECT=ar_leve_xrenderdat_xchunk_4d11af52_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_4d11af52_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20037/XRenderData/XChunk/Level_FB_Random_Map_20037_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_4d11af52_pre_0.uab
+
+OBJECT=361_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+TYPE=GameObject
+PATH_ID=63993662960949140
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 361_SM_Tree_BranchFlower_001_A_Collider_Mesh_04_1135649513
+
+OBJECT=10035_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=462614619293407124
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10035_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=9607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=830029543688886164
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=10041_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=1454562602524137364
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10041_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=365_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+TYPE=GameObject
+PATH_ID=1503834260601624468
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 365_SM_Tree_BranchFlower_001_B__Collider_Mesh_02_265095020
+
+OBJECT=7546_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1884529024358602644
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7546_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10994_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=2047555215501744020
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10994_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=364_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=2397292913222539156
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 364_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=362_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+TYPE=GameObject
+PATH_ID=2919417703574853524
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 362_SM_Tree_BranchFlower_001_A_Collider_Mesh_05_-1593233842
+
+OBJECT=9295_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=3159487869212678036
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9295_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=848_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+TYPE=GameObject
+PATH_ID=4843939153972025236
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 848_SM_Tree_BranchFlower_001_D_Collider_Convex_-1269907176
+
+OBJECT=10760_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=5143470303513073556
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10760_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=844_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=5549158540065822612
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 844_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=367_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+TYPE=GameObject
+PATH_ID=5798699599112492948
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 367_SM_Tree_BranchFlower_001_B__Collider_Mesh_04_265095014
+
+OBJECT=363_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+TYPE=GameObject
+PATH_ID=6149646700349675412
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 363_SM_Tree_BranchFlower_001_A_Collider_Mesh_06_-27149901
+
+OBJECT=6641_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6626481489646966676
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6641_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=858_SM_LVGE_Tree_Giant_03_CM_-1550462428
+TYPE=GameObject
+PATH_ID=6874580585188284308
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 858_SM_LVGE_Tree_Giant_03_CM_-1550462428
+
+OBJECT=10036_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=6944138406853859220
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10036_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=359_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+TYPE=GameObject
+PATH_ID=7201572382507784084
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 359_SM_Tree_BranchFlower_001_A_Collider_Mesh_02_-1996518369
+
+OBJECT=11298_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7423213595898140564
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11298_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=7607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=7563729465613801364
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=1113_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8356033953247778708
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1113_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1114_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8814890742601078676
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1114_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2483_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8989996376682977172
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2483_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=369_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+TYPE=GameObject
+PATH_ID=9175210660564031380
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 369_SM_Tree_BranchFlower_001_B__Collider_Mesh_01_265095019
+
+OBJECT=6640_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=9200569604596094868
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6640_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=14368
+OBJECT_ERRORS=0
+MATCHED_FIELDS=52
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_530403c4_pre_0_0699178c449b450935cbb1fe9515fdff.uab
+SIZE=1654788
+OBJECT_COUNT=44976
+
+OBJECT=14050_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-9169049986873648458
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14050_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=5671_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-9165691041611867466
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5671_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5672_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-8771238106858415434
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5672_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=13753_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-8696375756173698378
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13753_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=13028_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-8412139435421230410
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13028_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=15228_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4686798058552649034
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15228_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=12598_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4143092381774275914
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12598_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=13027_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-3500975088100468042
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13027_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=7319_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-2148704741750957386
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7319_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=5042_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-1959945800739087690
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5042_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=13026_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-1872486055462266186
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13026_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=12286_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-1204034205442401610
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12286_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=13749_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-1119858468127073610
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13749_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=7831_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-1066034140092261706
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7831_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=ar_leve_xrenderdat_xchunk_530403c4_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_530403c4_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20039/XRenderData/XChunk/Level_FB_Random_Map_20039_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_530403c4_pre_0.uab
+
+OBJECT=15227_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=3514541135469238
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15227_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=545066187655977654
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=13750_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=1216515948248341174
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13750_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=15229_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=3571516654024301238
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15229_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=12723_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=3595409239670299318
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12723_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=15235_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4524954919335729846
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15235_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9880_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4754399982963366582
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9880_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8941_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=5064417541224569526
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8941_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=5230737405389478582
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8942_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=5700378961754430134
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8942_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6905_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=5709960925460994742
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6905_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=7786_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=5767704094090042038
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7786_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=13032_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=7518581959260543670
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13032_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=7522_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8537081295420431030
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7522_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10739_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8605607715125369526
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10739_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=12505_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+TYPE=GameObject
+PATH_ID=9029254174776728246
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12505_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+OBJECTS_PARSED=14993
+OBJECT_ERRORS=0
+MATCHED_FIELDS=33
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_55804257_pre_0_8eb587cadd0033cac52e5a72520733b1.uab
+SIZE=1031474
+OBJECT_COUNT=27990
+
+OBJECT=8849_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-9201859296886514582
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8849_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=1070_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-7861023207714186134
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1070_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6849_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5176054159172166550
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6849_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1330_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-5071994340038402966
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1330_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4734_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4984845821468468118
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4734_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=8322_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+TYPE=GameObject
+PATH_ID=-4699648862070367126
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8322_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+
+OBJECT=9570_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=-3399264807968433046
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9570_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=9567_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-2288338865626604438
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9567_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=8103_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-1816038597433877398
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8103_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=8843_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-1633180403499983766
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8843_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=8844_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-1302002579479061398
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8844_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=ar_leve_xrenderdat_xchunk_55804257_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_55804257_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20050/XRenderData/XChunk/Level_FB_Random_Map_20050_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_55804257_pre_0.uab
+
+OBJECT=2849_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=71449691011488874
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2849_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4308_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=392931681112693866
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4308_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2850_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1697441328561724522
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2850_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4779_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=2004382512593771626
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4779_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=8845_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=2896814271214525546
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8845_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=8415_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4246941977290218602
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8415_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=121_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4743585390320360554
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 121_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1785_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6493935134718434410
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1785_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=1830_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6967517495580695658
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1830_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=8540_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=8191478869727321194
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8540_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=9566_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=8484163115977153642
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9566_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8865638712384101482
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=9331
+OBJECT_ERRORS=0
+MATCHED_FIELDS=26
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_567424d6_pre_0_f888fad2c35327532fae15d5ddb9db55.uab
+SIZE=1800985
+OBJECT_COUNT=48876
+
+OBJECT=541_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-9011920564449407632
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 541_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4130_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-8144926423717278352
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4130_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=1968_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-7569451908764627600
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1968_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=10167_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-6762186916650119824
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10167_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=14909_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-6142986918036730512
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14909_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6284_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5204495447352636048
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6284_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=14597_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-5142784683371491984
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14597_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=8799_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5108388960088191632
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8799_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=730_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4999752565170664080
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 730_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=6972_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4846475619919360656
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6972_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=8800_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4646482585182958224
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8800_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=9332_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4342078729952653968
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9332_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=2607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-4194072566255153808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2607_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=16061_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-4109952193353577104
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16061_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=4820_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-3941544787605746320
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4820_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=16060_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+TYPE=GameObject
+PATH_ID=-3842512192866316944
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16060_SM_LVIOT_Build_UndergroundTreeRoot_001_Collider_Convex_1302624377
+
+OBJECT=15337_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=-3144984907765609104
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15337_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=14816_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+TYPE=GameObject
+PATH_ID=-2832286722165142160
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14816_SM_LVIOT_Build_FlowerVillage_WindmillGravel_001_Collider_Mesh_-329415745
+
+OBJECT=13667_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-1909127995135062672
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13667_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10940_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=-1463537376628077200
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10940_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=15343_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-828328276092220048
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15343_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=ar_leve_xrenderdat_xchunk_567424d6_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_567424d6_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20033/XRenderData/XChunk/Level_FB_Random_Map_20033_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_567424d6_pre_0.uab
+
+OBJECT=2608_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=174725036266392944
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2608_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=15339_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=577470675075894640
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15339_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=1581_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=1131631070571498864
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1581_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=15034_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+TYPE=GameObject
+PATH_ID=1136301713425927536
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15034_SM_LVGE_Build_TempleComponent_windowwall_4x6_CM_-1567717030
+
+OBJECT=6973_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1662088312984210800
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6973_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1525_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=3621302119551110512
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1525_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=3940_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4006260914726014320
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3940_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=5984_SM_Tree_Branches_001_Collider_Mesh_-610590766
+TYPE=GameObject
+PATH_ID=4039263689122811248
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5984_SM_Tree_Branches_001_Collider_Mesh_-610590766
+
+OBJECT=6343_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4474925286576196976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6343_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=13668_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=4877305260963040624
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13668_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6283_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4943490113807879536
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6283_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=775_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=5255262572313546096
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 775_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=9333_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=5501088294837587312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9333_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=338_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=6052949276756315504
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 338_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=10166_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=6084094238897835376
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10166_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=16064_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=7273848961062178160
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16064_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=4821_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7276360008917093744
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4821_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=10750_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8194921613863914864
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10750_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=13669_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=8450225871540292976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13669_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=15338_SM_Tree_Root_013_CM_-2043072142
+TYPE=GameObject
+PATH_ID=8746198163258445168
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 15338_SM_Tree_Root_013_CM_-2043072142
+
+OBJECT=16592_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8903090503737118064
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16592_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=16293
+OBJECT_ERRORS=0
+MATCHED_FIELDS=45
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_59963b40_pre_0_9e395bfe22ba8fa4e3668e9f3d75cf61.uab
+SIZE=654381
+OBJECT_COUNT=17697
+
+OBJECT=6041_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-7824639358783934962
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6041_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-5070285511602098674
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 123_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2156884999781765618
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 122_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_59963b40_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_59963b40_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20057/XRenderData/XChunk/Level_FB_Random_Map_20057_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_59963b40_pre_0.uab
+
+OBJECT=5449_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=1615192617361452558
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5449_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1256_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=2201734852732562958
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1256_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4532_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=8256556326475181582
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4532_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+OBJECTS_PARSED=5900
+OBJECT_ERRORS=0
+MATCHED_FIELDS=9
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_60c18163_pre_0_7bac97731035b7afbcffaf1404271b69.uab
+SIZE=720426
+OBJECT_COUNT=19467
+
+OBJECT=943_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=-8515471863292663008
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 943_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=1816_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-8265039559953650912
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1816_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4857_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=-6464140676043543776
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4857_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4672_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-6003843882903966944
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4672_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1270_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-4360281942668711136
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1270_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=4673_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=-2502675714663945440
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4673_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=ar_leve_xrenderdat_xchunk_60c18163_pre_0.uab
+TYPE=AssetBundle
+PATH_ID=1
+MATCH_COUNT=3
+TOP_FIELDS=["m_Name", "m_PreloadTable", "m_Container", "m_MainAsset", "m_RuntimeCompatibility", "m_AssetBundleName", "m_Dependencies", "m_IsStreamedSceneAssetBundle", "m_ExplicitDataLayout", "m_PathFlags", "m_SceneHashes"]
+HIT STRING_VALUE $.m_Name = ar_leve_xrenderdat_xchunk_60c18163_pre_0.uab
+HIT STRING_VALUE $.m_Container[0][0] = Assets/Res/Level/Runtime/RandomLevel/Level_FB_Random_Map_20054/XRenderData/XChunk/Level_FB_Random_Map_20054_MeshColliderRef.prefab
+HIT STRING_VALUE $.m_AssetBundleName = ar_leve_xrenderdat_xchunk_60c18163_pre_0.uab
+
+OBJECT=5472_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+TYPE=GameObject
+PATH_ID=2303224160606710560
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5472_SM_LVIOT_Build_UndergroundTreeRoot_002_Collider_Convex_1271356201
+
+OBJECT=6709_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=3459123096469269280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6709_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=1330_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=3504062045495913248
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1330_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=5471_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+TYPE=GameObject
+PATH_ID=3603561206728518432
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5471_SM_LVIOT_Build_UndergroundTreeRoot_004_Collider_Mesh_-1505724133
+
+OBJECT=1271_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=4004814992892783392
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1271_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5528_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4397561246259309344
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5528_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=4902_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=4474765504427944736
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4902_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+
+OBJECT=2018_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=6192350195891661600
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2018_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=5842_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+TYPE=GameObject
+PATH_ID=7875043179994901280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5842_SM_LVIOT_Build_UndergroundTreeRoot_003_Collider_Convex_-588995347
+
+OBJECT=6507_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+TYPE=GameObject
+PATH_ID=8052894849473342240
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6507_SM_LVGE_Build_TempleComponent_windowwall_4x4_CM_-1600353178
+OBJECTS_PARSED=6490
+OBJECT_ERRORS=0
+MATCHED_FIELDS=19
+INPUT_UNCHANGED=True
+
+================================================================================
+BUNDLE=ar_leve_xrenderdat_xchunk_617b9778_pre_0_dad5e498a61687df5343730eed77cc5d.uab
+SIZE=1779651
+OBJECT_COUNT=48123
+
+OBJECT=1934_SM_Tree_Branches_001_Collider_Mesh_-610590766
+TYPE=GameObject
+PATH_ID=-9211802074620794480
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1934_SM_Tree_Branches_001_Collider_Mesh_-610590766
+
+OBJECT=1812_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-9198441638081304176
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1812_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=32898_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-9165851661146756720
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32898_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1865_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=-9141986142300444272
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1865_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=25114_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-9124236733230323312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 25114_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=30234_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-9091671377563129456
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 30234_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=16790_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-8934809834771289712
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 16790_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1798_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+TYPE=GameObject
+PATH_ID=-8864825453983995504
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1798_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+
+OBJECT=1791_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-8819132598887421552
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1791_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=9271_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8806317347111147120
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9271_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=32880_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-8789034440284345968
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32880_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=4976_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-8782643179120727664
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4976_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1591_SM_LVIOT_Tree_marsh_003_Collider_Mesh_162590492
+TYPE=GameObject
+PATH_ID=-8737189069928699504
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1591_SM_LVIOT_Tree_marsh_003_Collider_Mesh_162590492
+
+OBJECT=24530_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8648809038323684976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 24530_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=32389_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-8610940426486060656
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32389_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1908_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-8609902020404352624
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1908_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=8981_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-8600791275409675888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8981_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1753_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+TYPE=GameObject
+PATH_ID=-8564423171608974960
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1753_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+
+OBJECT=23337_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-8562734489611572848
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 23337_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=19609_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8509096765819360880
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 19609_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1748_SM_Tree_BanyanTree_L_001B_Collider_Mesh_1547172746
+TYPE=GameObject
+PATH_ID=-8419194698275919472
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1748_SM_Tree_BanyanTree_L_001B_Collider_Mesh_1547172746
+
+OBJECT=28439_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-8385078217372243568
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 28439_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=22854_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8359830489060906608
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 22854_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=28402_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8308633426519627376
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 28402_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1780_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+TYPE=GameObject
+PATH_ID=-8306123121483486832
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1780_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+
+OBJECT=23486_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-8271871865636361840
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 23486_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=29693_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8271819960133916272
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 29693_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1766_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+TYPE=GameObject
+PATH_ID=-8211474227640899184
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1766_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+
+OBJECT=3880_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8137562343969560176
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3880_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=14249_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-8014875426360694384
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14249_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1678_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_03_2067693680
+TYPE=GameObject
+PATH_ID=-8006931463583143536
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1678_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_03_2067693680
+
+OBJECT=1904_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+TYPE=GameObject
+PATH_ID=-7995303393386665584
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1904_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+
+OBJECT=332_SM_Tree_Root_012_CM_1782202988
+TYPE=GameObject
+PATH_ID=-7847001422221579888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 332_SM_Tree_Root_012_CM_1782202988
+
+OBJECT=10597_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-7831628203657696880
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10597_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=5012_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7806031979062728304
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 5012_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1767_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+TYPE=GameObject
+PATH_ID=-7802280444860012144
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1767_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+
+OBJECT=9911_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7737523498008286832
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9911_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=2834_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7715583632148239984
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2834_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1700_SM_LVIOT_Tree_Dimai_001_Collider_Mesh_-1719643364
+TYPE=GameObject
+PATH_ID=-7647184038988846704
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1700_SM_LVIOT_Tree_Dimai_001_Collider_Mesh_-1719643364
+
+OBJECT=10314_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-7637296643066664560
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10314_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=7407_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7563853716497733232
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7407_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=21694_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-7558412381127808624
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 21694_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=2860_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7529211972693431920
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2860_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=21500_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7441350502459807344
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 21500_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=24337_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7390505680464877168
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 24337_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=8433_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7371503578397972080
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8433_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=9504_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-7371295988080940656
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 9504_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1742_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+TYPE=GameObject
+PATH_ID=-7360636025815209584
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1742_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+
+OBJECT=33445_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7348684912397031024
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 33445_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=13714_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7294948990510929520
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13714_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1775_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+TYPE=GameObject
+PATH_ID=-7269825321497237104
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1775_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+
+OBJECT=24243_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7254380182562182768
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 24243_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=21087_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7162894992704968304
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 21087_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=13564_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-7067472738600982128
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13564_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=3824_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-7053780814768215664
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3824_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=7095_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-6953061562887345776
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7095_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1782_SM_LVGE_Tree_Giant_01_Trunk_Collider_Mesh_873237828
+TYPE=GameObject
+PATH_ID=-6947036711367775856
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1782_SM_LVGE_Tree_Giant_01_Trunk_Collider_Mesh_873237828
+
+OBJECT=3091_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-6933159253219710576
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3091_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1938_SM_LVGE_Tree_Giant_01_Root_C_Collider_Mesh_-896591562
+TYPE=GameObject
+PATH_ID=-6870681987023935088
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1938_SM_LVGE_Tree_Giant_01_Root_C_Collider_Mesh_-896591562
+
+OBJECT=1674_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+TYPE=GameObject
+PATH_ID=-6821208912716666480
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1674_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+
+OBJECT=339_SM_Tree_Root_011_CM_-1757731482
+TYPE=GameObject
+PATH_ID=-6769644989866415728
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 339_SM_Tree_Root_011_CM_-1757731482
+
+OBJECT=1861_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+TYPE=GameObject
+PATH_ID=-6762803343560971888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1861_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+
+OBJECT=1905_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-6720779247593821808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1905_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=1691_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_01_2067693682
+TYPE=GameObject
+PATH_ID=-6689734782026487408
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1691_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_01_2067693682
+
+OBJECT=14191_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-6665663266468697712
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14191_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1692_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_02_2067693681
+TYPE=GameObject
+PATH_ID=-6649726855383914096
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1692_SM_LVIOT_Tree_Dimai_002_Collider_Mesh_02_2067693681
+
+OBJECT=10527_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-6633177837179868784
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10527_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=312_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-6609973278548858480
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 312_SM_Tree_Root_014_CM_961287496
+
+OBJECT=1712_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+TYPE=GameObject
+PATH_ID=-6541063836364084848
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1712_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+
+OBJECT=3940_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-6513489790312617584
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3940_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1892_SM_Tree_Novice_Village_Root_005_Collider_Convex_-1707377500
+TYPE=GameObject
+PATH_ID=-6467111732995855984
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1892_SM_Tree_Novice_Village_Root_005_Collider_Convex_-1707377500
+
+OBJECT=1911_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-6445143093162514032
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1911_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=4114_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-6379071635579508336
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4114_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=7815_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-6251114103871411824
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7815_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=344_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-6236708459269756528
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 344_SM_Tree_Root_014_CM_961287496
+
+OBJECT=1874_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=-6203009496170665584
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1874_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=11205_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-6153626773274924656
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11205_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1743_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+TYPE=GameObject
+PATH_ID=-6135306518285424240
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1743_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+
+OBJECT=10070_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-6099490762054538864
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10070_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=32233_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-6098483201680512624
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32233_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=11391_SM_Build_Yiji_Wall_Window_8m8m_A_CM_124191005
+TYPE=GameObject
+PATH_ID=-6078164385736922736
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11391_SM_Build_Yiji_Wall_Window_8m8m_A_CM_124191005
+
+OBJECT=1877_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+TYPE=GameObject
+PATH_ID=-6059316828422116976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1877_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+
+OBJECT=11870_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-6049987911684429424
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11870_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=11296_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-6034955783135663728
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11296_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1598_SM_LVIOT_Tree_marsh_001_B_Collider_Mesh_-783962308
+TYPE=GameObject
+PATH_ID=-6027619157690848880
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1598_SM_LVIOT_Tree_marsh_001_B_Collider_Mesh_-783962308
+
+OBJECT=20042_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-5981163462578771568
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 20042_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=318_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-5905724688703460976
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 318_SM_Tree_Root_014_CM_961287496
+
+OBJECT=1860_SM_Tree_Novice_Village_Branch_001_Collider_Convex_-176031708
+TYPE=GameObject
+PATH_ID=-5793199065403004528
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1860_SM_Tree_Novice_Village_Branch_001_Collider_Convex_-176031708
+
+OBJECT=26231_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-5734277345928582768
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 26231_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=23252_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-5654196781182785136
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 23252_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=12119_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5644961876240995952
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12119_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=6606_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5526192174573524592
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6606_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1765_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+TYPE=GameObject
+PATH_ID=-5513037937337210480
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1765_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+
+OBJECT=295_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-5509216194994280048
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 295_SM_Tree_Root_014_CM_961287496
+
+OBJECT=1822_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+TYPE=GameObject
+PATH_ID=-5494872783055328880
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1822_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+
+OBJECT=4023_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-5485415468072212080
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 4023_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=32603_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-5479090081982158448
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32603_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=3600_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5440986302814328432
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3600_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=14082_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5421628074403862128
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14082_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1596_SM_LVIOT_Tree_marsh_003_Collider_Mesh_162590492
+TYPE=GameObject
+PATH_ID=-5372996545267865200
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1596_SM_LVIOT_Tree_marsh_003_Collider_Mesh_162590492
+
+OBJECT=313_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-5351731195689866864
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 313_SM_Tree_Root_014_CM_961287496
+
+OBJECT=1959_SM_Tree_BanyanTree_L_001B_Collider_Mesh_1547172746
+TYPE=GameObject
+PATH_ID=-5311779258109171312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1959_SM_Tree_BanyanTree_L_001B_Collider_Mesh_1547172746
+
+OBJECT=21083_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5307832035011827312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 21083_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=2876_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-5283187364866856560
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2876_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1736_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-5282135412027790960
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1736_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=1974_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-5251347697684944496
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1974_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=1776_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+TYPE=GameObject
+PATH_ID=-5227816361085998704
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1776_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+
+OBJECT=1947_SM_LVGE_Tree_Giant_01_Trunk_Collider_Mesh_873237828
+TYPE=GameObject
+PATH_ID=-5198719488364025456
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1947_SM_LVGE_Tree_Giant_01_Trunk_Collider_Mesh_873237828
+
+OBJECT=1795_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+TYPE=GameObject
+PATH_ID=-5171470810032477808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1795_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+
+OBJECT=2894_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-5132469369198450288
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2894_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1867_SM_Tree_Branches_001_Collider_Mesh_-610590766
+TYPE=GameObject
+PATH_ID=-5053332278736164464
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1867_SM_Tree_Branches_001_Collider_Mesh_-610590766
+
+OBJECT=12343_SM_Build_Yiji_Wall_Window_8m8m_A_CM_124191005
+TYPE=GameObject
+PATH_ID=-5034096350831023728
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12343_SM_Build_Yiji_Wall_Window_8m8m_A_CM_124191005
+
+OBJECT=3067_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-5013649516630218352
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3067_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=315_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-4970683882116060784
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 315_SM_Tree_Root_014_CM_961287496
+
+OBJECT=10583_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-4942725545887176304
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 10583_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=30928_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-4855729632079484528
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 30928_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=32182_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-4813695470689621616
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32182_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1880_SM_Tree_Novice_Village_Root_004_Collider_Convex_723566820
+TYPE=GameObject
+PATH_ID=-4787772514347751024
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1880_SM_Tree_Novice_Village_Root_004_Collider_Convex_723566820
+
+OBJECT=3340_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-4734843519737960048
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3340_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=11350_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-4722616049331508848
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11350_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1875_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-4665376337303082608
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1875_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=1744_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-4631340303749584496
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1744_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=341_SM_Tree_Root_011_CM_-1757731482
+TYPE=GameObject
+PATH_ID=-4583819328803542640
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 341_SM_Tree_Root_011_CM_-1757731482
+
+OBJECT=1950_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+TYPE=GameObject
+PATH_ID=-4476011874417612400
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1950_SM_LVGE_Tree_Giant_01_Root_B_Collider_Mesh_908216080
+
+OBJECT=11918_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-4473365460381505136
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 11918_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1945_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+TYPE=GameObject
+PATH_ID=-4407891668765349488
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1945_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+
+OBJECT=1587_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+TYPE=GameObject
+PATH_ID=-4381904531753965168
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1587_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+
+OBJECT=1898_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+TYPE=GameObject
+PATH_ID=-4265279943056791152
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1898_SM_Tree_BanyanTree_L_001F_Collider_Mesh_1123408906
+
+OBJECT=8570_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-4248246526244656752
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 8570_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=17498_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-4198076342630717040
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 17498_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=1770_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+TYPE=GameObject
+PATH_ID=-4165576016362772080
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1770_SM_LVGE_Tree_Giant_01_Branch_C_Collider_Mesh_1821592778
+
+OBJECT=302_SM_Tree_Root_011_CM_-1757731482
+TYPE=GameObject
+PATH_ID=-4136891631117178480
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 302_SM_Tree_Root_011_CM_-1757731482
+
+OBJECT=1777_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+TYPE=GameObject
+PATH_ID=-4133310643465393776
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1777_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+
+OBJECT=1778_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+TYPE=GameObject
+PATH_ID=-4070057294016779888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1778_SM_LVGE_Tree_Giant_01_Root_A_Collider_Mesh_-1697668886
+
+OBJECT=1868_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+TYPE=GameObject
+PATH_ID=-4050959805469333104
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1868_SM_Tree_Branches_003_Collider_Mesh_-1106687862
+
+OBJECT=1601_SM_Tree_Branches_004_Collider_Mesh_310356624
+TYPE=GameObject
+PATH_ID=-4043455818909455984
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1601_SM_Tree_Branches_004_Collider_Mesh_310356624
+
+OBJECT=32021_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3982084785635759728
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32021_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=2793_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3970221895797806704
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2793_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=3734_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3958129202251601520
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3734_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=321_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-3949285289029703280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 321_SM_Tree_Root_014_CM_961287496
+
+OBJECT=7190_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3927243830322370160
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 7190_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1705_SM_LVIOT_Tree_Dimai_B_CM_1097110324
+TYPE=GameObject
+PATH_ID=-3866565669702899312
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1705_SM_LVIOT_Tree_Dimai_B_CM_1097110324
+
+OBJECT=12538_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3833086707477223024
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 12538_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1893_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+TYPE=GameObject
+PATH_ID=-3801323790704219760
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1893_SM_Tree_Novice_Village_Branch_002_Collider_Convex_-32681404
+
+OBJECT=2783_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-3783799769743398512
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 2783_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=29135_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3774197476801681008
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 29135_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1773_SM_LVGE_Tree_Giant_01_Root_C_Collider_Mesh_-896591562
+TYPE=GameObject
+PATH_ID=-3760335915544843888
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1773_SM_LVGE_Tree_Giant_01_Root_C_Collider_Mesh_-896591562
+
+OBJECT=322_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-3732276272803255920
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 322_SM_Tree_Root_014_CM_961287496
+
+OBJECT=336_SM_Tree_Root_011_CM_-1757731482
+TYPE=GameObject
+PATH_ID=-3706779890115778160
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 336_SM_Tree_Root_011_CM_-1757731482
+
+OBJECT=310_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-3698126431884318320
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 310_SM_Tree_Root_014_CM_961287496
+
+OBJECT=6611_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-3666979119786071664
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 6611_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=32069_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+TYPE=GameObject
+PATH_ID=-3624938218508359280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 32069_SM_Build_Yiji_Wall_Window_5m_Collider_Mesh_737984169
+
+OBJECT=3792_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3592709962221852272
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 3792_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=13905_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3547817766091134576
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 13905_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1716_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+TYPE=GameObject
+PATH_ID=-3521424592290748016
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1716_SM_Tree_BanyanTree_L_001E_Collider_Mesh_-2097130326
+
+OBJECT=1924_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-3498417497250567792
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1924_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=1829_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+TYPE=GameObject
+PATH_ID=-3476760256855578224
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1829_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+
+OBJECT=1792_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+TYPE=GameObject
+PATH_ID=-3463411021363517040
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1792_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+
+OBJECT=21174_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3454432418311214704
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 21174_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=1749_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+TYPE=GameObject
+PATH_ID=-3436849912508487280
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1749_SM_Tree_BanyanTree_M_001_Collider_Mesh_-193923920
+
+OBJECT=18596_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+TYPE=GameObject
+PATH_ID=-3426086080196744816
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 18596_SM_Build_Yiji_Wall_Window_5m_A_Collider_Mesh_2075140653
+
+OBJECT=1718_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+TYPE=GameObject
+PATH_ID=-3389092878889293424
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 1718_SM_Tree_BanyanTree_L_001C_Collider_Mesh_693330794
+
+OBJECT=14896_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3387924605519566448
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 14896_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+
+OBJECT=298_SM_Tree_Root_014_CM_961287496
+TYPE=GameObject
+PATH_ID=-3370731643426739824
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 298_SM_Tree_Root_014_CM_961287496
+
+OBJECT=28925_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-204035395
+TYPE=GameObject
+PATH_ID=-3294256664160605808
+MATCH_COUNT=1
+TOP_FIELDS=["m_Component", "m_Name", "m_Tag", "m_Layer", "m_IsActive"]
+HIT STRING_VALUE $.m_Name = 28925_SM_Build_Yiji_Wall_Window_5m_B_Collider_Mesh_-
+REPORT_TRUNCATED=SEE_01_INDEX_AND_02_MATCHES

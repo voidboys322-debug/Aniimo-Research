@@ -1,0 +1,11 @@
+﻿cmd_Decompiler.exe : Disassembling (Flugan) 
+C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v1_k2_u0_b39a4b3aca75.dxbc...
+No linha:13 caractere:23
++             $Output = & $Exe $Mode.Arg $File.FullName 2>&1
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Disassembling (...b3aca75.dxbc...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  disassembly failed. Error: 80004005 
+
+*** At least one error occurred during run ***

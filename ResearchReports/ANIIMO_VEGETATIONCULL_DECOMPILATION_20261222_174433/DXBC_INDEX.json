@@ -1,0 +1,146 @@
+[
+  {
+    "file": "Cull_v0_k0_u0_61964011af03.dxbc",
+    "name": "Cull",
+    "bytes": 4140,
+    "sha256": "61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef",
+    "variants": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "FrustumCull_v0_k1_u0_3ee14a47944e.dxbc",
+    "name": "FrustumCull",
+    "bytes": 7444,
+    "sha256": "3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf",
+    "variants": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.dxbc",
+    "name": "HiZFrustumCull",
+    "bytes": 9512,
+    "sha256": "ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c",
+    "variants": [
+      [
+        0,
+        2,
+        0
+      ],
+      [
+        0,
+        6,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "ShadowFrustumCull_v0_k3_u0_c2d047f1367d.dxbc",
+    "name": "ShadowFrustumCull",
+    "bytes": 5928,
+    "sha256": "c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54",
+    "variants": [
+      [
+        0,
+        3,
+        0
+      ],
+      [
+        0,
+        7,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "Cull_v1_k0_u0_a66d3b5b28e3.dxbc",
+    "name": "Cull",
+    "bytes": 4344,
+    "sha256": "a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b",
+    "variants": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        4,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "FrustumCull_v1_k1_u0_c9c4301ba7c1.dxbc",
+    "name": "FrustumCull",
+    "bytes": 5592,
+    "sha256": "c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c",
+    "variants": [
+      [
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        5,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "HiZFrustumCull_v1_k2_u0_b39a4b3aca75.dxbc",
+    "name": "HiZFrustumCull",
+    "bytes": 7136,
+    "sha256": "b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9",
+    "variants": [
+      [
+        1,
+        2,
+        0
+      ],
+      [
+        1,
+        6,
+        0
+      ]
+    ]
+  },
+  {
+    "file": "ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.dxbc",
+    "name": "ShadowFrustumCull",
+    "bytes": 4900,
+    "sha256": "30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd",
+    "variants": [
+      [
+        1,
+        3,
+        0
+      ],
+      [
+        1,
+        7,
+        0
+      ]
+    ]
+  }
+]

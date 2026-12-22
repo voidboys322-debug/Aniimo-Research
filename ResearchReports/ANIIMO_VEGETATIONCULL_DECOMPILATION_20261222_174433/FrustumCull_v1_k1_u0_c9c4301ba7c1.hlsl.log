@@ -1,0 +1,11 @@
+﻿cmd_Decompiler.exe : Decompiling 
+C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v1_k1_u0_c9c4301ba7c1.dxbc...
+No linha:13 caractere:23
++             $Output = & $Exe $Mode.Arg $File.FullName 2>&1
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Decompiling C:\...01ba7c1.dxbc...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  disassembly failed. Error: 80004005
+
+*** At least one error occurred during run ***

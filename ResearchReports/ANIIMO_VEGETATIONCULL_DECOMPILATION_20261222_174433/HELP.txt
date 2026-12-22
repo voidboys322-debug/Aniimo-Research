@@ -1,0 +1,46 @@
+﻿cmd_Decompiler.exe : No action specified
+No linha:1 caractere:1
++ & $Exe 2>&1 | Out-File $Help -Encoding UTF8
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (No action specified:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+usage: E:\Aniimo_Lab\Tools\HLSLDecompiler\Release_0.2\HLSLDecompiler\cmd_Decompiler.exe [OPTION] FILE...
+
+  -D, --decompile
+			Decompile binary shaders with 3DMigoto's decompiler
+  -d, --disassemble, --disassemble-flugan
+			Disassemble binary shaders with Flugan's disassembler
+  --disassemble-ms
+			Disassemble binary shaders with Microsoft's disassembler
+  -a, --assemble
+			Assemble shaders with Flugan's assembler
+  -V, --validate
+			Run a validation pass after decompilation / disassembly
+  -S, --stop-on-failure
+			Stop processing files if an error occurs
+  -v, --verbose
+			Verbose debugging output
+cmd_Decompiler.exe : usage: E:\Aniimo_Lab\Tools\HLSLDecompiler\Release_0.2\HLSLDecompiler\cmd_Decompiler.exe [OPTION] 
+FILE...
+No linha:1 caractere:1
++ & $Exe "--help" 2>&1 | Out-File $Help -Append -Encoding UTF8
++ ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (usage: E:\Aniim...OPTION] FILE...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+  -D, --decompile
+			Decompile binary shaders with 3DMigoto's decompiler
+  -d, --disassemble, --disassemble-flugan
+			Disassemble binary shaders with Flugan's disassembler
+  --disassemble-ms
+			Disassemble binary shaders with Microsoft's disassembler
+  -a, --assemble
+			Assemble shaders with Flugan's assembler
+  -V, --validate
+			Run a validation pass after decompilation / disassembly
+  -S, --stop-on-failure
+			Stop processing files if an error occurs
+  -v, --verbose
+			Verbose debugging output

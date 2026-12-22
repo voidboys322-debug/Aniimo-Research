@@ -1,0 +1,10 @@
+﻿cmd_Decompiler.exe : Decompiling 
+C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.dxbc...
+No linha:13 caractere:23
++             $Output = & $Exe $Mode.Arg $File.FullName 2>&1
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Decompiling C:\...011af03.dxbc...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+    creating HLSL representation
+  -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.hlsl

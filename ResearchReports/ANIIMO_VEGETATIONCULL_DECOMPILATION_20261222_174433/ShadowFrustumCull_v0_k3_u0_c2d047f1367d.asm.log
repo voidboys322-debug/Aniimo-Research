@@ -1,0 +1,9 @@
+﻿cmd_Decompiler.exe : Disassembling (Flugan) 
+C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.dxbc...
+No linha:13 caractere:23
++             $Output = & $Exe $Mode.Arg $File.FullName 2>&1
++                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Disassembling (...7f1367d.dxbc...:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm

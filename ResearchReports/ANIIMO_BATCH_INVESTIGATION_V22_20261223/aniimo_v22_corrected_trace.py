@@ -10,6 +10,7 @@ CALLER_RVA=0x1C49BE0
 WRAPPER_RVA=0x4451050
 # Call order in caller 0x1C49BE0: D70, D91, DB2, DD3, DF4.
 EXPECTED_CELLS=[0x6FCB2A8,0x6FCB2B8,0x6FCB2C8,0x6FCB2D8,0x6FCB228]
+EXPECTED_QWORDS=[0xA001882FA00126BD,0xA0018831A0012B77,0xA0018833A0012615,0xA0018815A0010539,0xA001883FA0012FE7]
 RELEVANT=re.compile(r"grass|foliage|density|cull|lod|vegetation|weather|variation|fade|terrain|detail",re.I)
 NAME_RX=re.compile(r'"name"\s*:\s*"([^"]+)"|(?:^|[\s,;])(_[A-Za-z][A-Za-z0-9_]{1,126})',re.M)
 TEXT_EXT={".json",".txt",".csv",".hlsl",".shader",".compute",".cginc",".md",".xml",".yaml",".yml",".asset",".uss",".html",".log"}
@@ -195,6 +196,8 @@ def main():
     "xmm_def":xmm_def,"xmm_site":ins_rva(xmm_def) if xmm_def else None,"xmm_src":xmm_src,"xmm_rva":xmm_rva,"xmm_file":xmm_file,"xmm_bytes":xmm_bytes})
  if [x["cell_rva"] for x in call_records]!=EXPECTED_CELLS:
   raise SystemExit("CALLER_CELL_ORDER_MISMATCH="+",".join("0x%X"%(x["cell_rva"] or 0) for x in call_records))
+ if [x["qword"] for x in call_records]!=EXPECTED_QWORDS:
+  raise SystemExit("CALLER_QWORD_VALUE_MISMATCH="+",".join("0x%016X"%(x["qword"] or 0) for x in call_records))
  if any(x["low32"] is None or (x["low32"]>>16)!=0xA001 or x["aux"] is None or (x["aux"]>>16)!=0xA001 for x in call_records):
   raise SystemExit("ENCODED_INPUT_TAG_VALIDATION_FAILED")
 
@@ -291,7 +294,7 @@ def main():
   w("DLL_SIZE=%d"%len(data)); w("DLL_SHA256="+dsha); w("METADATA_SIZE=%d"%len(md)); w("METADATA_SHA256="+msha)
   w("IMAGE_BASE=0x%X"%image_base); w("CALLER_RVA=0x%X OWNER_END=0x%X"%(caller_fn[0],caller_fn[1]))
   w("WRAPPER_RVA=0x%X OWNER_END=0x%X"%(wrapper_fn[0],wrapper_fn[1]))
-  w("CALLS_TO_SETFLOAT=%d"%len(call_records)); w("EXPECTED_CELLS_MATCH=True")
+  w("CALLS_TO_SETFLOAT=%d"%len(call_records)); w("EXPECTED_CELLS_MATCH=True"); w("EXPECTED_QWORDS_MATCH=True")
   w("CANDIDATE_NAMES=%d"%len(names)); w("TEXT_FILES_SCANNED=%d"%scanned_files); w("LARGE_FILES_SKIPPED=%d"%skipped_large)
   w("\n[PE RVA TO FILE MAPPING]")
   for x in call_records:
@@ -350,7 +353,7 @@ def main():
  with summary.open("w",encoding="utf-8") as f:
   f.write("ANIIMO V22 CORRECTED PROPERTY TRACE\n")
   f.write("DLL_SHA256=%s\nMETADATA_SHA256=%s\n"%(dsha,msha))
-  f.write("CALLS_TO_SETFLOAT=%d\nEXPECTED_CELLS_MATCH=True\n"%(len(call_records)))
+  f.write("CALLS_TO_SETFLOAT=%d\nEXPECTED_CELLS_MATCH=True\nEXPECTED_QWORDS_MATCH=True\n"%(len(call_records)))
   f.write("RVA_FILE_MAPPING=CORRECTED\n")
   f.write("ENCODED_INPUT_LOW32="+",".join("0x%08X"%x["low32"] for x in call_records)+"\n")
   f.write("ENCODED_INPUT_HIGH32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")

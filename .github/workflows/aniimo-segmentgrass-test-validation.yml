@@ -1,0 +1,29 @@
+name: Aniimo SegmentGrass test patch validation
+
+on:
+  push:
+    branches: [aniimo-segmentgrass-test-20261223]
+    paths:
+      - "ResearchReports/ANIIMO_SEGMENTGRASS_TEST_20261223/**"
+      - ".github/workflows/aniimo-segmentgrass-test-validation.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install exact UnityPy version
+        run: python -m pip install UnityPy==1.25.4
+      - name: Compile and test the reflection-only patch against the committed SegmentGrass typetree
+        shell: bash
+        run: |
+          python -m py_compile ResearchReports/ANIIMO_SEGMENTGRASS_TEST_20261223/aniimo_segmentgrass_reflection_patch.py
+          python ResearchReports/ANIIMO_SEGMENTGRASS_TEST_20261223/aniimo_segmentgrass_reflection_patch.py --self-test --fixture ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json

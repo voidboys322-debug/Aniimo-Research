@@ -244,6 +244,7 @@ def main():
         outl.append("TARGET_RVA=0x%X OWNER=0x%X SITE=0x%X KIND=%s LABEL=%s INSN=%s %s"%(target,owner,site,kind,label,mn,ops))
     outl+=["","[OWNER DISASSEMBLY: SEMANTIC STRING OR COMPUTE-SHADER CONNECTION]"]
     owner_list=sorted(candidate_owners,key=lambda o:(0 if o in joint else 1 if o in semantic_owners else 2,o))[:MAX_OWNER_DISASM]
+    report_chars=sum(len(x)+1 for x in outl)
     for owner in owner_list:
         fn=func_by_start.get(owner)
         if not fn:continue
@@ -261,10 +262,11 @@ def main():
             for ins in md.disasm(mm[off:off+b-a],base+a):
                 owner_lines.append("  %08X %-9s %s"%(ins.address-base,ins.mnemonic,ins.op_str))
         owner_bytes=sum(len(x)+1 for x in owner_lines)
-        if sum(len(x)+1 for x in outl)+owner_bytes>MAX_REPORT_BYTES:
+        if report_chars+owner_bytes>MAX_REPORT_BYTES:
             outl.append("REPORT_TRUNCATED_AT_MAX_OWNER_DISASM_BYTES")
             break
         outl.extend(owner_lines)
+        report_chars+=owner_bytes
     with open(rp,"w",encoding="utf-8") as rfout:rfout.write("\n".join(outl)+"\n")
 
     summary=os.path.join(out,"SUMMARY.txt")

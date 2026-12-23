@@ -258,7 +258,7 @@ def main():
        "FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,"INDIRECT_CALLS_OR_JUMPS=%d"%indirect,
        "WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"ELAPSED_SECONDS=%.1f"%elapsed,
        "V15_POINTER_ROWS=%d"%len(pointer_rows),"V15_METHOD_SLOT_CELLS=%d"%len(method_slots),
-       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
+       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
        "V17_OWNER_SEEDS=%d"%len(v17_owners),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),
        "UNIQUE_OWNERS=%d"%len(byowner),"DIRECT_CALLS=%d"%sum(n for (k,r),n in bytarget.items() if k=="DIRECT_CALL"),
        "RIP_ADDRESSES=%d"%sum(n for (k,r),n in bytarget.items() if k=="RIP_ADDRESS"),
@@ -432,6 +432,19 @@ def main():
    for row in csv.reader(cf):
     line=" | ".join(row)
     if ASSET_RE.search(line):res.append(line[:500])
+ # Optional runtime log: read-only, and never required for the investigation to proceed.
+ log_path=os.path.join(os.path.expanduser("~"),"AppData","LocalLow","Aniimo","Aniimo","Player.log")
+ if os.path.isfile(log_path):
+  res+=["","[PLAYER.LOG RELEVANT LINES]","PLAYER_LOG_SIZE=%d"%os.path.getsize(log_path)]
+  log_count=0
+  with open(log_path,encoding="utf-8",errors="replace") as lf:
+   for li,line in enumerate(lf,1):
+    if re.search(r"grass|vegetation|foliage|shader|compute|qualitysettings|terrainDetail|detailObject|cull|bundle|asset",line,re.I):
+     log_count+=1
+     if log_count<=500:res.append("PLAYER_LOG_LINE=%d %s"%(li,line.rstrip()[:500]))
+  res.append("PLAYER_LOG_MATCHES=%d"%log_count)
+ else:
+  res+=["","[PLAYER.LOG RELEVANT LINES]","PLAYER_LOG_NOT_FOUND=True"]
  resource_path=os.path.join(out,"03_METADATA_AND_RESOURCE_MAP_V20.txt")
  with open(resource_path,"w",encoding="utf-8") as z:z.write("\n".join(res)+"\n")
 

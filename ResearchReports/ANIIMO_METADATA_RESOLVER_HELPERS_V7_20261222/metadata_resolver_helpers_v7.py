@@ -8,11 +8,11 @@ def u32(o):return struct.unpack_from("<I",mm,o)[0]
 def i32(o):return struct.unpack_from("<i",mm,o)[0]
 def u64(o):return struct.unpack_from("<Q",mm,o)[0]
 pe=u32(0x3c);nsec=u16(pe+6);optsz=u16(pe+20);opt=pe+24
-if mm[:2]!=b"MZ" or mm[pe:pe+4]!=b"PE\\0\\0" or u16(opt)!=0x20b:raise SystemExit("INVALID_PE")
+if mm[:2]!=b"MZ" or mm[pe:pe+4]!=b"PE\0\0" or u16(opt)!=0x20b:raise SystemExit("INVALID_PE")
 base=u64(opt+24);dirs=opt+112;exr=u32(dirs+24);exs=u32(dirs+28)
 secs=[]
 for i in range(nsec):
- o=opt+optsz+i*40;name=mm[o:o+8].split(b"\\0")[0].decode("ascii","replace")
+ o=opt+optsz+i*40;name=mm[o:o+8].split(b"\0")[0].decode("ascii","replace")
  secs.append((name,u32(o+12),u32(o+8),u32(o+16),u32(o+20),u32(o+36)))
 def rf(r):
  for n,va,vs,rs,rp,ch in secs:
@@ -54,7 +54,7 @@ for n,va,vs,rs,rp,ch in secs:
  if not(ch&0x20000000) or not rs:continue
  data=mm[rp:rp+rs];pos=0
  while True:
-  k=data.find(b"\\xE8",pos)
+  k=data.find(b"\xE8",pos)
   if k<0:break
   if k+5<=len(data):
    src=va+k;dst=(src+5+i32(rp+k+1))&0xffffffff
@@ -82,7 +82,7 @@ for a,(b0,b1) in sorted(funcs.items()):
  lines.append("EXACT_DIRECT_CALLS="+",".join("0x%X->0x%X"%x for x in calls[:300]))
  lines.append("RIP_REFERENCES="+",".join("0x%X->0x%X"%x for x in rip[:300]))
 path=os.path.join(OUT,"RESOLVER_HELPERS_V7_REPORT.txt")
-open(path,"w",encoding="utf-8").write("\\n".join(lines)+"\\n")
+open(path,"w",encoding="utf-8").write("\n".join(lines)+"\n")
 summary=["ANIIMO METADATA RESOLVER HELPERS V7","FUNCTIONS=%d"%len(funcs),"TARGETS=%d"%len(targets),"ROOTS=%d"%len(roots),"REPORT_BYTES=%d"%os.path.getsize(path),"REPORT_LINES=%d"%len(lines)]
-open(os.path.join(OUT,"SUMMARY.txt"),"w",encoding="utf-8").write("\\n".join(summary)+"\\n")
-print("\\n".join(summary));print("REPORT="+path)
+open(os.path.join(OUT,"SUMMARY.txt"),"w",encoding="utf-8").write("\n".join(summary)+"\n")
+print("\n".join(summary));print("REPORT="+path)

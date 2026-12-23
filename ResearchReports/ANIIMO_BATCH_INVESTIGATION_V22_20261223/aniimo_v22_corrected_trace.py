@@ -356,6 +356,14 @@ def main():
   f.write("ENCODED_INPUT_HIGH32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
   f.write("CANDIDATE_NAMES=%d\nFULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d\nLOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d\n"%(len(names),len(full_matches),len(hash_matches)))
   f.write("TEXT_FILES_SCANNED=%d\nDLL_TOKEN_VALUES=%d\nMETADATA_TOKEN_VALUES=%d\n"%(scanned_files,len(dll_occ),len(meta_occ)))
+  for x in call_records:
+   f.write("CALL_%d SITE_RVA=0x%X CELL_RVA=0x%X QWORD=0x%016X XMM2=%s\n"%(x["ordinal"],x["site"],x["cell_rva"],x["qword"],x["xmm_src"]))
+  for site,target,name in wrapper_leas:
+   f.write("RESOLVER_STRING SITE_RVA=0x%X TARGET_RVA=0x%X VALUE=%s\n"%(site,target,name))
+  for t,a,e,n,h,src in full_matches[:20]:
+   f.write("FULL_HASH_INPUT_MATCH WORD=0x%08X ALG=%s ENC=%s NAME=%s HASH=0x%08X\n"%(t,a,e,n,h))
+  for t,a,e,n,h,src in hash_matches[:30]:
+   f.write("LOW16_HASH_INPUT_CANDIDATE WORD=0x%08X ALG=%s ENC=%s NAME=%s HASH=0x%08X\n"%(t,a,e,n,h))
   f.write("PLAYER_LOG_PRESENT=%s\n"%(bool(playerlog and os.path.isfile(playerlog))))
   f.write("REPORT=%s\nREPORT_BYTES=%d\nREAD_ONLY=True\n"%(report,report.stat().st_size))
  print("ANIIMO V22 CORRECTED PROPERTY TRACE")

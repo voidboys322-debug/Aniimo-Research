@@ -1,0 +1,74 @@
+ANIIMO METADATA LOADER XREF SCAN V2.1
+PYTHON=3.11.2
+CAPSTONE=5.0.7
+FILE_SIZE=127854976
+PE_TYPE=PE32+ x64
+IMAGE_BASE=0x180000000
+METADATA_FILE_OFFSET=0x6613628
+METADATA_RVA=0x6615228
+METADATA_VA=0x186615228
+METADATA_SECTION=.rdata
+METADATA_STRING_OCCURRENCES=1
+IMPORT_FUNCTIONS=238
+IAT_SLOTS=238
+EXCEPTION_FUNCTIONS=383875
+TOTAL_XREFS=44
+FUNCTIONS_WITH_XREFS=0
+OUTPUT=C:\Users\milto\Desktop\ANIIMO_METADATA_XREF2_20261222_181313
+
+========== XREF COUNTS ==========
+IAT | kernel32.dll!CreateFileW | COUNT=8
+IAT | kernel32.dll!VirtualAlloc | COUNT=7
+IAT | advapi32.dll!CryptReleaseContext | COUNT=6
+IAT | kernel32.dll!ReadFile | COUNT=6
+IAT | advapi32.dll!CryptGenRandom | COUNT=5
+IAT | kernel32.dll!UnmapViewOfFile | COUNT=3
+IAT | kernel32.dll!VirtualProtect | COUNT=3
+IAT | advapi32.dll!CryptAcquireContextW | COUNT=2
+IAT | kernel32.dll!CreateFileMappingW | COUNT=2
+METADATA_STRING | global-metadata.dat | COUNT=1
+IAT | kernel32.dll!MapViewOfFile | COUNT=1
+
+========== FIRST XREFS ==========
+IAT kernel32.dll!CreateFileW @ 0x180001FEE | mov rax, qword ptr [rip + 0x5673373] | FUNC=UNKNOWN
+IAT kernel32.dll!VirtualAlloc @ 0x1804DD9D0 | call qword ptr [rip + 0x5197a6a] | FUNC=0x4DD940-0x4DDAE7
+IAT kernel32.dll!VirtualAlloc @ 0x1804DDA60 | jmp qword ptr [rip + 0x51979d9] | FUNC=0x4DD940-0x4DDAE7
+IAT kernel32.dll!VirtualAlloc @ 0x1804DDABE | call qword ptr [rip + 0x519797c] | FUNC=0x4DD940-0x4DDAE7
+IAT kernel32.dll!VirtualAlloc @ 0x1804E10CE | call qword ptr [rip + 0x519436c] | FUNC=0x4E1094-0x4E10F9
+IAT kernel32.dll!CreateFileW @ 0x1804E89C4 | call qword ptr [rip + 0x518c99e] | FUNC=0x4E891F-0x4E89D9
+IAT kernel32.dll!VirtualAlloc @ 0x1804E9525 | call qword ptr [rip + 0x518bf15] | FUNC=0x4E94A0-0x4E9538
+IAT kernel32.dll!VirtualAlloc @ 0x1804E9639 | call qword ptr [rip + 0x518be01] | FUNC=0x4E9540-0x4E9661
+METADATA_STRING global-metadata.dat @ 0x180519174 | lea rdx, [rip + 0x60fc0ad] | FUNC=0x519080-0x5192DA
+IAT kernel32.dll!UnmapViewOfFile @ 0x180554C6F | call qword ptr [rip + 0x5120673] | FUNC=0x554BE0-0x554D31
+IAT kernel32.dll!CreateFileW @ 0x180582FBA | call qword ptr [rip + 0x50f23a8] | FUNC=0x582DD0-0x583040
+IAT advapi32.dll!CryptGenRandom @ 0x180589F60 | call qword ptr [rip + 0x50eb0aa] | FUNC=0x589F31-0x589F84
+IAT advapi32.dll!CryptGenRandom @ 0x180591E7C | call qword ptr [rip + 0x50e318e] | FUNC=0x591E50-0x591F15
+IAT advapi32.dll!CryptReleaseContext @ 0x180591E8C | call qword ptr [rip + 0x50e3176] | FUNC=0x591E50-0x591F15
+IAT advapi32.dll!CryptGenRandom @ 0x180591EA7 | call qword ptr [rip + 0x50e3163] | FUNC=0x591E50-0x591F15
+IAT advapi32.dll!CryptReleaseContext @ 0x180591EB7 | call qword ptr [rip + 0x50e314b] | FUNC=0x591E50-0x591F15
+IAT advapi32.dll!CryptAcquireContextW @ 0x18059CE45 | call qword ptr [rip + 0x50d81cd] | FUNC=0x59CE20-0x59CE82
+IAT advapi32.dll!CryptAcquireContextW @ 0x18059CE67 | call qword ptr [rip + 0x50d81ab] | FUNC=0x59CE20-0x59CE82
+IAT kernel32.dll!CreateFileMappingW @ 0x18059D626 | call qword ptr [rip + 0x50d7ce4] | FUNC=0x59D360-0x59D855
+IAT kernel32.dll!CreateFileMappingW @ 0x18059D7B2 | call qword ptr [rip + 0x50d7b58] | FUNC=0x59D360-0x59D855
+IAT kernel32.dll!MapViewOfFile @ 0x18059D8F6 | call qword ptr [rip + 0x50d7a1c] | FUNC=0x59D860-0x59DAAF
+IAT kernel32.dll!VirtualAlloc @ 0x18059DA12 | call qword ptr [rip + 0x50d7a28] | FUNC=0x59D860-0x59DAAF
+IAT kernel32.dll!ReadFile @ 0x1805BEA67 | call qword ptr [rip + 0x50b6733] | FUNC=0x5BE980-0x5BEB7B
+IAT kernel32.dll!ReadFile @ 0x1805BEC46 | call qword ptr [rip + 0x50b6554] | FUNC=0x5BEB7C-0x5BEEAB
+IAT kernel32.dll!ReadFile @ 0x1805BF2BD | call qword ptr [rip + 0x50b5edd] | FUNC=0x5BEFCC-0x5BF42B
+IAT kernel32.dll!CreateFileW @ 0x1805C0202 | call qword ptr [rip + 0x50b5160] | FUNC=0x5C00EC-0x5C04FF
+IAT kernel32.dll!CreateFileW @ 0x1805C0260 | call qword ptr [rip + 0x50b5102] | FUNC=0x5C00EC-0x5C04FF
+IAT kernel32.dll!CreateFileW @ 0x1805C0480 | call qword ptr [rip + 0x50b4ee2] | FUNC=0x5C00EC-0x5C04FF
+IAT kernel32.dll!VirtualProtect @ 0x1805C9F21 | call qword ptr [rip + 0x50ab4b1] | FUNC=0x5C9E04-0x5C9FB6
+IAT kernel32.dll!VirtualProtect @ 0x1805C9F52 | call qword ptr [rip + 0x50ab480] | FUNC=0x5C9E04-0x5C9FB6
+
+========== IMPORTANT IMPORTS ==========
+kernel32.dll!ReadFile | RVA=0x56751A0 | VA=0x1856751A0
+kernel32.dll!UnmapViewOfFile | RVA=0x56752E8 | VA=0x1856752E8
+kernel32.dll!CreateFileMappingW | RVA=0x5675310 | VA=0x185675310
+kernel32.dll!MapViewOfFile | RVA=0x5675318 | VA=0x185675318
+kernel32.dll!CreateFileW | RVA=0x5675368 | VA=0x185675368
+kernel32.dll!VirtualProtect | RVA=0x56753D8 | VA=0x1856753D8
+kernel32.dll!VirtualAlloc | RVA=0x5675440 | VA=0x185675440
+advapi32.dll!CryptReleaseContext | RVA=0x5675008 | VA=0x185675008
+advapi32.dll!CryptGenRandom | RVA=0x5675010 | VA=0x185675010
+advapi32.dll!CryptAcquireContextW | RVA=0x5675018 | VA=0x185675018

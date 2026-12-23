@@ -1,0 +1,11 @@
+ANIIMO IMPORT TABLE
+kernel32.dll!ReadFile | RVA=0x56751A0 | VA=0x1856751A0
+kernel32.dll!UnmapViewOfFile | RVA=0x56752E8 | VA=0x1856752E8
+kernel32.dll!CreateFileMappingW | RVA=0x5675310 | VA=0x185675310
+kernel32.dll!MapViewOfFile | RVA=0x5675318 | VA=0x185675318
+kernel32.dll!CreateFileW | RVA=0x5675368 | VA=0x185675368
+kernel32.dll!VirtualProtect | RVA=0x56753D8 | VA=0x1856753D8
+kernel32.dll!VirtualAlloc | RVA=0x5675440 | VA=0x185675440
+advapi32.dll!CryptReleaseContext | RVA=0x5675008 | VA=0x185675008
+advapi32.dll!CryptGenRandom | RVA=0x5675010 | VA=0x185675010
+advapi32.dll!CryptAcquireContextW | RVA=0x5675018 | VA=0x185675018

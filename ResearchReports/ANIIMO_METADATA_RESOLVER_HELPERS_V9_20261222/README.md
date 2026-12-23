@@ -1,0 +1,3 @@
+# Aniimo metadata resolver helpers V9
+
+Read-only Capstone analysis of the metadata loader, mapping path, parser, typed-reference resolver and adjacent helpers. It disassembles explicit seed owners, extracts exact direct CALL edges from decoded instructions, then expands exactly one call-graph hop to owning functions found in the PE exception directory. It does not scan raw E8 byte patterns. Expansion is capped at 128 unique function owners. The runner preserves unrelated untracked local files, blocks tracked modifications, enforces the 100,000,000-byte file limit, pushes, verifies local/remote HEAD equality, and copies the concise summary with clip.exe.

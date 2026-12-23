@@ -1,0 +1,55 @@
+ANIIMO V28 PRE-EXECUTION VALIDATION
+DATE=2026-12-23
+STATUS=PASS
+SCOPE=Python syntax/compile validation plus static cross-check of the pre-existing evidence that guards V28 addressing assumptions.
+THIS_DID_NOT_EXECUTE_THE_FULL_GAMEASSEMBLY_SCAN=True
+
+[EXACT SOURCE VERSIONS]
+ANALYZER_PATH=ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/aniimo_v28_icall_signature_cache_trace.py
+ANALYZER_BLOB_SHA=8ddfcee16df608823824d72f03624483427194aa
+RUNNER_PATH=ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/RUN_ANIIMO_V28.ps1
+RUNNER_BLOB_SHA=0a06135ebff6684a336c281f2db1e407246191fc
+VALIDATION_WORKFLOW=.github/workflows/aniimo-v28-validation.yml
+WORKFLOW_BLOB_SHA=b0ef759d29e2f57f9a97be125046125609918f60
+VALIDATION_COMMIT=2985caedc5a2d4cfcaf6f08f2ba5e40bf12ed596
+ACTIONS_RUN_ID=51249677390
+ACTIONS_RUN_URL=https://github.com/voidboys322-debug/Aniimo-Research/actions/runs/51249677390
+ACTIONS_JOB_ID=158305733501
+ACTIONS_CONCLUSION=success
+PYTHON_VERSION=3.11.18
+
+[CI OUTPUT]
+PYTHON_SYNTAX=PASS
+V25_TARGET_STRINGS=4/4
+V26_NATIVE_RIP_XREFS=4/4
+V27_KNOWN_ANCHOR_RESOLVER_CALLS=2
+V28_VALIDATION=PASS
+
+[ADDRESSING ANCHOR]
+OWNER_RVA=0x8799C0
+EXPECTED_RESOLVER_TARGET=0x586220
+OBSERVED_RESOLVER_CALLS=2
+CALL_SITES=0x8799E0;0x879A21
+CACHE_POINTER_STORE_SITES=0x8799EE;0x879A2F
+This confirms the anchor guard currently used by V28: at least two resolver calls in this owner.
+
+[FOUR TERRAIN VIRTUAL-TEXTURE LABELS]
+V25_CELL=0x700CC48 LABEL=TerrainHeightCache-FromTerrain
+V26_OWNER=0x1F04E20 V26_SITE=0x1F050EE XREF=RIP_READ
+V25_CELL=0x700CC28 LABEL=TerrainNormalCache-FromTerrain
+V26_OWNER=0x1F04E20 V26_SITE=0x1F0510A XREF=RIP_READ
+V25_CELL=0x700CB58 LABEL=TerrainHeightCache-FromVT
+V26_OWNER=0x1F06AB0 V26_SITE=0x1F073DE XREF=RIP_READ
+V25_CELL=0x700CB40 LABEL=TerrainNormalCache-FromVT
+V26_OWNER=0x1F06AB0 V26_SITE=0x1F073F9 XREF=RIP_READ
+
+[INTERPRETATION]
+- The previous Python indentation failures in V28 are now caught by a persistent Python 3.11 GitHub Actions syntax/compile check.
+- The V28 anchor assertion is supported by V27 disassembly, with two actual calls to the IL2CPP icall resolver.
+- The four terrain/VT assertions are supported by one direct RIP_READ xref per label in the V26 native-xref CSV.
+- The current V28 analyzer and runner were not edited in this validation pass; only a CI workflow was added.
+- This test does not prove that any cache release/reload function is safe. The actual full V28 scan must still map native callers, callers' side effects, and any disk-writing/deletion paths.
+- No game process was opened, no game memory was written, and no game file or cache was modified.
+
+[NEXT STEP]
+The local V28 runner now has a verified AST syntax preflight and publishes its output to this repository. Run it once from the user's local clone; then inspect the published V28 reports for real native cache/reload call paths.

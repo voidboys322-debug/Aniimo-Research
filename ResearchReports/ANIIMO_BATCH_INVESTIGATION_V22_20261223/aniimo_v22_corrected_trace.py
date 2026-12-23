@@ -8,7 +8,8 @@ DLL_SHA_EXPECTED="74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd2
 META_SHA_EXPECTED="213773df1df2feaba74e75252a5823a3fa3a26e161ed6798935054ce9e60ddff"
 CALLER_RVA=0x1C49BE0
 WRAPPER_RVA=0x4451050
-EXPECTED_CELLS=[0x6FCB228,0x6FCB2A8,0x6FCB2B8,0x6FCB2C8,0x6FCB2D8]
+# Call order in caller 0x1C49BE0: D70, D91, DB2, DD3, DF4.
+EXPECTED_CELLS=[0x6FCB2A8,0x6FCB2B8,0x6FCB2C8,0x6FCB2D8,0x6FCB228]
 RELEVANT=re.compile(r"grass|foliage|density|cull|lod|vegetation|weather|variation|fade|terrain|detail",re.I)
 NAME_RX=re.compile(r'"name"\s*:\s*"([^"]+)"|(?:^|[\s,;])(_[A-Za-z][A-Za-z0-9_]{1,126})',re.M)
 TEXT_EXT={".json",".txt",".csv",".hlsl",".shader",".compute",".cginc",".md",".xml",".yaml",".yml",".asset",".uss",".html",".log"}

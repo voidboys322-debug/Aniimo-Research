@@ -42,7 +42,7 @@ TOKENS=[
  b"VegetationCull",b"_DensityScale",b"_FadeCurve",b"terrainDetailDensityScale",
  b"detailObjectDensity",b"GenerateCount",b"SegmentGrassInstanceDataGenerator",
  b"Initialize_Grass",b"Update_Grass",b"FoliageVoxelParticles",b"ComputeShader",
- b"SetFloat",b"Grass",b"Vegetation",b"Foliage",b"CullDistance",b"LodInfos",
+ b"SetFloat",b"Grass",b"grass",b"Vegetation",b"Foliage",b"CullDistance",b"LodInfos",
  b"QualitySettings",b"TerrainDetail"
 ]
 RELEVANT=re.compile(r"VEGETATION|GRASS|FOLIAGE|DENSITY|DENSITYSCALE|DETAILOBJECT|COMPUTE_SHADER|TERRAIN_DETAIL|GENERATECOUNT|CULL",re.I)
@@ -258,7 +258,7 @@ def main():
        "FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,"INDIRECT_CALLS_OR_JUMPS=%d"%indirect,
        "WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"ELAPSED_SECONDS=%.1f"%elapsed,
        "V15_POINTER_ROWS=%d"%len(pointer_rows),"V15_METHOD_SLOT_CELLS=%d"%len(method_slots),
-       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
+       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
        "V17_OWNER_SEEDS=%d"%len(v17_owners),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),
        "UNIQUE_OWNERS=%d"%len(byowner),"DIRECT_CALLS=%d"%sum(n for (k,r),n in bytarget.items() if k=="DIRECT_CALL"),
        "RIP_ADDRESSES=%d"%sum(n for (k,r),n in bytarget.items() if k=="RIP_ADDRESS"),
@@ -465,7 +465,7 @@ def main():
  "STRING_OCCURRENCES_METADATA=%d"%len(meta_hits),"ASSET_TEXT_FILES=%d"%asset_files,
  "REFLECTION_FILES=%d"%reflection_count,"ASSET_TEXT_HITS=%d"%asset_hits,"ASSET_BINARY_HITS=%d"%binary_hits,
  "REPORT_BYTES_TOTAL=%d"%out_bytes,"READ_ONLY=True","FULL_FUNCTION_RESCAN_ONCE=True",
- "STAGES=PRIOR_REPORTS+STRING_INDEX+METHOD_SLOT_POINTERS+SETFLOAT_CELL_TRACE+FULL_XREF+SHADER_REFLECTION+ASSET_TEXT+METADATA_STRINGS+GAME_RESOURCE_FILENAMES",
+ "STAGES=PRIOR_REPORTS+STRING_INDEX+METHOD_SLOT_POINTERS+SETFLOAT_CELL_TRACE+FULL_XREF+SHADER_REFLECTION+ASSET_TEXT+METADATA_STRINGS+GAME_RESOURCE_FILENAMES+PLAYER_LOG",
  "",
  "INTERPRETATION: _DensityScale is confirmed in VegetationCull $Globals at byte offset 32.",
  "INTERPRETATION: caller 0x1C49BE0 statically invokes ComputeShader.SetFloat five times; V20 traces each associated RIP data cell.",

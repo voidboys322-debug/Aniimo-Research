@@ -270,7 +270,7 @@ def main():
   fn=fmap_custom.get(owner)
   if not fn: continue
   a,b,off=fn
-  owner_lines=["\\nOWNER=0x%X END=0x%X SIZE=%d TARGET_XREFS=%d"%(owner,b,b-a,len(custom_by_owner[owner]))]
+  owner_lines=["\nOWNER=0x%X END=0x%X SIZE=%d TARGET_XREFS=%d"%(owner,b,b-a,len(custom_by_owner[owner]))]
   seen=set()
   for row in sorted(custom_by_owner[owner],key=lambda x:(x[2],x[0])):
    target,_,site,kind,mn,ops,callsite,callreg=row
@@ -292,7 +292,7 @@ def main():
   n=sum(len(x)+1 for x in owner_lines)
   if cchars+n>22000000: custom_detail.append("CUSTOM_DETAIL_TRUNCATED_AT_LIMIT"); break
   custom_detail.extend(owner_lines); cchars+=n
- with open(custom_detail_path,"w",encoding="utf-8") as df: df.write("\\n".join(custom_detail)+"\\n")
+ with open(custom_detail_path,"w",encoding="utf-8") as df: df.write("\n".join(custom_detail)+"\n")
  target_summary_path=os.path.join(out,"07_CACHE_RELOAD_TARGET_SUMMARY_V28.txt")
  target_counts=collections.Counter(row[0] for row in custom_xref_rows)
  target_owners=collections.defaultdict(set); target_calls=collections.Counter()
@@ -311,7 +311,7 @@ def main():
   vals=sorted(set(custom_targets[row[0]] for row in custom_by_owner[owner]))
   tlines.append("OWNER=0x%X XREFS=%d TARGETS=%s"%(owner,custom_owner_counts[owner]," | ".join(vals)))
  tlines += ["","INTERPRETATION=String xrefs identify code that references resource/cache labels; they do not alone prove a safe unload call or disk-file deletion.","NEXT=Use owner disassembly and call relationships to distinguish memory release, cache-policy changes, file-cache deletion, and actual reload paths."]
- with open(target_summary_path,"w",encoding="utf-8") as tf: tf.write("\\n".join(tlines)+"\\n")
+ with open(target_summary_path,"w",encoding="utf-8") as tf: tf.write("\n".join(tlines)+"\n")
  ranked=sorted(high,key=lambda o:(0 if any(re.search(r"segmentgrass|generatecount|_vegetationvisibility|densityscale|plantspawn|foliagevoxel",s,re.I) for _,s,*_ in strings.get(o,[])) else 1,o))
  candidates=set(joint)
  for owner in ranked:
@@ -380,7 +380,7 @@ def main():
   sf.write("PASS1_INSTRUCTIONS=%d\nPASS1_DECODE_ERRORS=%d\n"%(decoded,errors))
   sf.write("RESOLVER_SITES=%d\nUNIQUE_SIGNATURES=%d\nCACHE_CELLS=%d\n"%(len(resolver_rows),len(sig_counts),len(cache_cells)))
   sf.write("PASS2_INSTRUCTIONS=%d\nPASS2_DECODE_ERRORS=%d\nCACHE_REFERENCE_ROWS=%d\n"%(decoded2,errors2,len(cache_rows)))
-  sf.write("CUSTOM_TARGET_STRINGS=%d\\nCUSTOM_XREF_ROWS=%d\\nCUSTOM_XREF_OWNERS=%d\\n"%(len(custom_targets),len(custom_xref_rows),len(custom_by_owner)))
+  sf.write("CUSTOM_TARGET_STRINGS=%d\nCUSTOM_XREF_ROWS=%d\nCUSTOM_XREF_OWNERS=%d\n"%(len(custom_targets),len(custom_xref_rows),len(custom_by_owner)))
   sf.write("DIRECT_WRAPPER_CALLS=%d\nV26_JOINT_OWNERS=%d\nV26_HIGH_SIGNAL_OWNERS=%d\nDETAIL_OWNERS=%d\n"%(len(wrapper_rows),len(joint),len(high),len(candidates)))
   sf.write("PASS1_SECONDS=%.1f\nPASS2_SECONDS=%.1f\n"%(pass1_time,pass2_time))
   for name,p in (("API_REPORT",api_report),("DETAIL_REPORT",detail_path),("CACHE_RELOAD_DETAIL",custom_detail_path),("CACHE_RELOAD_SUMMARY",target_summary_path),("RESOLVER_CSV",res_csv),("CACHE_CSV",cache_csv),("WRAPPER_CSV",wrap_csv),("CUSTOM_XREF_CSV",custom_csv)):
@@ -391,4 +391,5 @@ def main():
  with open(summary,"r",encoding="utf-8") as sf: print(sf.read(),end="")
 
 if __name__=="__main__": main()
+
 

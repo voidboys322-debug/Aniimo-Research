@@ -66,7 +66,7 @@ def main():
         Path(repo)/"ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433",
         Path(v20)]
  names=set()
- rx=re.compile(r'"name"\\s*:\\s*"([^"]+)"|(?:^|[\\s,;])(_[A-Za-z][A-Za-z0-9_]+)',re.M)
+ rx=re.compile(r'"name"\s*:\s*"([^"]+)"|(?:^|[\s,;])(_[A-Za-z][A-Za-z0-9_]+)',re.M)
  for root in roots:
   if not root.exists(): continue
   for p in root.rglob("*"):

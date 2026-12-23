@@ -1,0 +1,38 @@
+ANIIMO BATCH CROSS-CORRELATION V11
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+IMAGE_BASE=0x180000000
+METADATA_SEED_OWNERS=38
+METADATA_GRAPH_OWNERS=173
+PE_IMPORTS=238
+FOCUSED_STRINGS=631
+LOCAL_HLSL_DENSITY_HITS=16
+
+
+[PRIORITIZED INVESTIGATION TARGETS]
+1. Trace 0x55CBE0 -> 0x565C40 and its helpers: this is the parser/value-decoding path reached from the metadata initializer.
+2. Trace 0x58EA9D -> 0x58FB30 / 0x58F5D0: lazy reference cache and typed-reference resolution.
+3. Trace 0x59D360 / 0x59D860 with 0x554940: file mapping and mapped-view lifecycle; distinguish mapping from post-map transformation.
+4. Trace 0x5E3500 / 0x5E3BA0 callers: memory copy/fill helpers; determine whether operations are plain copies, field conversion or a transform.
+5. Vegetation: identify runtime writes to VegetationCull _DensityScale; shader report proves consumption but not setter.
+6. Check imports for crypto/compression evidence; absence of imported APIs is not proof against custom/static implementations.
+
+[AUTOMATED CROSS-REPORT SIGNALS]
+CryptDecrypt IMPORT_MATCHES=0 
+BCryptDecrypt IMPORT_MATCHES=0 
+CryptAcquireContext IMPORT_MATCHES=1 ADVAPI32.dll!CryptAcquireContextW
+CryptGenRandom IMPORT_MATCHES=1 ADVAPI32.dll!CryptGenRandom
+RtlDecompress IMPORT_MATCHES=0 
+LZ4 IMPORT_MATCHES=0 
+ZSTD IMPORT_MATCHES=0 
+MapViewOfFile IMPORT_MATCHES=2 KERNEL32.dll!UnmapViewOfFile;KERNEL32.dll!MapViewOfFile
+CreateFileMappingW IMPORT_MATCHES=1 KERNEL32.dll!CreateFileMappingW
+VirtualAlloc IMPORT_MATCHES=1 KERNEL32.dll!VirtualAlloc
+ReadFile IMPORT_MATCHES=1 KERNEL32.dll!ReadFile
+SetComputeFloatParam IMPORT_MATCHES=0 
+SetComputeFloatParams IMPORT_MATCHES=0 
+SetFloat IMPORT_MATCHES=0 
+
+[NEXT-STEP DECISION RULES]
+Do not label metadata as encrypted unless a reversible transform, key schedule, crypto primitive, or runtime plaintext transition is demonstrated.
+Do not edit GameAssembly.dll, global-metadata.dat, bundles, or original game assets. All modules are read-only.
+Use the callgraph report to select a narrow next function set; do not launch another unbounded byte-pattern scan.

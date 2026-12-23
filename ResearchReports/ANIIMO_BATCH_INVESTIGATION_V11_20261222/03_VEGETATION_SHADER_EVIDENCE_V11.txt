@@ -1,0 +1,582 @@
+ANIIMO BATCH VEGETATION SHADER EVIDENCE V11
+DLL_SIZE=127854976
+
+[KNOWN GAMEASSEMBLY STRINGS]
+.rdata RVA=0x59790A0 VA=0x1859790A0 UnityEngine.Animation::get_cullingType()
+.rdata RVA=0x59790D0 VA=0x1859790D0 UnityEngine.Animation::set_cullingType(UnityEngine.AnimationCullingType)
+.rdata RVA=0x597AD40 VA=0x18597AD40 UnityEngine.Animator::get_cullingMode()
+.rdata RVA=0x597AD70 VA=0x18597AD70 UnityEngine.Animator::set_cullingMode(UnityEngine.AnimatorCullingMode)
+.rdata RVA=0x597B730 VA=0x18597B730 UnityEngine.Animator::SetFloatString(System.String,System.Single)
+.rdata RVA=0x597B778 VA=0x18597B778 UnityEngine.Animator::SetFloatID(System.Int32,System.Single)
+.rdata RVA=0x597C080 VA=0x18597C080 UnityEngine.Animator::OnCullingModeChanged()
+.rdata RVA=0x597C250 VA=0x18597C250 UnityEngine.Animator::SetFloatStringDamp(System.String,System.Single,System.Single,System.Single)
+.rdata RVA=0x597C2C0 VA=0x18597C2C0 UnityEngine.Animator::SetFloatIDDamp(System.Int32,System.Single,System.Single,System.Single)
+.rdata RVA=0x5981C20 VA=0x185981C20 UnityEngine.Animations.AnimatorControllerPlayable::SetFloatString(UnityEngine.Playables.PlayableHandle&,System.String,System.Single)
+.rdata RVA=0x5981CB0 VA=0x185981CB0 UnityEngine.Animations.AnimatorControllerPlayable::SetFloatID(UnityEngine.Playables.PlayableHandle&,System.Int32,System.Single)
+.rdata RVA=0x5986630 VA=0x185986630 UnityEngine.ConsoleVariableBindings::TrySetFloat(System.String,System.Single,System.String&)
+.rdata RVA=0x598A6F0 VA=0x18598A6F0 UnityEngine.Camera::get_layerCullSpherical()
+.rdata RVA=0x598A720 VA=0x18598A720 UnityEngine.Camera::set_layerCullSpherical(System.Boolean)
+.rdata RVA=0x598A7C8 VA=0x18598A7C8 UnityEngine.Camera::get_overrideSceneCullingMask()
+.rdata RVA=0x598A800 VA=0x18598A800 UnityEngine.Camera::set_overrideSceneCullingMask(System.UInt64)
+.rdata RVA=0x598A948 VA=0x18598A948 UnityEngine.Camera::get_cullingMask()
+.rdata RVA=0x598A970 VA=0x18598A970 UnityEngine.Camera::set_cullingMask(System.Int32)
+.rdata RVA=0x598B188 VA=0x18598B188 UnityEngine.Camera::get_sceneCullingMask()
+.rdata RVA=0x598B1B8 VA=0x18598B1B8 UnityEngine.Camera::GetLayerCullDistances()
+.rdata RVA=0x598B1E8 VA=0x18598B1E8 UnityEngine.Camera::SetLayerCullDistances(System.Single[])
+.rdata RVA=0x598B228 VA=0x18598B228 UnityEngine.Camera::get_useOcclusionCulling()
+.rdata RVA=0x598B258 VA=0x18598B258 UnityEngine.Camera::set_useOcclusionCulling(System.Boolean)
+.rdata RVA=0x598B298 VA=0x18598B298 UnityEngine.Camera::ResetCullingMatrix()
+.rdata RVA=0x598C310 VA=0x18598C310 UnityEngine.Camera::GetCullingParameters_Internal(UnityEngine.Camera,System.Boolean,UnityEngine.Rendering.ScriptableCullingParameters&,System.Int32)
+.rdata RVA=0x598C490 VA=0x18598C490 UnityEngine.Camera::get_cullingMatrix_Injected(UnityEngine.Matrix4x4&)
+.rdata RVA=0x598C4E0 VA=0x18598C4E0 UnityEngine.Camera::set_cullingMatrix_Injected(UnityEngine.Matrix4x4&)
+.rdata RVA=0x598FBF0 VA=0x18598FBF0 UnityEngine.QualitySettings::get_softVegetation()
+.rdata RVA=0x598FC30 VA=0x18598FC30 UnityEngine.QualitySettings::set_softVegetation(System.Boolean)
+.rdata RVA=0x5990090 VA=0x185990090 UnityEngine.QualitySettings::set_terrainTreeDistance(System.Single)
+.rdata RVA=0x59900D8 VA=0x1859900D8 UnityEngine.QualitySettings::get_terrainBillboardStart()
+.rdata RVA=0x5990120 VA=0x185990120 UnityEngine.QualitySettings::set_terrainBillboardStart(System.Single)
+.rdata RVA=0x5990168 VA=0x185990168 UnityEngine.QualitySettings::get_terrainFadeLength()
+.rdata RVA=0x59901A0 VA=0x1859901A0 UnityEngine.QualitySettings::set_terrainFadeLength(System.Single)
+.rdata RVA=0x59901E8 VA=0x1859901E8 UnityEngine.QualitySettings::get_terrainMaxTrees()
+.rdata RVA=0x5990220 VA=0x185990220 UnityEngine.QualitySettings::set_terrainMaxTrees(System.Single)
+.rdata RVA=0x59902A0 VA=0x1859902A0 UnityEngine.QualitySettings::set_terrainPixelError(System.Single)
+.rdata RVA=0x59902E8 VA=0x1859902E8 UnityEngine.QualitySettings::get_terrainDetailDensityScale()
+.rdata RVA=0x5990330 VA=0x185990330 UnityEngine.QualitySettings::set_terrainDetailDensityScale(System.Single)
+.rdata RVA=0x5990380 VA=0x185990380 UnityEngine.QualitySettings::get_terrainBasemapDistance()
+.rdata RVA=0x59903C0 VA=0x1859903C0 UnityEngine.QualitySettings::set_terrainBasemapDistance(System.Single)
+.rdata RVA=0x5990408 VA=0x185990408 UnityEngine.QualitySettings::get_terrainDetailDistance()
+.rdata RVA=0x5990450 VA=0x185990450 UnityEngine.QualitySettings::set_terrainDetailDistance(System.Single)
+.rdata RVA=0x5990498 VA=0x185990498 UnityEngine.QualitySettings::get_terrainTreeDistance()
+.rdata RVA=0x5990650 VA=0x185990650 UnityEngine.QualitySettings::get_terrainQualityOverrides()
+.rdata RVA=0x5990690 VA=0x185990690 UnityEngine.QualitySettings::set_terrainQualityOverrides(UnityEngine.TerrainQualityOverrides)
+.rdata RVA=0x59906F0 VA=0x1859906F0 UnityEngine.QualitySettings::get_terrainPixelError()
+.rdata RVA=0x5992E30 VA=0x185992E30 UnityEngine.MaterialPropertyBlock::SetFloatArrayImpl(System.Int32,System.Single[],System.Int32)
+.rdata RVA=0x59931A0 VA=0x1859931A0 UnityEngine.MaterialPropertyBlock::SetFloatImpl(System.Int32,System.Single)
+.rdata RVA=0x5994B58 VA=0x185994B58 UnityEngine.RenderSettings::get_fogDensity()
+.rdata RVA=0x5994B88 VA=0x185994B88 UnityEngine.RenderSettings::set_fogDensity(System.Single)
+.rdata RVA=0x5995BC0 VA=0x185995BC0 UnityEngine.Shader::SetGlobalBufferImpl(System.Int32,UnityEngine.ComputeBuffer)
+.rdata RVA=0x5995C70 VA=0x185995C70 UnityEngine.Shader::SetGlobalConstantBufferImpl(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)
+.rdata RVA=0x59970A0 VA=0x1859970A0 UnityEngine.Material::SetConstantBufferImpl(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)
+.rdata RVA=0x5997230 VA=0x185997230 UnityEngine.Material::SetFloatArrayImpl(System.Int32,System.Single[],System.Int32)
+.rdata RVA=0x5997428 VA=0x185997428 UnityEngine.Material::SetFloatImpl(System.Int32,System.Single)
+.rdata RVA=0x5997550 VA=0x185997550 UnityEngine.Material::SetBufferImpl(System.Int32,UnityEngine.ComputeBuffer)
+.rdata RVA=0x59976D8 VA=0x1859976D8 UnityEngine.Material::ComputeCRC()
+.rdata RVA=0x5998478 VA=0x185998478 UnityEngine.Light::get_useViewFrustumForShadowCasterCull()
+.rdata RVA=0x59984C0 VA=0x1859984C0 UnityEngine.Light::set_useViewFrustumForShadowCasterCull(System.Boolean)
+.rdata RVA=0x5998ED8 VA=0x185998ED8 UnityEngine.Light::get_layerShadowCullDistances()
+.rdata RVA=0x5998F10 VA=0x185998F10 UnityEngine.Light::set_layerShadowCullDistances(System.Single[])
+.rdata RVA=0x5998F80 VA=0x185998F80 UnityEngine.Light::get_cullingMask()
+.rdata RVA=0x5998FA8 VA=0x185998FA8 UnityEngine.Light::set_cullingMask(System.Int32)
+.rdata RVA=0x59992B0 VA=0x1859992B0 UnityEngine.SkinnedMeshRenderer::SetDisableCulling(System.Boolean)
+.rdata RVA=0x59992F8 VA=0x1859992F8 UnityEngine.SkinnedMeshRenderer::GetDisableCulling()
+.rdata RVA=0x59A2228 VA=0x1859A2228 UnityEngine.VegetationMultiDraw::DisposeImpl()
+.rdata RVA=0x59A2260 VA=0x1859A2260 UnityEngine.VegetationMultiDraw::SetMeshIndexList(System.Int32[],System.Int32)
+.rdata RVA=0x59A22B0 VA=0x1859A22B0 UnityEngine.VegetationMultiDraw::SetSubMeshIndexList(System.Int32[],System.Int32)
+.rdata RVA=0x59A2310 VA=0x1859A2310 UnityEngine.VegetationMultiDraw::SetMaterialIndexList(System.Int32[],System.Int32)
+.rdata RVA=0x59A2370 VA=0x1859A2370 UnityEngine.VegetationMultiDraw::SetBoundsList(UnityEngine.Vector3[],UnityEngine.Vector3[],System.Int32)
+.rdata RVA=0x59A23E0 VA=0x1859A23E0 UnityEngine.Hash128::ComputeFromString(System.String,UnityEngine.Hash128&)
+.rdata RVA=0x59A2430 VA=0x1859A2430 UnityEngine.Hash128::ComputeFromPtr(System.IntPtr,System.Int32,System.Int32,System.Int32,UnityEngine.Hash128&)
+.rdata RVA=0x59A2780 VA=0x1859A2780 UnityEngine.VegetationMultiDraw::Init()
+.rdata RVA=0x59A3D50 VA=0x1859A3D50 UnityEngine.PlayerPrefs::TrySetFloat(System.String,System.Single)
+.rdata RVA=0x59A6FC8 VA=0x1859A6FC8 UnityEngine.GameObject::get_sceneCullingMask()
+.rdata RVA=0x59A79B0 VA=0x1859A79B0 UnityEngine.ComputeShader::SetVectorArray(System.Int32,UnityEngine.Vector4[])
+.rdata RVA=0x59A7A00 VA=0x1859A7A00 UnityEngine.ComputeShader::SetMatrixArray(System.Int32,UnityEngine.Matrix4x4[])
+.rdata RVA=0x59A7A50 VA=0x1859A7A50 UnityEngine.ComputeShader::SetTexture(System.Int32,System.Int32,UnityEngine.Texture,System.Int32)
+.rdata RVA=0x59A7AC0 VA=0x1859A7AC0 UnityEngine.ComputeShader::SetRenderTexture(System.Int32,System.Int32,UnityEngine.RenderTexture,System.Int32,UnityEngine.Rendering.RenderTextureSubElement)
+.rdata RVA=0x59A7B60 VA=0x1859A7B60 UnityEngine.ComputeShader::SetTextureFromGlobal(System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59A7BC0 VA=0x1859A7BC0 UnityEngine.ComputeShader::Internal_SetBuffer(System.Int32,System.Int32,UnityEngine.ComputeBuffer)
+.rdata RVA=0x59A7C30 VA=0x1859A7C30 UnityEngine.ComputeShader::Internal_SetGraphicsBuffer(System.Int32,System.Int32,UnityEngine.GraphicsBuffer)
+.rdata RVA=0x59A7CA0 VA=0x1859A7CA0 UnityEngine.ComputeShader::SetConstantComputeBuffer(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)
+.rdata RVA=0x59A7D20 VA=0x1859A7D20 UnityEngine.ComputeBuffer::DestroyBuffer(UnityEngine.ComputeBuffer)
+.rdata RVA=0x59A7D70 VA=0x1859A7D70 UnityEngine.ComputeBuffer::InternalSetNativeData(System.IntPtr,System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59A7DE8 VA=0x1859A7DE8 UnityEngine.ComputeShader::FindKernel(System.String)
+.rdata RVA=0x59A7E20 VA=0x1859A7E20 UnityEngine.ComputeShader::HasKernel(System.String)
+.rdata RVA=0x59A7E60 VA=0x1859A7E60 UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)
+.rdata RVA=0x59A7EA0 VA=0x1859A7EA0 UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)
+.rdata RVA=0x59A7EE0 VA=0x1859A7EE0 UnityEngine.ComputeShader::SetFloatArray(System.Int32,System.Single[])
+.rdata RVA=0x59A7F30 VA=0x1859A7F30 UnityEngine.ComputeShader::SetIntArray(System.Int32,System.Int32[])
+.rdata RVA=0x59A8370 VA=0x1859A8370 UnityEngine.ComputeBuffer::InitBuffer(System.Int32,System.Int32,UnityEngine.ComputeBufferType,UnityEngine.ComputeBufferMode)
+.rdata RVA=0x59A88E0 VA=0x1859A88E0 UnityEngine.ComputeShader::EnableLocalKeyword_Injected(UnityEngine.Rendering.LocalKeyword&)
+.rdata RVA=0x59A8940 VA=0x1859A8940 UnityEngine.ComputeShader::DisableLocalKeyword_Injected(UnityEngine.Rendering.LocalKeyword&)
+.rdata RVA=0x59A89A0 VA=0x1859A89A0 UnityEngine.ComputeShader::SetLocalKeyword_Injected(UnityEngine.Rendering.LocalKeyword&,System.Boolean)
+.rdata RVA=0x59A8A10 VA=0x1859A8A10 UnityEngine.ComputeShader::IsLocalKeywordEnabled_Injected(UnityEngine.Rendering.LocalKeyword&)
+.rdata RVA=0x59A8B58 VA=0x1859A8B58 UnityEngine.ComputeShader::IsSupported(System.Int32)
+.rdata RVA=0x59A8B90 VA=0x1859A8B90 UnityEngine.ComputeShader::GetShaderKeywords()
+.rdata RVA=0x59A8BC0 VA=0x1859A8BC0 UnityEngine.ComputeShader::SetShaderKeywords(System.String[])
+.rdata RVA=0x59A8C00 VA=0x1859A8C00 UnityEngine.ComputeShader::GetEnabledKeywords()
+.rdata RVA=0x59A8C30 VA=0x1859A8C30 UnityEngine.ComputeShader::SetEnabledKeywords(UnityEngine.Rendering.LocalKeyword[])
+.rdata RVA=0x59A8C90 VA=0x1859A8C90 UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+.rdata RVA=0x59A8CF0 VA=0x1859A8CF0 UnityEngine.ComputeShader::SetMatrix_Injected(System.Int32,UnityEngine.Matrix4x4&)
+.rdata RVA=0x59A8D50 VA=0x1859A8D50 UnityEngine.ComputeShader::get_keywordSpace_Injected(UnityEngine.Rendering.LocalKeywordSpace&)
+.rdata RVA=0x59A8DB0 VA=0x1859A8DB0 UnityEngine.ComputeShader::SetConstantGraphicsBuffer(System.Int32,UnityEngine.GraphicsBuffer,System.Int32,System.Int32)
+.rdata RVA=0x59A8E30 VA=0x1859A8E30 UnityEngine.ComputeShader::GetKernelThreadGroupSizes(System.Int32,System.UInt32&,System.UInt32&,System.UInt32&)
+.rdata RVA=0x59A8EA0 VA=0x1859A8EA0 UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59A8F00 VA=0x1859A8F00 UnityEngine.ComputeShader::Internal_DispatchIndirect(System.Int32,UnityEngine.ComputeBuffer,System.UInt32)
+.rdata RVA=0x59A8F70 VA=0x1859A8F70 UnityEngine.ComputeShader::Internal_DispatchIndirectGraphicsBuffer(System.Int32,UnityEngine.GraphicsBuffer,System.UInt32)
+.rdata RVA=0x59A8FF0 VA=0x1859A8FF0 UnityEngine.ComputeShader::EnableKeyword(System.String)
+.rdata RVA=0x59A9028 VA=0x1859A9028 UnityEngine.ComputeShader::DisableKeyword(System.String)
+.rdata RVA=0x59A9068 VA=0x1859A9068 UnityEngine.ComputeShader::IsKeywordEnabled(System.String)
+.rdata RVA=0x59A9AA0 VA=0x1859A9AA0 UnityEngine.SystemInfo::SupportsComputeShaders()
+.rdata RVA=0x59A9E50 VA=0x1859A9E50 UnityEngine.SystemInfo::GetMaxComputeWorkGroupSize()
+.rdata RVA=0x59A9E88 VA=0x1859A9E88 UnityEngine.SystemInfo::GetMaxComputeWorkGroupSizeX()
+.rdata RVA=0x59A9EC0 VA=0x1859A9EC0 UnityEngine.SystemInfo::GetMaxComputeWorkGroupSizeY()
+.rdata RVA=0x59A9EF8 VA=0x1859A9EF8 UnityEngine.SystemInfo::GetMaxComputeWorkGroupSizeZ()
+.rdata RVA=0x59A9F30 VA=0x1859A9F30 UnityEngine.SystemInfo::GetComputeSubGroupSize()
+.rdata RVA=0x59A9F68 VA=0x1859A9F68 UnityEngine.SystemInfo::SupportsAsyncCompute()
+.rdata RVA=0x59AA1D0 VA=0x1859AA1D0 UnityEngine.SystemInfo::MaxComputeBufferInputsCompute()
+.rdata RVA=0x59AA4A0 VA=0x1859AA4A0 UnityEngine.SystemInfo::MaxComputeBufferInputsVertex()
+.rdata RVA=0x59AA4D8 VA=0x1859AA4D8 UnityEngine.SystemInfo::MaxComputeBufferInputsFragment()
+.rdata RVA=0x59AA518 VA=0x1859AA518 UnityEngine.SystemInfo::MaxComputeBufferInputsGeometry()
+.rdata RVA=0x59AA558 VA=0x1859AA558 UnityEngine.SystemInfo::MaxComputeBufferInputsDomain()
+.rdata RVA=0x59AA590 VA=0x1859AA590 UnityEngine.SystemInfo::MaxComputeBufferInputsHull()
+.rdata RVA=0x59ABB50 VA=0x1859ABB50 UnityEngine.RectTransform::HasCullingGeometryChanged()
+.rdata RVA=0x59B1490 VA=0x1859B1490 UnityEngine.Rendering.CommandBuffer2::Internal_CaptureMultiDrawIndirectVegetation(UnityEngine.ManagedObjectTable,UnityEngine.VegetationMultiDraw,System.IntPtr,S
+.rdata RVA=0x59B1810 VA=0x1859B1810 UnityEngine.Rendering.CullingResults::FreeDynamicShadowCasterBoundsVsm(System.IntPtr)
+.rdata RVA=0x59B1870 VA=0x1859B1870 UnityEngine.Rendering.CullingResults::ComputeSpotShadowMatricesAndCullingPrimitives(System.IntPtr,System.Int32,UnityEngine.Matrix4x4&,UnityEngine.Matrix4x4&,Uni
+.rdata RVA=0x59B1940 VA=0x1859B1940 UnityEngine.Rendering.CullingResults::ComputePointShadowMatricesAndCullingPrimitives(System.IntPtr,System.Int32,UnityEngine.CubemapFace,System.Single,UnityEngin
+.rdata RVA=0x59B1A30 VA=0x1859B1A30 UnityEngine.Rendering.CullingResults::ComputeDirectionalShadowMatricesAndCullingPrimitives_Injected(System.IntPtr,System.Int32,System.Int32,System.Int32,UnityEn
+.rdata RVA=0x59B2210 VA=0x1859B2210 UnityEngine.Rendering.CullingResults::GetDynamicShadowCasterBoundsVsm(System.IntPtr,System.Int32,System.UInt32,System.IntPtr&,System.Int32&)
+.rdata RVA=0x59B26C0 VA=0x1859B26C0 UnityEngine.Rendering.LocalKeyword::GetComputeShaderKeywordCount(UnityEngine.ComputeShader)
+.rdata RVA=0x59B2720 VA=0x1859B2720 UnityEngine.Rendering.LocalKeyword::GetComputeShaderKeywordIndex(UnityEngine.ComputeShader,System.String)
+.rdata RVA=0x59B2EF0 VA=0x1859B2EF0 UnityEngine.Rendering.ScriptableRenderContext::SyncShadowCulling_Internal_Injected(UnityEngine.Rendering.ScriptableRenderContext&)
+.rdata RVA=0x59B2F80 VA=0x1859B2F80 UnityEngine.Rendering.ScriptableRenderContext::CompleteCullingForSkinning_Internal_Injected(UnityEngine.Rendering.ScriptableRenderContext&)
+.rdata RVA=0x59B3330 VA=0x1859B3330 gine.Rendering.ComputeQueueType)
+.rdata RVA=0x59B3480 VA=0x1859B3480 UnityEngine.Rendering.ScriptableRenderContext::Internal_CullDirectionalBrgShadowCastersVsm(System.IntPtr,System.Int32,System.Int32,System.IntPtr,System.Int32)
+.rdata RVA=0x59B3670 VA=0x1859B3670 UnityEngine.Rendering.ScriptableRenderContext::Internal_Cull_Injected(UnityEngine.Rendering.ScriptableCullingParameters&,UnityEngine.Rendering.ScriptableRenderC
+.rdata RVA=0x59B3730 VA=0x1859B3730 UnityEngine.Rendering.ScriptableRenderContext::Internal_CullUI_Injected(UnityEngine.Rendering.ScriptableCullingParameters&,UnityEngine.Rendering.ScriptableRende
+.rdata RVA=0x59B6510 VA=0x1859B6510 UnityEngine.Experimental.Rendering.RayTracingShader::SetBuffer(System.Int32,UnityEngine.ComputeBuffer)
+.rdata RVA=0x59B65F0 VA=0x1859B65F0 UnityEngine.Experimental.Rendering.RayTracingShader::SetConstantComputeBuffer(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)
+.rdata RVA=0x59B69A0 VA=0x1859B69A0 UnityEngine.Experimental.Rendering.RayTracingShader::SetFloat(System.Int32,System.Single)
+.rdata RVA=0x59B6A60 VA=0x1859B6A60 UnityEngine.Experimental.Rendering.RayTracingShader::SetFloatArray(System.Int32,System.Single[])
+.rdata RVA=0x59BF1A0 VA=0x1859BF1A0 UnityEngine.ParticleSystem/MainModule::set_cullingMode_Injected(UnityEngine.ParticleSystem/MainModule&,UnityEngine.ParticleSystemCullingMode)
+.rdata RVA=0x59C3C20 VA=0x1859C3C20 UnityEngine.Physics::Query_ComputePenetrationV2_Injected(UnityEngine.Collider,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.GeneralColliderHandle&,Un
+.rdata RVA=0x59C3D10 VA=0x1859C3D10 UnityEngine.Physics::Query_ComputePenetration_Injected(UnityEngine.Collider,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Collider,UnityEngine.Vector
+.rdata RVA=0x59C3EA0 VA=0x1859C3EA0 UnityEngine.Physics::Query_ComputePenetrationV2_Handles_Injected(UnityEngine.GeneralColliderHandle&,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.Gen
+.rdata RVA=0x59C4B80 VA=0x1859C4B80 UnityEngine.Rigidbody::SetDensity(System.Single)
+.rdata RVA=0x59C8CD0 VA=0x1859C8CD0 UnityEngine.PhysicsScene::JobComputePenetration_Injected(UnityEngine.JobColliderHandle&,UnityEngine.Vector3&,UnityEngine.Quaternion&,UnityEngine.JobColliderHand
+.rdata RVA=0x59CA740 VA=0x1859CA740 UnityEngine.GeneralColliderHandle::get_terrainData_Injected(UnityEngine.GeneralColliderHandle&)
+.rdata RVA=0x59CB720 VA=0x1859CB720 UnityEngine.Rendering.MaskedOcclusionCullingCpp::GetRenderJobHandle_Injected(Unity.Jobs.JobHandle&)
+.rdata RVA=0x59CB790 VA=0x1859CB790 UnityEngine.Rendering.MaskedOcclusionCullingCpp::RenderOccludersBySdoc_Injected(UnityEngine.Rendering.ScriptableCullingParameters&,System.Int32,System.Int32,Sys
+.rdata RVA=0x59CB850 VA=0x1859CB850 UnityEngine.Rendering.MaskedOcclusionCullingCpp::ScheduleXBatchCullingJobLinear_Injected(Unity.Jobs.JobHandle&,System.Int32,UnityEngine.Bounds*,System.Int32,Sys
+.rdata RVA=0x59CB920 VA=0x1859CB920 UnityEngine.Rendering.MaskedOcclusionCullingCpp::ScheduleXBatchCullingJob_Injected(Unity.Jobs.JobHandle&,System.Int32,System.Int32*,UnityEngine.Bounds*,System.I
+.rdata RVA=0x59CB9F0 VA=0x1859CB9F0 UnityEngine.Rendering.MaskedOcclusionCullingCpp::ScheduleVegetationCullingJob16Bit_Injected(Unity.Jobs.JobHandle&,System.Int32,UnityEngine.Bounds*,System.UInt16
+.rdata RVA=0x59CBAB0 VA=0x1859CBAB0 UnityEngine.Rendering.MaskedOcclusionCullingCpp::GetViewTriangleCount()
+.rdata RVA=0x59CBB00 VA=0x1859CBB00 UnityEngine.Rendering.MaskedOcclusionCullingCpp::AddSdocMesh_Injected(System.Int32,System.Int32,System.Void*,UnityEngine.Bounds&,System.Boolean)
+.rdata RVA=0x59CBBA0 VA=0x1859CBBA0 UnityEngine.Rendering.MaskedOcclusionCullingCpp::RemoveSdocMesh(System.Int32)
+.rdata RVA=0x59CBBF0 VA=0x1859CBBF0 UnityEngine.Rendering.MaskedOcclusionCullingCpp::set_settings_Injected(UnityEngine.Rendering.MaskedOcclusionCullingSettings&)
+.rdata RVA=0x59CBC70 VA=0x1859CBC70 UnityEngine.Rendering.MaskedOcclusionCullingCpp::get_settings_Injected(UnityEngine.Rendering.MaskedOcclusionCullingSettings&)
+.rdata RVA=0x59CBF90 VA=0x1859CBF90 UnityEngine.Terrain::set_terrainData(UnityEngine.TerrainData)
+.rdata RVA=0x59CBFD0 VA=0x1859CBFD0 UnityEngine.Terrain::get_terrainData()
+.rdata RVA=0x59CBFF8 VA=0x1859CBFF8 UnityEngine.Terrain::set_treeDistance(System.Single)
+.rdata RVA=0x59CC030 VA=0x1859CC030 UnityEngine.Terrain::get_treeDistance()
+.rdata RVA=0x59CC060 VA=0x1859CC060 UnityEngine.Terrain::set_shadowCastingMode(UnityEngine.Rendering.ShadowCastingMode)
+.rdata RVA=0x59CC0B8 VA=0x1859CC0B8 UnityEngine.Terrain::get_shadowCastingMode()
+.rdata RVA=0x59CC0F0 VA=0x1859CC0F0 UnityEngine.Terrain::set_reflectionProbeUsage(UnityEngine.Rendering.ReflectionProbeUsage)
+.rdata RVA=0x59CC150 VA=0x1859CC150 UnityEngine.Terrain::get_reflectionProbeUsage()
+.rdata RVA=0x59CC180 VA=0x1859CC180 UnityEngine.Terrain::get_materialTemplate()
+.rdata RVA=0x59CC1B0 VA=0x1859CC1B0 UnityEngine.Terrain::GetClosestReflectionProbes(System.Collections.Generic.List`1<UnityEngine.Rendering.ReflectionProbeBlendInfo>)
+.rdata RVA=0x59CC238 VA=0x1859CC238 UnityEngine.Terrain::get_drawHeightmap()
+.rdata RVA=0x59CC270 VA=0x1859CC270 UnityEngine.Terrain::set_materialTemplate(UnityEngine.Material)
+.rdata RVA=0x59CC2B0 VA=0x1859CC2B0 UnityEngine.Terrain::set_basemapDistance(System.Single)
+.rdata RVA=0x59CC2E8 VA=0x1859CC2E8 UnityEngine.Terrain::get_basemapDistance()
+.rdata RVA=0x59CC320 VA=0x1859CC320 UnityEngine.Terrain::set_freeUnusedRenderingResources(System.Boolean)
+.rdata RVA=0x59CC368 VA=0x1859CC368 UnityEngine.Terrain::get_freeUnusedRenderingResources()
+.rdata RVA=0x59CC3A0 VA=0x1859CC3A0 UnityEngine.Terrain::set_keepUnusedRenderingResources(System.Boolean)
+.rdata RVA=0x59CC3E8 VA=0x1859CC3E8 UnityEngine.Terrain::get_keepUnusedRenderingResources()
+.rdata RVA=0x59CC420 VA=0x1859CC420 UnityEngine.Terrain::SetKeepUnusedCameraRenderingResources(System.Int32,System.Boolean)
+.rdata RVA=0x59CC480 VA=0x1859CC480 UnityEngine.Terrain::GetKeepUnusedCameraRenderingResources(System.Int32)
+.rdata RVA=0x59CC4D0 VA=0x1859CC4D0 UnityEngine.Terrain::set_detailObjectDensity(System.Single)
+.rdata RVA=0x59CC510 VA=0x1859CC510 UnityEngine.Terrain::get_detailObjectDensity()
+.rdata RVA=0x59CC540 VA=0x1859CC540 UnityEngine.Terrain::set_heightmapPixelError(System.Single)
+.rdata RVA=0x59CC580 VA=0x1859CC580 UnityEngine.Terrain::get_heightmapPixelError()
+.rdata RVA=0x59CC5B0 VA=0x1859CC5B0 UnityEngine.Terrain::set_heightmapMaximumLOD(System.Int32)
+.rdata RVA=0x59CC5F0 VA=0x1859CC5F0 UnityEngine.Terrain::get_heightmapMaximumLOD()
+.rdata RVA=0x59CC620 VA=0x1859CC620 UnityEngine.Terrain::set_heightmapMinimumLODSimplification(System.Int32)
+.rdata RVA=0x59CC670 VA=0x1859CC670 UnityEngine.Terrain::get_heightmapMinimumLODSimplification()
+.rdata RVA=0x59CC6B0 VA=0x1859CC6B0 UnityEngine.Terrain::set_treeBillboardDistance(System.Single)
+.rdata RVA=0x59CC6F0 VA=0x1859CC6F0 UnityEngine.Terrain::get_treeBillboardDistance()
+.rdata RVA=0x59CC728 VA=0x1859CC728 UnityEngine.Terrain::set_treeCrossFadeLength(System.Single)
+.rdata RVA=0x59CC768 VA=0x1859CC768 UnityEngine.Terrain::get_treeCrossFadeLength()
+.rdata RVA=0x59CC798 VA=0x1859CC798 UnityEngine.Terrain::set_treeMaximumFullLODCount(System.Int32)
+.rdata RVA=0x59CC7D8 VA=0x1859CC7D8 UnityEngine.Terrain::get_treeMaximumFullLODCount()
+.rdata RVA=0x59CC810 VA=0x1859CC810 UnityEngine.Terrain::set_detailObjectDistance(System.Single)
+.rdata RVA=0x59CC850 VA=0x1859CC850 UnityEngine.Terrain::get_detailObjectDistance()
+.rdata RVA=0x59CC880 VA=0x1859CC880 UnityEngine.Terrain::SetSplatMaterialPropertyBlock(UnityEngine.MaterialPropertyBlock)
+.rdata RVA=0x59CC8D8 VA=0x1859CC8D8 UnityEngine.Terrain::Flush()
+.rdata RVA=0x59CC8F8 VA=0x1859CC8F8 UnityEngine.Terrain::get_treeMotionVectorModeOverride()
+.rdata RVA=0x59CC930 VA=0x1859CC930 UnityEngine.Terrain::Internal_GetSplatMaterialPropertyBlock(UnityEngine.MaterialPropertyBlock)
+.rdata RVA=0x59CC990 VA=0x1859CC990 UnityEngine.Terrain::get_heightmapFormat()
+.rdata RVA=0x59CC9C0 VA=0x1859CC9C0 UnityEngine.Terrain::set_treeMotionVectorModeOverride(UnityEngine.TreeMotionVectorModeOverride)
+.rdata RVA=0x59CCA20 VA=0x1859CCA20 UnityEngine.Terrain::get_holesFormat()
+.rdata RVA=0x59CCA48 VA=0x1859CCA48 UnityEngine.Terrain::get_normalmapFormat()
+.rdata RVA=0x59CCA78 VA=0x1859CCA78 UnityEngine.Terrain::get_ignoreQualitySettings()
+.rdata RVA=0x59CCAB0 VA=0x1859CCAB0 UnityEngine.Terrain::set_collectDetailPatches(System.Boolean)
+.rdata RVA=0x59CCAF0 VA=0x1859CCAF0 UnityEngine.Terrain::get_editorRenderFlags()
+.rdata RVA=0x59CCB20 VA=0x1859CCB20 UnityEngine.Terrain::set_ignoreQualitySettings(System.Boolean)
+.rdata RVA=0x59CCB60 VA=0x1859CCB60 UnityEngine.Terrain::get_lastUpdateFrameTime()
+.rdata RVA=0x59CCB90 VA=0x1859CCB90 UnityEngine.Terrain::set_editorRenderFlags(UnityEngine.TerrainRenderFlags)
+.rdata RVA=0x59CCBE0 VA=0x1859CCBE0 UnityEngine.Terrain::set_updateDelayFrameTime(System.Single)
+.rdata RVA=0x59CCC20 VA=0x1859CCC20 UnityEngine.Terrain::get_updateDelayFrameTime()
+.rdata RVA=0x59CCC50 VA=0x1859CCC50 UnityEngine.Terrain::get_normalmapTexture()
+.rdata RVA=0x59CCC80 VA=0x1859CCC80 UnityEngine.Terrain::set_enableHeightmapRayTracing(System.Boolean)
+.rdata RVA=0x59CCCC8 VA=0x1859CCCC8 UnityEngine.Terrain::set_drawTreesAndFoliage(System.Boolean)
+.rdata RVA=0x59CCD08 VA=0x1859CCD08 UnityEngine.Terrain::get_drawTreesAndFoliage()
+.rdata RVA=0x59CCD38 VA=0x1859CCD38 UnityEngine.Terrain::get_treeLODBiasMultiplier()
+.rdata RVA=0x59CCD70 VA=0x1859CCD70 UnityEngine.Terrain::SetNeighbors(UnityEngine.Terrain,UnityEngine.Terrain,UnityEngine.Terrain,UnityEngine.Terrain)
+.rdata RVA=0x59CCDE8 VA=0x1859CCDE8 UnityEngine.Terrain::get_collectDetailPatches()
+.rdata RVA=0x59CCE18 VA=0x1859CCE18 UnityEngine.Terrain::set_treeLODBiasMultiplier(System.Single)
+.rdata RVA=0x59CCE58 VA=0x1859CCE58 UnityEngine.Terrain::get_allowAutoConnect()
+.rdata RVA=0x59CCE88 VA=0x1859CCE88 UnityEngine.Terrain::set_drawHeightmap(System.Boolean)
+.rdata RVA=0x59CCEC0 VA=0x1859CCEC0 UnityEngine.Terrain::get_groupingID()
+.rdata RVA=0x59CCEE8 VA=0x1859CCEE8 UnityEngine.Terrain::set_allowAutoConnect(System.Boolean)
+.rdata RVA=0x59CCF28 VA=0x1859CCF28 UnityEngine.Terrain::get_drawInstanced()
+.rdata RVA=0x59CCF58 VA=0x1859CCF58 UnityEngine.Terrain::set_groupingID(System.Int32)
+.rdata RVA=0x59CCF90 VA=0x1859CCF90 UnityEngine.Terrain::get_enableHeightmapRayTracing()
+.rdata RVA=0x59CCFC8 VA=0x1859CCFC8 UnityEngine.Terrain::set_drawInstanced(System.Boolean)
+.rdata RVA=0x59CD000 VA=0x1859CD000 UnityEngine.TerrainData::IsHolesTextureCompressed()
+.rdata RVA=0x59CD040 VA=0x1859CD040 UnityEngine.TerrainData::set_enableHolesTextureCompression(System.Boolean)
+.rdata RVA=0x59CD090 VA=0x1859CD090 UnityEngine.TerrainData::GetCompressedHolesTexture()
+.rdata RVA=0x59CD0C8 VA=0x1859CD0C8 UnityEngine.TerrainData::GetHolesTexture()
+.rdata RVA=0x59CD100 VA=0x1859CD100 UnityEngine.TerrainData::GetInterpolatedHeight(System.Single,System.Single)
+.rdata RVA=0x59CD150 VA=0x1859CD150 UnityEngine.TerrainData::GetHeight(System.Int32,System.Int32)
+.rdata RVA=0x59CD190 VA=0x1859CD190 UnityEngine.TerrainData::Internal_GetHeights(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CD200 VA=0x1859CD200 UnityEngine.TerrainData::Internal_GetInterpolatedHeights(System.Single[,],System.Int32,System.Int32,System.Int32,System.Single,System.Single,System.Int32,System
+.rdata RVA=0x59CD2D0 VA=0x1859CD2D0 UnityEngine.Terrain::RemoveTrees_Injected(UnityEngine.Vector2&,System.Single,System.Int32)
+.rdata RVA=0x59CD330 VA=0x1859CD330 UnityEngine.Terrain::GetPosition_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CD370 VA=0x1859CD370 UnityEngine.TerrainData::Internal_Create(UnityEngine.TerrainData)
+.rdata RVA=0x59CD3C0 VA=0x1859CD3C0 UnityEngine.TerrainData::GetBoundaryValue(UnityEngine.TerrainData/BoundaryValueType)
+.rdata RVA=0x59CD418 VA=0x1859CD418 UnityEngine.TerrainData::get_internalHeightmapResolution()
+.rdata RVA=0x59CD458 VA=0x1859CD458 UnityEngine.TerrainData::get_heightmapTexture()
+.rdata RVA=0x59CD488 VA=0x1859CD488 UnityEngine.TerrainData::get_enableHolesTextureCompression()
+.rdata RVA=0x59CD4D0 VA=0x1859CD4D0 UnityEngine.TerrainData::set_internalHeightmapResolution(System.Int32)
+.rdata RVA=0x59CD518 VA=0x1859CD518 UnityEngine.Terrain::get_bottomNeighbor()
+.rdata RVA=0x59CD548 VA=0x1859CD548 UnityEngine.Terrain::get_topNeighbor()
+.rdata RVA=0x59CD570 VA=0x1859CD570 UnityEngine.Terrain::set_renderingLayerMask(System.UInt32)
+.rdata RVA=0x59CD5B0 VA=0x1859CD5B0 UnityEngine.Terrain::get_renderingLayerMask()
+.rdata RVA=0x59CD5E0 VA=0x1859CD5E0 UnityEngine.Terrain::set_patchBoundsMultiplier_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CD630 VA=0x1859CD630 UnityEngine.Terrain::get_patchBoundsMultiplier_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CD680 VA=0x1859CD680 UnityEngine.Terrain::AddTreeInstance_Injected(UnityEngine.TreeInstance&)
+.rdata RVA=0x59CD6D0 VA=0x1859CD6D0 UnityEngine.Terrain::SampleHeight_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CD718 VA=0x1859CD718 UnityEngine.Terrain::get_activeTerrain()
+.rdata RVA=0x59CD748 VA=0x1859CD748 UnityEngine.Terrain::get_compressedHolesFormat()
+.rdata RVA=0x59CD780 VA=0x1859CD780 UnityEngine.Terrain::get_activeTerrains()
+.rdata RVA=0x59CD7B0 VA=0x1859CD7B0 UnityEngine.Terrain::SetConnectivityDirty()
+.rdata RVA=0x59CD7E0 VA=0x1859CD7E0 UnityEngine.Terrain::CreateTerrainGameObject(UnityEngine.TerrainData)
+.rdata RVA=0x59CD830 VA=0x1859CD830 UnityEngine.Terrain::Internal_FillActiveTerrainList(System.Object)
+.rdata RVA=0x59CD878 VA=0x1859CD878 UnityEngine.Terrain::get_rightNeighbor()
+.rdata RVA=0x59CD8A8 VA=0x1859CD8A8 UnityEngine.Terrain::get_leftNeighbor()
+.rdata RVA=0x59CD8D0 VA=0x1859CD8D0 UnityEngine.TerrainData::get_detailResolutionPerPatch()
+.rdata RVA=0x59CD908 VA=0x1859CD908 UnityEngine.TerrainData::get_detailResolution()
+.rdata RVA=0x59CD938 VA=0x1859CD938 UnityEngine.TerrainData::ResetDirtyDetails()
+.rdata RVA=0x59CD968 VA=0x1859CD968 UnityEngine.TerrainData::get_detailScatterMode()
+.rdata RVA=0x59CD9A0 VA=0x1859CD9A0 UnityEngine.TerrainData::get_detailPrototypes()
+.rdata RVA=0x59CD9D0 VA=0x1859CD9D0 UnityEngine.TerrainData::RefreshPrototypes()
+.rdata RVA=0x59CDA00 VA=0x1859CDA00 UnityEngine.TerrainData::GetSupportedLayers(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CDA70 VA=0x1859CDA70 UnityEngine.TerrainData::set_detailPrototypes(UnityEngine.DetailPrototype[])
+.rdata RVA=0x59CDAC0 VA=0x1859CDAC0 UnityEngine.TerrainData::set_wavingGrassSpeed(System.Single)
+.rdata RVA=0x59CDB00 VA=0x1859CDB00 UnityEngine.TerrainData::get_wavingGrassSpeed()
+.rdata RVA=0x59CDB30 VA=0x1859CDB30 UnityEngine.TerrainData::get_detailHeight()
+.rdata RVA=0x59CDB60 VA=0x1859CDB60 UnityEngine.TerrainData::get_detailWidth()
+.rdata RVA=0x59CDB90 VA=0x1859CDB90 UnityEngine.TerrainData::Internal_SetDetailResolution(System.Int32,System.Int32)
+.rdata RVA=0x59CDBE8 VA=0x1859CDBE8 UnityEngine.TerrainData::get_maxDetailScatterPerRes()
+.rdata RVA=0x59CDC20 VA=0x1859CDC20 UnityEngine.TerrainData::get_detailPatchCount()
+.rdata RVA=0x59CDC50 VA=0x1859CDC50 UnityEngine.TerrainData::Internal_SetDetailScatterMode(UnityEngine.DetailScatterMode)
+.rdata RVA=0x59CDCB0 VA=0x1859CDCB0 UnityEngine.TerrainData::Internal_SetHolesDelayLOD(System.Int32,System.Int32,System.Int32,System.Int32,System.Boolean[,])
+.rdata RVA=0x59CDD30 VA=0x1859CDD30 UnityEngine.TerrainData::Internal_IsHole(System.Int32,System.Int32)
+.rdata RVA=0x59CDD78 VA=0x1859CDD78 UnityEngine.TerrainData::GetAdjustedSize(System.Int32)
+.rdata RVA=0x59CDDB0 VA=0x1859CDDB0 UnityEngine.TerrainData::GetSteepness(System.Single,System.Single)
+.rdata RVA=0x59CDE00 VA=0x1859CDE00 UnityEngine.TerrainData::set_wavingGrassStrength(System.Single)
+.rdata RVA=0x59CDE40 VA=0x1859CDE40 UnityEngine.TerrainData::get_wavingGrassStrength()
+.rdata RVA=0x59CDE78 VA=0x1859CDE78 UnityEngine.TerrainData::set_wavingGrassAmount(System.Single)
+.rdata RVA=0x59CDEB8 VA=0x1859CDEB8 UnityEngine.TerrainData::get_wavingGrassAmount()
+.rdata RVA=0x59CDEF0 VA=0x1859CDEF0 UnityEngine.TerrainData::GetPatchMinMaxHeights()
+.rdata RVA=0x59CDF30 VA=0x1859CDF30 UnityEngine.TerrainData::Internal_SetHeights(System.Int32,System.Int32,System.Int32,System.Int32,System.Single[,])
+.rdata RVA=0x59CDFA8 VA=0x1859CDFA8 UnityEngine.TerrainData::GetMaximumHeightError()
+.rdata RVA=0x59CDFE0 VA=0x1859CDFE0 UnityEngine.TerrainData::OverrideMinMaxPatchHeights(UnityEngine.PatchExtents[])
+.rdata RVA=0x59CE030 VA=0x1859CE030 UnityEngine.TerrainData::Internal_SetHeightsDelayLOD(System.Int32,System.Int32,System.Int32,System.Int32,System.Single[,])
+.rdata RVA=0x59CE0B0 VA=0x1859CE0B0 UnityEngine.TerrainData::OverrideMaximumHeightError(System.Single[])
+.rdata RVA=0x59CE100 VA=0x1859CE100 UnityEngine.TerrainData::Internal_GetHoles(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CE160 VA=0x1859CE160 UnityEngine.TerrainData::Internal_SetHoles(System.Int32,System.Int32,System.Int32,System.Int32,System.Boolean[,])
+.rdata RVA=0x59CE1D8 VA=0x1859CE1D8 UnityEngine.TerrainData::SetBaseMapDirty()
+.rdata RVA=0x59CE210 VA=0x1859CE210 UnityEngine.TerrainData::Internal_SetWetness(System.Int32,System.Int32,System.Int32,System.Int32,System.Byte[,])
+.rdata RVA=0x59CE288 VA=0x1859CE288 UnityEngine.TerrainData::get_alphamapTextureCount()
+.rdata RVA=0x59CE2C0 VA=0x1859CE2C0 UnityEngine.TerrainData::GetAlphamapTexture(System.Int32)
+.rdata RVA=0x59CE300 VA=0x1859CE300 UnityEngine.TerrainData::GetWetnessTexture()
+.rdata RVA=0x59CE330 VA=0x1859CE330 UnityEngine.TerrainData::GetTintColorTexture()
+.rdata RVA=0x59CE360 VA=0x1859CE360 UnityEngine.TerrainData::set_splatPrototypes(UnityEngine.SplatPrototype[])
+.rdata RVA=0x59CE3B0 VA=0x1859CE3B0 UnityEngine.TerrainData::get_splatPrototypes()
+.rdata RVA=0x59CE3E0 VA=0x1859CE3E0 UnityEngine.TerrainData::GetAlphamapResolutionInternal()
+.rdata RVA=0x59CE420 VA=0x1859CE420 UnityEngine.TerrainData::Internal_GetWetness(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CE490 VA=0x1859CE490 UnityEngine.TerrainData::set_Internal_alphamapResolution(System.Int32)
+.rdata RVA=0x59CE4D8 VA=0x1859CE4D8 UnityEngine.TerrainData::get_Internal_alphamapResolution()
+.rdata RVA=0x59CE520 VA=0x1859CE520 UnityEngine.TerrainData::set_Internal_baseMapResolution(System.Int32)
+.rdata RVA=0x59CE568 VA=0x1859CE568 UnityEngine.TerrainData::get_Internal_baseMapResolution()
+.rdata RVA=0x59CE5B0 VA=0x1859CE5B0 UnityEngine.TerrainData::Internal_SetTintColor(System.Int32,System.Int32,System.Int32,System.Int32,System.Single[,])
+.rdata RVA=0x59CE630 VA=0x1859CE630 UnityEngine.TerrainData::Internal_SetAlphamaps(System.Int32,System.Int32,System.Int32,System.Int32,System.Single[,,])
+.rdata RVA=0x59CE6A8 VA=0x1859CE6A8 UnityEngine.TerrainData::RemoveTreePrototype(System.Int32)
+.rdata RVA=0x59CE6F0 VA=0x1859CE6F0 UnityEngine.TerrainData::set_treePrototypes(UnityEngine.TreePrototype[])
+.rdata RVA=0x59CE740 VA=0x1859CE740 UnityEngine.TerrainData::NeedUpgradeScaledTreePrototypes()
+.rdata RVA=0x59CE780 VA=0x1859CE780 UnityEngine.TerrainData::RemoveDetailPrototype(System.Int32)
+.rdata RVA=0x59CE7C0 VA=0x1859CE7C0 UnityEngine.TerrainData::get_alphamapLayers()
+.rdata RVA=0x59CE7F0 VA=0x1859CE7F0 UnityEngine.TerrainData::UpgradeScaledTreePrototype()
+.rdata RVA=0x59CE830 VA=0x1859CE830 UnityEngine.TerrainData::Internal_GetTintColor(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CE8A0 VA=0x1859CE8A0 UnityEngine.TerrainData::Internal_GetAlphamaps(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CE910 VA=0x1859CE910 UnityEngine.TerrainData::ComputeDetailInstanceTransforms(System.Int32,System.Int32,System.Int32,System.Single,UnityEngine.Bounds&)
+.rdata RVA=0x59CE9A0 VA=0x1859CE9A0 UnityEngine.TerrainData::GetDetailLayer(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CEA10 VA=0x1859CEA10 UnityEngine.TerrainData::Internal_SetDetailLayer(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32,System.Int32[,])
+.rdata RVA=0x59CEA98 VA=0x1859CEA98 UnityEngine.TerrainData::ComputeDetailCoverage(System.Int32)
+.rdata RVA=0x59CEAE0 VA=0x1859CEAE0 UnityEngine.TerrainData::SetTreeInstances(UnityEngine.TreeInstance[],System.Boolean)
+.rdata RVA=0x59CEB38 VA=0x1859CEB38 UnityEngine.TerrainData::Internal_GetTreeInstances()
+.rdata RVA=0x59CEB70 VA=0x1859CEB70 UnityEngine.TerrainData::get_treePrototypes()
+.rdata RVA=0x59CEBA0 VA=0x1859CEBA0 UnityEngine.TerrainData::get_treeInstanceCount()
+.rdata RVA=0x59CEBE0 VA=0x1859CEBE0 UnityEngine.TerrainData::Internal_GetTreeInstance_Injected(System.Int32,UnityEngine.TreeInstance&)
+.rdata RVA=0x59CEC50 VA=0x1859CEC50 UnityEngine.TerrainData::set_wavingGrassTint_Injected(UnityEngine.Color&)
+.rdata RVA=0x59CECA0 VA=0x1859CECA0 UnityEngine.TerrainData::RemoveTrees_Injected(UnityEngine.Vector2&,System.Single,System.Int32)
+.rdata RVA=0x59CED00 VA=0x1859CED00 UnityEngine.TerrainData::SetTreeInstance_Injected(System.Int32,UnityEngine.TreeInstance&)
+.rdata RVA=0x59CED60 VA=0x1859CED60 UnityEngine.TerrainData::Internal_CopyActiveRenderTextureToHoles_Injected(UnityEngine.RectInt&,System.Int32,System.Int32,System.Boolean)
+.rdata RVA=0x59CEDF0 VA=0x1859CEDF0 UnityEngine.TerrainData::Internal_CopyActiveRenderTextureToHeightmap_Injected(UnityEngine.RectInt&,System.Int32,System.Int32,UnityEngine.TerrainHeightmapSyncCon
+.rdata RVA=0x59CEE98 VA=0x1859CEE98 UnityEngine.TerrainLayer::get_diffuseTexture()
+.rdata RVA=0x59CEED0 VA=0x1859CEED0 UnityEngine.TerrainLayer::Internal_Create(UnityEngine.TerrainLayer)
+.rdata RVA=0x59CEF18 VA=0x1859CEF18 UnityEngine.TerrainData::get_users()
+.rdata RVA=0x59CEF40 VA=0x1859CEF40 UnityEngine.TerrainData::get_atlasFormat()
+.rdata RVA=0x59CEF70 VA=0x1859CEF70 UnityEngine.TerrainData::get_size_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CEFC0 VA=0x1859CEFC0 UnityEngine.TerrainData::get_heightmapScale_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CF010 VA=0x1859CF010 UnityEngine.TerrainData::get_bounds_Injected(UnityEngine.Bounds&)
+.rdata RVA=0x59CF060 VA=0x1859CF060 UnityEngine.TerrainData::set_size_Injected(UnityEngine.Vector3&)
+.rdata RVA=0x59CF0B0 VA=0x1859CF0B0 UnityEngine.TerrainData::get_wavingGrassTint_Injected(UnityEngine.Color&)
+.rdata RVA=0x59CF100 VA=0x1859CF100 UnityEngine.TerrainData::GetInterpolatedNormal_Injected(System.Single,System.Single,UnityEngine.Vector3&)
+.rdata RVA=0x59CF170 VA=0x1859CF170 UnityEngine.TerrainData::Internal_SyncAlphamaps()
+.rdata RVA=0x59CF1B0 VA=0x1859CF1B0 UnityEngine.TerrainData::Internal_ClearAlphamapDirtyRegion(System.Int32)
+.rdata RVA=0x59CF200 VA=0x1859CF200 UnityEngine.TerrainData::Internal_ClearTintColorDirtyRegion()
+.rdata RVA=0x59CF240 VA=0x1859CF240 UnityEngine.TerrainData::Internal_MarkTintColorDirtyRegion(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CF2B0 VA=0x1859CF2B0 UnityEngine.TerrainData::Internal_MarkWetnessDirtyRegion(System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CF320 VA=0x1859CF320 UnityEngine.TerrainData::Internal_SyncTintColor()
+.rdata RVA=0x59CF358 VA=0x1859CF358 UnityEngine.TerrainData::Internal_SyncWetness()
+.rdata RVA=0x59CF388 VA=0x1859CF388 UnityEngine.TerrainData::Internal_ClearWetnessDirtyRegion()
+.rdata RVA=0x59CF3D0 VA=0x1859CF3D0 UnityEngine.TerrainData::set_terrainLayers(UnityEngine.TerrainLayer[])
+.rdata RVA=0x59CF418 VA=0x1859CF418 UnityEngine.TerrainData::get_terrainLayers()
+.rdata RVA=0x59CF450 VA=0x1859CF450 UnityEngine.TerrainData::Internal_DirtyHeightmapRegion(System.Int32,System.Int32,System.Int32,System.Int32,UnityEngine.TerrainHeightmapSyncControl)
+.rdata RVA=0x59CF4E8 VA=0x1859CF4E8 UnityEngine.TerrainData::AddTree(UnityEngine.TreeInstance&)
+.rdata RVA=0x59CF530 VA=0x1859CF530 UnityEngine.TerrainData::Internal_DirtyHolesRegion(System.Int32,System.Int32,System.Int32,System.Int32,System.Boolean)
+.rdata RVA=0x59CF5A8 VA=0x1859CF5A8 UnityEngine.TerrainData::SyncHeightmap()
+.rdata RVA=0x59CF5E0 VA=0x1859CF5E0 UnityEngine.TerrainData::Internal_MarkAlphamapDirtyRegion(System.Int32,System.Int32,System.Int32,System.Int32,System.Int32)
+.rdata RVA=0x59CF660 VA=0x1859CF660 UnityEngine.TerrainData::Internal_SyncHoles()
+.rdata RVA=0x59CF690 VA=0x1859CF690 UnityEngine.TerrainLayer::get_wetNormalFilterStrength()
+.rdata RVA=0x59CF6D0 VA=0x1859CF6D0 UnityEngine.TerrainLayer::set_wetRoughnessAdjust(System.Single)
+.rdata RVA=0x59CF710 VA=0x1859CF710 UnityEngine.TerrainLayer::get_metallic()
+.rdata RVA=0x59CF740 VA=0x1859CF740 UnityEngine.TerrainLayer::set_wetNormalFilterStrength(System.Single)
+.rdata RVA=0x59CF788 VA=0x1859CF788 UnityEngine.TerrainLayer::get_smoothness()
+.rdata RVA=0x59CF7B8 VA=0x1859CF7B8 UnityEngine.TerrainLayer::set_metallic(System.Single)
+.rdata RVA=0x59CF7F0 VA=0x1859CF7F0 UnityEngine.TerrainLayer::get_diffuse_Injected(UnityEngine.Color&)
+.rdata RVA=0x59CF838 VA=0x1859CF838 UnityEngine.TerrainLayer::set_smoothness(System.Single)
+.rdata RVA=0x59CF870 VA=0x1859CF870 UnityEngine.TerrainLayer::get_rotationValue()
+.rdata RVA=0x59CF8A0 VA=0x1859CF8A0 UnityEngine.TerrainLayer::set_uniformRotation(System.Boolean)
+.rdata RVA=0x59CF8E0 VA=0x1859CF8E0 UnityEngine.TerrainLayer::get_rotationScale()
+.rdata RVA=0x59CF910 VA=0x1859CF910 UnityEngine.TerrainLayer::set_rotationValue(System.Int32)
+.rdata RVA=0x59CF950 VA=0x1859CF950 UnityEngine.TerrainLayer::get_layerName()
+.rdata RVA=0x59CF980 VA=0x1859CF980 UnityEngine.TerrainLayer::set_rotationScale(System.Int32)
+.rdata RVA=0x59CF9C0 VA=0x1859CF9C0 UnityEngine.TerrainLayer::get_wetRoughnessAdjust()
+.rdata RVA=0x59CF9F8 VA=0x1859CF9F8 UnityEngine.TerrainLayer::set_layerName(System.String)
+.rdata RVA=0x59CFA30 VA=0x1859CFA30 UnityEngine.TerrainLayer::get_occlusion()
+.rdata RVA=0x59CFA60 VA=0x1859CFA60 UnityEngine.TerrainLayer::set_roughness(System.Single)
+.rdata RVA=0x59CFA98 VA=0x1859CFA98 UnityEngine.TerrainLayer::get_height()
+.rdata RVA=0x59CFAC0 VA=0x1859CFAC0 UnityEngine.TerrainLayer::set_occlusion(System.Single)
+.rdata RVA=0x59CFAF8 VA=0x1859CFAF8 UnityEngine.TerrainLayer::get_tileScale()
+.rdata RVA=0x59CFB28 VA=0x1859CFB28 UnityEngine.TerrainLayer::set_height(System.Single)
+.rdata RVA=0x59CFB60 VA=0x1859CFB60 UnityEngine.TerrainLayer::get_uniformRotation()
+.rdata RVA=0x59CFB90 VA=0x1859CFB90 UnityEngine.TerrainLayer::set_tileScale(System.Single)
+.rdata RVA=0x59CFBC8 VA=0x1859CFBC8 UnityEngine.TerrainLayer::get_normalMapTexture()
+.rdata RVA=0x59CFC00 VA=0x1859CFC00 UnityEngine.TerrainLayer::set_diffuseTexture(UnityEngine.Texture2D)
+.rdata RVA=0x59CFC48 VA=0x1859CFC48 UnityEngine.TerrainLayer::get_maskMapTexture()
+.rdata RVA=0x59CFC80 VA=0x1859CFC80 UnityEngine.TerrainLayer::set_normalMapTexture(UnityEngine.Texture2D)
+.rdata RVA=0x59CFCC8 VA=0x1859CFCC8 UnityEngine.TerrainLayer::get_normalScale()
+.rdata RVA=0x59CFD00 VA=0x1859CFD00 UnityEngine.TerrainLayer::set_maskMapTexture(UnityEngine.Texture2D)
+.rdata RVA=0x59CFD48 VA=0x1859CFD48 UnityEngine.TerrainLayer::get_roughness()
+.rdata RVA=0x59CFD78 VA=0x1859CFD78 UnityEngine.TerrainLayer::set_normalScale(System.Single)
+.rdata RVA=0x59CFDC0 VA=0x1859CFDC0 UnityEngine.TerrainLayer::get_customData3_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFE10 VA=0x1859CFE10 UnityEngine.TerrainLayer::set_customData2_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFE60 VA=0x1859CFE60 UnityEngine.TerrainLayer::set_customData3_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFEB0 VA=0x1859CFEB0 UnityEngine.TerrainLayer::get_materialPorosity_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFF00 VA=0x1859CFF00 UnityEngine.TerrainLayer::set_maskMapRemapMax_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFF50 VA=0x1859CFF50 UnityEngine.TerrainLayer::get_customData0_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFFA0 VA=0x1859CFFA0 UnityEngine.TerrainLayer::set_materialPorosity_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59CFFF0 VA=0x1859CFFF0 UnityEngine.TerrainLayer::get_customData1_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0040 VA=0x1859D0040 UnityEngine.TerrainLayer::set_customData0_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0090 VA=0x1859D0090 UnityEngine.TerrainLayer::get_customData2_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D00E0 VA=0x1859D00E0 UnityEngine.TerrainLayer::set_customData1_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0130 VA=0x1859D0130 UnityEngine.TerrainLayer::get_diffuseRemapMin_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0180 VA=0x1859D0180 UnityEngine.TerrainLayer::set_specular_Injected(UnityEngine.Color&)
+.rdata RVA=0x59D01D0 VA=0x1859D01D0 UnityEngine.TerrainLayer::get_diffuseRemapMax_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0220 VA=0x1859D0220 UnityEngine.TerrainLayer::set_diffuseRemapMin_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0270 VA=0x1859D0270 UnityEngine.TerrainLayer::get_maskMapRemapMin_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D02C0 VA=0x1859D02C0 UnityEngine.TerrainLayer::set_diffuseRemapMax_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0310 VA=0x1859D0310 UnityEngine.TerrainLayer::get_maskMapRemapMax_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D0360 VA=0x1859D0360 UnityEngine.TerrainLayer::set_maskMapRemapMin_Injected(UnityEngine.Vector4&)
+.rdata RVA=0x59D03B0 VA=0x1859D03B0 UnityEngine.TerrainLayer::get_wetAlbedoAdjust_Injected(UnityEngine.Color&)
+.rdata RVA=0x59D0400 VA=0x1859D0400 UnityEngine.TerrainLayer::set_diffuse_Injected(UnityEngine.Color&)
+.rdata RVA=0x59D0450 VA=0x1859D0450 UnityEngine.TerrainLayer::get_tileSize_Injected(UnityEngine.Vector2&)
+.rdata RVA=0x59D04A0 VA=0x1859D04A0 UnityEngine.TerrainLayer::set_wetAlbedoAdjust_Injected(UnityEngine.Color&)
+.rdata RVA=0x59D04F0 VA=0x1859D04F0 UnityEngine.TerrainLayer::get_tileOffset_Injected(UnityEngine.Vector2&)
+.rdata RVA=0x59D0540 VA=0x1859D0540 UnityEngine.TerrainLayer::set_tileSize_Injected(UnityEngine.Vector2&)
+.rdata RVA=0x59D0590 VA=0x1859D0590 UnityEngine.TerrainLayer::get_specular_Injected(UnityEngine.Color&)
+.rdata RVA=0x59D05E0 VA=0x1859D05E0 UnityEngine.TerrainLayer::set_tileOffset_Injected(UnityEngine.Vector2&)
+.rdata RVA=0x59D0630 VA=0x1859D0630 UnityEngine.TerrainCollider::Raycast_Injected(UnityEngine.Ray&,System.Single,System.Boolean,System.Boolean&,UnityEngine.RaycastHit&)
+.rdata RVA=0x59D06C0 VA=0x1859D06C0 UnityEngine.TerrainCollider::set_terrainData(UnityEngine.TerrainData)
+.rdata RVA=0x59D0708 VA=0x1859D0708 UnityEngine.TerrainCollider::get_terrainData()
+.rdata RVA=0x59D4430 VA=0x1859D4430 UnityEngine.CanvasRenderer::set_cull(System.Boolean)
+.rdata RVA=0x59D4690 VA=0x1859D4690 UnityEngine.CanvasRenderer::set_cullTransparentMesh(System.Boolean)
+.rdata RVA=0x59D47D0 VA=0x1859D47D0 UnityEngine.CanvasRenderer::get_cull()
+.rdata RVA=0x59D49C0 VA=0x1859D49C0 UnityEngine.CanvasRenderer::get_cullTransparentMesh()
+.rdata RVA=0x6547BD0 VA=0x186547BD0 Unity.TerrainTools.dll
+.rdata RVA=0x6562BC0 VA=0x186562BC0 UnityEngine.TerrainModule.dll
+.rdata RVA=0x6562C80 VA=0x186562C80 UnityEngine.TerrainPhysicsModule.dll
+.rdata RVA=0x65ADB00 VA=0x1865ADB00 Type '%s' cannot be marshaled as an unmanaged structure; no meaningful size or offset can be computed.
+.rdata RVA=0x65FC28F VA=0x1865FC28F The but notdensityBritainChineselack oftributeIreland" data-factorsreceivethat isLibraryhusbandin factaffairsCharlesradicalbroughtfindinglanding:lang="return le
+.rdata RVA=0x65FD873 VA=0x1865FD873 evidentbe usedkeyCodesixteenIslamic#000000entire widely active (typeofone cancolor =speakerextendsPhysicsterrain<tbody>funeralviewingmiddle cricketprophetshifte
+.rdata RVA=0x65FF67A VA=0x1865FF67A okmarkreferrerchemicaldivisioncallbackseparateprojectsconflicthardwareinterestdeliverymountainobtained= false;for(var acceptedcapacitycomputeridentityaircraftem
+.rdata RVA=0x65FFD98 VA=0x1865FFD98 electricscotlandcreationquantity. ISBN 0did not instance-search-" lang="speakersComputercontainsarchivesministerreactiondiscountItalianocriteriastrongly: 'http:
+.rdata RVA=0x6601A0F VA=0x186601A0F mscopepracticesadvantage);return For otherprovidingdemocracyboth the extensivesufferingsupportedcomputers functionpracticalsaid thatit may beEnglish</from the s
+.rdata RVA=0x66104C1 VA=0x1866104C1 tyle="width:100English-speakingcomputer scienceborder="0" alt="the existence ofDemocratic Party" style="margin-For this reason,.js"></script>
+.rdata RVA=0x6610CA6 VA=0x186610CA6 led by theBenjamin Franklinrole-playing gamethe University ofin Western Europepersonal computerProject Gutenbergregardless of thehas been proposedtogether with 
+.rdata RVA=0x66118BF VA=0x1866118BF he possibility ofare also availableunder constructionrestoration of thethe general publicis almost entirelypasses through thehas been suggestedcomputer and vide
+.rdata RVA=0x6613490 VA=0x186613490 developing countriescomputer programmingeconomic developmentdetermination of thefor more informationon several occasionsportugu
+.rdata RVA=0x6DFD614 VA=0x186DFD614 GetComputerNameW
+
+[EXTRACTED HLSL CONTEXT]
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.asm LINE=130
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.hlsl LINE=163
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.asm LINE=245
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.hlsl LINE=280
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm LINE=256
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl LINE=293
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm LINE=206
+    frc r0.x, r0.x
+    add r0.w, -r0.z, r0.w
+    mad r0.x, r0.x, r0.w, r0.z
+    mul r0.x, r0.x, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl LINE=239
+      r0.x = frac(r0.x);
+      r0.w = r0.w + -r0.z;
+      r0.x = r0.x * r0.w + r0.z;
+      r0.x = cb0[2].x * r0.x;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\Cull_v0_k0_u0_61964011af03.asm LINE=130
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\Cull_v0_k0_u0_61964011af03.hlsl LINE=163
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\FrustumCull_v0_k1_u0_3ee14a47944e.asm LINE=245
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\FrustumCull_v0_k1_u0_3ee14a47944e.hlsl LINE=280
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm LINE=256
+    frc r0.z, r0.z
+    add r1.x, -r0.w, r1.x
+    mad r0.z, r0.z, r1.x, r0.w
+    mul r0.z, r0.z, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl LINE=293
+      r0.z = frac(r0.z);
+      r1.x = r1.x + -r0.w;
+      r0.z = r0.z * r1.x + r0.w;
+      r0.z = cb0[2].x * r0.z;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm LINE=206
+    frc r0.x, r0.x
+    add r0.w, -r0.z, r0.w
+    mad r0.x, r0.x, r0.w, r0.z
+    mul r0.x, r0.x, cb0[2].x
+    mul r1.xyz, r3.xyzx, l(0.103100, 0.103100, 0.103100, 0.000000)
+    frc r1.xyz, r1.xyzx
+    add r2.xyz, r1.yzxy, l(33.330002, 33.330002, 33.330002, 0.000000)
+FILE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl LINE=239
+      r0.x = frac(r0.x);
+      r0.w = r0.w + -r0.z;
+      r0.x = r0.x * r0.w + r0.z;
+      r0.x = cb0[2].x * r0.x;
+      r1.xyz = float3(0.103100002,0.103100002,0.103100002) * r3.xyz;
+      r1.xyz = frac(r1.xyz);
+      r2.xyz = float3(33.3300018,33.3300018,33.3300018) + r1.yzx;
+
+[REPOSITORY SHADER REPORT MATCHES]
+LINE=71 NAME=VegetationCull
+LINE=83 NAME=SegmentGrassInstanceDataGenerator
+
+[INTERPRETATION BOUNDARIES]
+Confirmed prior shader reflection: VegetationCull $Globals contains _DensityScale at byte offset 32; HLSL uses cb0[2].x to scale the fade-curve probability threshold.
+Still unproven: which runtime code writes that constant buffer value. A string or shader reflection hit alone does not identify the setter.
+SegmentGrassInstanceDataGenerator GenerateCount is a distinct candidate and must not be conflated with general terrain grass density.
+Unity QualitySettings terrainDetailDensityScale is a separate built-in API candidate; do not equate it with the VegetationCull _DensityScale.

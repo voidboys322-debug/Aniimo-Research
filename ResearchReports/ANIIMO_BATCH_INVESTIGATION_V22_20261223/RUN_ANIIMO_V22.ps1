@@ -21,7 +21,7 @@ if ($HeadBefore -ne $RemoteBefore) { Fail "HEAD local e remoto divergem. Execute
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
 $LogArg = ""
 if (Test-Path $PlayerLog) { $LogArg = $PlayerLog }
-Write-Host "V22: RVA->FILE corrigido; cinco SetFloat calls; IDs, DWORDs companheiros, XMM2 e hashes; metadata, reflection e Player.log."
+Write-Host "V22: RVA->FILE corrigido; cinco SetFloat calls; argumentos QWORD, XMM2, nomes dos resolvers, hashes, metadata, reflection e Player.log."
 & $Python $Script $Dll $Metadata $Repo $Out $LogArg
 if ($LASTEXITCODE -ne 0) { Fail "Analise Python falhou." }
 $Files = Get-ChildItem $Out -File -Recurse

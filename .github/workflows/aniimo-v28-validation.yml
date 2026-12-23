@@ -71,7 +71,7 @@ jobs:
           detail = v27.read_text(encoding="utf-8", errors="replace")
           start = detail.find("OWNER=0x8799C0 ")
           assert start >= 0, "Known resolver anchor owner 0x8799C0 missing from V27 detail"
-          end = detail.find("\\nOWNER=", start + 1)
+          end = detail.find("\nOWNER=", start + 1)
           section = detail[start:] if end < 0 else detail[start:end]
           resolver_calls = re.findall(r"V27_API_XREF SITE=0x[0-9A-Fa-f]+ TARGET=0x586220 KIND=DIRECT_CALL", section)
           assert len(resolver_calls) == 2, f"Expected 2 resolver calls in known anchor owner; found {len(resolver_calls)}"

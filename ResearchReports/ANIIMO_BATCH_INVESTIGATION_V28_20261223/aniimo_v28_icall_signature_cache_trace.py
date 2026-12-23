@@ -376,7 +376,7 @@ def main():
  with open(api_report,"w",encoding="utf-8") as af: af.write("\n".join(ap)+"\n")
  summary=os.path.join(out,"SUMMARY.txt")
  with open(summary,"w",encoding="utf-8") as sf:
-  sf.write("ANIIMO V28 IL2CPP + CUSTOM RESOURCE CACHE RELOAD TRACE\\nDLL_SHA256=%s\\nFUNCTIONS=%d\\n"%(dh,len(funcs)))
+  sf.write("ANIIMO V28 IL2CPP + CUSTOM RESOURCE CACHE RELOAD TRACE\nDLL_SHA256=%s\nFUNCTIONS=%d\n"%(dh,len(funcs)))
   sf.write("PASS1_INSTRUCTIONS=%d\nPASS1_DECODE_ERRORS=%d\n"%(decoded,errors))
   sf.write("RESOLVER_SITES=%d\nUNIQUE_SIGNATURES=%d\nCACHE_CELLS=%d\n"%(len(resolver_rows),len(sig_counts),len(cache_cells)))
   sf.write("PASS2_INSTRUCTIONS=%d\nPASS2_DECODE_ERRORS=%d\nCACHE_REFERENCE_ROWS=%d\n"%(decoded2,errors2,len(cache_rows)))

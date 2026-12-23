@@ -1,0 +1,1331 @@
+ANIIMO METADATA MAPPING PIPELINE DEEP ANALYSIS
+IMAGE_BASE=0x180000000
+FILE_SIZE=127854976
+IMAGE_SIZE=0x7CE2000
+EXCEPTION_FUNCTIONS=383875
+IMPORT_ENTRIES=238
+ROOT_FUNCTIONS=11
+SELECTED_FUNCTIONS=11
+
+========== KEY IMPORTS PRESENT IN GAMEASSEMBLY ==========
+FOUND KERNEL32.dll!CreateFileMappingW
+FOUND KERNEL32.dll!UnmapViewOfFile
+FOUND KERNEL32.dll!MapViewOfFile
+NOT_FOUND MapViewOfFileEx
+FOUND KERNEL32.dll!UnmapViewOfFile
+FOUND KERNEL32.dll!GetFileSizeEx
+FOUND KERNEL32.dll!GetFileSizeEx
+FOUND KERNEL32.dll!GetFileInformationByHandleEx
+FOUND KERNEL32.dll!GetFileInformationByHandleEx
+FOUND KERNEL32.dll!SetFilePointerEx
+FOUND KERNEL32.dll!SetFilePointer
+FOUND KERNEL32.dll!SetFilePointerEx
+FOUND KERNEL32.dll!ReadFile
+FOUND KERNEL32.dll!WriteFile
+FOUND KERNEL32.dll!VirtualAlloc
+NOT_FOUND VirtualFree
+FOUND KERNEL32.dll!VirtualProtect
+FOUND ADVAPI32.dll!CryptAcquireContextW
+FOUND ADVAPI32.dll!CryptGenRandom
+NOT_FOUND CryptDecrypt
+NOT_FOUND CryptImportKey
+FOUND ADVAPI32.dll!CryptReleaseContext
+NOT_FOUND BCryptDecrypt
+NOT_FOUND BCryptOpenAlgorithmProvider
+NOT_FOUND RtlDecompressBuffer
+NOT_FOUND RtlDecompressBufferEx
+
+========== IMPORTED FILE / MEMORY / CRYPTO APIS ==========
+IAT_RVA=0x5675008 ADVAPI32.dll!CryptReleaseContext
+IAT_RVA=0x5675010 ADVAPI32.dll!CryptGenRandom
+IAT_RVA=0x5675018 ADVAPI32.dll!CryptAcquireContextW
+IAT_RVA=0x5675048 KERNEL32.dll!ResumeThread
+IAT_RVA=0x5675068 KERNEL32.dll!GetCurrentThread
+IAT_RVA=0x5675098 KERNEL32.dll!CreateThread
+IAT_RVA=0x56750A0 KERNEL32.dll!GetThreadContext
+IAT_RVA=0x56750B0 KERNEL32.dll!DeleteCriticalSection
+IAT_RVA=0x56750C8 KERNEL32.dll!VirtualQuery
+IAT_RVA=0x56750F0 KERNEL32.dll!SetThreadPriority
+IAT_RVA=0x5675110 KERNEL32.dll!SwitchToThread
+IAT_RVA=0x5675160 KERNEL32.dll!GetSystemTimeAsFileTime
+IAT_RVA=0x56751A0 KERNEL32.dll!ReadFile
+IAT_RVA=0x56751B0 KERNEL32.dll!GetFileInformationByHandleEx
+IAT_RVA=0x56751B8 KERNEL32.dll!GetFileSizeEx
+IAT_RVA=0x56751C0 KERNEL32.dll!FindFirstFileExW
+IAT_RVA=0x56751D0 KERNEL32.dll!FindNextFileW
+IAT_RVA=0x56751F8 KERNEL32.dll!SetEndOfFile
+IAT_RVA=0x5675200 KERNEL32.dll!SetFileAttributesW
+IAT_RVA=0x5675228 KERNEL32.dll!GetFileAttributesExW
+IAT_RVA=0x5675230 KERNEL32.dll!SetFileInformationByHandle
+IAT_RVA=0x5675238 KERNEL32.dll!DeleteFileW
+IAT_RVA=0x5675258 KERNEL32.dll!SetFilePointerEx
+IAT_RVA=0x5675260 KERNEL32.dll!MoveFileExW
+IAT_RVA=0x5675268 KERNEL32.dll!ReplaceFileW
+IAT_RVA=0x5675278 KERNEL32.dll!GetFileType
+IAT_RVA=0x5675288 KERNEL32.dll!SetThreadErrorMode
+IAT_RVA=0x5675290 KERNEL32.dll!GetCurrentThreadId
+IAT_RVA=0x5675298 KERNEL32.dll!FlushFileBuffers
+IAT_RVA=0x56752A0 KERNEL32.dll!GetModuleFileNameA
+IAT_RVA=0x56752B0 KERNEL32.dll!GetThreadLocale
+IAT_RVA=0x56752E0 KERNEL32.dll!OpenFileMappingW
+IAT_RVA=0x56752E8 KERNEL32.dll!UnmapViewOfFile
+IAT_RVA=0x5675300 KERNEL32.dll!FlushViewOfFile
+IAT_RVA=0x5675310 KERNEL32.dll!CreateFileMappingW
+IAT_RVA=0x5675318 KERNEL32.dll!MapViewOfFile
+IAT_RVA=0x5675330 KERNEL32.dll!WriteConsoleW
+IAT_RVA=0x5675368 KERNEL32.dll!CreateFileW
+IAT_RVA=0x5675378 KERNEL32.dll!SetFilePointer
+IAT_RVA=0x5675380 KERNEL32.dll!InitializeCriticalSection
+IAT_RVA=0x5675388 KERNEL32.dll!LeaveCriticalSection
+IAT_RVA=0x56753D8 KERNEL32.dll!VirtualProtect
+IAT_RVA=0x5675410 KERNEL32.dll!ReadConsoleW
+IAT_RVA=0x5675438 KERNEL32.dll!GetModuleFileNameW
+IAT_RVA=0x5675440 KERNEL32.dll!VirtualAlloc
+IAT_RVA=0x5675448 KERNEL32.dll!WriteFile
+IAT_RVA=0x5675458 KERNEL32.dll!InitializeCriticalSectionAndSpinCount
+IAT_RVA=0x56754A0 KERNEL32.dll!RtlVirtualUnwind
+IAT_RVA=0x56754E8 KERNEL32.dll!InitializeCriticalSectionEx
+IAT_RVA=0x56754F0 KERNEL32.dll!RtlPcToFileHeader
+IAT_RVA=0x56754F8 KERNEL32.dll!SuspendThread
+IAT_RVA=0x5675500 KERNEL32.dll!EnterCriticalSection
+IAT_RVA=0x5675508 KERNEL32.dll!CopyFileExW
+IAT_RVA=0x56755A0 USER32.dll!GetWindowThreadProcessId
+IAT_RVA=0x5675718 baselib.dll!?Baselib_Thread_YieldExecution@il2cpp_baselib@@YAXXZ
+IAT_RVA=0x5675740 baselib.dll!?Baselib_Thread_GetCurrentThreadId@il2cpp_baselib@@YA_JXZ
+IAT_RVA=0x56757B0 ole32.dll!CoCreateFreeThreadedMarshaler
+
+====================================================================================================
+FUNCTION 0x4F2780-0x4F27DC LABEL=REFERENCE_OR_RESOURCE_HELPER_2
+SIZE=92 INSTRUCTIONS=33 DIRECT_CALLS=0 IMPORT_CALLS=1 TRANSFORM_CANDIDATES=0 BACK_EDGES=1
+-- WINDOWS / DLL IMPORT CALLS --
+0x1804F27C5 -> IAT_RVA=0x5675758 => baselib.dll!?Baselib_SystemSemaphore_Release@il2cpp_baselib@@YAXUBaselib_SystemSemaphore_Handle@1@I@Z
+-- DIRECT CALL TARGETS --
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x1804F27B5 jmp        0x1804f2791
+-- COMPLETE DISASSEMBLY --
+0x1804F2780  push       rbx
+0x1804F2782  sub        rsp, 0x20
+0x1804F2786  mov        edx, dword ptr [rcx + 8]
+0x1804F2789  mov        r8, rcx
+0x1804F278C  mov        ebx, 1
+0x1804F2791  cmp        edx, dword ptr [r8 + 0xc]
+0x1804F2795  je         0x1804f27d4
+0x1804F2797  lea        eax, [rdx + rbx]
+0x1804F279A  cmp        eax, dword ptr [r8 + 0xc]
+0x1804F279E  jle        0x1804f27a6
+0x1804F27A0  mov        ebx, dword ptr [r8 + 0xc]
+0x1804F27A4  sub        ebx, edx
+0x1804F27A6  lea        ecx, [rdx + rbx]
+0x1804F27A9  mov        eax, edx
+0x1804F27AB  lock cmpxchg dword ptr [r8 + 8], ecx
+0x1804F27B1  je         0x1804f27b7
+0x1804F27B3  mov        edx, eax
+0x1804F27B5  jmp        0x1804f2791
+0x1804F27B7  test       edx, edx
+0x1804F27B9  jns        0x1804f27cb
+0x1804F27BB  mov        rcx, qword ptr [r8]
+0x1804F27BE  neg        edx
+0x1804F27C0  cmp        ebx, edx
+0x1804F27C2  cmovl      edx, ebx
+0x1804F27C5  call       qword ptr [rip + 0x5182f8d]
+0x1804F27CB  movzx      eax, bx
+0x1804F27CE  add        rsp, 0x20
+0x1804F27D2  pop        rbx
+0x1804F27D3  ret        
+0x1804F27D4  xor        eax, eax
+0x1804F27D6  add        rsp, 0x20
+0x1804F27DA  pop        rbx
+0x1804F27DB  ret        
+
+====================================================================================================
+FUNCTION 0x4F2800-0x4F285A LABEL=REFERENCE_OR_RESOURCE_HELPER
+SIZE=90 INSTRUCTIONS=26 DIRECT_CALLS=0 IMPORT_CALLS=2 TRANSFORM_CANDIDATES=0 BACK_EDGES=0
+-- WINDOWS / DLL IMPORT CALLS --
+0x1804F280D -> IAT_RVA=0x5675740 => baselib.dll!?Baselib_Thread_GetCurrentThreadId@il2cpp_baselib@@YA_JXZ
+0x1804F2830 -> IAT_RVA=0x5675750 => baselib.dll!?Baselib_SystemSemaphore_Acquire@il2cpp_baselib@@YAXUBaselib_SystemSemaphore_Handle@1@@Z
+-- COMPLETE DISASSEMBLY --
+0x1804F2800  mov        qword ptr [rsp + 8], rbx
+0x1804F2805  push       rdi
+0x1804F2806  sub        rsp, 0x20
+0x1804F280A  mov        rbx, rcx
+0x1804F280D  call       qword ptr [rip + 0x5182f2d]
+0x1804F2813  mov        rdx, qword ptr [rbx + 0x48]
+0x1804F2817  mov        rdi, rax
+0x1804F281A  cmp        rax, rdx
+0x1804F281D  je         0x1804f284c
+0x1804F281F  mov        edx, 0xffffffff
+0x1804F2824  lock xadd  dword ptr [rbx + 8], edx
+0x1804F2829  test       edx, edx
+0x1804F282B  jg         0x1804f2836
+0x1804F282D  mov        rcx, qword ptr [rbx]
+0x1804F2830  call       qword ptr [rip + 0x5182f1a]
+0x1804F2836  mov        qword ptr [rbx + 0x48], rdi
+0x1804F283A  mov        dword ptr [rbx + 0x50], 1
+0x1804F2841  mov        rbx, qword ptr [rsp + 0x30]
+0x1804F2846  add        rsp, 0x20
+0x1804F284A  pop        rdi
+0x1804F284B  ret        
+0x1804F284C  inc        dword ptr [rbx + 0x50]
+0x1804F284F  mov        rbx, qword ptr [rsp + 0x30]
+0x1804F2854  add        rsp, 0x20
+0x1804F2858  pop        rdi
+0x1804F2859  ret        
+
+====================================================================================================
+FUNCTION 0x4F2E80-0x4F2ED7 LABEL=DIRECT_CALLEE_OF_0x59D360
+SIZE=87 INSTRUCTIONS=24 DIRECT_CALLS=2 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=0
+-- DIRECT CALL TARGETS --
+0x1804F2EB3 -> 0x5B0570 OWNER=UNKNOWN
+0x1804F2ED1 -> 0x5C0E4C OWNER=0x5C0E4C-0x5C0E93
+-- COMPLETE DISASSEMBLY --
+0x1804F2E80  sub        rsp, 0x38
+0x1804F2E84  mov        rax, rdx
+0x1804F2E87  lea        rdx, [r8*2 + 2]
+0x1804F2E8F  cmp        rdx, 0x1000
+0x1804F2E96  jb         0x1804f2eb0
+0x1804F2E98  add        rdx, 0x27
+0x1804F2E9C  mov        rcx, qword ptr [rax - 8]
+0x1804F2EA0  sub        rax, rcx
+0x1804F2EA3  sub        rax, 8
+0x1804F2EA7  cmp        rax, 0x1f
+0x1804F2EAB  ja         0x1804f2ebe
+0x1804F2EAD  mov        rax, rcx
+0x1804F2EB0  mov        rcx, rax
+0x1804F2EB3  call       0x1805b0570
+0x1804F2EB8  nop        
+0x1804F2EB9  add        rsp, 0x38
+0x1804F2EBD  ret        
+0x1804F2EBE  mov        qword ptr [rsp + 0x20], 0
+0x1804F2EC7  xor        r9d, r9d
+0x1804F2ECA  xor        r8d, r8d
+0x1804F2ECD  xor        edx, edx
+0x1804F2ECF  xor        ecx, ecx
+0x1804F2ED1  call       0x1805c0e4c
+0x1804F2ED6  int3       
+
+====================================================================================================
+FUNCTION 0x5089E0-0x5089F1 LABEL=ERROR_OR_DIAGNOSTIC_HELPER
+SIZE=17 INSTRUCTIONS=4 DIRECT_CALLS=1 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=0
+-- DIRECT CALL TARGETS --
+0x1805089EB -> 0x5AE7B4 OWNER=0x5AE7B4-0x5AE7D7
+-- COMPLETE DISASSEMBLY --
+0x1805089E0  sub        rsp, 0x28
+0x1805089E4  lea        rcx, [rip + 0x60aad2d]
+0x1805089EB  call       0x1805ae7b4
+0x1805089F0  int3       
+
+====================================================================================================
+FUNCTION 0x5103A0-0x510606 LABEL=TREE_OR_CONTAINER_INSERT
+SIZE=614 INSTRUCTIONS=172 DIRECT_CALLS=0 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=1
+-- DIRECT CALL TARGETS --
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x1805105EF je         0x180510410
+-- COMPLETE DISASSEMBLY --
+0x1805103A0  mov        qword ptr [rsp + 8], rbx
+0x1805103A5  inc        qword ptr [rcx + 8]
+0x1805103A9  mov        r11, r8
+0x1805103AC  mov        rbx, qword ptr [rcx]
+0x1805103AF  mov        r9, rcx
+0x1805103B2  mov        rax, qword ptr [rdx]
+0x1805103B5  mov        qword ptr [r8 + 8], rax
+0x1805103B9  cmp        rax, rbx
+0x1805103BC  jne        0x1805103d7
+0x1805103BE  mov        qword ptr [rbx], r8
+0x1805103C1  mov        rax, r8
+0x1805103C4  mov        qword ptr [rbx + 8], r8
+0x1805103C8  mov        qword ptr [rbx + 0x10], r8
+0x1805103CC  mov        byte ptr [r8 + 0x18], 1
+0x1805103D1  mov        rbx, qword ptr [rsp + 8]
+0x1805103D6  ret        
+0x1805103D7  cmp        dword ptr [rdx + 8], 0
+0x1805103DB  jne        0x1805103ed
+0x1805103DD  mov        qword ptr [rax + 0x10], r11
+0x1805103E1  cmp        rax, qword ptr [rbx + 0x10]
+0x1805103E5  jne        0x1805103f8
+0x1805103E7  mov        qword ptr [rbx + 0x10], r11
+0x1805103EB  jmp        0x1805103f8
+0x1805103ED  mov        qword ptr [rax], r11
+0x1805103F0  cmp        rax, qword ptr [rbx]
+0x1805103F3  jne        0x1805103f8
+0x1805103F5  mov        qword ptr [rbx], r11
+0x1805103F8  mov        rcx, qword ptr [r8 + 8]
+0x1805103FC  mov        rax, r11
+0x1805103FF  cmp        byte ptr [rcx + 0x18], 0
+0x180510403  jne        0x1805105f5
+0x180510409  nop        dword ptr [rax]
+0x180510410  mov        rcx, qword ptr [rax + 8]
+0x180510414  mov        rdx, qword ptr [rcx + 8]
+0x180510418  mov        rcx, qword ptr [rdx]
+0x18051041B  cmp        qword ptr [rax + 8], rcx
+0x18051041F  mov        rcx, qword ptr [rax + 8]
+0x180510423  mov        rdx, qword ptr [rcx + 8]
+0x180510427  jne        0x180510505
+0x18051042D  mov        r8, qword ptr [rdx + 0x10]
+0x180510431  cmp        byte ptr [r8 + 0x18], 0
+0x180510436  je         0x18051050f
+0x18051043C  cmp        rax, qword ptr [rcx + 0x10]
+0x180510440  jne        0x180510490
+0x180510442  mov        r8, qword ptr [rcx + 0x10]
+0x180510446  mov        rax, rcx
+0x180510449  mov        rdx, rcx
+0x18051044C  mov        rcx, qword ptr [r8]
+0x18051044F  mov        qword ptr [rax + 0x10], rcx
+0x180510453  mov        rcx, qword ptr [r8]
+0x180510456  cmp        byte ptr [rcx + 0x19], 0
+0x18051045A  jne        0x180510460
+0x18051045C  mov        qword ptr [rcx + 8], rax
+0x180510460  mov        rcx, qword ptr [rdx + 8]
+0x180510464  mov        qword ptr [r8 + 8], rcx
+0x180510468  mov        rcx, qword ptr [r9]
+0x18051046B  cmp        rax, qword ptr [rcx + 8]
+0x18051046F  jne        0x180510477
+0x180510471  mov        qword ptr [rcx + 8], r8
+0x180510475  jmp        0x180510489
+0x180510477  mov        rdx, qword ptr [rdx + 8]
+0x18051047B  cmp        rax, qword ptr [rdx]
+0x18051047E  jne        0x180510485
+0x180510480  mov        qword ptr [rdx], r8
+0x180510483  jmp        0x180510489
+0x180510485  mov        qword ptr [rdx + 0x10], r8
+0x180510489  mov        qword ptr [r8], rax
+0x18051048C  mov        qword ptr [rax + 8], r8
+0x180510490  mov        rcx, qword ptr [rax + 8]
+0x180510494  mov        byte ptr [rcx + 0x18], 1
+0x180510498  mov        rcx, qword ptr [rax + 8]
+0x18051049C  mov        rdx, qword ptr [rcx + 8]
+0x1805104A0  mov        byte ptr [rdx + 0x18], 0
+0x1805104A4  mov        rcx, qword ptr [rax + 8]
+0x1805104A8  mov        rdx, qword ptr [rcx + 8]
+0x1805104AC  mov        r8, qword ptr [rdx]
+0x1805104AF  mov        rcx, qword ptr [r8 + 0x10]
+0x1805104B3  mov        qword ptr [rdx], rcx
+0x1805104B6  mov        rcx, qword ptr [r8 + 0x10]
+0x1805104BA  cmp        byte ptr [rcx + 0x19], 0
+0x1805104BE  jne        0x1805104c4
+0x1805104C0  mov        qword ptr [rcx + 8], rdx
+0x1805104C4  mov        rcx, qword ptr [rdx + 8]
+0x1805104C8  mov        qword ptr [r8 + 8], rcx
+0x1805104CC  mov        rcx, qword ptr [r9]
+0x1805104CF  cmp        rdx, qword ptr [rcx + 8]
+0x1805104D3  jne        0x1805104e2
+0x1805104D5  mov        qword ptr [rcx + 8], r8
+0x1805104D9  mov        qword ptr [r8 + 0x10], rdx
+0x1805104DD  jmp        0x1805105e3
+0x1805104E2  mov        r10, qword ptr [rdx + 8]
+0x1805104E6  cmp        rdx, qword ptr [r10 + 0x10]
+0x1805104EA  jne        0x1805104f9
+0x1805104EC  mov        qword ptr [r10 + 0x10], r8
+0x1805104F0  mov        qword ptr [r8 + 0x10], rdx
+0x1805104F4  jmp        0x1805105e3
+0x1805104F9  mov        qword ptr [r10], r8
+0x1805104FC  mov        qword ptr [r8 + 0x10], rdx
+0x180510500  jmp        0x1805105e3
+0x180510505  mov        r8, qword ptr [rdx]
+0x180510508  cmp        byte ptr [r8 + 0x18], 0
+0x18051050D  jne        0x180510531
+0x18051050F  mov        byte ptr [rcx + 0x18], 1
+0x180510513  mov        byte ptr [r8 + 0x18], 1
+0x180510518  mov        rcx, qword ptr [rax + 8]
+0x18051051C  mov        rdx, qword ptr [rcx + 8]
+0x180510520  mov        byte ptr [rdx + 0x18], 0
+0x180510524  mov        rcx, qword ptr [rax + 8]
+0x180510528  mov        rax, qword ptr [rcx + 8]
+0x18051052C  jmp        0x1805105e7
+0x180510531  cmp        rax, qword ptr [rcx]
+0x180510534  jne        0x180510583
+0x180510536  mov        rdx, qword ptr [rcx]
+0x180510539  mov        rax, rcx
+0x18051053C  mov        rcx, qword ptr [rdx + 0x10]
+0x180510540  mov        qword ptr [rax], rcx
+0x180510543  mov        rcx, qword ptr [rdx + 0x10]
+0x180510547  cmp        byte ptr [rcx + 0x19], 0
+0x18051054B  jne        0x180510551
+0x18051054D  mov        qword ptr [rcx + 8], rax
+0x180510551  mov        rcx, qword ptr [rax + 8]
+0x180510555  mov        qword ptr [rdx + 8], rcx
+0x180510559  mov        rcx, qword ptr [r9]
+0x18051055C  cmp        rax, qword ptr [rcx + 8]
+0x180510560  jne        0x180510568
+0x180510562  mov        qword ptr [rcx + 8], rdx
+0x180510566  jmp        0x18051057b
+0x180510568  mov        r8, qword ptr [rax + 8]
+0x18051056C  cmp        rax, qword ptr [r8 + 0x10]
+0x180510570  jne        0x180510578
+0x180510572  mov        qword ptr [r8 + 0x10], rdx
+0x180510576  jmp        0x18051057b
+0x180510578  mov        qword ptr [r8], rdx
+0x18051057B  mov        qword ptr [rdx + 0x10], rax
+0x18051057F  mov        qword ptr [rax + 8], rdx
+0x180510583  mov        rcx, qword ptr [rax + 8]
+0x180510587  mov        byte ptr [rcx + 0x18], 1
+0x18051058B  mov        rcx, qword ptr [rax + 8]
+0x18051058F  mov        rdx, qword ptr [rcx + 8]
+0x180510593  mov        byte ptr [rdx + 0x18], 0
+0x180510597  mov        rcx, qword ptr [rax + 8]
+0x18051059B  mov        rdx, qword ptr [rcx + 8]
+0x18051059F  mov        r8, qword ptr [rdx + 0x10]
+0x1805105A3  mov        rcx, qword ptr [r8]
+0x1805105A6  mov        qword ptr [rdx + 0x10], rcx
+0x1805105AA  mov        rcx, qword ptr [r8]
+0x1805105AD  cmp        byte ptr [rcx + 0x19], 0
+0x1805105B1  jne        0x1805105b7
+0x1805105B3  mov        qword ptr [rcx + 8], rdx
+0x1805105B7  mov        rcx, qword ptr [rdx + 8]
+0x1805105BB  mov        qword ptr [r8 + 8], rcx
+0x1805105BF  mov        rcx, qword ptr [r9]
+0x1805105C2  cmp        rdx, qword ptr [rcx + 8]
+0x1805105C6  jne        0x1805105ce
+0x1805105C8  mov        qword ptr [rcx + 8], r8
+0x1805105CC  jmp        0x1805105e0
+0x1805105CE  mov        r10, qword ptr [rdx + 8]
+0x1805105D2  cmp        rdx, qword ptr [r10]
+0x1805105D5  jne        0x1805105dc
+0x1805105D7  mov        qword ptr [r10], r8
+0x1805105DA  jmp        0x1805105e0
+0x1805105DC  mov        qword ptr [r10 + 0x10], r8
+0x1805105E0  mov        qword ptr [r8], rdx
+0x1805105E3  mov        qword ptr [rdx + 8], r8
+0x1805105E7  mov        rcx, qword ptr [rax + 8]
+0x1805105EB  cmp        byte ptr [rcx + 0x18], 0
+0x1805105EF  je         0x180510410
+0x1805105F5  mov        rax, qword ptr [rbx + 8]
+0x1805105F9  mov        rbx, qword ptr [rsp + 8]
+0x1805105FE  mov        byte ptr [rax + 0x18], 1
+0x180510602  mov        rax, r11
+0x180510605  ret        
+
+====================================================================================================
+FUNCTION 0x554940-0x554BD6 LABEL=POST_OPEN_PROCESSOR
+SIZE=662 INSTRUCTIONS=169 DIRECT_CALLS=9 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=4
+-- DIRECT CALL TARGETS --
+0x180554983 -> 0x4F2800 OWNER=0x4F2800-0x4F285A
+0x1805549B3 -> 0x59D360 OWNER=0x59D360-0x59D855
+0x1805549EC -> 0x4F2780 OWNER=0x4F2780-0x4F27DC
+0x180554A1C -> 0x59D860 OWNER=0x59D860-0x59DAAF
+0x180554AAE -> 0x5B0534 OWNER=0x5B0534-0x5B0570
+0x180554AE3 -> 0x5103A0 OWNER=0x5103A0-0x510606
+0x180554BD0 -> 0x5089E0 OWNER=0x5089E0-0x5089F1
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x180554A27 je         0x1805549c4
+0x180554A75 je         0x180554a50
+0x180554B35 je         0x180554b10
+0x180554BA5 jmp        0x1805549c4
+-- COMPLETE DISASSEMBLY --
+0x180554940  mov        qword ptr [rsp + 8], rbx
+0x180554945  mov        dword ptr [rsp + 0x20], r9d
+0x18055494A  mov        qword ptr [rsp + 0x18], r8
+0x18055494F  mov        qword ptr [rsp + 0x10], rdx
+0x180554954  push       rbp
+0x180554955  push       rsi
+0x180554956  push       rdi
+0x180554957  push       r12
+0x180554959  push       r13
+0x18055495B  push       r14
+0x18055495D  push       r15
+0x18055495F  lea        rbp, [rsp - 0x27]
+0x180554964  sub        rsp, 0xb0
+0x18055496B  mov        rbx, rcx
+0x18055496E  xor        r15d, r15d
+0x180554971  mov        qword ptr [rbp - 0x49], r15
+0x180554975  lea        r13, [rip + 0x6e2fb14]
+0x18055497C  mov        qword ptr [rbp - 0x41], r13
+0x180554980  mov        rcx, r13
+0x180554983  call       0x1804f2800
+0x180554988  nop        
+0x180554989  mov        qword ptr [rbp + 0x6f], r15
+0x18055498D  mov        dword ptr [rbp + 0x7f], r15d
+0x180554991  lea        rax, [rbp + 0x7f]
+0x180554995  mov        qword ptr [rsp + 0x30], rax
+0x18055499A  mov        dword ptr [rsp + 0x28], r15d
+0x18055499F  mov        dword ptr [rsp + 0x20], 1
+0x1805549A7  lea        r9, [rbp + 0x6f]
+0x1805549AB  xor        r8d, r8d
+0x1805549AE  xor        edx, edx
+0x1805549B0  mov        rcx, rbx
+0x1805549B3  call       0x18059d360
+0x1805549B8  mov        rsi, rax
+0x1805549BB  cmp        dword ptr [rbp + 0x7f], r15d
+0x1805549BF  je         0x1805549f6
+0x1805549C1  mov        ebx, r15d
+0x1805549C4  mov        eax, dword ptr [rip + 0x6e2fb16]
+0x1805549CA  test       eax, eax
+0x1805549CC  jle        0x180554bb2
+0x1805549D2  cmp        eax, 1
+0x1805549D5  jne        0x180554baa
+0x1805549DB  mov        qword ptr [rip + 0x6e2faf6], r15
+0x1805549E2  mov        dword ptr [rip + 0x6e2faf7], r15d
+0x1805549E9  mov        rcx, r13
+0x1805549EC  call       0x1804f2780
+0x1805549F1  jmp        0x180554bb2
+0x1805549F6  mov        qword ptr [rbp + 0x77], r15
+0x1805549FA  lea        rax, [rbp + 0x7f]
+0x1805549FE  mov        qword ptr [rsp + 0x28], rax
+0x180554A03  lea        rax, [rbp + 0x77]
+0x180554A07  mov        qword ptr [rsp + 0x20], rax
+0x180554A0C  mov        r9d, 1
+0x180554A12  xor        r8d, r8d
+0x180554A15  lea        rdx, [rbp - 0x49]
+0x180554A19  mov        rcx, rsi
+0x180554A1C  call       0x18059d860
+0x180554A21  mov        rbx, rax
+0x180554A24  test       rax, rax
+0x180554A27  je         0x1805549c4
+0x180554A29  sub        rbx, qword ptr [rbp + 0x77]
+0x180554A2D  mov        rdi, qword ptr [rip + 0x6e2fac4]
+0x180554A34  mov        rax, qword ptr [rdi + 8]
+0x180554A38  mov        qword ptr [rbp - 0x19], rax
+0x180554A3C  mov        dword ptr [rbp - 0x11], r15d
+0x180554A40  mov        rcx, rdi
+0x180554A43  cmp        byte ptr [rax + 0x19], 0
+0x180554A47  jne        0x180554a77
+0x180554A49  nop        dword ptr [rax]
+0x180554A50  mov        qword ptr [rbp - 0x19], rax
+0x180554A54  cmp        qword ptr [rax + 0x20], rbx
+0x180554A58  jae        0x180554a64
+0x180554A5A  mov        dword ptr [rbp - 0x11], r15d
+0x180554A5E  add        rax, 0x10
+0x180554A62  jmp        0x180554a6e
+0x180554A64  mov        dword ptr [rbp - 0x11], 1
+0x180554A6B  mov        rcx, rax
+0x180554A6E  mov        rax, qword ptr [rax]
+0x180554A71  cmp        byte ptr [rax + 0x19], 0
+0x180554A75  je         0x180554a50
+0x180554A77  movabs     r12, 0x555555555555555
+0x180554A81  cmp        byte ptr [rcx + 0x19], 0
+0x180554A85  jne        0x180554a8d
+0x180554A87  cmp        rbx, qword ptr [rcx + 0x20]
+0x180554A8B  jae        0x180554aeb
+0x180554A8D  cmp        qword ptr [rip + 0x6e2fa6c], r12
+0x180554A94  je         0x180554bd0
+0x180554A9A  lea        r14, [rip + 0x6e2fa57]
+0x180554AA1  mov        qword ptr [rbp - 0x31], r14
+0x180554AA5  mov        qword ptr [rbp - 0x29], r15
+0x180554AA9  mov        ecx, 0x30
+0x180554AAE  call       0x1805b0534
+0x180554AB3  nop        
+0x180554AB4  mov        qword ptr [rax + 0x20], rbx
+0x180554AB8  mov        qword ptr [rax + 0x28], r15
+0x180554ABC  mov        qword ptr [rax], rdi
+0x180554ABF  mov        qword ptr [rax + 8], rdi
+0x180554AC3  mov        qword ptr [rax + 0x10], rdi
+0x180554AC7  mov        word ptr [rax + 0x18], 0
+0x180554ACD  mov        qword ptr [rbp - 0x29], r15
+0x180554AD1  movups     xmm0, xmmword ptr [rbp - 0x19]
+0x180554AD5  movaps     xmmword ptr [rbp - 0x19], xmm0
+0x180554AD9  mov        r8, rax
+0x180554ADC  lea        rdx, [rbp - 0x19]
+0x180554AE0  mov        rcx, r14
+0x180554AE3  call       0x1805103a0
+0x180554AE8  mov        rcx, rax
+0x180554AEB  mov        qword ptr [rcx + 0x28], rsi
+0x180554AEF  mov        rdi, qword ptr [rip + 0x6e2f9f2]
+0x180554AF6  mov        rax, qword ptr [rdi + 8]
+0x180554AFA  mov        qword ptr [rbp + 7], rax
+0x180554AFE  mov        dword ptr [rbp + 0xf], r15d
+0x180554B02  mov        rdx, rdi
+0x180554B05  cmp        byte ptr [rax + 0x19], 0
+0x180554B09  jne        0x180554b37
+0x180554B0B  nop        dword ptr [rax + rax]
+0x180554B10  mov        qword ptr [rbp + 7], rax
+0x180554B14  cmp        qword ptr [rax + 0x20], rbx
+0x180554B18  jae        0x180554b24
+0x180554B1A  mov        dword ptr [rbp + 0xf], r15d
+0x180554B1E  add        rax, 0x10
+0x180554B22  jmp        0x180554b2e
+0x180554B24  mov        dword ptr [rbp + 0xf], 1
+0x180554B2B  mov        rdx, rax
+0x180554B2E  mov        rax, qword ptr [rax]
+0x180554B31  cmp        byte ptr [rax + 0x19], 0
+0x180554B35  je         0x180554b10
+0x180554B37  cmp        byte ptr [rdx + 0x19], 0
+0x180554B3B  jne        0x180554b43
+0x180554B3D  cmp        rbx, qword ptr [rdx + 0x20]
+0x180554B41  jae        0x180554b9d
+0x180554B43  cmp        qword ptr [rip + 0x6e2f9a6], r12
+0x180554B4A  je         0x180554bd0
+0x180554B50  lea        rsi, [rip + 0x6e2f991]
+0x180554B57  mov        qword ptr [rbp - 0x19], rsi
+0x180554B5B  mov        qword ptr [rbp - 0x11], r15
+0x180554B5F  mov        ecx, 0x30
+0x180554B64  call       0x1805b0534
+0x180554B69  nop        
+0x180554B6A  mov        qword ptr [rax + 0x20], rbx
+0x180554B6E  mov        qword ptr [rax + 0x28], r15
+0x180554B72  mov        qword ptr [rax], rdi
+0x180554B75  mov        qword ptr [rax + 8], rdi
+0x180554B79  mov        qword ptr [rax + 0x10], rdi
+0x180554B7D  mov        word ptr [rax + 0x18], 0
+0x180554B83  movups     xmm0, xmmword ptr [rbp + 7]
+0x180554B87  movaps     xmmword ptr [rbp - 0x19], xmm0
+0x180554B8B  mov        r8, rax
+0x180554B8E  lea        rdx, [rbp - 0x19]
+0x180554B92  mov        rcx, rsi
+0x180554B95  call       0x1805103a0
+0x180554B9A  mov        rdx, rax
+0x180554B9D  mov        rcx, qword ptr [rbp - 0x49]
+0x180554BA1  mov        qword ptr [rdx + 0x28], rcx
+0x180554BA5  jmp        0x1805549c4
+0x180554BAA  dec        eax
+0x180554BAC  mov        dword ptr [rip + 0x6e2f92e], eax
+0x180554BB2  mov        rax, rbx
+0x180554BB5  mov        rbx, qword ptr [rsp + 0xf0]
+0x180554BBD  add        rsp, 0xb0
+0x180554BC4  pop        r15
+0x180554BC6  pop        r14
+0x180554BC8  pop        r13
+0x180554BCA  pop        r12
+0x180554BCC  pop        rdi
+0x180554BCD  pop        rsi
+0x180554BCE  pop        rbp
+0x180554BCF  ret        
+0x180554BD0  call       0x1805089e0
+0x180554BD5  nop        
+
+====================================================================================================
+FUNCTION 0x569290-0x569335 LABEL=DIRECT_CALLEE_OF_0x59D360
+SIZE=165 INSTRUCTIONS=50 DIRECT_CALLS=3 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=1
+-- DIRECT CALL TARGETS --
+0x1805692ED -> 0x569CA0 OWNER=0x569CA0-0x569F81
+0x18056930B -> 0x569840 OWNER=0x569840-0x5699F3
+0x18056931F -> 0x5694F0 OWNER=0x5694F0-0x5697B2
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x1805692FE jne        0x1805692e0
+-- COMPLETE DISASSEMBLY --
+0x180569290  mov        qword ptr [rsp + 0x20], rbx
+0x180569295  mov        qword ptr [rsp + 8], rcx
+0x18056929A  push       rbp
+0x18056929B  push       rsi
+0x18056929C  push       rdi
+0x18056929D  sub        rsp, 0x30
+0x1805692A1  mov        rbp, r8
+0x1805692A4  mov        rsi, rdx
+0x1805692A7  mov        rdi, rcx
+0x1805692AA  xor        eax, eax
+0x1805692AC  mov        dword ptr [rsp + 0x20], eax
+0x1805692B0  xorps      xmm0, xmm0
+0x1805692B3  movups     xmmword ptr [rcx], xmm0
+0x1805692B6  mov        qword ptr [rcx + 0x10], rax
+0x1805692BA  mov        qword ptr [rcx + 0x18], 7
+0x1805692C2  mov        word ptr [rcx], ax
+0x1805692C5  mov        dword ptr [rsp + 0x20], 1
+0x1805692CD  lea        rbx, [rdx + r8]
+0x1805692D1  mov        rax, rdx
+0x1805692D4  mov        qword ptr [rsp + 0x60], rdx
+0x1805692D9  cmp        rdx, rbx
+0x1805692DC  je         0x180569300
+0x1805692DE  nop        
+0x1805692E0  lea        r8, [rsp + 0x58]
+0x1805692E5  mov        rdx, rbx
+0x1805692E8  lea        rcx, [rsp + 0x60]
+0x1805692ED  call       0x180569ca0
+0x1805692F2  test       eax, eax
+0x1805692F4  mov        rax, qword ptr [rsp + 0x60]
+0x1805692F9  jne        0x180569300
+0x1805692FB  cmp        rax, rbx
+0x1805692FE  jne        0x1805692e0
+0x180569300  cmp        rax, rbx
+0x180569303  jne        0x180569324
+0x180569305  mov        rdx, rbp
+0x180569308  mov        rcx, rdi
+0x18056930B  call       0x180569840
+0x180569310  lea        r8, [rsi + rbp]
+0x180569314  mov        r9, rdi
+0x180569317  mov        rdx, rsi
+0x18056931A  lea        rcx, [rsp + 0x58]
+0x18056931F  call       0x1805694f0
+0x180569324  mov        rax, rdi
+0x180569327  mov        rbx, qword ptr [rsp + 0x68]
+0x18056932C  add        rsp, 0x30
+0x180569330  pop        rdi
+0x180569331  pop        rsi
+0x180569332  pop        rbp
+0x180569333  ret        
+0x180569334  int3       
+
+====================================================================================================
+FUNCTION 0x59D360-0x59D855 LABEL=FILE_HANDLE_MAPPING
+SIZE=1269 INSTRUCTIONS=344 DIRECT_CALLS=6 IMPORT_CALLS=17 TRANSFORM_CANDIDATES=0 BACK_EDGES=3
+-- WINDOWS / DLL IMPORT CALLS --
+0x18059D403 -> IAT_RVA=0x56751B0 => KERNEL32.dll!GetFileInformationByHandleEx
+0x18059D40D -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D626 -> IAT_RVA=0x5675310 => KERNEL32.dll!CreateFileMappingW
+0x18059D638 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D653 -> IAT_RVA=0x56752E0 => KERNEL32.dll!OpenFileMappingW
+0x18059D665 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D680 -> IAT_RVA=0x5675058 => KERNEL32.dll!Sleep
+0x18059D6A4 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D6C1 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D6E5 -> IAT_RVA=0x56752E0 => KERNEL32.dll!OpenFileMappingW
+0x18059D6FC -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D716 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D7B2 -> IAT_RVA=0x5675310 => KERNEL32.dll!CreateFileMappingW
+0x18059D7C0 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D7D0 -> IAT_RVA=0x5675088 => KERNEL32.dll!CloseHandle
+0x18059D7DB -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D7E5 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+-- DIRECT CALL TARGETS --
+0x18059D4A0 -> 0x569290 OWNER=0x569290-0x569335
+0x18059D51F -> 0x4F2E80 OWNER=0x4F2E80-0x4F2ED7
+0x18059D646 -> 0x59D300 OWNER=UNKNOWN
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x18059D497 jne        0x18059d490
+0x18059D4B8 jge        0x18059d47a
+0x18059D68F jne        0x18059d5c0
+-- COMPLETE DISASSEMBLY --
+0x18059D360  mov        rax, rsp
+0x18059D363  mov        qword ptr [rax + 0x10], rbx
+0x18059D367  mov        qword ptr [rax + 0x20], r9
+0x18059D36B  push       rbp
+0x18059D36C  push       rsi
+0x18059D36D  push       rdi
+0x18059D36E  push       r12
+0x18059D370  push       r13
+0x18059D372  push       r14
+0x18059D374  push       r15
+0x18059D376  lea        rbp, [rax - 0x47]
+0x18059D37A  sub        rsp, 0xa0
+0x18059D381  movaps     xmmword ptr [rax - 0x48], xmm6
+0x18059D385  mov        r15, r9
+0x18059D388  mov        ebx, r8d
+0x18059D38B  mov        r14, rdx
+0x18059D38E  xor        edi, edi
+0x18059D390  mov        dword ptr [rbp + 0x4f], edi
+0x18059D393  mov        esi, edi
+0x18059D395  mov        r12, 0xffffffffffffffff
+0x18059D39C  test       rcx, rcx
+0x18059D39F  cmovne     r12, rcx
+0x18059D3A3  mov        r13d, 1
+0x18059D3A9  cmp        r12, -1
+0x18059D3AD  jne        0x18059d3f3
+0x18059D3AF  cmp        qword ptr [r9], rdi
+0x18059D3B2  jg         0x18059d3ce
+0x18059D3B4  cmp        ebx, 3
+0x18059D3B7  je         0x18059d47a
+0x18059D3BD  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D3C1  mov        dword ptr [rax], 7
+0x18059D3C7  xor        eax, eax
+0x18059D3C9  jmp        0x18059d832
+0x18059D3CE  lea        eax, [r8 - 1]
+0x18059D3D2  test       eax, 0xfffffffc
+0x18059D3D7  jne        0x18059d3e2
+0x18059D3D9  cmp        ebx, 2
+0x18059D3DC  jne        0x18059d47a
+0x18059D3E2  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D3E6  mov        dword ptr [rax], 8
+0x18059D3EC  xor        eax, eax
+0x18059D3EE  jmp        0x18059d832
+0x18059D3F3  mov        r9d, 0x18
+0x18059D3F9  lea        r8, [rbp - 0x61]
+0x18059D3FD  mov        edx, r13d
+0x18059D400  mov        rcx, r12
+0x18059D403  call       qword ptr [rip + 0x50d7da7]
+0x18059D409  test       eax, eax
+0x18059D40B  jne        0x18059d46f
+0x18059D40D  call       qword ptr [rip + 0x50d7c4d]
+0x18059D413  sub        eax, 2
+0x18059D416  je         0x18059d45d
+0x18059D418  sub        eax, 3
+0x18059D41B  je         0x18059d44b
+0x18059D41D  sub        eax, 0x4b
+0x18059D420  je         0x18059d439
+0x18059D422  cmp        eax, 0x67
+0x18059D425  je         0x18059d439
+0x18059D427  mov        ebx, 6
+0x18059D42C  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D430  mov        dword ptr [rax], ebx
+0x18059D432  xor        eax, eax
+0x18059D434  jmp        0x18059d832
+0x18059D439  mov        ebx, 4
+0x18059D43E  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D442  mov        dword ptr [rax], ebx
+0x18059D444  xor        eax, eax
+0x18059D446  jmp        0x18059d832
+0x18059D44B  mov        ebx, 0xa
+0x18059D450  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D454  mov        dword ptr [rax], ebx
+0x18059D456  xor        eax, eax
+0x18059D458  jmp        0x18059d832
+0x18059D45D  mov        ebx, 3
+0x18059D462  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D466  mov        dword ptr [rax], ebx
+0x18059D468  xor        eax, eax
+0x18059D46A  jmp        0x18059d832
+0x18059D46F  cmp        qword ptr [r15], rsi
+0x18059D472  jne        0x18059d4b1
+0x18059D474  cmp        qword ptr [rbp - 0x59], rsi
+0x18059D478  je         0x18059d4ba
+0x18059D47A  movdqa     xmm6, xmmword ptr [rip + 0x60da05e]
+0x18059D482  test       r14, r14
+0x18059D485  je         0x18059d4cb
+0x18059D487  mov        r8, 0xffffffffffffffff
+0x18059D48E  nop        
+0x18059D490  inc        r8
+0x18059D493  cmp        byte ptr [r14 + r8], sil
+0x18059D497  jne        0x18059d490
+0x18059D499  mov        rdx, r14
+0x18059D49C  lea        rcx, [rbp - 0x21]
+0x18059D4A0  call       0x180569290
+0x18059D4A5  lea        rax, [rbp - 0x21]
+0x18059D4A9  mov        r15d, 5
+0x18059D4AF  jmp        0x18059d4e5
+0x18059D4B1  mov        rax, qword ptr [rbp - 0x59]
+0x18059D4B5  cmp        qword ptr [r15], rax
+0x18059D4B8  jge        0x18059d47a
+0x18059D4BA  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D4BE  mov        dword ptr [rax], 2
+0x18059D4C4  xor        eax, eax
+0x18059D4C6  jmp        0x18059d832
+0x18059D4CB  xorps      xmm0, xmm0
+0x18059D4CE  movups     xmmword ptr [rbp - 0x61], xmm0
+0x18059D4D2  movdqu     xmmword ptr [rbp - 0x51], xmm6
+0x18059D4D7  mov        word ptr [rbp - 0x61], di
+0x18059D4DB  lea        rax, [rbp - 0x61]
+0x18059D4DF  mov        r15d, 2
+0x18059D4E5  movups     xmm0, xmmword ptr [rax]
+0x18059D4E8  movups     xmmword ptr [rbp - 0x41], xmm0
+0x18059D4EC  movups     xmm1, xmmword ptr [rax + 0x10]
+0x18059D4F0  movups     xmmword ptr [rbp - 0x31], xmm1
+0x18059D4F4  mov        qword ptr [rax + 0x10], rdi
+0x18059D4F8  mov        qword ptr [rax + 0x18], 7
+0x18059D500  mov        word ptr [rax], di
+0x18059D503  test       r15b, 2
+0x18059D507  je         0x18059d52c
+0x18059D509  and        r15d, 0xfffffffd
+0x18059D50D  mov        r8, qword ptr [rbp - 0x49]
+0x18059D511  cmp        r8, 7
+0x18059D515  jbe        0x18059d52c
+0x18059D517  mov        rdx, qword ptr [rbp - 0x61]
+0x18059D51B  lea        rcx, [rbp - 0x61]
+0x18059D51F  call       0x1804f2e80
+0x18059D524  movdqa     xmm6, xmmword ptr [rip + 0x60d9fb4]
+0x18059D52C  test       r15b, 1
+0x18059D530  je         0x18059d55a
+0x18059D532  mov        r8, qword ptr [rbp - 9]
+0x18059D536  cmp        r8, 7
+0x18059D53A  jbe        0x18059d551
+0x18059D53C  mov        rdx, qword ptr [rbp - 0x21]
+0x18059D540  lea        rcx, [rbp - 0x21]
+0x18059D544  call       0x1804f2e80
+0x18059D549  movdqa     xmm6, xmmword ptr [rip + 0x60d9f8f]
+0x18059D551  movdqu     xmmword ptr [rbp - 0x11], xmm6
+0x18059D556  mov        word ptr [rbp - 0x21], di
+0x18059D55A  test       r14, r14
+0x18059D55D  je         0x18059d56f
+0x18059D55F  lea        r10, [rbp - 0x41]
+0x18059D563  cmp        qword ptr [rbp - 0x29], 7
+0x18059D568  cmova      r10, qword ptr [rbp - 0x41]
+0x18059D56D  jmp        0x18059d572
+0x18059D56F  mov        r10, rdi
+0x18059D572  mov        qword ptr [rbp + 0x4f], r10
+0x18059D576  cmp        ebx, 1
+0x18059D579  je         0x18059d74c
+0x18059D57F  cmp        r12, -1
+0x18059D583  jne        0x18059d74c
+0x18059D589  mov        r14d, dword ptr [rbp + 0x6f]
+0x18059D58D  cmp        ebx, 3
+0x18059D590  je         0x18059d6d6
+0x18059D596  cmp        ebx, 4
+0x18059D599  jne        0x18059d818
+0x18059D59F  cmp        r14d, 2
+0x18059D5A3  je         0x18059d6d6
+0x18059D5A9  mov        r15d, 0xe
+0x18059D5AF  mov        r12d, dword ptr [rbp + 0x77]
+0x18059D5B3  nop        dword ptr [rax]
+0x18059D5B7  nop        word ptr [rax + rax]
+0x18059D5C0  mov        rax, qword ptr [rbp + 0x67]
+0x18059D5C4  mov        edx, dword ptr [rax]
+0x18059D5C6  mov        r9, qword ptr [rax]
+0x18059D5C9  shr        r9, 0x20
+0x18059D5CD  mov        ecx, r14d
+0x18059D5D0  test       r14d, r14d
+0x18059D5D3  je         0x18059d60e
+0x18059D5D5  sub        ecx, 1
+0x18059D5D8  je         0x18059d606
+0x18059D5DA  sub        ecx, 2
+0x18059D5DD  je         0x18059d5fe
+0x18059D5DF  sub        ecx, 1
+0x18059D5E2  je         0x18059d5f6
+0x18059D5E4  cmp        ecx, 1
+0x18059D5E7  je         0x18059d5ee
+0x18059D5E9  mov        r8d, r13d
+0x18059D5EC  jmp        0x18059d611
+0x18059D5EE  mov        r8d, 0x40
+0x18059D5F4  jmp        0x18059d611
+0x18059D5F6  mov        r8d, 0x20
+0x18059D5FC  jmp        0x18059d611
+0x18059D5FE  mov        r8d, 8
+0x18059D604  jmp        0x18059d611
+0x18059D606  mov        r8d, 2
+0x18059D60C  jmp        0x18059d611
+0x18059D60E  mov        r8d, ebx
+0x18059D611  or         r8d, r12d
+0x18059D614  mov        qword ptr [rsp + 0x28], r10
+0x18059D619  mov        dword ptr [rsp + 0x20], edx
+0x18059D61D  xor        edx, edx
+0x18059D61F  mov        rcx, 0xffffffffffffffff
+0x18059D626  call       qword ptr [rip + 0x50d7ce4]
+0x18059D62C  mov        rsi, rax
+0x18059D62F  test       rax, rax
+0x18059D632  jne        0x18059d818
+0x18059D638  call       qword ptr [rip + 0x50d7a22]
+0x18059D63E  cmp        eax, 5
+0x18059D641  jne        0x18059d6c1
+0x18059D643  mov        ecx, r14d
+0x18059D646  call       0x18059d300
+0x18059D64B  mov        ecx, eax
+0x18059D64D  mov        r8, qword ptr [rbp + 0x4f]
+0x18059D651  xor        edx, edx
+0x18059D653  call       qword ptr [rip + 0x50d7c87]
+0x18059D659  mov        rsi, rax
+0x18059D65C  test       rax, rax
+0x18059D65F  jne        0x18059d818
+0x18059D665  call       qword ptr [rip + 0x50d79f5]
+0x18059D66B  cmp        eax, 2
+0x18059D66E  jne        0x18059d6a4
+0x18059D670  dec        r15d
+0x18059D673  test       edi, edi
+0x18059D675  jne        0x18059d67e
+0x18059D677  mov        edi, 0xa
+0x18059D67C  jmp        0x18059d688
+0x18059D67E  mov        ecx, edi
+0x18059D680  call       qword ptr [rip + 0x50d79d2]
+0x18059D686  add        edi, edi
+0x18059D688  test       r15d, r15d
+0x18059D68B  mov        r10, qword ptr [rbp + 0x4f]
+0x18059D68F  jne        0x18059d5c0
+0x18059D695  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D699  mov        dword ptr [rax], 6
+0x18059D69F  jmp        0x18059d818
+0x18059D6A4  call       qword ptr [rip + 0x50d79b6]
+0x18059D6AA  sub        eax, 2
+0x18059D6AD  je         0x18059d6c7
+0x18059D6AF  sub        eax, 3
+0x18059D6B2  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D6B6  mov        dword ptr [rax], 6
+0x18059D6BC  jmp        0x18059d818
+0x18059D6C1  call       qword ptr [rip + 0x50d7999]
+0x18059D6C7  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D6CB  mov        dword ptr [rax], 6
+0x18059D6D1  jmp        0x18059d818
+0x18059D6D6  mov        ecx, r14d
+0x18059D6D9  call       0x18059d300
+0x18059D6DE  mov        ecx, eax
+0x18059D6E0  mov        r8, r10
+0x18059D6E3  xor        edx, edx
+0x18059D6E5  call       qword ptr [rip + 0x50d7bf5]
+0x18059D6EB  mov        rsi, rax
+0x18059D6EE  test       rax, rax
+0x18059D6F1  jne        0x18059d818
+0x18059D6F7  cmp        ebx, 4
+0x18059D6FA  jne        0x18059d716
+0x18059D6FC  call       qword ptr [rip + 0x50d795e]
+0x18059D702  cmp        eax, 2
+0x18059D705  jne        0x18059d716
+0x18059D707  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D70B  mov        dword ptr [rax], 8
+0x18059D711  jmp        0x18059d818
+0x18059D716  call       qword ptr [rip + 0x50d7944]
+0x18059D71C  sub        eax, 2
+0x18059D71F  je         0x18059d80d
+0x18059D725  sub        eax, 3
+0x18059D728  je         0x18059d806
+0x18059D72E  sub        eax, 0x4b
+0x18059D731  je         0x18059d742
+0x18059D733  cmp        eax, 0x67
+0x18059D736  je         0x18059d742
+0x18059D738  mov        ebx, 6
+0x18059D73D  jmp        0x18059d812
+0x18059D742  mov        ebx, 4
+0x18059D747  jmp        0x18059d812
+0x18059D74C  mov        r9, qword ptr [rbp + 0x67]
+0x18059D750  mov        edx, dword ptr [r9]
+0x18059D753  mov        r9, qword ptr [r9]
+0x18059D756  shr        r9, 0x20
+0x18059D75A  mov        ecx, dword ptr [rbp + 0x6f]
+0x18059D75D  mov        ebx, 4
+0x18059D762  test       ecx, ecx
+0x18059D764  je         0x18059d79a
+0x18059D766  sub        ecx, 1
+0x18059D769  je         0x18059d792
+0x18059D76B  sub        ecx, 2
+0x18059D76E  je         0x18059d78a
+0x18059D770  sub        ecx, 1
+0x18059D773  je         0x18059d782
+0x18059D775  cmp        ecx, 1
+0x18059D778  jne        0x18059d79d
+0x18059D77A  mov        r13d, 0x40
+0x18059D780  jmp        0x18059d79d
+0x18059D782  mov        r13d, 0x20
+0x18059D788  jmp        0x18059d79d
+0x18059D78A  mov        r13d, 8
+0x18059D790  jmp        0x18059d79d
+0x18059D792  mov        r13d, 2
+0x18059D798  jmp        0x18059d79d
+0x18059D79A  mov        r13d, ebx
+0x18059D79D  or         r13d, dword ptr [rbp + 0x77]
+0x18059D7A1  mov        qword ptr [rsp + 0x28], r10
+0x18059D7A6  mov        dword ptr [rsp + 0x20], edx
+0x18059D7AA  mov        r8d, r13d
+0x18059D7AD  xor        edx, edx
+0x18059D7AF  mov        rcx, r12
+0x18059D7B2  call       qword ptr [rip + 0x50d7b58]
+0x18059D7B8  mov        rsi, rax
+0x18059D7BB  test       rax, rax
+0x18059D7BE  je         0x18059d7db
+0x18059D7C0  call       qword ptr [rip + 0x50d789a]
+0x18059D7C6  cmp        eax, 0xb7
+0x18059D7CB  jne        0x18059d818
+0x18059D7CD  mov        rcx, rsi
+0x18059D7D0  call       qword ptr [rip + 0x50d78b2]
+0x18059D7D6  mov        rsi, rdi
+0x18059D7D9  jmp        0x18059d812
+0x18059D7DB  call       qword ptr [rip + 0x50d787f]
+0x18059D7E1  test       eax, eax
+0x18059D7E3  je         0x18059d818
+0x18059D7E5  call       qword ptr [rip + 0x50d7875]
+0x18059D7EB  sub        eax, 2
+0x18059D7EE  je         0x18059d80d
+0x18059D7F0  sub        eax, 3
+0x18059D7F3  je         0x18059d806
+0x18059D7F5  sub        eax, 0x4b
+0x18059D7F8  je         0x18059d812
+0x18059D7FA  cmp        eax, 0x67
+0x18059D7FD  je         0x18059d812
+0x18059D7FF  mov        ebx, 6
+0x18059D804  jmp        0x18059d812
+0x18059D806  mov        ebx, 0xa
+0x18059D80B  jmp        0x18059d812
+0x18059D80D  mov        ebx, 3
+0x18059D812  mov        rax, qword ptr [rbp + 0x7f]
+0x18059D816  mov        dword ptr [rax], ebx
+0x18059D818  mov        r8, qword ptr [rbp - 0x29]
+0x18059D81C  cmp        r8, 7
+0x18059D820  jbe        0x18059d82f
+0x18059D822  mov        rdx, qword ptr [rbp - 0x41]
+0x18059D826  lea        rcx, [rbp - 0x41]
+0x18059D82A  call       0x1804f2e80
+0x18059D82F  mov        rax, rsi
+0x18059D832  mov        rbx, qword ptr [rsp + 0xe8]
+0x18059D83A  movaps     xmm6, xmmword ptr [rsp + 0x90]
+0x18059D842  add        rsp, 0xa0
+0x18059D849  pop        r15
+0x18059D84B  pop        r14
+0x18059D84D  pop        r13
+0x18059D84F  pop        r12
+0x18059D851  pop        rdi
+0x18059D852  pop        rsi
+0x18059D853  pop        rbp
+0x18059D854  ret        
+
+====================================================================================================
+FUNCTION 0x59D860-0x59DAAF LABEL=MAP_VIEW_OF_FILE_WRAPPER
+SIZE=591 INSTRUCTIONS=164 DIRECT_CALLS=1 IMPORT_CALLS=11 TRANSFORM_CANDIDATES=0 BACK_EDGES=0
+-- WINDOWS / DLL IMPORT CALLS --
+0x18059D89C -> IAT_RVA=0x5675090 => KERNEL32.dll!GetSystemInfo
+0x18059D8F6 -> IAT_RVA=0x5675318 => KERNEL32.dll!MapViewOfFile
+0x18059D915 -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059D939 -> IAT_RVA=0x5675088 => KERNEL32.dll!CloseHandle
+0x18059D950 -> IAT_RVA=0x5675088 => KERNEL32.dll!CloseHandle
+0x18059D967 -> IAT_RVA=0x5675088 => KERNEL32.dll!CloseHandle
+0x18059D97E -> IAT_RVA=0x5675088 => KERNEL32.dll!CloseHandle
+0x18059D999 -> IAT_RVA=0x56750C8 => KERNEL32.dll!VirtualQuery
+0x18059DA12 -> IAT_RVA=0x5675440 => KERNEL32.dll!VirtualAlloc
+0x18059DA2A -> IAT_RVA=0x5675060 => KERNEL32.dll!GetLastError
+0x18059DA73 -> IAT_RVA=0x56750C8 => KERNEL32.dll!VirtualQuery
+-- DIRECT CALL TARGETS --
+0x18059D8E4 -> 0x59D300 OWNER=UNKNOWN
+-- COMPLETE DISASSEMBLY --
+0x18059D860  mov        qword ptr [rsp + 8], rbx
+0x18059D865  mov        qword ptr [rsp + 0x10], rbp
+0x18059D86A  mov        qword ptr [rsp + 0x18], rsi
+0x18059D86F  mov        qword ptr [rsp + 0x20], rdi
+0x18059D874  push       r12
+0x18059D876  push       r14
+0x18059D878  push       r15
+0x18059D87A  sub        rsp, 0x90
+0x18059D881  mov        eax, dword ptr [rip + 0x6e27a91]
+0x18059D887  mov        edi, r9d
+0x18059D88A  mov        rbx, r8
+0x18059D88D  mov        rsi, rdx
+0x18059D890  mov        r15, rcx
+0x18059D893  test       eax, eax
+0x18059D895  jne        0x18059d8af
+0x18059D897  lea        rcx, [rsp + 0x60]
+0x18059D89C  call       qword ptr [rip + 0x50d77ee]
+0x18059D8A2  mov        eax, dword ptr [rsp + 0x88]
+0x18059D8A9  mov        dword ptr [rip + 0x6e27a69], eax
+0x18059D8AF  mov        r8d, eax
+0x18059D8B2  mov        rax, rbx
+0x18059D8B5  cqo        
+0x18059D8B7  idiv       r8
+0x18059D8BA  sub        rbx, rdx
+0x18059D8BD  mov        r12, rdx
+0x18059D8C0  cmp        qword ptr [rsi], 0
+0x18059D8C4  je         0x18059d8ce
+0x18059D8C6  mov        rbp, qword ptr [rsi]
+0x18059D8C9  add        rbp, rdx
+0x18059D8CC  jmp        0x18059d8d0
+0x18059D8CE  xor        ebp, ebp
+0x18059D8D0  mov        rax, qword ptr [rsp + 0xd0]
+0x18059D8D8  mov        r8, rbx
+0x18059D8DB  mov        ecx, edi
+0x18059D8DD  shr        r8, 0x20
+0x18059D8E1  mov        qword ptr [rax], rbx
+0x18059D8E4  call       0x18059d300
+0x18059D8E9  mov        edx, eax
+0x18059D8EB  mov        qword ptr [rsp + 0x20], rbp
+0x18059D8F0  mov        rcx, r15
+0x18059D8F3  mov        r9d, ebx
+0x18059D8F6  call       qword ptr [rip + 0x50d7a1c]
+0x18059D8FC  mov        r14, rax
+0x18059D8FF  test       rax, rax
+0x18059D902  jne        0x18059d98b
+0x18059D908  mov        rdi, qword ptr [rsp + 0xd8]
+0x18059D910  test       rdi, rdi
+0x18059D913  je         0x18059d97b
+0x18059D915  call       qword ptr [rip + 0x50d7745]
+0x18059D91B  sub        eax, 2
+0x18059D91E  je         0x18059d974
+0x18059D920  sub        eax, 3
+0x18059D923  je         0x18059d95d
+0x18059D925  sub        eax, 0x4b
+0x18059D928  je         0x18059d946
+0x18059D92A  cmp        eax, 0x67
+0x18059D92D  je         0x18059d946
+0x18059D92F  mov        ebx, 9
+0x18059D934  mov        rcx, r15
+0x18059D937  mov        dword ptr [rdi], ebx
+0x18059D939  call       qword ptr [rip + 0x50d7749]
+0x18059D93F  xor        eax, eax
+0x18059D941  jmp        0x18059da8d
+0x18059D946  mov        ebx, 4
+0x18059D94B  mov        rcx, r15
+0x18059D94E  mov        dword ptr [rdi], ebx
+0x18059D950  call       qword ptr [rip + 0x50d7732]
+0x18059D956  xor        eax, eax
+0x18059D958  jmp        0x18059da8d
+0x18059D95D  mov        ebx, 0xa
+0x18059D962  mov        rcx, r15
+0x18059D965  mov        dword ptr [rdi], ebx
+0x18059D967  call       qword ptr [rip + 0x50d771b]
+0x18059D96D  xor        eax, eax
+0x18059D96F  jmp        0x18059da8d
+0x18059D974  mov        ebx, 3
+0x18059D979  mov        dword ptr [rdi], ebx
+0x18059D97B  mov        rcx, r15
+0x18059D97E  call       qword ptr [rip + 0x50d7704]
+0x18059D984  xor        eax, eax
+0x18059D986  jmp        0x18059da8d
+0x18059D98B  mov        r8d, 0x30
+0x18059D991  lea        rdx, [rsp + 0x30]
+0x18059D996  mov        rcx, r14
+0x18059D999  call       qword ptr [rip + 0x50d7729]
+0x18059D99F  test       dword ptr [rsp + 0x50], 0x2000
+0x18059D9A7  mov        rcx, qword ptr [rsp + 0x48]
+0x18059D9AC  jne        0x18059d9b7
+0x18059D9AE  cmp        rcx, rbp
+0x18059D9B1  jae        0x18059da7e
+0x18059D9B7  mov        ebx, 4
+0x18059D9BC  test       edi, edi
+0x18059D9BE  je         0x18059d9fc
+0x18059D9C0  sub        edi, 1
+0x18059D9C3  je         0x18059d9f4
+0x18059D9C5  sub        edi, 2
+0x18059D9C8  je         0x18059d9ec
+0x18059D9CA  sub        edi, 1
+0x18059D9CD  je         0x18059d9e4
+0x18059D9CF  cmp        edi, 1
+0x18059D9D2  je         0x18059d9dc
+0x18059D9D4  mov        r9d, 1
+0x18059D9DA  jmp        0x18059d9ff
+0x18059D9DC  mov        r9d, 0x40
+0x18059D9E2  jmp        0x18059d9ff
+0x18059D9E4  mov        r9d, 0x20
+0x18059D9EA  jmp        0x18059d9ff
+0x18059D9EC  mov        r9d, 8
+0x18059D9F2  jmp        0x18059d9ff
+0x18059D9F4  mov        r9d, 2
+0x18059D9FA  jmp        0x18059d9ff
+0x18059D9FC  mov        r9d, ebx
+0x18059D9FF  test       rbp, rbp
+0x18059DA02  mov        r8d, 0x1000
+0x18059DA08  cmovne     rcx, rbp
+0x18059DA0C  mov        rdx, rcx
+0x18059DA0F  mov        rcx, r14
+0x18059DA12  call       qword ptr [rip + 0x50d7a28]
+0x18059DA18  test       rax, rax
+0x18059DA1B  jne        0x18059da65
+0x18059DA1D  mov        rdi, qword ptr [rsp + 0xd8]
+0x18059DA25  test       rdi, rdi
+0x18059DA28  je         0x18059da61
+0x18059DA2A  call       qword ptr [rip + 0x50d7630]
+0x18059DA30  sub        eax, 2
+0x18059DA33  je         0x18059da5a
+0x18059DA35  sub        eax, 3
+0x18059DA38  je         0x18059da4f
+0x18059DA3A  sub        eax, 0x4b
+0x18059DA3D  je         0x18059da5f
+0x18059DA3F  cmp        eax, 0x67
+0x18059DA42  je         0x18059da5f
+0x18059DA44  mov        ebx, 9
+0x18059DA49  xor        eax, eax
+0x18059DA4B  mov        dword ptr [rdi], ebx
+0x18059DA4D  jmp        0x18059da8d
+0x18059DA4F  mov        ebx, 0xa
+0x18059DA54  xor        eax, eax
+0x18059DA56  mov        dword ptr [rdi], ebx
+0x18059DA58  jmp        0x18059da8d
+0x18059DA5A  mov        ebx, 3
+0x18059DA5F  mov        dword ptr [rdi], ebx
+0x18059DA61  xor        eax, eax
+0x18059DA63  jmp        0x18059da8d
+0x18059DA65  mov        r8d, 0x30
+0x18059DA6B  lea        rdx, [rsp + 0x30]
+0x18059DA70  mov        rcx, r14
+0x18059DA73  call       qword ptr [rip + 0x50d764f]
+0x18059DA79  mov        rcx, qword ptr [rsp + 0x48]
+0x18059DA7E  cmp        qword ptr [rsi], 0
+0x18059DA82  jne        0x18059da8a
+0x18059DA84  sub        rcx, r12
+0x18059DA87  mov        qword ptr [rsi], rcx
+0x18059DA8A  mov        rax, r14
+0x18059DA8D  lea        r11, [rsp + 0x90]
+0x18059DA95  mov        rbx, qword ptr [r11 + 0x20]
+0x18059DA99  mov        rbp, qword ptr [r11 + 0x28]
+0x18059DA9D  mov        rsi, qword ptr [r11 + 0x30]
+0x18059DAA1  mov        rdi, qword ptr [r11 + 0x38]
+0x18059DAA5  mov        rsp, r11
+0x18059DAA8  pop        r15
+0x18059DAAA  pop        r14
+0x18059DAAC  pop        r12
+0x18059DAAE  ret        
+
+====================================================================================================
+FUNCTION 0x5AE7B4-0x5AE7D7 LABEL=DIAGNOSTIC_HELPER
+SIZE=35 INSTRUCTIONS=8 DIRECT_CALLS=2 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=0
+-- DIRECT CALL TARGETS --
+0x1805AE7C0 -> 0x5AE5CC OWNER=0x5AE5CC-0x5AE613
+0x1805AE7D1 -> 0x5B26C0 OWNER=0x5B26C0-0x5B2767
+-- COMPLETE DISASSEMBLY --
+0x1805AE7B4  sub        rsp, 0x48
+0x1805AE7B8  mov        rdx, rcx
+0x1805AE7BB  lea        rcx, [rsp + 0x20]
+0x1805AE7C0  call       0x1805ae5cc
+0x1805AE7C5  lea        rdx, [rip + 0x684a664]
+0x1805AE7CC  lea        rcx, [rsp + 0x20]
+0x1805AE7D1  call       0x1805b26c0
+0x1805AE7D6  int3       
+
+====================================================================================================
+FUNCTION 0x5B0534-0x5B0570 LABEL=ALLOCATOR
+SIZE=60 INSTRUCTIONS=21 DIRECT_CALLS=4 IMPORT_CALLS=0 TRANSFORM_CANDIDATES=0 BACK_EDGES=1
+-- DIRECT CALL TARGETS --
+0x1805B0542 -> 0x5C9420 OWNER=0x5C9420-0x5C9453
+0x1805B054E -> 0x5BD9C0 OWNER=UNKNOWN
+0x1805B0564 -> 0x5AE774 OWNER=0x5AE774-0x5AE794
+0x1805B056A -> 0x4F2520 OWNER=0x4F2520-0x4F2540
+-- BACKWARD BRANCHES / LOOP CANDIDATES --
+0x1805B0556 je         0x1805b053f
+-- COMPLETE DISASSEMBLY --
+0x1805B0534  push       rbx
+0x1805B0536  sub        rsp, 0x20
+0x1805B053A  mov        rbx, rcx
+0x1805B053D  jmp        0x1805b054e
+0x1805B053F  mov        rcx, rbx
+0x1805B0542  call       0x1805c9420
+0x1805B0547  test       eax, eax
+0x1805B0549  je         0x1805b055e
+0x1805B054B  mov        rcx, rbx
+0x1805B054E  call       0x1805bd9c0
+0x1805B0553  test       rax, rax
+0x1805B0556  je         0x1805b053f
+0x1805B0558  add        rsp, 0x20
+0x1805B055C  pop        rbx
+0x1805B055D  ret        
+0x1805B055E  cmp        rbx, -1
+0x1805B0562  je         0x1805b056a
+0x1805B0564  call       0x1805ae774
+0x1805B0569  int3       
+0x1805B056A  call       0x1804f2520
+0x1805B056F  int3       
+
+====================================================================================================
+========== CENTRAL MAPPING CALL GRAPH ==========
+
+ROOT 0x554940 OWNER=0x554940
+  CALL 0x180554983 -> 0x4F2800 OWNER=0x4F2800
+  CALL 0x1805549B3 -> 0x59D360 OWNER=0x59D360
+  CALL 0x1805549EC -> 0x4F2780 OWNER=0x4F2780
+  CALL 0x180554A1C -> 0x59D860 OWNER=0x59D860
+  CALL 0x180554AAE -> 0x5B0534 OWNER=0x5B0534
+  CALL 0x180554AE3 -> 0x5103A0 OWNER=0x5103A0
+  CALL 0x180554B64 -> 0x5B0534 OWNER=0x5B0534
+  CALL 0x180554B95 -> 0x5103A0 OWNER=0x5103A0
+  CALL 0x180554BD0 -> 0x5089E0 OWNER=0x5089E0
+
+ROOT 0x59D360 OWNER=0x59D360
+  CALL 0x18059D4A0 -> 0x569290 OWNER=0x569290
+  CALL 0x18059D51F -> 0x4F2E80 OWNER=0x4F2E80
+  CALL 0x18059D544 -> 0x4F2E80 OWNER=0x4F2E80
+  CALL 0x18059D646 -> 0x59D300 OWNER=UNKNOWN
+  CALL 0x18059D6D9 -> 0x59D300 OWNER=UNKNOWN
+  CALL 0x18059D82A -> 0x4F2E80 OWNER=0x4F2E80
+  API  0x18059D403 -> IAT 0x56751B0 => KERNEL32.dll!GetFileInformationByHandleEx
+  API  0x18059D40D -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D626 -> IAT 0x5675310 => KERNEL32.dll!CreateFileMappingW
+  API  0x18059D638 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D653 -> IAT 0x56752E0 => KERNEL32.dll!OpenFileMappingW
+  API  0x18059D665 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D680 -> IAT 0x5675058 => KERNEL32.dll!Sleep
+  API  0x18059D6A4 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D6C1 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D6E5 -> IAT 0x56752E0 => KERNEL32.dll!OpenFileMappingW
+  API  0x18059D6FC -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D716 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D7B2 -> IAT 0x5675310 => KERNEL32.dll!CreateFileMappingW
+  API  0x18059D7C0 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D7D0 -> IAT 0x5675088 => KERNEL32.dll!CloseHandle
+  API  0x18059D7DB -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D7E5 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+
+ROOT 0x59D860 OWNER=0x59D860
+  CALL 0x18059D8E4 -> 0x59D300 OWNER=UNKNOWN
+  API  0x18059D89C -> IAT 0x5675090 => KERNEL32.dll!GetSystemInfo
+  API  0x18059D8F6 -> IAT 0x5675318 => KERNEL32.dll!MapViewOfFile
+  API  0x18059D915 -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059D939 -> IAT 0x5675088 => KERNEL32.dll!CloseHandle
+  API  0x18059D950 -> IAT 0x5675088 => KERNEL32.dll!CloseHandle
+  API  0x18059D967 -> IAT 0x5675088 => KERNEL32.dll!CloseHandle
+  API  0x18059D97E -> IAT 0x5675088 => KERNEL32.dll!CloseHandle
+  API  0x18059D999 -> IAT 0x56750C8 => KERNEL32.dll!VirtualQuery
+  API  0x18059DA12 -> IAT 0x5675440 => KERNEL32.dll!VirtualAlloc
+  API  0x18059DA2A -> IAT 0x5675060 => KERNEL32.dll!GetLastError
+  API  0x18059DA73 -> IAT 0x56750C8 => KERNEL32.dll!VirtualQuery
+
+====================================================================================================
+========== TRANSFORMATION EVIDENCE SUMMARY ==========
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x4F2780
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x4F2800
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x4F2E80
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x5089E0
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x5103A0
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x554940
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x569290
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x59D360
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x59D860
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x5AE7B4
+NO_DIRECT_CRYPTO_OR_BIT_TRANSFORM_FOUND 0x5B0534
+
+====================================================================================================
+========== FUNCTION SUMMARY ==========
+REFERENCE_OR_RESOURCE_HELPER_2: start=0x4F2780 end=0x4F27DC size=92 instructions=33 direct_calls=0 import_calls=1 transform_ops=0
+REFERENCE_OR_RESOURCE_HELPER: start=0x4F2800 end=0x4F285A size=90 instructions=26 direct_calls=0 import_calls=2 transform_ops=0
+DIRECT_CALLEE_OF_0x59D360: start=0x4F2E80 end=0x4F2ED7 size=87 instructions=24 direct_calls=2 import_calls=0 transform_ops=0
+ERROR_OR_DIAGNOSTIC_HELPER: start=0x5089E0 end=0x5089F1 size=17 instructions=4 direct_calls=1 import_calls=0 transform_ops=0
+TREE_OR_CONTAINER_INSERT: start=0x5103A0 end=0x510606 size=614 instructions=172 direct_calls=0 import_calls=0 transform_ops=0
+POST_OPEN_PROCESSOR: start=0x554940 end=0x554BD6 size=662 instructions=169 direct_calls=9 import_calls=0 transform_ops=0
+DIRECT_CALLEE_OF_0x59D360: start=0x569290 end=0x569335 size=165 instructions=50 direct_calls=3 import_calls=0 transform_ops=0
+FILE_HANDLE_MAPPING: start=0x59D360 end=0x59D855 size=1269 instructions=344 direct_calls=6 import_calls=17 transform_ops=0
+MAP_VIEW_OF_FILE_WRAPPER: start=0x59D860 end=0x59DAAF size=591 instructions=164 direct_calls=1 import_calls=11 transform_ops=0
+DIAGNOSTIC_HELPER: start=0x5AE7B4 end=0x5AE7D7 size=35 instructions=8 direct_calls=2 import_calls=0 transform_ops=0
+ALLOCATOR: start=0x5B0534 end=0x5B0570 size=60 instructions=21 direct_calls=4 import_calls=0 transform_ops=0

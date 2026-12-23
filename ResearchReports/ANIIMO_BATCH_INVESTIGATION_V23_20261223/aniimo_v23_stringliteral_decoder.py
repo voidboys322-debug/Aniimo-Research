@@ -319,7 +319,7 @@ def main():
   w("\n[INTERPRETATION]")
   w("All five values have IL2CPP metadata-usage type 5 (StringLiteral), not shader PropertyToID hashes.")
   w("For metadata versions below 27, the literal index is the low 29 bits; for versions 27+, the low bit is a not-yet-initialized marker and the index is the remaining low 28 bits shifted right by one.")
-  w("IL2CPP resolves a StringLiteral token through the global metadata literal table and publishes a runtime Il2CppString pointer into the destination slot. This is why the on-disk value is not itself a valid string pointer.")
+  w("The standard IL2CPP StringLiteral resolution path uses the decoded index to construct/retrieve an Il2CppString and publish it into a metadata-use slot. The pointer scan separately tests whether these five exact .data cells appear as registration destinations.")
   w("The metadata header's version field is nonstandard in this build report; V23 attempts to validate the table/data offsets rather than assume a version.")
   w("No game files were modified. DLL and metadata were opened read-only.")
  summary=out/"SUMMARY.txt"

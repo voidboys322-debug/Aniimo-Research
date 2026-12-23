@@ -332,7 +332,10 @@ def main():
   if best:
    f.write("BEST_LAYOUT_CANONICAL=%s\nINDEX_MODE=%s\nTABLE_OFF=0x%X\nTABLE_SIZE=0x%X\nDATA_OFF=0x%X\nDATA_SIZE=0x%X\n"%(best["canonical"],best["mode"],best["table_off"],best["table_size"],best["data_off"],best["data_size"]))
    for t,x in zip(TOKENS,best["results"]):
-    f.write("TOKEN=0x%08X INDEX=%d STRING=%s\n"%(t,x["index"],json.dumps(x["text"],ensure_ascii=False) if x else "UNRESOLVED"))
+    if x:
+     f.write("TOKEN=0x%08X INDEX=%d STRING=%s\n"%(t,x["index"],json.dumps(x["text"],ensure_ascii=False)))
+    else:
+     f.write("TOKEN=0x%08X INDEX=%s STRING=UNRESOLVED\n"%(t,decode_index(t,best["mode"])))
   else:f.write("ALL_FIVE_STRINGS_DECODED=False\n")
   f.write("POINTER_REFERENCE_ROWS=%d\nCALLER_CALLS=%d\n"%(sum(len(h) for _,_,h in pointer_refs),len(direct_calls)))
   f.write("REPORT=%s\nREPORT_BYTES=%d\nREAD_ONLY=True\n"%(report,report.stat().st_size))

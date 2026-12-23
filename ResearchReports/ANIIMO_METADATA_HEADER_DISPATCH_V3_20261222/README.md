@@ -1,0 +1,1 @@
+Corrected RVA-to-file-offset mapping. Unlike V2, this version disassembles exact .pdata function ranges and the metadata initializer owner, then reports direct callees and RIP-relative references. Read-only analysis only. Run RUN_METADATA_HEADER_DISPATCH_V3.ps1 in Windows PowerShell 5.1.

@@ -20,6 +20,19 @@ jobs:
           python-version: "3.11"
       - name: Install pinned UnityPy
         run: python -m pip install UnityPy==1.25.4
+      - name: Guard no-backup native file replacement
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          script = Path("ResearchReports/ANIIMO_SEGMENTGRASS_TEST_20261223/RUN_GRASS_NUKE_DIRECT.ps1").read_text(encoding="utf-8")
+          assert "ReplaceFileW" in script
+          assert "[IntPtr]::Zero" in script
+          assert "[System.IO.File]::Replace" not in script
+          assert "$ReplacementCount++" in script
+          assert "PARTIAL_REPLACEMENT_COUNT" in script
+          print("Native ReplaceFileW path present; backup pointer is NULL; partial replacement accounting present.")
+          PY
       - name: Compile and test all three reflection transformations
         shell: bash
         run: |

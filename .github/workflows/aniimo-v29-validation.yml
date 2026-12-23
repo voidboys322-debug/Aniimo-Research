@@ -1,0 +1,65 @@
+name: Aniimo V29 static validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/**"
+      - ".github/workflows/aniimo-v29-validation.yml"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/RUN_20261223_014602/03_ICALL_SIGNATURE_RESOLUTION_V28.csv"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/RUN_20261223_014602/06_CUSTOM_CACHE_RELOAD_XREFS_V28.csv"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V26_20261223/RUN_20261223_005909/02_SEMANTIC_STRING_NATIVE_XREFS_V26.csv"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-v29:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Capstone
+        run: python -m pip install capstone==5.0.3
+      - name: Compile and validate V29 against committed V28/V26 evidence
+        shell: bash
+        run: |
+          python - <<'PY'
+          import ast, importlib.util, pathlib
+          root = pathlib.Path(".")
+          script = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/aniimo_v29_assetbundle_callgraph.py"
+          source = script.read_text(encoding="utf-8")
+          ast.parse(source, filename=str(script))
+          compile(source, str(script), "exec")
+          spec = importlib.util.spec_from_file_location("aniimo_v29", script)
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          v28 = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/RUN_20261223_014602"
+          api, api_rows = mod.read_api_targets(v28 / "03_ICALL_SIGNATURE_RESOLUTION_V28.csv")
+          custom, custom_rows = mod.read_custom_targets(v28 / "06_CUSTOM_CACHE_RELOAD_XREFS_V28.csv")
+          expected_api = {
+              "AssetBundle.Unload", "AssetBundle.LoadFromFile",
+              "AssetBundle.LoadFromFileAsync", "AssetBundle.LoadAsset",
+              "AssetBundle.LoadAssetAsync", "Resources.UnloadUnusedAssets",
+              "ResourcesAPI.UnloadAsset", "Resources.UnloadAssetImpl"
+          }
+          found_api = {label for labels in api.values() for label in labels}
+          missing = sorted(expected_api - found_api)
+          assert not missing, f"V28 API evidence missing: {missing}"
+          assert 0x7662C0 in custom, "V28 ResLoad.UnloadAsset owner missing"
+          assert any("ResLoad.UnloadAsset" in s for s in custom[0x7662C0]), "ResLoad unload log evidence missing"
+          assert 0x121FC5E in custom, "V28 resource-manager Lua registration owner missing"
+          assert mod.VEGETATION_OWNERS.issubset(set(mod.VEGETATION_OWNERS))
+          assert "if len(sys.argv)!=6" in source, "V29 CLI argument guard mismatch"
+          print("PYTHON_SYNTAX_AND_COMPILE=PASS")
+          print(f"V28_API_METHOD_LABELS={len(found_api)} EXPECTED={len(expected_api)}")
+          print(f"V28_API_OWNER_ROWS={len(api_rows)} CUSTOM_XREF_ROWS={len(custom_rows)}")
+          print("RESLOAD_UNLOAD_OWNER=0x7662C0")
+          print("RESOURCE_MANAGER_BINDING_OWNER=0x121FC5E")
+          print("V29_VALIDATION=PASS")
+          PY

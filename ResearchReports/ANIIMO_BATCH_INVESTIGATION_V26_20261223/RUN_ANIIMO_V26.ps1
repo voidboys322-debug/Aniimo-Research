@@ -30,7 +30,7 @@ $MetaHash = (Get-FileHash $Metadata -Algorithm SHA256).Hash.ToLower()
 if ($DllHash -ne "74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242") { Fail "GameAssembly.dll nao corresponde a versao validada." }
 if ($MetaHash -ne "213773df1df2feaba74e75252a5823a3fa3a26e161ed6798935054ce9e60ddff") { Fail "global-metadata.dat nao corresponde a versao validada." }
 Write-Host "Validando sintaxe Python da V26..."
-& $Python -c 'import ast,sys; ast.parse(open(sys.argv[1], encoding="utf-8").read())' $Script
+& $Python -c "import ast,sys; ast.parse(open(sys.argv[1], 'rb').read().decode('utf-8'))" $Script
 if ($LASTEXITCODE -ne 0) { Fail "Sintaxe Python da V26 invalida." }
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
 Write-Host "V26: varredura nativa completa das 383 mil funcoes; cruzamento de todas as strings V25, slots de ComputeShader e wrappers."

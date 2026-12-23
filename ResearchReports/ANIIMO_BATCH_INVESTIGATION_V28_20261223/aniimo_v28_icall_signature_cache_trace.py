@@ -28,6 +28,15 @@ WRAPPERS={
  0x43F8760:"QualitySettings.terrainDetailDensityScale getter wrapper"
 }
 INTEREST=re.compile(r"segmentgrass|generatecount|vegetationvisibility|vegetationcull|vegetationnew|vegetationdensity|densityscale|foliage|grass|plantspawn|leaf|culldistance|homegrass|m_enablevegetation|setvegetationshow|setvegetationvisible|instancebuffer|instancecount|densitymap",re.I)
+CUSTOM_CACHE_TERMS=(
+ "xfilepackmanager: unloadunusedassets","clearcacheresource:","clearcachefiles","clearcachetree",
+ "forcereleasecache","clearrescachepolicies","unityassettable.unloadasset",
+ "unityassettable.loadassetasync","resload.unloadasset","unloadallres","removeinstancetocache",
+ "getinstancefromcachebylua","preloadinstance","removepreloadinstance","setrescachepolicybylua",
+ "removerescachepolicybylua","terrainheightcache-fromvt","terrainnormalcache-fromvt",
+ "terrainheightcache-fromterrain","terrainnormalcache-fromterrain","xterrain.applyvirtualtexture",
+ "settexturebyurlwithdiskcache","urlfilecache","loadfrommemoryasync","loadfromfileasync"
+)
 _WMM=_WBASE=_WTARGETS=_WMD=None
 
 def init_worker(path,base,targets):
@@ -98,6 +107,19 @@ def parse_v26(csvpath,sumpath):
    if m:
     owner=int(m.group(1),16); joint.add(owner); joint_data[owner]=(m.group(2),m.group(3))
  return strings,sites,high,joint,joint_data
+
+def parse_custom_targets(path):
+ targets={}
+ with open(path,"r",encoding="utf-8",errors="replace") as f:
+  for line in f:
+   m=re.search(r"CELL_RVA=(0x[0-9A-Fa-f]+).*?LIVE_STRING=(.+)$",line)
+   if not m: continue
+   try: value=json.loads(m.group(2))
+   except Exception: continue
+   low=value.lower()
+   if value=="ClearCache" or any(term in low for term in CUSTOM_CACHE_TERMS):
+    targets[int(m.group(1),16)]=value
+ return targets
 
 def parse_functions(mm,op,rva_file):
  er=u32(mm,op+112+24); es=u32(mm,op+112+28); eo=rva_file(er)
@@ -170,15 +192,16 @@ def scan_cache_chunk(chunk):
  return decoded,errors,rows
 
 def main():
- if len(sys.argv)!=7:
-  raise SystemExit("usage: script.py GameAssembly.dll V26_csv.csv V26_SUMMARY.txt V20_native_report.txt V27_SUMMARY.txt output_dir")
- dll,v26csv,v26summary,v20,v27summary,out=sys.argv[1:]
- for p in (dll,v26csv,v26summary,v20,v27summary):
+ if len(sys.argv)!=8:
+  raise SystemExit("usage: script.py GameAssembly.dll V26_csv.csv V26_SUMMARY.txt V20_native_report.txt V27_SUMMARY.txt V25_live_string_map.txt output_dir")
+ dll,v26csv,v26summary,v20,v27summary,v25map,out=sys.argv[1:]
+ for p in (dll,v26csv,v26summary,v20,v27summary,v25map):
   if not os.path.isfile(p): raise SystemExit("REQUIRED_INPUT_MISSING="+p)
  dh=sha256(dll)
  if dh!=EXPECTED_DLL: raise SystemExit("DLL_SHA256_MISMATCH="+dh)
  os.makedirs(out,exist_ok=True)
  strings,string_sites,high,joint,jdata=parse_v26(v26csv,v26summary)
+ custom_targets=parse_custom_targets(v25map)
  f=open(dll,"rb"); mm=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
  base,sections,sec_for,rva_file,op=parse_pe(mm)
  funcs=parse_functions(mm,op,rva_file)
@@ -196,14 +219,17 @@ def main():
   if cache is not None and sig: sig_cache[cache].add(sig)
   if sig: sig_owners[sig].add(owner); sig_counts[sig]+=1
  cache_cells=set(sig_cache)
- print("V28_RESOLVED_SIGNATURES=%d CACHE_CELLS=%d RESOLVER_SITES=%d"%(len(sig_counts),len(cache_cells),len(resolver_rows)),flush=True)
- cache_rows=[]; decoded2=errors2=done2=0; t1=time.time()
- if cache_cells:
-  with concurrent.futures.ProcessPoolExecutor(max_workers=workers,initializer=init_worker,initargs=(dll,base,cache_cells)) as pool:
+ scan_targets=set(cache_cells)|set(custom_targets)
+ print("V28_RESOLVED_SIGNATURES=%d ICALL_CACHE_CELLS=%d CUSTOM_CACHE_TARGETS=%d SCAN_TARGETS=%d RESOLVER_SITES=%d"%(len(sig_counts),len(cache_cells),len(custom_targets),len(scan_targets),len(resolver_rows)),flush=True)
+ all_target_rows=[]; decoded2=errors2=done2=0; t1=time.time()
+ if scan_targets:
+  with concurrent.futures.ProcessPoolExecutor(max_workers=workers,initializer=init_worker,initargs=(dll,base,scan_targets)) as pool:
    for dd,ee,rr in pool.map(scan_cache_chunk,chunks,chunksize=1):
-    decoded2+=dd; errors2+=ee; cache_rows.extend(rr); done2+=1
-    if done2%24==0: print("V28_PASS2=%d/%d INSNS=%d CACHE_REFS=%d ELAPSED=%.1f"%(done2,len(chunks),decoded2,len(cache_rows),time.time()-t1),flush=True)
+    decoded2+=dd; errors2+=ee; all_target_rows.extend(rr); done2+=1
+    if done2%24==0: print("V28_PASS2=%d/%d INSNS=%d TARGET_REFS=%d ELAPSED=%.1f"%(done2,len(chunks),decoded2,len(all_target_rows),time.time()-t1),flush=True)
  pass2_time=time.time()-t1
+ cache_rows=[row for row in all_target_rows if row[0] in cache_cells]
+ custom_xref_rows=[row for row in all_target_rows if row[0] in custom_targets]
  uses_by_cell=collections.defaultdict(list); uses_by_owner=collections.defaultdict(list); resolver_by_owner=collections.defaultdict(list)
  for row in cache_rows: uses_by_cell[row[0]].append(row); uses_by_owner[row[1]].append(row)
  for row in resolver_rows: resolver_by_owner[row[0]].append(row)
@@ -223,6 +249,69 @@ def main():
   w=csv.writer(cf); w.writerow(["wrapper_rva","wrapper_name","owner_rva","call_site_rva"])
   for target,owner,site in sorted(wrapper_rows,key=lambda x:(x[1],x[2],x[0])):
    w.writerow([hex(target),WRAPPERS[target],hex(owner),hex(site)])
+ custom_csv=os.path.join(out,"06_CUSTOM_CACHE_RELOAD_XREFS_V28.csv")
+ with open(custom_csv,"w",newline="",encoding="utf-8-sig") as cf:
+  w=csv.writer(cf); w.writerow(["target_rva","target_string","owner_rva","site_rva","xref_kind","mnemonic","operands","indirect_call_rva","call_register"])
+  for target,owner,site,kind,mn,ops,callsite,callreg in sorted(custom_xref_rows,key=lambda x:(x[0],x[1],x[2])):
+   w.writerow([hex(target),custom_targets.get(target,""),hex(owner),hex(site),kind,mn,ops,hex(callsite) if callsite is not None else "",callreg or ""])
+ custom_by_owner=collections.defaultdict(list); custom_owner_counts=collections.Counter()
+ custom_sites_by_owner=collections.defaultdict(lambda:collections.defaultdict(list))
+ for row in custom_xref_rows:
+  target,owner,site,kind,mn,ops,callsite,callreg=row
+  custom_by_owner[owner].append(row); custom_owner_counts[owner]+=1
+  custom_sites_by_owner[owner][site].append((target,custom_targets.get(target,"")))
+ custom_detail_path=os.path.join(out,"03_CACHE_RELOAD_OWNER_DISASSEMBLY_V28.txt")
+ custom_detail=["ANIIMO V28 CUSTOM RESOURCE CACHE / RELOAD OWNER TRACE (STATIC READ ONLY)","DLL_SHA256="+dh,
+  "CUSTOM_TARGET_STRINGS=%d"%len(custom_targets),"CUSTOM_XREF_ROWS=%d"%len(custom_xref_rows),
+  "CUSTOM_XREF_OWNERS=%d"%len(custom_by_owner),"READ_ONLY=True",""]
+ cchars=sum(len(x)+1 for x in custom_detail); cmd=Cs(CS_ARCH_X86,CS_MODE_64); cmd.detail=True; fmap_custom={x[0]:x for x in funcs}
+ custom_ranked=sorted(custom_by_owner,key=lambda o:(-custom_owner_counts[o],o))[:240]
+ for owner in custom_ranked:
+  fn=fmap_custom.get(owner)
+  if not fn: continue
+  a,b,off=fn
+  owner_lines=["\\nOWNER=0x%X END=0x%X SIZE=%d TARGET_XREFS=%d"%(owner,b,b-a,len(custom_by_owner[owner]))]
+  seen=set()
+  for row in sorted(custom_by_owner[owner],key=lambda x:(x[2],x[0])):
+   target,_,site,kind,mn,ops,callsite,callreg=row
+   sig=(target,site)
+   if sig in seen: continue
+   seen.add(sig)
+   owner_lines.append("  TARGET_XREF SITE=0x%X TARGET=0x%X KIND=%s STRING=%s"%(site,target,kind,json.dumps(custom_targets.get(target,""),ensure_ascii=False)))
+  insns=list(cmd.disasm(mm[off:off+b-a],base+a)) if off is not None else []
+  for ins in insns[:1200]:
+   rva=ins.address-base; ann=[]
+   for target,value in custom_sites_by_owner[owner].get(rva,[]): ann.append("CUSTOM_TARGET=0x%X %s"%(target,json.dumps(value,ensure_ascii=False)))
+   if ins.group(CS_GRP_CALL) and ins.operands and ins.operands[0].type==X86_OP_IMM:
+    dest=ins.operands[0].imm-base
+    if dest==ICALL_RESOLVER_RVA: ann.append("ICALL_RESOLVER")
+    if dest in WRAPPERS: ann.append("DIRECT_WRAPPER="+WRAPPERS[dest])
+   suffix=" ; "+" ; ".join(ann) if ann else ""
+   owner_lines.append("  %08X %-9s %s%s"%(rva,ins.mnemonic,ins.op_str,suffix))
+  if len(insns)>1200: owner_lines.append("DISASSEMBLY_TRUNCATED=%d"%(len(insns)-1200))
+  n=sum(len(x)+1 for x in owner_lines)
+  if cchars+n>22000000: custom_detail.append("CUSTOM_DETAIL_TRUNCATED_AT_LIMIT"); break
+  custom_detail.extend(owner_lines); cchars+=n
+ with open(custom_detail_path,"w",encoding="utf-8") as df: df.write("\\n".join(custom_detail)+"\\n")
+ target_summary_path=os.path.join(out,"07_CACHE_RELOAD_TARGET_SUMMARY_V28.txt")
+ target_counts=collections.Counter(row[0] for row in custom_xref_rows)
+ target_owners=collections.defaultdict(set); target_calls=collections.Counter()
+ for row in custom_xref_rows:
+  target,owner,site,kind,mn,ops,callsite,callreg=row
+  target_owners[target].add(owner)
+  if callsite is not None: target_calls[target]+=1
+ tlines=["ANIIMO V28 CUSTOM CACHE / RESOURCE RELOAD TARGET SUMMARY","DLL_SHA256="+dh,
+  "TARGET_STRINGS_FOUND=%d"%len(custom_targets),"TARGETS_WITH_NATIVE_XREFS=%d"%sum(1 for x in custom_targets if target_counts[x]),
+  "NATIVE_XREF_ROWS=%d"%len(custom_xref_rows),"UNIQUE_OWNERS=%d"%len(custom_by_owner),
+  "READ_ONLY=True","","[TARGET DETAILS]"]
+ for target,value in sorted(custom_targets.items(),key=lambda x:(-target_counts[x[0]],x[1])):
+  tlines.append("TARGET=0x%X XREF_ROWS=%d OWNERS=%d LOADED_REGISTER_CALL_FOLLOWUPS=%d STRING=%s"%(target,target_counts[target],len(target_owners[target]),target_calls[target],json.dumps(value,ensure_ascii=False)))
+ tlines += ["","[TOP NATIVE OWNERS]"]
+ for owner in custom_ranked[:160]:
+  vals=sorted(set(custom_targets[row[0]] for row in custom_by_owner[owner]))
+  tlines.append("OWNER=0x%X XREFS=%d TARGETS=%s"%(owner,custom_owner_counts[owner]," | ".join(vals)))
+ tlines += ["","INTERPRETATION=String xrefs identify code that references resource/cache labels; they do not alone prove a safe unload call or disk-file deletion.","NEXT=Use owner disassembly and call relationships to distinguish memory release, cache-policy changes, file-cache deletion, and actual reload paths."]
+ with open(target_summary_path,"w",encoding="utf-8") as tf: tf.write("\\n".join(tlines)+"\\n")
  ranked=sorted(high,key=lambda o:(0 if any(re.search(r"segmentgrass|generatecount|_vegetationvisibility|densityscale|plantspawn|foliagevoxel",s,re.I) for _,s,*_ in strings.get(o,[])) else 1,o))
  candidates=set(joint)
  for owner in ranked:
@@ -232,7 +321,7 @@ def main():
  detail=["ANIIMO V28 VEGETATION / GRASS IL2CPP ICALL SIGNATURE AND CACHED POINTER TRACE (READ ONLY)","DLL_SHA256="+dh,
   "FUNCTIONS=%d"%len(funcs),"V26_JOINT_OWNERS=%d"%len(joint),"V26_HIGH_SIGNAL_OWNERS=%d"%len(high),"DETAIL_OWNERS=%d"%len(candidates),
   "RESOLVER_SITES=%d"%len(resolver_rows),"SIGNATURES=%d"%len(sig_counts),"CACHE_CELLS=%d"%len(cache_cells),
-  "CACHE_REFERENCE_ROWS=%d"%len(cache_rows),"READ_ONLY=True",""]
+  "CACHE_REFERENCE_ROWS=%d"%len(cache_rows),"CUSTOM_TARGET_STRINGS=%d"%len(custom_targets),"CUSTOM_XREF_ROWS=%d"%len(custom_xref_rows),"CUSTOM_XREF_OWNERS=%d"%len(custom_by_owner),"READ_ONLY=True",""]
  chars=sum(len(x)+1 for x in detail); md=Cs(CS_ARCH_X86,CS_MODE_64); md.detail=True; fmap={x[0]:x for x in funcs}
  for owner in sorted(candidates,key=lambda o:(0 if o in joint else 1,o)):
   fn=fmap.get(owner)
@@ -287,13 +376,14 @@ def main():
  with open(api_report,"w",encoding="utf-8") as af: af.write("\n".join(ap)+"\n")
  summary=os.path.join(out,"SUMMARY.txt")
  with open(summary,"w",encoding="utf-8") as sf:
-  sf.write("ANIIMO V28 IL2CPP ICALL SIGNATURE / CACHED POINTER TRACE\nDLL_SHA256=%s\nFUNCTIONS=%d\n"%(dh,len(funcs)))
+  sf.write("ANIIMO V28 IL2CPP + CUSTOM RESOURCE CACHE RELOAD TRACE\\nDLL_SHA256=%s\\nFUNCTIONS=%d\\n"%(dh,len(funcs)))
   sf.write("PASS1_INSTRUCTIONS=%d\nPASS1_DECODE_ERRORS=%d\n"%(decoded,errors))
   sf.write("RESOLVER_SITES=%d\nUNIQUE_SIGNATURES=%d\nCACHE_CELLS=%d\n"%(len(resolver_rows),len(sig_counts),len(cache_cells)))
   sf.write("PASS2_INSTRUCTIONS=%d\nPASS2_DECODE_ERRORS=%d\nCACHE_REFERENCE_ROWS=%d\n"%(decoded2,errors2,len(cache_rows)))
+  sf.write("CUSTOM_TARGET_STRINGS=%d\\nCUSTOM_XREF_ROWS=%d\\nCUSTOM_XREF_OWNERS=%d\\n"%(len(custom_targets),len(custom_xref_rows),len(custom_by_owner)))
   sf.write("DIRECT_WRAPPER_CALLS=%d\nV26_JOINT_OWNERS=%d\nV26_HIGH_SIGNAL_OWNERS=%d\nDETAIL_OWNERS=%d\n"%(len(wrapper_rows),len(joint),len(high),len(candidates)))
   sf.write("PASS1_SECONDS=%.1f\nPASS2_SECONDS=%.1f\n"%(pass1_time,pass2_time))
-  for name,p in (("API_REPORT",api_report),("DETAIL_REPORT",detail_path),("RESOLVER_CSV",res_csv),("CACHE_CSV",cache_csv),("WRAPPER_CSV",wrap_csv)):
+  for name,p in (("API_REPORT",api_report),("DETAIL_REPORT",detail_path),("CACHE_RELOAD_DETAIL",custom_detail_path),("CACHE_RELOAD_SUMMARY",target_summary_path),("RESOLVER_CSV",res_csv),("CACHE_CSV",cache_csv),("WRAPPER_CSV",wrap_csv),("CUSTOM_XREF_CSV",custom_csv)):
    sf.write("%s=%s\n%s_BYTES=%d\n"%(name,p,name,os.path.getsize(p)))
   sf.write("READ_ONLY=True\n")
   for sig,count in sorted(sig_counts.items(),key=lambda x:(-x[1],x[0])):
@@ -301,3 +391,4 @@ def main():
  with open(summary,"r",encoding="utf-8") as sf: print(sf.read(),end="")
 
 if __name__=="__main__": main()
+

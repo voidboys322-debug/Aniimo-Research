@@ -11,8 +11,8 @@ GitRun @("fetch","--quiet","origin")|Out-Host
 GitRun @("pull","--quiet","--ff-only","origin","main")|Out-Host
 & git -C $Repo diff --cached --quiet;if($LASTEXITCODE -ne 0){throw "Indice Git possui alteracoes staged"}
 $status=@(& git -C $Repo status --porcelain --untracked-files=all)
-$unexpected=@($status|Where-Object{$_ -notmatch "^\?\? ResearchReports/ANIIMO_METADATA_RESOLVER_HELPERS_V7_20261222/"})
-if($unexpected.Count -gt 0){$unexpected|Out-Host;throw "Repositorio possui alteracoes locais fora da saida V7; interrompido para proteger os arquivos"}
+$trackedChanges=@($status|Where-Object{$_ -notmatch "^\?\?"})
+if($trackedChanges.Count -gt 0){$trackedChanges|Out-Host;throw "Existem alteracoes em arquivos rastreados; interrompido para proteger o repositorio"}
 New-Item -ItemType Directory -Force -Path $Dir|Out-Null
 $env:PYTHONPATH=$Cap
 & $Py $Script $Dll $Dir

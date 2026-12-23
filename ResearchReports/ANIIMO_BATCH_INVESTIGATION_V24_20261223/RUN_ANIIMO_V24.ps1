@@ -9,16 +9,20 @@ $Stamp = Get-Date -Format "yyyyMMdd_HHmmss"
 $Out = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V24_20261223\RUN_$Stamp"
 function Fail($m) { Write-Host "ERRO: $m" -ForegroundColor Red; throw $m }
 foreach ($p in @($Repo,$Python,$Script,$Dll,$Metadata)) { if (!(Test-Path $p)) { Fail "Caminho obrigatorio nao encontrado: $p" } }
-$BeforeStatus = @(git -C $Repo status --porcelain)
-if ($LASTEXITCODE -ne 0) { Fail "git status falhou." }
-if ($BeforeStatus.Count -gt 0) { Fail "A pasta de trabalho contem alteracoes locais. Guarde/commite antes de sincronizar." }
+# Preserve unrelated local changes. Synchronize only when HEAD can fast-forward.
 git -C $Repo fetch origin
 if ($LASTEXITCODE -ne 0) { Fail "git fetch falhou." }
-git -C $Repo pull --ff-only origin main
-if ($LASTEXITCODE -ne 0) { Fail "git pull --ff-only falhou." }
-git -C $Repo diff --cached --quiet
-if ($LASTEXITCODE -eq 1) { Fail "Existem alteracoes staged no Git. Faça commit ou unstaging antes." }
-if ($LASTEXITCODE -ne 0) { Fail "Falha ao verificar index." }
+$HeadNow = (git -C $Repo rev-parse HEAD).Trim()
+$RemoteNow = (git -C $Repo rev-parse origin/main).Trim()
+if ($LASTEXITCODE -ne 0) { Fail "Falha ao consultar hashes Git." }
+if ($HeadNow -ne $RemoteNow) {
+    git -C $Repo merge-base --is-ancestor HEAD origin/main
+    if ($LASTEXITCODE -ne 0) { Fail "HEAD local diverge de origin/main; nao farei merge ou reset automatico." }
+    git -C $Repo pull --ff-only origin main
+    if ($LASTEXITCODE -ne 0) { Fail "git pull --ff-only falhou. Alteracoes locais foram preservadas." }
+}
+# No global git add/commit: only the timestamped V24 output path is staged
+# and passed to git commit --only below. Unrelated staged/unstaged files stay untouched.
 $HeadBefore = (git -C $Repo rev-parse HEAD).Trim()
 $RemoteBefore = (git -C $Repo ls-remote origin refs/heads/main).Split()[0]
 if ($HeadBefore -ne $RemoteBefore) { Fail "HEAD local e remoto divergem antes da analise." }

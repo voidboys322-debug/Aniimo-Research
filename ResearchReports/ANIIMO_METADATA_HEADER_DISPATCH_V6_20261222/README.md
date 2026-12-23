@@ -1,0 +1,3 @@
+# Aniimo metadata header dispatch V6
+
+Disassembles the actual .pdata owners of metadata dispatch, resolver, and parser targets, plus selected helper functions and callers. Exact direct-call instructions are decoded with Capstone; byte-pattern E8 hits are explicitly labeled candidates. Read-only against GameAssembly.dll. Output report and summary are committed, pushed, size-guarded (100 MB/file), and local/remote HEAD hashes are compared.

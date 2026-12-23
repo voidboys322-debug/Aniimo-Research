@@ -19,7 +19,7 @@ git -C $Repo pull --ff-only origin main
 4. Runs one full disassembly/xref pass over the GameAssembly function table, distinguishing RIP address/read/write references and direct calls/jumps.
 5. Reads the values/windows around the method-slot tables, caller data cells and property-ID cells; disassembles key callers, writers and wrappers.
 6. Parses extracted compute-shader kernel reflections, constant buffers, shader-property JSON, HLSL/assembly text, the asset index and selected small binary assets.
-7. Searches relevant ASCII strings in GameAssembly and global-metadata, and inventories vegetation/grass/terrain/shader-related game filenames.
+7. Searches relevant ASCII strings in GameAssembly and global-metadata, inventories vegetation/grass/terrain/shader-related game filenames, and reads relevant lines from Player.log when that optional file exists.
 
 ## Reports
 

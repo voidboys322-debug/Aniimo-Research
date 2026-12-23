@@ -1,0 +1,863 @@
+ANIIMO V20 LOCAL RESOURCE / METADATA STRING MAP
+DLL_SIZE=127854976
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+METADATA_SIZE=31762536
+METADATA_SHA256=213773df1df2feaba74e75252a5823a3fa3a26e161ed6798935054ce9e60ddff
+METADATA_MAGIC_DWORD_0=0xFAB11BAF
+METADATA_DWORD_4=31762536
+
+[PE SECTIONS]
+.text RVA=0x1000 VIRTUAL=0x5E7CB0 RAW=0x5E7E00 FILE=0x400 FLAGS=0x60000020
+il2cpp RVA=0x5E9000 VIRTUAL=0x508B094 RAW=0x508B200 FILE=0x5E8200 FLAGS=0x60000020
+.rdata RVA=0x5675000 VIRTUAL=0x17895DC RAW=0x1789600 FILE=0x5673400 FLAGS=0x40000040
+.data RVA=0x6DFF000 VIRTUAL=0x87485C RAW=0x582E00 FILE=0x6DFCA00 FLAGS=0xC0000040
+.pdata RVA=0x7674000 VIRTUAL=0x464A24 RAW=0x464C00 FILE=0x737F800 FLAGS=0x40000040
+.fptable RVA=0x7AD9000 VIRTUAL=0x100 RAW=0x200 FILE=0x77E4400 FLAGS=0xC0000040
+.reloc RVA=0x7ADA000 VIRTUAL=0x2078DC RAW=0x207A00 FILE=0x77E4600 FLAGS=0x42000040
+
+[GAMEASSEMBLY STRING OCCURRENCES]
+STRING=VegetationCull FILE=0x59C9E29 RVA=0x59CBA29
+STRING=terrainDetailDensityScale FILE=0x598E709 RVA=0x5990309
+STRING=terrainDetailDensityScale FILE=0x598E751 RVA=0x5990351
+STRING=detailObjectDensity FILE=0x59CA8E9 RVA=0x59CC4E9
+STRING=detailObjectDensity FILE=0x59CA929 RVA=0x59CC529
+STRING=ComputeShader FILE=0x59A5DBC RVA=0x59A79BC
+STRING=ComputeShader FILE=0x59A5E0C RVA=0x59A7A0C
+STRING=ComputeShader FILE=0x59A5E5C RVA=0x59A7A5C
+STRING=ComputeShader FILE=0x59A5ECC RVA=0x59A7ACC
+STRING=ComputeShader FILE=0x59A5F6C RVA=0x59A7B6C
+STRING=ComputeShader FILE=0x59A5FCC RVA=0x59A7BCC
+STRING=ComputeShader FILE=0x59A603C RVA=0x59A7C3C
+STRING=ComputeShader FILE=0x59A60AC RVA=0x59A7CAC
+STRING=ComputeShader FILE=0x59A61F4 RVA=0x59A7DF4
+STRING=ComputeShader FILE=0x59A622C RVA=0x59A7E2C
+STRING=ComputeShader FILE=0x59A626C RVA=0x59A7E6C
+STRING=ComputeShader FILE=0x59A62AC RVA=0x59A7EAC
+STRING=ComputeShader FILE=0x59A62EC RVA=0x59A7EEC
+STRING=ComputeShader FILE=0x59A633C RVA=0x59A7F3C
+STRING=ComputeShader FILE=0x59A6CEC RVA=0x59A88EC
+STRING=ComputeShader FILE=0x59A6D4C RVA=0x59A894C
+STRING=ComputeShader FILE=0x59A6DAC RVA=0x59A89AC
+STRING=ComputeShader FILE=0x59A6E1C RVA=0x59A8A1C
+STRING=ComputeShader FILE=0x59A6F64 RVA=0x59A8B64
+STRING=ComputeShader FILE=0x59A6F9C RVA=0x59A8B9C
+STRING=ComputeShader FILE=0x59A6FCC RVA=0x59A8BCC
+STRING=ComputeShader FILE=0x59A700C RVA=0x59A8C0C
+STRING=ComputeShader FILE=0x59A703C RVA=0x59A8C3C
+STRING=ComputeShader FILE=0x59A709C RVA=0x59A8C9C
+STRING=ComputeShader FILE=0x59A70FC RVA=0x59A8CFC
+STRING=ComputeShader FILE=0x59A715C RVA=0x59A8D5C
+STRING=ComputeShader FILE=0x59A71BC RVA=0x59A8DBC
+STRING=ComputeShader FILE=0x59A723C RVA=0x59A8E3C
+STRING=ComputeShader FILE=0x59A72AC RVA=0x59A8EAC
+STRING=ComputeShader FILE=0x59A730C RVA=0x59A8F0C
+STRING=ComputeShader FILE=0x59A737C RVA=0x59A8F7C
+STRING=ComputeShader FILE=0x59A73FC RVA=0x59A8FFC
+STRING=ComputeShader FILE=0x59A7434 RVA=0x59A9034
+STRING=ComputeShader FILE=0x59A7474 RVA=0x59A9074
+STRING=ComputeShader FILE=0x59A7EC0 RVA=0x59A9AC0
+STRING=ComputeShader FILE=0x59B0AE7 RVA=0x59B26E7
+STRING=ComputeShader FILE=0x59B0B0D RVA=0x59B270D
+STRING=ComputeShader FILE=0x59B0B47 RVA=0x59B2747
+STRING=ComputeShader FILE=0x59B0B6D RVA=0x59B276D
+STRING=SetFloat FILE=0x5979B46 RVA=0x597B746
+STRING=SetFloat FILE=0x5979B8E RVA=0x597B78E
+STRING=SetFloat FILE=0x597A666 RVA=0x597C266
+STRING=SetFloat FILE=0x597A6D6 RVA=0x597C2D6
+STRING=SetFloat FILE=0x5980053 RVA=0x5981C53
+STRING=SetFloat FILE=0x59800E3 RVA=0x5981CE3
+STRING=SetFloat FILE=0x5984A58 RVA=0x5986658
+STRING=SetFloat FILE=0x5991253 RVA=0x5992E53
+STRING=SetFloat FILE=0x59915C3 RVA=0x59931C3
+STRING=SetFloat FILE=0x5995646 RVA=0x5997246
+STRING=SetFloat FILE=0x599583E RVA=0x599743E
+STRING=SetFloat FILE=0x59A216C RVA=0x59A3D6C
+STRING=SetFloat FILE=0x59A627B RVA=0x59A7E7B
+STRING=SetFloat FILE=0x59A62FB RVA=0x59A7EFB
+STRING=SetFloat FILE=0x59B4DD5 RVA=0x59B69D5
+STRING=SetFloat FILE=0x59B4E95 RVA=0x59B6A95
+STRING=Grass FILE=0x59CBEE3 RVA=0x59CDAE3
+STRING=Grass FILE=0x59CBF23 RVA=0x59CDB23
+STRING=Grass FILE=0x59CC223 RVA=0x59CDE23
+STRING=Grass FILE=0x59CC263 RVA=0x59CDE63
+STRING=Grass FILE=0x59CC29B RVA=0x59CDE9B
+STRING=Grass FILE=0x59CC2DB RVA=0x59CDEDB
+STRING=Grass FILE=0x59CD073 RVA=0x59CEC73
+STRING=Grass FILE=0x59CD4D3 RVA=0x59CF0D3
+STRING=Vegetation FILE=0x598E015 RVA=0x598FC15
+STRING=Vegetation FILE=0x598E055 RVA=0x598FC55
+STRING=Vegetation FILE=0x59A0634 RVA=0x59A2234
+STRING=Vegetation FILE=0x59A066C RVA=0x59A226C
+STRING=Vegetation FILE=0x59A06BC RVA=0x59A22BC
+STRING=Vegetation FILE=0x59A071C RVA=0x59A231C
+STRING=Vegetation FILE=0x59A077C RVA=0x59A237C
+STRING=Vegetation FILE=0x59A0B8C RVA=0x59A278C
+STRING=Vegetation FILE=0x59AF8D7 RVA=0x59B14D7
+STRING=Vegetation FILE=0x59AF90D RVA=0x59B150D
+STRING=Vegetation FILE=0x59C9E29 RVA=0x59CBA29
+STRING=Foliage FILE=0x59CB0ED RVA=0x59CCCED
+STRING=Foliage FILE=0x59CB12D RVA=0x59CCD2D
+STRING=CullDistance FILE=0x59895D4 RVA=0x598B1D4
+STRING=CullDistance FILE=0x5989604 RVA=0x598B204
+STRING=CullDistance FILE=0x59972FA RVA=0x5998EFA
+STRING=CullDistance FILE=0x5997332 RVA=0x5998F32
+STRING=QualitySettings FILE=0x598D47C RVA=0x598F07C
+STRING=QualitySettings FILE=0x598D4BC RVA=0x598F0BC
+STRING=QualitySettings FILE=0x598D50C RVA=0x598F10C
+STRING=QualitySettings FILE=0x598D544 RVA=0x598F144
+STRING=QualitySettings FILE=0x598D584 RVA=0x598F184
+STRING=QualitySettings FILE=0x598D5BC RVA=0x598F1BC
+STRING=QualitySettings FILE=0x598D5FC RVA=0x598F1FC
+STRING=QualitySettings FILE=0x598D63C RVA=0x598F23C
+STRING=QualitySettings FILE=0x598D794 RVA=0x598F394
+STRING=QualitySettings FILE=0x598D7CC RVA=0x598F3CC
+STRING=QualitySettings FILE=0x598D80C RVA=0x598F40C
+STRING=QualitySettings FILE=0x598D83C RVA=0x598F43C
+STRING=QualitySettings FILE=0x598DC94 RVA=0x598F894
+STRING=QualitySettings FILE=0x598DCC4 RVA=0x598F8C4
+STRING=QualitySettings FILE=0x598DD04 RVA=0x598F904
+STRING=QualitySettings FILE=0x598DD3C RVA=0x598F93C
+STRING=QualitySettings FILE=0x598DD84 RVA=0x598F984
+STRING=QualitySettings FILE=0x598DDB4 RVA=0x598F9B4
+STRING=QualitySettings FILE=0x598DDF4 RVA=0x598F9F4
+STRING=QualitySettings FILE=0x598DE2C RVA=0x598FA2C
+STRING=QualitySettings FILE=0x598DE74 RVA=0x598FA74
+STRING=QualitySettings FILE=0x598DEAC RVA=0x598FAAC
+STRING=QualitySettings FILE=0x598DEF4 RVA=0x598FAF4
+STRING=QualitySettings FILE=0x598DF3C RVA=0x598FB3C
+STRING=QualitySettings FILE=0x598DF84 RVA=0x598FB84
+STRING=QualitySettings FILE=0x598DFBC RVA=0x598FBBC
+STRING=QualitySettings FILE=0x598DFFC RVA=0x598FBFC
+STRING=QualitySettings FILE=0x598E03C RVA=0x598FC3C
+STRING=QualitySettings FILE=0x598E07C RVA=0x598FC7C
+STRING=QualitySettings FILE=0x598E0BC RVA=0x598FCBC
+STRING=QualitySettings FILE=0x598E114 RVA=0x598FD14
+STRING=QualitySettings FILE=0x598E14C RVA=0x598FD4C
+STRING=QualitySettings FILE=0x598E194 RVA=0x598FD94
+STRING=QualitySettings FILE=0x598E1DC RVA=0x598FDDC
+STRING=QualitySettings FILE=0x598E224 RVA=0x598FE24
+STRING=QualitySettings FILE=0x598E25C RVA=0x598FE5C
+STRING=QualitySettings FILE=0x598E29C RVA=0x598FE9C
+STRING=QualitySettings FILE=0x598E2DC RVA=0x598FEDC
+STRING=QualitySettings FILE=0x598E32C RVA=0x598FF2C
+STRING=QualitySettings FILE=0x598E36C RVA=0x598FF6C
+
+[GLOBAL-METADATA STRING OCCURRENCES]
+
+[RELEVANT GAME FILE NAMES]
+FILES_ENUMERATED=39855 MATCHING_NAMES=527
+FILE size=842846 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_1a556a87_tga_0_1237d4e1387fa74697ce887110be15a1.uab
+FILE size=949016 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_1a556a87_tga_1_e8497714193c2bfdd3e329e568c844d3.uab
+FILE size=2861015 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_665fa233_tga_0_1b7b16ccc079ffdc5b020ce9e29c6661.uab
+FILE size=907300 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_88eb374f_tga_0_4fc736a360d55d6826c7fd601e44352f.uab
+FILE size=7013160 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_92933a45_tga_0_92fe37b14f35f06b3e3569b478820cee.uab
+FILE size=101240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_envi_vegetation_tree_92933a45_tga_1_bc27862d3d3de45b2853155f02300e41.uab
+FILE size=1348103 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_37885ce9_tga_0_b05e5aa5a7cda00bfb17cb094b1477f1.uab
+FILE size=666697 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_0_317c7209283f3f7f95985c5f5986e31b.uab
+FILE size=1361974 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_1_e8b02fef354694f906a6064bdf5dcadf.uab
+FILE size=528163 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_2_d54a2cdb3e31100848707933dacd2d3c.uab
+FILE size=234385 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_726f660a_tga_4_f53e44ed50ab4a6c6e378a0f78574d2e.uab
+FILE size=179812 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_1_59215de03cf16aa6c3d2a5b51de15550.uab
+FILE size=730860 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_904dc34c_tga_2_f07afa4439d04ec996f97deb4a4ed3c8.uab
+FILE size=288936 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_grass_textur_bbf2d9ca_tga_0_960b4ed410c118940cb20352666bb001.uab
+FILE size=1000707 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_0_c6206bb439def1da874b5120a189c8cd.uab
+FILE size=86062 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_1_7f13f46e116923d17e6ff70f684f7e86.uab
+FILE size=929178 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_2_4ac03d93d82113be29d90f0ccd92e7c8.uab
+FILE size=244533 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_3_f4536ab4f9bf5147f61f54cb18258a5c.uab
+FILE size=226901 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_4_b9c5e9a03a675f6ccc34e140f775f704.uab
+FILE size=409367 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_5_d6b138acdfec930bfdb7540e751904cd.uab
+FILE size=709512 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_6_7c1eb21bb0240b668fc4292843e92c59.uab
+FILE size=86652 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_7_e7881bd6ac7235d07f710c66dc276063.uab
+FILE size=723796 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_8_76ca11c34b6f62129eda5ffabaf2f0b9.uab
+FILE size=284785 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_grass_cc9f789b_tga_9_1f5113a707648e654f15a0c38c0ae7cc.uab
+FILE size=472376 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_rock_47dd5d4e_tga_0_3113f3a64c619db6ce12dcd4cefbf6b8.uab
+FILE size=397632 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_rock_47dd5d4e_tga_2_df4d549ef1838816011d22f494516cdd.uab
+FILE size=166570 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_rock_47dd5d4e_tga_3_8e6a8a1ca2976c90f585d1328b5a7a3c.uab
+FILE size=131848 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_rock_47dd5d4e_tga_4_431142a5691658bb3878efa0cc7c651b.uab
+FILE size=499151 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_sand_6c86f565_tga_1_e109fe7a1d3024ad924fa1c8a9b5ed33.uab
+FILE size=163522 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_sand_6c86f565_tga_2_8d166626230534a2c3e882e7728040ae.uab
+FILE size=230646 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_sand_6c86f565_tga_4_d6cdc96583f315fa697dd3ab581e0b7f.uab
+FILE size=392266 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_snow_9aaa03bc_tga_1_f4aabd5db1065b3d71c454f288f13a3e.uab
+FILE size=74201 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_snow_9aaa03bc_tga_4_9d2096f1c78a72f07a9d7dfb6a233f3e.uab
+FILE size=787332 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_0_94d1bd3b99ae96fc0e369c6712fb1089.uab
+FILE size=598222 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_1_1b0168d7b8c44961d4e9a37e86ab5471.uab
+FILE size=1423241 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_2_bbbe88bcd005c33a2b9446354af91625.uab
+FILE size=1377087 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_3_afe367ff7ee005144fdf4955f4ba7ee1.uab
+FILE size=903658 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_5_f594e1725c1e8c23bedc7454f02d1610.uab
+FILE size=1111444 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_6_f51abf28f96c9b65593967cdd444fb8e.uab
+FILE size=1087087 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_7_c5740a211d736c94de271c7e24c6493a.uab
+FILE size=765564 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_soil_fc23272c_tga_9_bff0e9c941bb88811e74e4fb966fdca5.uab
+FILE size=396043 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_stone_98a57c14_tga_1_af2e6439e34c463fb7b3838e7761e675.uab
+FILE size=399489 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_stone_98a57c14_tga_2_2af3172f91e765d5115d621ee261e80b.uab
+FILE size=320656 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_stone_98a57c14_tga_3_5365f043f1bad6b0d5dfa4d5b4a044f5.uab
+FILE size=632247 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_textur_1760d17e_tga_0_efee9258926f268de3214005a2a9ba75.uab
+FILE size=505023 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ae_text_terrain_textur_f27f39b8_tga_0_c5ed8c20efccfbc373152cd564bed8f8.uab
+FILE size=378179 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\aexp_roguentlv_fb_roguelike_pve_tutorial_grass_uni_0_67f56bce538b842370eb79ada7215f26.uab
+FILE size=9146525 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_8830f57397587ecfe3d7370eb5530169.uab
+FILE size=1140988 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab
+FILE size=275058 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_1_e4ab3104756fa25e57c764618385edac.uab
+FILE size=106335 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_2_5c8ae9f6e07286bd026fb5240b84f411.uab
+FILE size=8838 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_3_1f566d419b43deac1e58bda2d1408b17.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_4_f927641e12e7ba5828ed8404d65ed540.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_5_d28ee078e0e9c3b19e214a772e0a8858.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_6_b23a2d4b74ca39f4231739728cc10f4a.uab
+FILE size=27970 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_7_42713ecc81c0494670c402bdb9046ca0.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_8_4cbdc0b4ff7141faf00cce199acf3488.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_9_33d2346008a735fc08ba0f9e99ad368b.uab
+FILE size=52768 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_a_4aaf1f8bc385aa2bb14fdfb9593d8724.uab
+FILE size=47076 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_b_aa32c55fc0bd90a205c52c22839b9fd9.uab
+FILE size=20352 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_c_5379c484f2a180cebf16210c22d561e3.uab
+FILE size=274264 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_d_8ed00675284b15b04fedd7f5e49c24f6.uab
+FILE size=2037752 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_e_6f0e9a641c90a9489aaff3bb81684028.uab
+FILE size=11670 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_f_c10fdf67848e94d5868d935869a50593.uab
+FILE size=300256 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_g_2feb527e9f11e497038c9807e9d52022.uab
+FILE size=655354 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_h_9a18f1b304213dca20889474e13d4e5a.uab
+FILE size=100937 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_i_7203417e32e69f8318beedca04afcdc4.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_j_5737a80fab3a631d804cd794507ade14.uab
+FILE size=16895 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_k_99bf646d8cf18969970c61604265dbca.uab
+FILE size=624506 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab
+FILE size=171312 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_m_5972b6b174ad93dca19d2b196cd69c62.uab
+FILE size=425443 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_n_f1469089bdb491a6fcc1981a851bf48d.uab
+FILE size=291385 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_o_918d96d9c52c2ff2590b67776ce0bc49.uab
+FILE size=249429 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_p_75a89e544cb5a5220dc9f99c1473a3ee.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_q_bee9c1470bd94db0543fa1696782a067.uab
+FILE size=763178 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab
+FILE size=737253 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_s_0c29e53fe3dc4bc1bcb8ea92bd5dd034.uab
+FILE size=1568967 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_t_b9575f7ff8962f5a9dc5e6fb24c468ec.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_u_9599e1b11df80aa38c296723c6128567.uab
+FILE size=36456 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_v_72d16f1f4861deda69313e5199b4b823.uab
+FILE size=100672 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_w_e6ffb6e286ebb4d8d3719871dfb5c8d6.uab
+FILE size=4981 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_x_2541390c0b8d78d1e679d23f7dc796be.uab
+FILE size=179838 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_y_67458ee11e33dc040d8260852a07b646.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_cs_z_df5533ab65278231f094a2e6877fee29.uab
+FILE size=2029786 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_0_70d40abc6e9d327bdc06fda9126ff291.uab
+FILE size=163510 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_1_083716277b0b578fadda8020a8bb1354.uab
+FILE size=228260 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_2_9a00db3ce1ff05bc9af34656e9b5465a.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_3_b2d5b9a3771ede7c55bc9307a93e7056.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_4_79c1e0ded924cad22c6d6b67720574ec.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_5_39849aafd0f39b9384dcec074cacd45e.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_6_665262bc9376191b6749896ef7bfc91b.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_7_a18721e4b2bc7d9cb2eaea3f8beb8cc9.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_8_ca5e1e55da285b45e6e5508f0c211a7c.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_9_2a4ddde0fa59e67cb54899a2dc009579.uab
+FILE size=276972 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_a_48b31c1ff94b070b1ee31c84c1722e40.uab
+FILE size=116801 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_b_9241b50dc2332c81615fb370267c4c3a.uab
+FILE size=14586420 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_c_32bea1314c5994bd79bc6f7b783770f8.uab
+FILE size=3968223 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab
+FILE size=16639510 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_f_7f04a7101553eb0c0431ad4492fc3b67.uab
+FILE size=829360 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_g_a0047377ed836c8cbcc9f67dc4ef5eb7.uab
+FILE size=482650 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_h_446e8c2ae1420ce06eb51b98f26a6ce6.uab
+FILE size=917520 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_i_f68f04d80b9322325c7cc087a17d8bb5.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_j_c4d833fedceac4ac5f037cbaa583c801.uab
+FILE size=33657369 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_k_165c6f48a021fc5a2e8f32bbb6936ed8.uab
+FILE size=15310586 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_l_3df32dbafcbb94c11e821655054c4555.uab
+FILE size=192312 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_m_95fb0f27d5f571e83c93792638c71349.uab
+FILE size=13170511 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_n_ea5b7da4d7b6fc14adf16e59d20ddba9.uab
+FILE size=59730 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_o_bf1a7b392f182899fef905a8adaa19f4.uab
+FILE size=167211 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_p_1bdf1c88e36fb905118a40e6bd8f8125.uab
+FILE size=1240 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_q_0ecf313cc2fee94b1cb2c765d7b440df.uab
+FILE size=8195118 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_r_82dd6eda70d8ef0fc624a6eef745711e.uab
+FILE size=4070597 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_s_dcfa571b93d9614ada3b4da8ada6dda4.uab
+FILE size=46607124 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_t_2ce01b37badc92bb157263cbc039c230.uab
+FILE size=1246 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_u_8d4fa7d5ff5e37a67612ea85e2ea5786.uab
+FILE size=399747 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_v_4ac7635e880ec809df5afd378d16c1a3.uab
+FILE size=1047943 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_w_5031842cc4da183ebc23f602ed25d8fe.uab
+FILE size=2667227 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_x_c260e08eac06fb526b79cf932ac43a77.uab
+FILE size=2695734 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_y_90110401354ec757041c71dac7ad7b9e.uab
+FILE size=273666 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\allshaders_sh_z_5dabc185bc8b44c8cfd1fc76adfa7d09.uab
+FILE size=1421989 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_24045ac8_tga_0_bbc6cd35065d4847066fd2f6bbd8cfe3.uab
+FILE size=6464737 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_7d6bdf6e_tga_0_b8578cfdfc316800acc74e01bb2725f7.uab
+FILE size=5802125 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_7dffc85a_tga_0_49d8408f325fce76d6a957599302b76d.uab
+FILE size=6280655 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_b0a28c62_tga_0_7e7f5bd60ea7cc38bfb10acc05508b16.uab
+FILE size=4245368 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_b0a28c62_tga_1_1fbb2f7d8e51f00b1da7881b88d42865.uab
+FILE size=2423697 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_b0a28c62_tga_4_d41ce24606e457fd39bb03e44e1830fd.uab
+FILE size=4069681 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_comm_vegetation_tree_e84d24ae_tga_0_5ae6f5bef98fcf62c3cd685d101d4fb2.uab
+FILE size=2579881 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_diffus_3ee5ac3e_ass_0_7c62880433f4b3ab1d91657c7eb43dbf.uab
+FILE size=2218570 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_diffus_3ee5ac3e_byt_0_008047718e7feecff861e1d83d98716c.uab
+FILE size=2797529 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_normal_03074967_ass_0_cdc9fc766483ebfeccda576286441987.uab
+FILE size=2797696 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_normal_03074967_byt_0_81e85f58c0056308103b24f32674e464.uab
+FILE size=436706 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_2ae28585_byt_0_b48ce17f2d231d1e87d6d6040783e3bf.uab
+FILE size=427076 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_2ae28585_byt_1_7c7b3a5b5ce7985441d32246a0711762.uab
+FILE size=461735 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_2ae28585_byt_2_6503eab782397930404d26e0a4dfd6df.uab
+FILE size=387631 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_2ae28585_byt_3_0d880f2f79d3bebdf8eb531fcba373a5.uab
+FILE size=405360 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_2ae28585_byt_4_d8bce02503b041893f261def6c01acf5.uab
+FILE size=55347 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_leve_terrain_terrai_5bedfb9b_ass_0_3bd733193e68b2cf6b182d2741fc8899.uab
+FILE size=56144 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_pref_grassland_dandel_5b22ce35_pre_0_b983ba1855fced7a84ca1768a156f456.uab
+FILE size=51356 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_pref_grassland_dandel_9eaa8bdf_pre_0_97ce9eb1c6f6eec9e052a2321d52239e.uab
+FILE size=63008 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_pref_tintgrassd_textur_b870ad4e_tga_0_178a7c254abdf24f80a6947df3517e21.uab
+FILE size=1659539 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_rexp_chmesh_pc_parmon_parmon_1020302_singgrass_ass_0_c4c92691cfbeac0f667ec2822e45daab.uab
+FILE size=3541929 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_rexp_chmesh_pc_parmon_parmon_10203_singgrass_ass_0_fe48f8a44ddbeb1f6419e7246bcb5170.uab
+FILE size=3749063 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_rexp_chmesh_pc_parmon_parmon_10207_singgrass_ass_0_d37002f01eae7e4a769918595fe905ac.uab
+FILE size=1039184 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_8bff33c3_fbx_0_d926554733d0f1d20de9fac635d4d56c.uab
+FILE size=64550 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_8d1a170b_fbx_0_1f7671a8630bf1b6fed2d5705bfb57f4.uab
+FILE size=759446 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_bf3d5f5d_fbx_0_16187e53a25b108c146a469008c97cbc.uab
+FILE size=324326 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_c34525cf_fbx_0_e704296e474bd2b380239de47c842c5a.uab
+FILE size=618049 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_c34525cf_fbx_1_e1f8ba07d086dc1e7e6ae2985cffe972.uab
+FILE size=433331 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_c34525cf_fbx_2_c184a14097521039760af43c21aa37db.uab
+FILE size=233502 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_c34525cf_fbx_3_64cf37dbc3f8e029301080e397de2a16.uab
+FILE size=2788890 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_c34525cf_fbx_4_2e4ef4463dc482aacf470f84b3eeb91e.uab
+FILE size=2040928 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_e199ee33_fbx_0_466585c95e59e82296ff43e771e81160.uab
+FILE size=593130 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_e199ee33_fbx_2_b5a2af8be59b7668bd2158bae420e8ca.uab
+FILE size=792319 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_e199ee33_fbx_3_4004d2c45dd6049b942e39f0b57e104e.uab
+FILE size=788191 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\ar_time_tl_grass_p_ani_e199ee33_fbx_4_f43c5b559104cac296116444dff68882.uab
+FILE size=20161 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\asspac_yooa_shaderconf_svc_0f4f98f6_6ba51a0ca35e288d4d4e960df4984fa1.uab
+FILE size=5666644 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mexp_environment_vegetation_extga_0_fee0122bb0bf3674709eaad6c96caddf.uab
+FILE size=145451 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mexp_environment_vegetation_extga_1_3a3b47670cff210618ee9bc0d78ef726.uab
+FILE size=127021 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_common_vegetation_exasset_0_d197429e80828ca0191ec8b7d269ed0d.uab
+FILE size=7340 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_common_vegetation_exmat_0_0674b2dd2e7066a8346aab516eb2161d.uab
+FILE size=13291012 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_common_vegetation_extga_0_eec3d44fe66b7b2b6273d07c3940192f.uab
+FILE size=3780 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_level_levellayout_exterrainlayer_0_0aa5c2653d717457c16a51fbd2f85063.uab
+FILE size=6234 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_shader_globalmaterial_exasset_0_0a4887fd05cfdf78f0d4246a50c12e8b.uab
+FILE size=60049 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab
+FILE size=7237 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_shader_materiallibrary_exmat_1_1600a47ff08b2648dfed236b99fa6afe.uab
+FILE size=2452 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_timeline_tl_grass_exasset_0_daad5db33b162075c2686ac868a0f62d.uab
+FILE size=247323 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_timeline_tl_grass_exfbx_0_798de7739b72d902d0b59e73dea34fa1.uab
+FILE size=127230 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_timeline_tl_grass_explayable_0_00608443bbdb62326de6b8db9446aa40.uab
+FILE size=6953 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_xparticle_foliagevoxel_exasset_0_41d2986c13cf7b578dd399b1202c98e2.uab
+FILE size=4678 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\mres_xparticle_foliagevoxel_exmat_0_294a0654304de280528e20bddb274294.uab
+FILE size=3835 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\paccom_shad_shaders_genera_d7d2dbe9_b0df8f4993ba41236d0af027c246192e.uab
+FILE size=2420 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\pacxgu_runt_renderer_shader_e7d263c3_1_dce24d4fe5336442e763a33decee0909.uab
+FILE size=9353 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\pacxgu_runt_renderer_shader_e7d263c3_b59933629888b0858a152165f3946b86.uab
+FILE size=2990 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\pacxgu_runt_shader_pixvid_20593c5c_cbbc918eec73706d976b68637e56cd1f.uab
+FILE size=444895 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_01a52d99_n_grass_cc9f789b_tga_0_e6c22653b3b18ed327f1a4eb010f40cc.uab
+FILE size=329794 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_42ca84e2_n_grass_cc9f789b_tga_0_7cec0e06d3630747bc0471c35b1ae048.uab
+FILE size=85524 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_531e52b3afa1ac1b636991ae2112a86d.uab
+FILE size=351873 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_63695430_n_grass_cc9f789b_tga_0_6659a96582853567b674abdc1a423958.uab
+FILE size=346018 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_6e57f606_n_grass_cc9f789b_tga_0_909c959f4dec54c6de4dbf260a5096d3.uab
+FILE size=429439 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_beff40ac_n_grass_cc9f789b_tga_0_010f9da2cef0892b0c380079e90a27f6.uab
+FILE size=331576 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_2f5a578beb3b23987ce622066f3305bd.uab
+FILE size=303820 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_7a95e1ab72840ad88e11615c45d348bf.uab
+FILE size=2224476 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt24_ar_rexp_d389143d__10201_singgrass_ass_0_e9080c6ae8403bd316c84e62e85d9cf0.uab
+FILE size=517602 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_9521a1981b9a13573610633f45556fd7.uab
+FILE size=692280 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_6e57f606_n_grass_cc9f789b_tga_0_84f36786430cf0351cd00986e7245d28.uab
+FILE size=350188 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_e47f5b45_n_grass_cc9f789b_tga_0_e7c7aa67a7b9fa9ecd74f43b01c093e6.uab
+FILE size=396450 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ae_text_ef9e05d3_n_grass_cc9f789b_tga_0_6535bb7bbe9d53c66533dd57c3d4c899.uab
+FILE size=57944 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_aexp_ro_45b0be5b_e_tutorial_grass_uni_0_7e97f21b3bb6c7c96900f3adfa3a5856.uab
+FILE size=1387577 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt25_ar_rexp_2cca7f43__10207_singgrass_ass_0_a3634e1b7541d50b2c9e0e131d4e9e5b.uab
+FILE size=297062 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_1bb8293e_n_grass_cc9f789b_tga_0_da830b3e767dc823d4860e959912f762.uab
+FILE size=294241 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_4f7976ff_n_grass_cc9f789b_tga_0_52c01940d9646dd838eff7042da346f0.uab
+FILE size=159061 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_6e57f606_n_grass_cc9f789b_tga_0_bb16a24b867ec69cf0d65f484fe65cab.uab
+FILE size=151209 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ae_text_ab3a6391_n_grass_cc9f789b_tga_0_3617faa622c5029dc102140b6e067f12.uab
+FILE size=501690 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ar_pref_c0df52df__worldw_b8fc3541_pre_0_cfcdf857108d46d86296382497d489ed.uab
+FILE size=79267 path=Aniimo_Data\StreamingAssets\cvs\res\uab\win\DefaultPackage\xpt26_ar_pref_c0df52df__worldw_b8fc3541_pre_1_a4977594c10a8ac5ae7d00532b674360.uab
+FILE size=142797 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_01\MB\RL_Level_FB_BossRush_Level_Boss_Grass_01.bin
+FILE size=222461 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_01\PC\RL_Level_FB_BossRush_Level_Boss_Grass_01.bin
+FILE size=106991 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_02\MB\RL_Level_FB_BossRush_Level_Boss_Grass_02.bin
+FILE size=264542 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_02\PC\RL_Level_FB_BossRush_Level_Boss_Grass_02.bin
+FILE size=165877 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_03\MB\RL_Level_FB_BossRush_Level_Boss_Grass_03.bin
+FILE size=406395 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_BossRush_Level_Boss_Grass_03\PC\RL_Level_FB_BossRush_Level_Boss_Grass_03.bin
+FILE size=143753 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0\MB\RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0.bin
+FILE size=223413 path=AssetsExtra\raw\XDynamicChunk\RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0\PC\RL_Level_FB_Roguelike_PVE_Tutorial_Grass_Level_0.bin
+FILE size=45732154 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P1_SYH_Fox.mp4
+FILE size=47014734 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P1_SYH_Lion.mp4
+FILE size=24422708 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P2_SuniaPast.mp4
+FILE size=14293592 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P3_SuniaBeiLue.mp4
+FILE size=33532093 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P4_MeiMengDieDengChang.mp4
+FILE size=22595817 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P5_IrisTectorumBossArena.mp4
+FILE size=60820200 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P6_IrisTectorumBossPostwar.mp4
+FILE size=93614818 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P7_IrisTectorumBossDance.mp4
+FILE size=17830237 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P8_ZhaoHuaXianLi.mp4
+FILE size=28168461 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P8_ZhaoHuaXianLi01.mp4
+FILE size=35031332 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P8_ZhaoHuaXianLi02.mp4
+FILE size=11822474 path=AssetsExtra\raw\videoPC\Timeline\P_TL_Grass_P9_IrisTectorumBossDiscolor.mp4
+FILE size=115 path=AssetsExtra\raw\xrenderPC\Level_Test_CombatAnd3C\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=206 path=AssetsExtra\raw\xrenderPC\Level_Test_CombatAnd3C\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=147004 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XReflectionProbe\GrasslandBoss_Reflection_Probe_01-MG.bytes
+FILE size=102584 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XReflectionProbe\GrasslandBoss_Reflection_Probe_02-MG.bytes
+FILE size=149123 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XReflectionProbe\Points_0_Prefab_Terrain_HoleTerrain_006_ReflectionProbe-MG.bytes
+FILE size=135649 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XReflectionProbe\Points_0_Prefab_Terrain_HoleTerrain_012_ReflectionProbe-MG.bytes
+FILE size=119602 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XReflectionProbe\Points_0_Prefab_Terrain_HoleTerrain_015_ReflectionProbe-MG.bytes
+FILE size=1108 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=10672 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=3216 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=6225 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_CountryOfTime_Water\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=294 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_GrabEggs\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=2860 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_GrabEggs\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=169 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Novice\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=10672 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_BW_Novice\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=254 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Home_01\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=805 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_Home_01\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=95 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_UpsideDown_Peacefulland\XTerrain\TerrainRootAsset\TerrainDirtyVersion.bin
+FILE size=190 path=AssetsExtra\raw\xrenderPC\RuntimeLevel_FB_UpsideDown_Peacefulland\XTerrain\TerrainRootAsset\TerrainRootAsset.bin
+FILE size=1985 path=AssetsExtra\raw\xstream\3000\Level_BW_CountryOfTime_world.json
+FILE size=1950 path=AssetsExtra\raw\xstream\3002\Level_BW_Novice_world.json
+FILE size=2015 path=AssetsExtra\raw\xstream\3003\Level_BW_CountryOfTime_Water_world.json
+FILE size=1960 path=AssetsExtra\raw\xstream\3004\Level_BW_GrabEggs_world.json
+FILE size=1933 path=AssetsExtra\raw\xstream\501\Level_BW_Ark_world.json
+FILE size=621777 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ACT_Fashion_SFX_Avatar_S_Grass.bnk
+FILE size=571 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun.bnk
+FILE size=982 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun_part1.bnk
+FILE size=1907 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun_part2.bnk
+FILE size=1772 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun_part3.bnk
+FILE size=571 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun_part4.bnk
+FILE size=513 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island01_SFX_AMB_3D_WorldWater_JingHaiCun_part5.bnk
+FILE size=2299 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island03_AMB_2D_WorldWater_Island03_ChaoShengGang_part2.bnk
+FILE size=533 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island03_AMB_2D_WorldWater_Island03_ChaoShengGang_part3.bnk
+FILE size=1511 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island03_AMB_2D_WorldWater_Island03_XiYangHaiYuan.bnk
+FILE size=1460 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04.bnk
+FILE size=321 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part1.bnk
+FILE size=321 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part2.bnk
+FILE size=321 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part3.bnk
+FILE size=321 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part4.bnk
+FILE size=479 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part5.bnk
+FILE size=369 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part6.bnk
+FILE size=369 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\AMB_Island04_AMB_2D_WorldWater_Island04_part7.bnk
+FILE size=1440938 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\BGM_WorldWater_Game_Music_Globle_BGM_Rhythm_Game.bnk
+FILE size=795606 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\BGM_WorldWater_Game_Music_Globle_BGM_Timeline_WorldWater.bnk
+FILE size=728384 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\BGM_WorldWater_Game_Music_Globle_Talking_Music.bnk
+FILE size=380859 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Boss_WorldWater_Boss_WorldWater_Skill_Combat_10403Leader.bnk
+FILE size=993300 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Boss_WorldWater_Boss_WorldWater_Skill_Combat_Boss_10693.bnk
+FILE size=1018374 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Boss_WorldWater_Boss_WorldWater_Skill_Glameep_Boss.bnk
+FILE size=1024909 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Boss_WorldWater_Boss_WorldWater_Skill_Jartillary_Boss.bnk
+FILE size=711945 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Boss_WorldWater_Boss_WorldWater_Skill_Stashix_Boss.bnk
+FILE size=128569 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10311.bnk
+FILE size=1327846 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10313.bnk
+FILE size=2145121 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10424.bnk
+FILE size=128495 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10541.bnk
+FILE size=729230 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10543.bnk
+FILE size=390848 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10571.bnk
+FILE size=1851674 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10573.bnk
+FILE size=639682 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10641.bnk
+FILE size=2200081 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10643.bnk
+FILE size=1100103 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10661.bnk
+FILE size=2052313 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10663.bnk
+FILE size=586409 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10681.bnk
+FILE size=1243268 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10683.bnk
+FILE size=1149160 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_Combat_10694.bnk
+FILE size=328896 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_SFX_Combat_10651_ExploreSkill_ContinuousWater.bnk
+FILE size=573556 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Combat_WorldWater_Skill_SFX_Combat_10653_ExploreSkill_ContinuousWater.bnk
+FILE size=1520497 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_10644.bnk
+FILE size=1967393 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_10661.bnk
+FILE size=150827 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_1066401.bnk
+FILE size=163790 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_10671.bnk
+FILE size=2217304 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_10673.bnk
+FILE size=1740437 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_10674.bnk
+FILE size=90744 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_1_2_Combat_1068303.bnk
+FILE size=564708 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_Combat_10661_10661_Skill_SpringHook_Ice.bnk
+FILE size=609913 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Combat_WorldWater_Skill_Combat_10663_10663_Skill_SpringHook_Ice.bnk
+FILE size=3685 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Formal_Game_Music_Globle_Timeline_Novice_World.bnk
+FILE size=718 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Game_Music_Globle_BGM_Timeline_WorldWater_BGM_Timeline_Fashion.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\None\L18N_ParmonVoiceGrass_30DAY_10293.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\None\L18N_ParmonVoiceGrass_30DAY_10324.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\None\L18N_ParmonVoiceGrass_30DAY_10421.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\None\L18N_ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\None\L18N_ParmonVoiceGrass_30DAY_10474.bnk
+FILE size=537 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_AMB_AMB_3D.bnk
+FILE size=1876 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_AMB_AMB_Globle.bnk
+FILE size=1304354 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_AMB_Old.bnk
+FILE size=646 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_BGM_Formal.bnk
+FILE size=679 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_BGM_TEST.bnk
+FILE size=1253525 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_ShortMusical.bnk
+FILE size=2039344 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Story.bnk
+FILE size=1109487 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Story_part1.bnk
+FILE size=1818043 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Story_part2.bnk
+FILE size=439535 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Story_part3.bnk
+FILE size=1439316 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Timeline.bnk
+FILE size=748000 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Timeline_part1.bnk
+FILE size=913093 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Timeline_part2.bnk
+FILE size=1658988 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Timeline_part3.bnk
+FILE size=359695 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_Cinematic_Transition.bnk
+FILE size=11300 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_MusicGame_2D.bnk
+FILE size=165 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_MusicGame_MusicGameInstrument.bnk
+FILE size=1019755 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_MusicGame_MusicGameInstrument_part1.bnk
+FILE size=10528916 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_MusicGame_MusicGameInstrument_part2.bnk
+FILE size=4344555 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_MusicGame_MusicGameInstrument_part3.bnk
+FILE size=2316 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_1DAY.bnk
+FILE size=793975 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_1DAY_plant_water_add.bnk
+FILE size=41703 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_1_1.bnk
+FILE size=463615 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_1_2.bnk
+FILE size=365998 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_30DAY.bnk
+FILE size=1897766 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_3DAY.bnk
+FILE size=2232785 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_3DAY_part1.bnk
+FILE size=2422295 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_7DAY.bnk
+FILE size=1232119 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_CBT3.bnk
+FILE size=1303120 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_OBT.bnk
+FILE size=1490112 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_UI_demo.bnk
+FILE size=100 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Novice_World_VOX.bnk
+FILE size=717520 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10033.bnk
+FILE size=998393 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10055.bnk
+FILE size=530676 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10241.bnk
+FILE size=1057868 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10263.bnk
+FILE size=863838 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10282.bnk
+FILE size=954022 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10283.bnk
+FILE size=523542 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10291.bnk
+FILE size=262787 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10351.bnk
+FILE size=637363 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10353.bnk
+FILE size=965331 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10381.bnk
+FILE size=1075302 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10383.bnk
+FILE size=913008 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10423.bnk
+FILE size=739586 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10431.bnk
+FILE size=775894 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10433.bnk
+FILE size=381376 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10441.bnk
+FILE size=492684 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10443.bnk
+FILE size=656134 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10454.bnk
+FILE size=518530 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10461.bnk
+FILE size=38702 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=433240 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10471.bnk
+FILE size=12490 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10474.bnk
+FILE size=819787 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10475.bnk
+FILE size=331517 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10481.bnk
+FILE size=528201 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10483.bnk
+FILE size=682865 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10501.bnk
+FILE size=805436 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_10503.bnk
+FILE size=193788 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10321.bnk
+FILE size=886724 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10323.bnk
+FILE size=225048 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10331.bnk
+FILE size=258888 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10333.bnk
+FILE size=1125393 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10451.bnk
+FILE size=1533319 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10453.bnk
+FILE size=960755 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_30DAY_VOX_10453_part1.bnk
+FILE size=316866 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_CBT3_VOX_10581.bnk
+FILE size=307073 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_CBT3_VOX_10583.bnk
+FILE size=320801 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_CBT3_VOX_10621.bnk
+FILE size=304461 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_CBT3_VOX_10623.bnk
+FILE size=318807 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_OBT_VOX_10241.bnk
+FILE size=269506 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_OBT_VOX_10511.bnk
+FILE size=377235 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_OBT_VOX_10512.bnk
+FILE size=213249 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_OBT_VOX_69993.bnk
+FILE size=451363 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10011.bnk
+FILE size=151844 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10012.bnk
+FILE size=278152 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10021.bnk
+FILE size=1020878 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10022.bnk
+FILE size=670115 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10023.bnk
+FILE size=350066 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10024.bnk
+FILE size=608904 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10025.bnk
+FILE size=473015 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10026.bnk
+FILE size=608279 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10027.bnk
+FILE size=482305 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10031.bnk
+FILE size=316819 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10032.bnk
+FILE size=392766 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10041.bnk
+FILE size=348682 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10042.bnk
+FILE size=888899 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10043.bnk
+FILE size=239724 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10045.bnk
+FILE size=358821 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10051.bnk
+FILE size=909321 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10052.bnk
+FILE size=735009 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10053_NEW.bnk
+FILE size=341154 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10122.bnk
+FILE size=524090 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10131.bnk
+FILE size=1035018 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10132.bnk
+FILE size=618834 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10133.bnk
+FILE size=425426 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10141.bnk
+FILE size=358166 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10142.bnk
+FILE size=322915 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10143.bnk
+FILE size=185918 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10161.bnk
+FILE size=291332 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10162.bnk
+FILE size=278134 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10163.bnk
+FILE size=652393 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10171.bnk
+FILE size=846844 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10172.bnk
+FILE size=764746 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10173.bnk
+FILE size=63440 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10173_part1.bnk
+FILE size=907928 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10174.bnk
+FILE size=192874 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10181.bnk
+FILE size=696326 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10184.bnk
+FILE size=647236 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10185.bnk
+FILE size=815561 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10187.bnk
+FILE size=148513 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10191.bnk
+FILE size=377647 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10192.bnk
+FILE size=520016 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10194.bnk
+FILE size=361934 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10201.bnk
+FILE size=347343 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10203.bnk
+FILE size=512780 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10207.bnk
+FILE size=454835 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10211.bnk
+FILE size=294889 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10212.bnk
+FILE size=386800 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10213.bnk
+FILE size=1005497 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10221.bnk
+FILE size=391536 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10222.bnk
+FILE size=350438 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10231.bnk
+FILE size=262158 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10232.bnk
+FILE size=594746 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10233.bnk
+FILE size=274625 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10261.bnk
+FILE size=290427 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10262.bnk
+FILE size=310972 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10281.bnk
+FILE size=622196 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10284.bnk
+FILE size=1612120 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10285.bnk
+FILE size=277916 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10361.bnk
+FILE size=1356896 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10363.bnk
+FILE size=208787 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10371.bnk
+FILE size=441783 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ParmonVoiceGrass_Old_VOX_10373.bnk
+FILE size=1272513 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Combat_WorldWater_Combat_10664.bnk
+FILE size=730883 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_1_2.bnk
+FILE size=95741 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_SFX_LevelItem_WaterClimbVine.bnk
+FILE size=1357770 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_SeahorseFountain.bnk
+FILE size=782258 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_TidalPillar_AirDuct.bnk
+FILE size=1045671 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_TidalPillar_AirDuct_part1.bnk
+FILE size=824237 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\SFX_Scene_WaterWorld_TidalPillar_AirDuct_part2.bnk
+FILE size=580127 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Scene_1_1_WorldRacing.bnk
+FILE size=256327 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Scene_WaterWorld_1_2_Ice_cube.bnk
+FILE size=66498 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Scene_WaterWorld_1_2_SFX_SceneObject_Desertification.bnk
+FILE size=181659 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\Scene_WaterWorld_1_2_WaterCondenseStone.bnk
+FILE size=299 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_AMB.bnk
+FILE size=5040 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_AMB_Island01.bnk
+FILE size=4453 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_AMB_Island02.bnk
+FILE size=428901 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Story.bnk
+FILE size=247317 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Timeline_Fashion.bnk
+FILE size=1318202 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests.bnk
+FILE size=978131 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part1.bnk
+FILE size=1489642 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part2.bnk
+FILE size=1806589 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part3.bnk
+FILE size=999490 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part4.bnk
+FILE size=809431 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part5.bnk
+FILE size=1056829 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part6.bnk
+FILE size=863829 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part7.bnk
+FILE size=473620 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_Cinematic_Water_MainQuests_part8.bnk
+FILE size=1105940 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_SFX_Scene_WaterWorld.bnk
+FILE size=215807 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_SFX_Scene_WaterWorld_part1.bnk
+FILE size=1569689 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\WorldWater_UI.bnk
+FILE size=326181 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_Parmon_Movement_SFX_3C_Common_HighGrass.bnk
+FILE size=760474 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10223.bnk
+FILE size=2270029 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10391.bnk
+FILE size=2596294 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10393.bnk
+FILE size=1628629 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10424.bnk
+FILE size=1668723 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10444.bnk
+FILE size=753252 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10541.bnk
+FILE size=1197027 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10543.bnk
+FILE size=1149392 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10571.bnk
+FILE size=1275976 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10573.bnk
+FILE size=1730360 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10574.bnk
+FILE size=864566 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10594.bnk
+FILE size=575569 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10601.bnk
+FILE size=913924 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10603.bnk
+FILE size=717483 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10641.bnk
+FILE size=681738 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10643.bnk
+FILE size=1010650 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10644.bnk
+FILE size=776868 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10661.bnk
+FILE size=966805 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10663.bnk
+FILE size=1288924 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10664.bnk
+FILE size=304505 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10671.bnk
+FILE size=719433 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10673.bnk
+FILE size=800654 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10674.bnk
+FILE size=591451 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10691.bnk
+FILE size=648221 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10693.bnk
+FILE size=1839227 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_3C_WorldWater_Movement_3C_10694.bnk
+FILE size=970709 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10424.bnk
+FILE size=956597 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10464.bnk
+FILE size=1344604 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10571.bnk
+FILE size=1261292 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10573.bnk
+FILE size=1398668 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10574.bnk
+FILE size=1429764 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10631.bnk
+FILE size=1301692 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10633.bnk
+FILE size=921237 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10641.bnk
+FILE size=1602813 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10643.bnk
+FILE size=1364685 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10644.bnk
+FILE size=1136380 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10651.bnk
+FILE size=1024332 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10653.bnk
+FILE size=1082669 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10661.bnk
+FILE size=1150629 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10663.bnk
+FILE size=1461885 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10664.bnk
+FILE size=1391893 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10671.bnk
+FILE size=1387221 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10673.bnk
+FILE size=1249565 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10674.bnk
+FILE size=1013261 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10681.bnk
+FILE size=955861 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10683.bnk
+FILE size=1346748 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10691.bnk
+FILE size=1364252 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10693.bnk
+FILE size=1879628 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\_3C_WorldWater_AFK_10713.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\en\L18N_ParmonVoiceGrass_30DAY_10293.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\en\L18N_ParmonVoiceGrass_30DAY_10324.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\en\L18N_ParmonVoiceGrass_30DAY_10421.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\en\L18N_ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\en\L18N_ParmonVoiceGrass_30DAY_10474.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ja\L18N_ParmonVoiceGrass_30DAY_10293.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ja\L18N_ParmonVoiceGrass_30DAY_10324.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ja\L18N_ParmonVoiceGrass_30DAY_10421.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ja\L18N_ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ja\L18N_ParmonVoiceGrass_30DAY_10474.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ko\L18N_ParmonVoiceGrass_30DAY_10293.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ko\L18N_ParmonVoiceGrass_30DAY_10324.bnk
+FILE size=3627 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ko\L18N_ParmonVoiceGrass_30DAY_10421.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ko\L18N_ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=3524 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\ko\L18N_ParmonVoiceGrass_30DAY_10474.bnk
+FILE size=401050 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\zh_CN\L18N_ParmonVoiceGrass_30DAY_10293.bnk
+FILE size=696033 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\zh_CN\L18N_ParmonVoiceGrass_30DAY_10324.bnk
+FILE size=803824 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\zh_CN\L18N_ParmonVoiceGrass_30DAY_10421.bnk
+FILE size=811032 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\zh_CN\L18N_ParmonVoiceGrass_30DAY_10463.bnk
+FILE size=600404 path=worldx_Data\StreamingAssets\Audio\GeneratedSoundBanks\Windows\zh_CN\L18N_ParmonVoiceGrass_30DAY_10474.bnk
+
+[REPOSITORY SHADER ASSET INDEX]
+allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab | 6726514711603263213 | ComputeShader | VegetationCull | VegetationCull | OK | 107544 | f8b50fd97a5349cedf6f4a58208e1bc9a50fbc37eff2f56d1b0446884b0f620a | 16 | 16 | OBJECTS\ComputeShader_VegetationCull_6726514711603263213
+allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab | -7323951062196972853 | ComputeShader | SegmentGrassInstanceDataGenerator | SegmentGrassInstanceDataGenerator | OK | 19036 | aab6dd79d639e7aceb51f3da9f2e9e7429ad9123d189865082f184e287001ed2 | 8 | 8 | OBJECTS\ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853
+allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab | -573603403298850898 | ComputeShader | Update_Grass_0_FoliageVoxelParticles_0 | Update_Grass_0_FoliageVoxelParticles_0 | OK | 78744 | 60c76810cfee6326688e53be1d08288efa578e944d44dee1c8217a35020d832e | 8 | 8 | OBJECTS\ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898
+allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab | 5450669085432269151 | ComputeShader | Initialize_Grass_0_FoliageVoxelParticles_0 | Initialize_Grass_0_FoliageVoxelParticles_0 | OK | 53156 | f6fca674cf5bf3d48fbe6d2befd140b807bbf6758bcf444cd009e26970a587e6 | 8 | 8 | OBJECTS\ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151
+allshaders_sh_s_dcfa571b93d9614ada3b4da8ada6dda4.uab | -5123599135408323996 | Shader | XRender/Environment/EV_HomeGrass |  | OK | 321068 | c54c8e94e7a723540714e3ec5115fa6c56caf759db83ee98c5ab9f6d349f3c88 | 0 | 0 | OBJECTS\Shader_XRender_Environment_EV_HomeGrass_neg5123599135408323996
+allshaders_sh_s_dcfa571b93d9614ada3b4da8ada6dda4.uab | -3317264885997573965 | Shader | XRender/Environment/ROGUE_Grass |  | OK | 239372 | c1bb6c66f8ca7705ea9314636cab25fcfd49510ca6a4ff163e6edd7b3ca74482 | 0 | 0 | OBJECTS\Shader_XRender_Environment_ROGUE_Grass_neg3317264885997573965
+allshaders_sh_s_dcfa571b93d9614ada3b4da8ada6dda4.uab | -375056108487215714 | Shader | XRender/Environment/EV_Grass |  | OK | 272448 | 227a310bd7a234d7f8294db3f83457d19e0da81f3450258d00e69751285e76dc | 0 | 0 | OBJECTS\Shader_XRender_Environment_EV_Grass_neg375056108487215714
+allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab | -1162248835363858650 | Shader | XRender/Environment/EV_Foliage |  | OK | 287728 | bf82f5e5a4f699be750e0fe5ebb1d80c3fd168bd5cf6728a91cfb3cacd53c021 | 0 | 0 | OBJECTS\Shader_XRender_Environment_EV_Foliage_neg1162248835363858650
+allshaders_sh_e_7f1119e33301f83dd203d22db4910087.uab | 8856751309553070966 | Shader | XRender/Environment/ROGUE_Foliage |  | OK | 210028 | f2bdeb4ca540304b219216ed35e8d918c220cce9a0a2f7ebc0c674af017336d9 | 0 | 0 | OBJECTS\Shader_XRender_Environment_ROGUE_Foliage_8856751309553070966
+allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab | -5214568107387113787 | Shader | XRender/Environment/Grass_Billboard |  | OK | 147684 | 9e5eb928e448db908936bad1f4eae9d64fdef4e5690b822bc9f6337c3fdc1081 | 0 | 0 | OBJECTS\Shader_XRender_Environment_Grass_Billboard_neg5214568107387113787
+allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab | 4698187432147682930 | Shader | XRender/Environment/Foliage_VirtualBillboard |  | OK | 66876 | 638159eed3df62fa487af0ae6c415989f06e0f90c843cb250de592e1bf0c8d47 | 0 | 0 | OBJECTS\Shader_XRender_Environment_Foliage_VirtualBillboard_4698187432147682930
+allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab | 5161647980613385628 | Shader | XRender/Environment/Foliage_Billboard |  | OK | 163976 | c7dafc75a22427ce7062dbd9260e5cbda7feeffa6e1c529017047b0fe1a5e9cd | 0 | 0 | OBJECTS\Shader_XRender_Environment_Foliage_Billboard_5161647980613385628
+allshaders_sh_d_23cf9e16467d45ad36f22bcb2b618eb3.uab | 6006442555003703486 | Shader | XRender/Environment/ROGUE_FoliageBillboard |  | OK | 145032 | ae526e055c687be1ff98d300539ec25eb7191994746f7fc2a8bb895d8d093908 | 0 | 0 | OBJECTS\Shader_XRender_Environment_ROGUE_FoliageBillboard_6006442555003703486
+allshaders_sh_0_70d40abc6e9d327bdc06fda9126ff291.uab | -3898464496530590199 | Shader | Hidden/XParticles/FoliageVoxelParticles/0/0/XRender/VFX/Foliage |  | OK | 83304 | aef07c1b31bc3b9d41a06ee9eddfc0a0b4bb9e257172d4dd845072409e10324f | 0 | 0 | OBJECTS\Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_XRender_VFX_neg3898464496530590199
+allshaders_sh_b_9241b50dc2332c81615fb370267c4c3a.uab | -1188024191113650906 | Shader | Hidden/XParticles/FoliageVoxelParticles/0/0_MB/XRender/MobileTerminal/VFX/Foliage |  | OK | 83216 | 068f9b8769ee0202547c77a774a3ecf05f26d984ee99ade22b75d6cfeb804dc8 | 0 | 0 | OBJECTS\Shader_Hidden_XParticles_FoliageVoxelParticles_0_0_MB_XRender__neg1188024191113650906
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | -6076835298910187754 | Material | M_ROGUE_FoliageBillboard | M_ROGUE_FoliageBillboard | OK | 1672 | cb7a2da248cc191d01cb780b1046a63797335c4431d95ea9286a179e87eda319 | 0 | 0 | OBJECTS\Material_M_ROGUE_FoliageBillboard_neg6076835298910187754
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 115902760800675571 | Material | M_ROGUE_Foliage | M_ROGUE_Foliage | OK | 1720 | 1bb8d149d7c8fbb8f77945807db75b72ebf56abaa46154725174b4d4fc300bdc | 0 | 0 | OBJECTS\Material_M_ROGUE_Foliage_115902760800675571
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 627566332361117197 | Material | M_VFX_Foliage | M_VFX_Foliage | OK | 2056 | cb3578c14c16ec88af27d4b9ea64c3aef216dcbfd2017264ebaecbd0e36920f7 | 0 | 0 | OBJECTS\Material_M_VFX_Foliage_627566332361117197
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 3846314852216217125 | Material | M_ROGUE_Grass | M_ROGUE_Grass | OK | 1752 | d7979d97def71b37f138e57794117f941b6b546019920dba41f4cdb84b1b0e3a | 0 | 0 | OBJECTS\Material_M_ROGUE_Grass_3846314852216217125
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 5420240995246184960 | Material | M_EV_Foliage_DissolveDither | M_EV_Foliage_DissolveDither | OK | 2184 | 9b11f5be42b1683cce6074ce25ce0b8471cb5dd59065af06bc3779fa258e590c | 0 | 0 | OBJECTS\Material_M_EV_Foliage_DissolveDither_5420240995246184960
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 8573865314218472288 | Material | M_EV_HomeGrass | M_EV_HomeGrass | OK | 2304 | db0c0c1c8649a96d190f2ce8190334ed75afcb08f3f139ead12fc757c9102b84 | 0 | 0 | OBJECTS\Material_M_EV_HomeGrass_8573865314218472288
+mres_shader_materiallibrary_exmat_0_c6225f0800ddda78de641ad4fdd42ee3.uab | 9077945374047542989 | Material | M_EV_Foliage_Impostor | M_EV_Foliage_Impostor | OK | 1608 | d426032338f9b207c3f1807005b71febfa3d3fd9ec0e61e89ce6bfa687866681 | 0 | 0 | OBJECTS\Material_M_EV_Foliage_Impostor_9077945374047542989
+mres_xparticle_foliagevoxel_exmat_0_294a0654304de280528e20bddb274294.uab | -3797695040869160565 | Material | Output_Grass_0_0_FoliageVoxelParticles_0_0 | Output_Grass_0_0_FoliageVoxelParticles_0_0 | OK | 2348 | a368c7fd71160cd5ba70e7c32feb1b42a137aa8450725c2370430a594a25c88b | 0 | 0 | OBJECTS\Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_neg3797695040869160565
+mres_xparticle_foliagevoxel_exmat_0_294a0654304de280528e20bddb274294.uab | 1442586566616958787 | Material | Output_Grass_0_0_FoliageVoxelParticles_0_0_MB | Output_Grass_0_0_FoliageVoxelParticles_0_0_MB | OK | 2352 | 38a954e25afcca4b75be2246f80201a31732c65868299fb7b5dadff1482e9a2f | 0 | 0 | OBJECTS\Material_Output_Grass_0_0_FoliageVoxelParticles_0_0_MB_1442586566616958787
+
+[PLAYER.LOG RELEVANT LINES]
+PLAYER_LOG_SIZE=484955
+PLAYER_LOG_LINE=15 [ShaderPassContext] InitializeDeviceKeywords: computeSubGroupSize=32 supportsWaveOps=0 supportsNative16Bit=0
+PLAYER_LOG_LINE=86 [4.6188][Log]|s_EnableWaveShaderVariant: True
+PLAYER_LOG_LINE=92 [4.6189][Log]|s_EnableWaveMathShaderVariant: True
+PLAYER_LOG_LINE=169 [4.6201][Log]|s_ShouldEnableVulkanSubpassDependencyShaderRead: False
+PLAYER_LOG_LINE=693 YooAsset.YooAssets:Update()
+PLAYER_LOG_LINE=710 YooAsset.YooAssets:Update()
+PLAYER_LOG_LINE=968 YooAsset.LoadBuildinManifestOperation:Start()
+PLAYER_LOG_LINE=969 YooAsset.OfflinePlayModeInitializationOperation:Update()
+PLAYER_LOG_LINE=970 YooAsset.OperationSystem:Update()
+PLAYER_LOG_LINE=971 YooAsset.YooAssets:Update()
+PLAYER_LOG_LINE=978 YooAsset.PackageManifest:LoadAXBTreeFromStreamAssets()
+PLAYER_LOG_LINE=979 YooAsset.LoadBuildinManifestOperation:Update()
+PLAYER_LOG_LINE=980 YooAsset.OperationSystem:Update()
+PLAYER_LOG_LINE=981 YooAsset.YooAssets:Update()
+PLAYER_LOG_LINE=1038 [15.8173][Log]|[PSO] Applied config hotfix, path[E:\Program Files (x86)\Steam\steamapps\common\Aniimo\AssetsExtra\raw\config\PSOConfig.json], psoWarmupEnabled[psoWarmupEnabledDX11:False:False], psoDiskCacheEnabled[:False:False:False], forceWarmupWhenDiskCacheValid[forceWarmupWhenDiskCacheValidDX11:False:False], vulkanWarmupKeepInMemory[False:False], preloadVariantsWhenWarmupSkipped[False:False]
+PLAYER_LOG_LINE=1041 XPatch.XPatchShaderUtil:ApplyPSOConfigHotfixOnce()
+PLAYER_LOG_LINE=1095 	"loading_type": "shader_warmup_start",
+PLAYER_LOG_LINE=1096 	"loading_name": "shader_warmup_start",
+PLAYER_LOG_LINE=1097 	"loading_id": "shader_warmup_start",
+PLAYER_LOG_LINE=1128 [16.0292][Log]|[PSO] Start PSO warmup, applicationPlatform[WindowsPlayer], graphicsDevice[Direct3D11], uploadPlatform[2], xrenderPlatform[Windows], collectionPath[E:/Program Files (x86)/Steam/steamapps/common/Aniimo/AssetsExtra/raw/xrenderPC/PSOCollection\PSOCollection_DirectX_LowMid.psoc]
+PLAYER_LOG_LINE=1134 [16.0932][Log]|[PSO] Loaded collection, psoCount[8705], collectionPath[E:/Program Files (x86)/Steam/steamapps/common/Aniimo/AssetsExtra/raw/xrenderPC/PSOCollection\PSOCollection_DirectX_LowMid.psoc]
+PLAYER_LOG_LINE=1140 [16.1395][Log]|[PSO] Built shader-grouped warmup order, shaderCount[252], psoCount[8705]
+PLAYER_LOG_LINE=1146 Shader 'TextMeshPro/Distance Field': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+PLAYER_LOG_LINE=1147 [17.5466][Log]|[PSO] Load shader completed in: 1453 ms
+PLAYER_LOG_LINE=1153 [PSO STATS] ShaderBinaryDecompression: Total: 325, UniqueChunks: 320, Duplicates: 5, Failed: 0, CompressedBytes: 19781665, DecompressedBytes: 689271384
+PLAYER_LOG_LINE=1154 [PSO STATS] ShaderBinaryDecompressionCache: Hits: 3856, Misses: 325, Evictions: 123, CachedChunks: 202, CurrentBytes: 128917600, PeakBytes: 134210168, MaxBytes: 134217728
+PLAYER_LOG_LINE=1178 	"loading_type": "shader_warmup_end",
+PLAYER_LOG_LINE=1179 	"loading_name": "shader_warmup_end",
+PLAYER_LOG_LINE=1180 	"loading_id": "shader_warmup_end",
+PLAYER_LOG_LINE=1211 ShaderWarmInfoUpdate:SendEventMessage(Int32, Int32, Int32, Int64, Int64)
+PLAYER_LOG_LINE=1224 XPatch.XShaderPriorityWarmup:OnPSOWarmupCompleted(PSOWarmupCompletedInfo)
+PLAYER_LOG_LINE=1429 [26.8992][Log]|[ScriptedMotion] Runtime load succeeded: profiles=9, path=Assets/Res/Character/Playable/PlayableAsset/ScriptedMotionProfiles.bytes
+PLAYER_LOG_LINE=1470 [27.3927][Log]|[XRender] Loaded dynamic runtime resources: Packages/com.funplus.xrender/Runtime/Assets/DynamicAsset/PC/PipelineDynamicRuntimeResources.asset
+PLAYER_LOG_LINE=2038 Unloading 1598 unused Assets to reduce memory usage. Loaded Objects now: 17613.
+PLAYER_LOG_LINE=2044 Unloading 18 unused Assets to reduce memory usage. Loaded Objects now: 17787.
+PLAYER_LOG_LINE=3031 [71.5580][Log]|[2026-12-22.18:30:56][info][2026-12-22 18:31:00.206982]	[info]	[PHONESTCORE_HOOK]	[0x1fb75c66920 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:80/us/prod/pet_jewelry/302006502278?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T213100Z&x-oss-expires=300&x-oss-signature=3bde81752669d25abc79c05b8b4a7285505ae8eda58484a23be4fe818b794254&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpClient.cpp:38(phonest
+PLAYER_LOG_LINE=3040 [72.2264][Log]|[2026-12-22.18:31:00][info][2026-12-22 18:31:01.017789]	[info]	[PHONESTCORE_HOOK]	[0x1fbb988eb30 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T213100Z&x-oss-expires=300&x-oss-signature=fc9ab9f0978ebd3aa4ca441b36eec8561408111d5f42414acc260c700f324737&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpClien
+PLAYER_LOG_LINE=3049 Unloading 997 unused Assets to reduce memory usage. Loaded Objects now: 33785.
+PLAYER_LOG_LINE=3200 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=3201 Unloading 6 unused Assets to reduce memory usage. Loaded Objects now: 49495.
+PLAYER_LOG_LINE=3314 Unloading 103 unused Assets to reduce memory usage. Loaded Objects now: 90909.
+PLAYER_LOG_LINE=3318 Unloading 3460 unused Assets to reduce memory usage. Loaded Objects now: 88467.
+PLAYER_LOG_LINE=3356 Unloading 1362 unused Assets to reduce memory usage. Loaded Objects now: 112060.
+PLAYER_LOG_LINE=3370 Unloading 13274 unused Assets to reduce memory usage. Loaded Objects now: 96883.
+PLAYER_LOG_LINE=3374 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayrt0yNE_vixIMTQ/PlayerBody/P_Chest_Shell03_OpenIdle(Clone)/E_P_Chest_Shell03_OpenIdle_Variant/Shell Root/Bone rotate order/Bone Scallop Root/Bone Scallop Dn/EPrefab_Item_Props_Chest_Shell01_Bottom_2048802942/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3382 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3396 [671.9159][Log]|[2026-12-22.18:41:00][info][2026-12-22 18:41:00.722018]	[info]	[PHONESTCORE_HOOK]	[0x1fc3f0b4680 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T214100Z&x-oss-expires=300&x-oss-signature=502645562a3550ed7862aae9add5832a28f94ad7d0e0530887a1b6b63cf3b86d&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpClie
+PLAYER_LOG_LINE=3416 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayrt0yNE_vixIMTV/PlayerBody/P_Chest_Shell03(Clone)/P_Item_Props_ChestShell/Prefab_Item_Props_Chest_Shell01_Bottom/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3424 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3458 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayruvCNE_vixIQNO/PlayerBody/P_Chest_Shell03_OpenIdle(Clone)/E_P_Chest_Shell03_OpenIdle_Variant/Shell Root/Bone rotate order/Bone Scallop Root/Bone Scallop Dn/EPrefab_Item_Props_Chest_Shell01_Bottom_2048802942/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3466 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3471 Unloading 6785 unused Assets to reduce memory usage. Loaded Objects now: 141475.
+PLAYER_LOG_LINE=3475 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayrv0CNE_vixIUKx/PlayerBody/P_Chest_Shell03_OpenIdle(Clone)/E_P_Chest_Shell03_OpenIdle_Variant/Shell Root/Bone rotate order/Bone Scallop Root/Bone Scallop Dn/EPrefab_Item_Props_Chest_Shell01_Bottom_2048802942/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3483 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3489 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayrwCCNE_vixIVI1/PlayerBody/P_Chest_Shell03_OpenIdle(Clone)/E_P_Chest_Shell03_OpenIdle_Variant/Shell Root/Bone rotate order/Bone Scallop Root/Bone Scallop Dn/EPrefab_Item_Props_Chest_Shell01_Bottom_2048802942/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3497 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3502 If you want to use a non-convex mesh either make the Rigidbody kinematic or remove the Rigidbody component. Scene hierarchy path "EntityRoot/ayrv7CNE_vixIUnj/PlayerBody/P_Chest_Shell03(Clone)/P_Item_Props_ChestShell/Prefab_Item_Props_Chest_Shell01_Bottom/SM_Item_Props_Chest_Shell01_Bottom_CM", Mesh asset path "" Mesh name "SM_Item_Props_Chest_Shell01_Bottom_CM_-1245903479_R"
+PLAYER_LOG_LINE=3510 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=3540 [1271.9461][Log]|[2026-12-22.18:51:00][info][2026-12-22 18:51:00.759299]	[info]	[PHONESTCORE_HOOK]	[0x1fb78e0f4e0 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T215100Z&x-oss-expires=300&x-oss-signature=b53329ffae5403ef8dcfc08b2b0abb817493bce3d62130f082b4c3ba1d490d27&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=3593 Unloading 76269 unused Assets to reduce memory usage. Loaded Objects now: 76240.
+PLAYER_LOG_LINE=3599 Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 84875.
+PLAYER_LOG_LINE=3604 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=3615 Unloading 142 unused Assets to reduce memory usage. Loaded Objects now: 98389.
+PLAYER_LOG_LINE=3647 Unloading 9847 unused Assets to reduce memory usage. Loaded Objects now: 92310.
+PLAYER_LOG_LINE=3653 Unloading 13 unused Assets to reduce memory usage. Loaded Objects now: 104649.
+PLAYER_LOG_LINE=3659 Unloading 843 unused Assets to reduce memory usage. Loaded Objects now: 108043.
+PLAYER_LOG_LINE=3665 Unloading 6572 unused Assets to reduce memory usage. Loaded Objects now: 115315.
+PLAYER_LOG_LINE=3677 [1851.0359][Log]|[2026-12-22.19:00:39][info][2026-12-22 19:00:39.848992]	[info]	[PHONESTCORE_HOOK]	[0x1fbb988c610 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T220039Z&x-oss-expires=300&x-oss-signature=c930a4fc0501b043631fad2ca0799e2bce6d3538458d4d2a0815f8f6e398779b&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=3685 [1871.9803][Log]|[2026-12-22.19:01:00][info][2026-12-22 19:01:00.793424]	[info]	[PHONESTCORE_HOOK]	[0x1fbb988eb30 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T220100Z&x-oss-expires=300&x-oss-signature=e64a9fe9acc31e74c8b933d59699ded1f0dbaa75c86dbb86257e2a2e6d3e42ab&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=3723 Unloading 31779 unused Assets to reduce memory usage. Loaded Objects now: 76204.
+PLAYER_LOG_LINE=3729 Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 80728.
+PLAYER_LOG_LINE=3736 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=3744 Unloading 101 unused Assets to reduce memory usage. Loaded Objects now: 107328.
+PLAYER_LOG_LINE=3778 Unloading 9099 unused Assets to reduce memory usage. Loaded Objects now: 89113.
+PLAYER_LOG_LINE=3794 Unloading 5 unused Assets to reduce memory usage. Loaded Objects now: 99872.
+PLAYER_LOG_LINE=3812 Unloading 124 unused Assets to reduce memory usage. Loaded Objects now: 101509.
+PLAYER_LOG_LINE=3822 [2472.1951][Log]|[2026-12-22.19:11:01][info][2026-12-22 19:11:01.016255]	[info]	[PHONESTCORE_HOOK]	[0x1fb705cc550 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T221100Z&x-oss-expires=300&x-oss-signature=7e413d24647c6476d4840bece79d7ff04d0e8952b09077405789343d551ada2a&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=3890 Unloading 43614 unused Assets to reduce memory usage. Loaded Objects now: 75062.
+PLAYER_LOG_LINE=3896 Unloading 2 unused Assets to reduce memory usage. Loaded Objects now: 81950.
+PLAYER_LOG_LINE=3901 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=3911 Unloading 209 unused Assets to reduce memory usage. Loaded Objects now: 97195.
+PLAYER_LOG_LINE=3943 Unloading 3522 unused Assets to reduce memory usage. Loaded Objects now: 94107.
+PLAYER_LOG_LINE=3950 Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 106201.
+PLAYER_LOG_LINE=3959 Unloading 845 unused Assets to reduce memory usage. Loaded Objects now: 108821.
+PLAYER_LOG_LINE=3966 [3072.2232][Log]|[2026-12-22.19:21:01][info][2026-12-22 19:21:01.047338]	[info]	[PHONESTCORE_HOOK]	[0x1fb704976a0 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T222101Z&x-oss-expires=300&x-oss-signature=d963b85d97d9fa9c068fcd3eb1941ad0c5c9d73bce550364a8f96575ffb57b33&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4030 Unloading 47669 unused Assets to reduce memory usage. Loaded Objects now: 76129.
+PLAYER_LOG_LINE=4036 Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 84433.
+PLAYER_LOG_LINE=4040 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=4057 Unloading 80 unused Assets to reduce memory usage. Loaded Objects now: 110365.
+PLAYER_LOG_LINE=4089 Unloading 8510 unused Assets to reduce memory usage. Loaded Objects now: 90041.
+PLAYER_LOG_LINE=4096 Unloading 5 unused Assets to reduce memory usage. Loaded Objects now: 103102.
+PLAYER_LOG_LINE=4121 Unloading 121 unused Assets to reduce memory usage. Loaded Objects now: 101129.
+PLAYER_LOG_LINE=4132 [3672.2019][Log]|[2026-12-22.19:31:01][info][2026-12-22 19:31:01.031662]	[info]	[PHONESTCORE_HOOK]	[0x1fb78d15660 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T223101Z&x-oss-expires=300&x-oss-signature=be662836c72e83f496e7ccd242d6b22f9fb6968aac19bee7eef0da151c8abdb1&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4172 Unloading 69757 unused Assets to reduce memory usage. Loaded Objects now: 98355.
+PLAYER_LOG_LINE=4178 Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 115342.
+PLAYER_LOG_LINE=4192 Unloading 269 unused Assets to reduce memory usage. Loaded Objects now: 131905.
+PLAYER_LOG_LINE=4197 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=4199 [4272.2994][Log]|[2026-12-22.19:41:01][info][2026-12-22 19:41:01.131694]	[info]	[PHONESTCORE_HOOK]	[0x1faf9bd3c70 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T224101Z&x-oss-expires=300&x-oss-signature=cebfd9486fbee5e77cef1d839ffefb1395d9a199a12c10d60c31d58d40713560&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4208 Unloading 5740 unused Assets to reduce memory usage. Loaded Objects now: 140653.
+PLAYER_LOG_LINE=4212 Unloading 16946 unused Assets to reduce memory usage. Loaded Objects now: 124669.
+PLAYER_LOG_LINE=4258 Unloading 3249 unused Assets to reduce memory usage. Loaded Objects now: 84904.
+PLAYER_LOG_LINE=4276 Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 100134.
+PLAYER_LOG_LINE=4297 Unloading 917 unused Assets to reduce memory usage. Loaded Objects now: 105361.
+PLAYER_LOG_LINE=4343 Unloading 11884 unused Assets to reduce memory usage. Loaded Objects now: 102196.
+PLAYER_LOG_LINE=4349 Unloading 5 unused Assets to reduce memory usage. Loaded Objects now: 113434.
+PLAYER_LOG_LINE=4359 Unloading 766 unused Assets to reduce memory usage. Loaded Objects now: 113000.
+PLAYER_LOG_LINE=4391 Unloading 31793 unused Assets to reduce memory usage. Loaded Objects now: 83047.
+PLAYER_LOG_LINE=4397 Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 90835.
+PLAYER_LOG_LINE=4402 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=4409 Unloading 226 unused Assets to reduce memory usage. Loaded Objects now: 108114.
+PLAYER_LOG_LINE=4412 [4872.4059][Log]|[2026-12-22.19:51:01][info][2026-12-22 19:51:01.239663]	[info]	[PHONESTCORE_HOOK]	[0x1fc0d5de3d0 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T225101Z&x-oss-expires=300&x-oss-signature=dc30f8d6e79395d599a3efb469aec2b7626fda36adfb21b912cdddc482852caf&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4427 [5026.2475][Log]|[2026-12-22.19:53:35][info][2026-12-22 19:53:35.078465]	[info]	[PHONESTCORE_HOOK]	[0x1fb73d2aa50 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T225335Z&x-oss-expires=300&x-oss-signature=f592b793bc336ee0a510b4f93fa274e3afc23b00a05c22df8acc3ff94137a312&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4436 [5089.9335][Log]|[2026-12-22.19:54:38][info][2026-12-22 19:54:38.761883]	[info]	[PHONESTCORE_HOOK]	[0x1fb79b041e0 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T225438Z&x-oss-expires=300&x-oss-signature=c79de4794461d710ca227c5d4f59c737b89379bd23fab87499c9a44a296960b0&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4444 [5102.6887][Log]|[2026-12-22.19:54:51][info][2026-12-22 19:54:51.524423]	[info]	[PHONESTCORE_HOOK]	[0x1fab0fcf820 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T225451Z&x-oss-expires=300&x-oss-signature=fb52c9ec8f8f6cfd3c2de1fddbf9ac690c4b8be7b859bd18d0008e301a6849b8&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4461 [5276.9505][Log]|[2026-12-22.19:57:45][info][2026-12-22 19:57:45.784983]	[info]	[PHONESTCORE_HOOK]	[0x1fc0d5df150 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T225745Z&x-oss-expires=300&x-oss-signature=b2f7afa9850a5f9a92dad6a86033a8ed68c576985e0699053210318f0e8b0d96&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4471 [5472.5452][Log]|[2026-12-22.20:01:01][info][2026-12-22 20:01:01.378949]	[info]	[PHONESTCORE_HOOK]	[0x1fba9d5f000 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T230101Z&x-oss-expires=300&x-oss-signature=fe276b7b892252496c6680f5fc206b02ad9ebe6729c2c7e3a29fba3f88f9416b&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4482 Unloading 9080 unused Assets to reduce memory usage. Loaded Objects now: 166412.
+PLAYER_LOG_LINE=4486 Unloading 11 unused Assets to reduce memory usage. Loaded Objects now: 165559.
+PLAYER_LOG_LINE=4516 Unloading 20382 unused Assets to reduce memory usage. Loaded Objects now: 99071.
+PLAYER_LOG_LINE=4522 Unloading 4 unused Assets to reduce memory usage. Loaded Objects now: 109208.
+PLAYER_LOG_LINE=4530 UnityEngine.Rendering.RenderPipelineManager:DoRenderLoop_Internal(RenderPipelineAsset, IntPtr, Object)
+PLAYER_LOG_LINE=4543 Unloading 123 unused Assets to reduce memory usage. Loaded Objects now: 120893.
+PLAYER_LOG_LINE=4575 Unloading 11142 unused Assets to reduce memory usage. Loaded Objects now: 98619.
+PLAYER_LOG_LINE=4582 Unloading 5 unused Assets to reduce memory usage. Loaded Objects now: 104889.
+PLAYER_LOG_LINE=4607 Unloading 131 unused Assets to reduce memory usage. Loaded Objects now: 99229.
+PLAYER_LOG_LINE=4657 [6077.3170][Log]|[2026-12-22.20:11:04][info][2026-12-22 20:11:06.152551]	[info]	[PHONESTCORE_HOOK]	[0x1fc407b57a0 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T231105Z&x-oss-expires=300&x-oss-signature=278b46112f5d729f3ace3f7111e3f1ce1102f4873e73724f1adc07b39b5e88dc&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=4686 Unloading 6454 unused Assets to reduce memory usage. Loaded Objects now: 147893.
+PLAYER_LOG_LINE=4721 Unloading 54725 unused Assets to reduce memory usage. Loaded Objects now: 82021.
+PLAYER_LOG_LINE=4727 Unloading 10 unused Assets to reduce memory usage. Loaded Objects now: 94401.
+PLAYER_LOG_LINE=4810 Unloading 12755 unused Assets to reduce memory usage. Loaded Objects now: 69454.
+PLAYER_LOG_LINE=4815 Shader 'Particles/Standard Unlit': fallback shader 'VertexLit' not found
+PLAYER_LOG_LINE=4817 Unloading 2995 unused Assets to reduce memory usage. Loaded Objects now: 74124.
+PLAYER_LOG_LINE=4866 Unloading 107 unused Assets to reduce memory usage. Loaded Objects now: 121003.
+PLAYER_LOG_LINE=4976 Unloading 1554 unused Assets to reduce memory usage. Loaded Objects now: 105041.
+PLAYER_LOG_LINE=4989 Unloading 9391 unused Assets to reduce memory usage. Loaded Objects now: 97910.
+PLAYER_LOG_LINE=5696 Unloading 55 unused Assets to reduce memory usage. Loaded Objects now: 126961.
+PLAYER_LOG_LINE=5884 Unloading 1298 unused Assets to reduce memory usage. Loaded Objects now: 131560.
+PLAYER_LOG_LINE=6051 [6677.1720][Log]|[2026-12-22.20:21:06][info][2026-12-22 20:21:06.009835]	[info]	[PHONESTCORE_HOOK]	[0x1fb6832f330 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T232105Z&x-oss-expires=300&x-oss-signature=ce904b1376011f9883588e52462bdfd2819030a1b5869bef9ab7e5e0b7a69b6f&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=6086 Unloading 6821 unused Assets to reduce memory usage. Loaded Objects now: 108535.
+PLAYER_LOG_LINE=6103 Unloading 8 unused Assets to reduce memory usage. Loaded Objects now: 126794.
+PLAYER_LOG_LINE=6138 Unloading 240 unused Assets to reduce memory usage. Loaded Objects now: 137037.
+PLAYER_LOG_LINE=6167 Unloading 17348 unused Assets to reduce memory usage. Loaded Objects now: 180345.
+PLAYER_LOG_LINE=6172 Unloading 5929 unused Assets to reduce memory usage. Loaded Objects now: 177064.
+PLAYER_LOG_LINE=6215 Unloading 34 unused Assets to reduce memory usage. Loaded Objects now: 182846.
+PLAYER_LOG_LINE=6219 Unloading 759 unused Assets to reduce memory usage. Loaded Objects now: 180765.
+PLAYER_LOG_LINE=6223 Unloading 882 unused Assets to reduce memory usage. Loaded Objects now: 176839.
+PLAYER_LOG_LINE=6228 Unloading 2218 unused Assets to reduce memory usage. Loaded Objects now: 177074.
+PLAYER_LOG_LINE=6232 Unloading 1509 unused Assets to reduce memory usage. Loaded Objects now: 174107.
+PLAYER_LOG_LINE=6245 Unloading 759 unused Assets to reduce memory usage. Loaded Objects now: 146464.
+PLAYER_LOG_LINE=6248 [7877.2241][Log]|[2026-12-22.20:41:06][info][2026-12-22 20:41:06.061234]	[info]	[PHONESTCORE_HOOK]	[0x1fb610e6b10 connect to http://worldx-global-assets.oss-us-east-1.aliyuncs.com:443/us/prod/ClientInfo/302006502278_client_info_bin?x-oss-credential=LTAI5tS3b81GXuYfXYtgJZ7J%2F20261222%2Fus-east-1%2Foss%2Faliyun_v4_request&x-oss-date=20261222T234106Z&x-oss-expires=300&x-oss-signature=7cf24243db05d4c46198be5512f04d0fcbb6abfe06ad4b4d0112b0b086b2feb1&x-oss-signature-version=OSS4-HMAC-SHA256]	[HttpCli
+PLAYER_LOG_LINE=6257 Unloading 11466 unused Assets to reduce memory usage. Loaded Objects now: 128923.
+PLAYER_LOG_LINE=6261 Unloading 4016 unused Assets to reduce memory usage. Loaded Objects now: 132001.
+PLAYER_LOG_LINE=6265 Unloading 1201 unused Assets to reduce memory usage. Loaded Objects now: 134532.
+PLAYER_LOG_LINE=6277 Unloading 1096 unused Assets to reduce memory usage. Loaded Objects now: 137117.
+PLAYER_LOG_LINE=6281 Unloading 1827 unused Assets to reduce memory usage. Loaded Objects now: 134222.
+PLAYER_LOG_LINE=6306 Unloading 2092 unused Assets to reduce memory usage. Loaded Objects now: 142044.
+PLAYER_LOG_LINE=6313 Unloading 401 unused Assets to reduce memory usage. Loaded Objects now: 72726.
+PLAYER_LOG_LINE=6345     [ALLOC_TEMP_AssetGarbageCollectorHelper] x 4
+PLAYER_LOG_MATCHES=158

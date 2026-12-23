@@ -1,0 +1,70 @@
+ANIIMO V22 - CORRECTED PROPERTY TRACE
+====================================
+
+PURPOSE
+-------
+V22 corrects the RVA-to-file-offset error in V21 and performs one focused
+static trace of the five ComputeShader.SetFloat calls in GameAssembly.dll.
+
+IMPORTANT CORRECTION
+-------------------
+The five data locations in V20 are RVAs, not raw file offsets. For example:
+  RVA 0x6FCB228 -> FILE 0x6FC8C28
+V21 read the DLL using the RVA as a file offset. Its token values, occurrence
+count, and hash/name matches must therefore not be treated as valid evidence.
+
+CALL ORDER IN NATIVE FUNCTION 0x1C49BE0
+--------------------------------------
+1. RVA 0x6FCB2A8
+2. RVA 0x6FCB2B8
+3. RVA 0x6FCB2C8
+4. RVA 0x6FCB2D8
+5. RVA 0x6FCB228
+
+EXPECTED QWORD VALUES FROM V20
+------------------------------
+0x6FCB2A8: 0xA001882FA00126BD
+0x6FCB2B8: 0xA0018831A0012B77
+0x6FCB2C8: 0xA0018833A0012615
+0x6FCB2D8: 0xA0018815A0010539
+0x6FCB228: 0xA001883FA0012FE7
+
+The wrapper at RVA 0x4451050 receives the property value in RDX, preserves
+XMM2, resolves the implementation, then moves EBX to EDX before the final
+tail jump. Therefore the low 32 bits are the SetFloat nameID. The companion
+high DWORD is used as part of the wrapper resolver key and is reported
+separately.
+
+EXECUTION
+---------
+Requirements:
+- Python 3.11
+- Capstone 5.x installed in the existing DEPS directory
+- The exact GameAssembly.dll and global-metadata.dat versions validated by SHA-256
+
+In PowerShell 5.1:
+  $Repo="E:\Aniimo_Lab\GitHubUpload"
+  git -C $Repo fetch origin
+  git -C $Repo pull --ff-only origin main
+  & "$Repo\ResearchReports\ANIIMO_BATCH_INVESTIGATION_V22_20261223\RUN_ANIIMO_V22.ps1"
+
+The runner creates one timestamped output folder, checks file-size limits,
+publishes only that output folder, verifies local/remote commit hashes, and
+copies the final summary using clip.exe. Unstaged changes elsewhere in the
+repository are not added to the V22 commit; staged changes block execution.
+
+READ-ONLY GUARANTEE
+-------------------
+GameAssembly.dll, global-metadata.dat, asset bundles, and Player.log are read
+only. V22 writes only its timestamped report folder inside the research repo.
+
+INTERPRETATION
+--------------
+Low-16 hash candidates are not property-name proof because collisions are
+possible. A property is identified only when its argument flow and the
+matching shader/resource reflection agree.
+
+Keep these systems separate:
+- VegetationCull._DensityScale ($Globals byte offset 32)
+- Unity Terrain detail density
+- SegmentGrassInstanceDataGenerator.GenerateCount

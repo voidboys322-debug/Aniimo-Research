@@ -9,6 +9,9 @@ $Stamp = Get-Date -Format "yyyyMMdd_HHmmss"
 $Out = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V24_20261223\RUN_$Stamp"
 function Fail($m) { Write-Host "ERRO: $m" -ForegroundColor Red; throw $m }
 foreach ($p in @($Repo,$Python,$Script,$Dll,$Metadata)) { if (!(Test-Path $p)) { Fail "Caminho obrigatorio nao encontrado: $p" } }
+$BeforeStatus = @(git -C $Repo status --porcelain)
+if ($LASTEXITCODE -ne 0) { Fail "git status falhou." }
+if ($BeforeStatus.Count -gt 0) { Fail "A pasta de trabalho contem alteracoes locais. Guarde/commite antes de sincronizar." }
 git -C $Repo fetch origin
 if ($LASTEXITCODE -ne 0) { Fail "git fetch falhou." }
 git -C $Repo pull --ff-only origin main

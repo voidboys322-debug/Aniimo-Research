@@ -46,9 +46,7 @@ def dis(a,b,limit=2400):
    if op.type==3 and op.mem.base==41:
     rip.append((r,z.address+z.size+op.mem.disp-base))
  return out,(calls,rip,len(ins))
-targets=[0x58E9D0,0x58FC80,0x58E8B0,0x58EA90,0x58E160,0x58E910,0x58FB30,0x58F5D0,0x58EF B0]
-targets=[x for x in targets if x!=0x58EF B0] if False else targets
-targets[-1]=0x58EFB0
+targets=[0x58E9D0,0x58FC80,0x58E8B0,0x58EA90,0x58E160,0x58E910,0x58FB30,0x58F5D0,0x58EFB0]
 helpers=[0x58FB30,0x58F5D0,0x4F7C80,0x566A30,0x58E730,0x58E550,0x58E4D0,0x58F300]
 # Candidate E8 locations are used only to find possible caller owners; exact calls are verified by Capstone below.
 candidates={}

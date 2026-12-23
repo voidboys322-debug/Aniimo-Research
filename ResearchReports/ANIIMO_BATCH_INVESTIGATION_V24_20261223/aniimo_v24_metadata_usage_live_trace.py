@@ -278,5 +278,6 @@ def main():
         f.write("PIDS=%s\nLIVE_SLOT_ROWS=%d\nLIVE_DECODED_STRINGS=%d\n"%((",".join(map(str,pids)) if pids else "NONE"),len(live),live_strings))
         f.write("METADATA_HEADER=NONSTANDARD_OR_PROTECTED\nREAD_ONLY=True\nREPORT=%s\nREPORT_BYTES=%d\n"%(rp,os.path.getsize(rp)))
         for r,t,i in focus_idx:f.write("FOCUS_CELL=0x%X TOKEN=0x%08X INDEX_V27_PLUS=%d RDATA_REFS=%d\n"%(r,t,i,len(token_refs[r])))
-    print(summary.read_text(encoding="utf-8"),end="")
+    with open(summary,"r",encoding="utf-8") as sf:
+        print(sf.read(),end="")
 if __name__=="__main__":main()

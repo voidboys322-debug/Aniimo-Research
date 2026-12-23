@@ -15,9 +15,15 @@ if (!(Test-Path $Dll)) { Fail "GameAssembly.dll nao encontrado." }
 if (!(Test-Path $Metadata)) { Fail "global-metadata.dat nao encontrado." }
 $V20 = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V20_20261222\01_INTEGRATED_NATIVE_XREF_V20.txt"
 if (!(Test-Path $V20)) { Fail "Relatorio V20 nao encontrado. Sincronize o repositorio." }
+# Permite alteracoes NAO preparadas em outros arquivos, mas nunca inclui-las no commit V21.
+# Se houver algo no index (staged), para por seguranca.
+git -C $Repo diff --cached --quiet
+if ($LASTEXITCODE -eq 1) { Fail "Existem alteracoes staged no Git. Faça commit ou unstaging delas antes de executar V21." }
+if ($LASTEXITCODE -ne 0) { Fail "Falha ao verificar o index do Git." }
 $Status = git -C $Repo status --porcelain
 if ($LASTEXITCODE -ne 0) { Fail "Falha ao consultar Git." }
-if ($Status) { Fail "Repositorio possui alteracoes locais. Sincronize/guarde-as antes de executar." }
+Write-Host "Aviso: alteracoes locais nao staged serao preservadas e nao entrarao no commit V21."
+
 $HeadBefore = (git -C $Repo rev-parse HEAD).Trim()
 $RemoteBefore = (git -C $Repo ls-remote origin refs/heads/main).Split()[0]
 if ($HeadBefore -ne $RemoteBefore) { Fail "HEAD local e remoto divergem. Execute fetch/pull --ff-only antes." }
@@ -32,7 +38,7 @@ git -C $Repo add -- $Out
 if ($LASTEXITCODE -ne 0) { Fail "git add falhou." }
 $Staged = git -C $Repo diff --cached --name-only
 if (!$Staged) { Fail "Nenhum arquivo de relatorio foi preparado." }
-git -C $Repo commit -m "Publish Aniimo property ID correlation V21"
+git -C $Repo -c core.quotePath=false commit --only -m "Publish Aniimo property ID correlation V21" -- $Out
 if ($LASTEXITCODE -ne 0) { Fail "git commit falhou." }
 git -C $Repo push origin main
 if ($LASTEXITCODE -ne 0) { Fail "git push falhou. Nao foi confirmada a publicacao." }

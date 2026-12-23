@@ -24,12 +24,33 @@ $ReportDir = Join-Path ([Environment]::GetFolderPath("Desktop")) "Aniimo_Grass_N
 $ReportPath = Join-Path $ReportDir "RESULT.txt"
 $PatchScript = Join-Path $WorkDir "aniimo_grass_patch.py"
 $PythonToUse = $Python
-$InstallStarted = $false
+$ReplacementCount = 0
 
 function Write-Report {
     param([string]$Message)
     Add-Content -LiteralPath $ReportPath -Value $Message -Encoding UTF8
     Write-Host $Message
+}
+
+function Invoke-ReplaceNoBackup {
+    param(
+        [Parameter(Mandatory=$true)][string]$ReplacementPath,
+        [Parameter(Mandatory=$true)][string]$TargetPath
+    )
+    # ReplaceFileW accepts a NULL backup path; no backup file is created.
+    $ok = [AniimoGrassNativeReplace20261223]::ReplaceFileW(
+        $TargetPath,
+        $ReplacementPath,
+        [IntPtr]::Zero,
+        0,
+        [IntPtr]::Zero,
+        [IntPtr]::Zero
+    )
+    if (!$ok) {
+        $code = [Runtime.InteropServices.Marshal]::GetLastWin32Error()
+        $nativeError = [System.ComponentModel.Win32Exception]::new($code)
+        throw ("ReplaceFileW failed (Win32 {0}): {1}" -f $code,$nativeError.Message)
+    }
 }
 
 try {
@@ -67,17 +88,42 @@ try {
     }
     Write-Report "SOURCE_PREFLIGHT=PASS (3/3 exact size and SHA-256)"
 
-    # Confirm this E: volume supports replacement before touching any game file.
+    # Use the native Windows API. Its NULL backup argument means no backup is created.
+    if (!("AniimoGrassNativeReplace20261223" -as [type])) {
+        $NativeReplaceSource = @'
+using System;
+using System.Runtime.InteropServices;
+public static class AniimoGrassNativeReplace20261223
+{
+    [DllImport("kernel32.dll", CharSet = CharSet.Unicode, ExactSpelling = true, SetLastError = true)]
+    [return: MarshalAs(UnmanagedType.Bool)]
+    public static extern bool ReplaceFileW(
+        string replacedFileName,
+        string replacementFileName,
+        IntPtr backupFileName,
+        uint replaceFlags,
+        IntPtr exclude,
+        IntPtr reserved
+    );
+}
+'@
+        Add-Type -TypeDefinition $NativeReplaceSource -ErrorAction Stop
+    }
+
+    # Confirm this E: volume supports direct replacement with no backup before touching game files.
     $probeSource = Join-Path $StageDir "__replace_source.tmp"
     $probeTarget = Join-Path $StageDir "__replace_target.tmp"
+    $probeBackup = Join-Path $StageDir "__replace_backup.tmp"
     [System.IO.File]::WriteAllText($probeSource,"NEW")
     [System.IO.File]::WriteAllText($probeTarget,"OLD")
-    [System.IO.File]::Replace($probeSource,$probeTarget,$null)
-    if ([System.IO.File]::ReadAllText($probeTarget) -ne "NEW") {
-        throw "Atomic file replacement preflight failed; live game files were not changed."
+    Invoke-ReplaceNoBackup -ReplacementPath $probeSource -TargetPath $probeTarget
+    if ([System.IO.File]::ReadAllText($probeTarget) -ne "NEW" -or
+        (Test-Path -LiteralPath $probeSource) -or
+        (Test-Path -LiteralPath $probeBackup)) {
+        throw "Native replacement preflight failed; live game files were not changed."
     }
     Remove-Item -LiteralPath $probeTarget -Force
-    Write-Report "DIRECT_REPLACE_PREFLIGHT=PASS"
+    Write-Report "DIRECT_REPLACE_PREFLIGHT=PASS (ReplaceFileW; backup=NULL; no backup created)"
 
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
     Invoke-WebRequest -Uri $ScriptUrl -OutFile $PatchScript -UseBasicParsing
@@ -129,11 +175,12 @@ try {
     Write-Report "BEGIN_DIRECT_REPLACEMENT=TRUE"
     $InstallStarted = $true
 
-    # Replace directly on the same NTFS volume; no backup copy is created.
+    # Replace directly on the same volume with ReplaceFileW and a NULL backup path.
     foreach ($spec in $Specs) {
         $target = Join-Path $PackageDir $spec.Name
         $staged = Join-Path $StageDir $spec.Name
-        [System.IO.File]::Replace($staged,$target,$null)
+        Invoke-ReplaceNoBackup -ReplacementPath $staged -TargetPath $target
+        $ReplacementCount++
         $newHash = (Get-FileHash -LiteralPath $target -Algorithm SHA256).Hash.ToLowerInvariant()
         $expected = ($Prepared.bundles | Where-Object { $_.file -eq $spec.Name }).patched_sha256.ToLowerInvariant()
         if ($newHash -ne $expected) { throw "Post-replacement hash mismatch: $($spec.Name)" }
@@ -154,8 +201,9 @@ try {
 catch {
     $msg = "ERROR=$($_.Exception.Message)"
     try { Write-Report $msg } catch { Write-Host $msg }
-    if ($InstallStarted) {
-        try { Write-Report "WARNING=Replacement sequence started. Check all three bundle hashes before launching." } catch {}
+    if ($ReplacementCount -gt 0) {
+        try { Write-Report "WARNING=PARTIAL_REPLACEMENT_COUNT=$ReplacementCount of $($Specs.Count). Do not launch the game; verify/restore files before proceeding." } catch {}
+        try { Write-Report "STAGING_RETAINED=$StageDir" } catch {}
     } else {
         try { Write-Report "LIVE_GAME_FILES_REPLACED=FALSE" } catch {}
         Remove-Item -LiteralPath $StageDir -Recurse -Force -ErrorAction SilentlyContinue

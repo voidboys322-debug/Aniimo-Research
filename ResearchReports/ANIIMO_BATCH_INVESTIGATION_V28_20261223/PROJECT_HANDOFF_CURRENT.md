@@ -62,11 +62,21 @@ Determine how to make Aniimo release already-loaded vegetation/terrain resources
 - Validation report: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/V28_PRE_EXECUTION_VALIDATION_20261223.txt`.
 - Static evidence tests passed: V25 target strings 4/4; V26 native RIP_READ xrefs 4/4; V27 resolver calls in owner `0x8799C0` exactly 2.
 - Latest full scan: `RUN_20261223_014602`; summary and detailed outputs are in the repository. Review: `V28_RESULT_REVIEW_20261223.md`.
-- The analyzer/runner are unchanged by the CI/docs additions. The local runner performs a fast-forward sync, hash-checks GameAssembly.dll, parses Python syntax again, executes the scan, commits reports, pushes, and verifies local/remote hashes.
+- V28 also resolved Unity API wrappers for AssetBundle unload/load and Resources unload methods. Their owner RVAs are in `03_ICALL_SIGNATURE_RESOLUTION_V28.csv`. A resolved ICall inside a managed wrapper does not prove that wrapper is used for vegetation; V29 traces callers and method-pointer references.
+
+## V29 focused unload/reload call graph
+
+- Analyzer: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/aniimo_v29_assetbundle_callgraph.py` (blob `3ef6d13cfe3ad22c40f5e254c0aa80f0309e03ea`).
+- Runner: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/RUN_ANIIMO_V29.ps1` (blob `bd8f562582f0955061527bf82eecc01218fb94b2`).
+- CI workflow: `.github/workflows/aniimo-v29-validation.yml`; successful run `51251232413`.
+- CI output: Python 3.11.18 syntax/compile passed; 9 API labels and 21 API-owner rows parsed; 29 custom xrefs parsed; all 7 selected V26 vegetation owners confirmed. See `V29_PRE_EXECUTION_VALIDATION_20261223.txt`.
+- V29 scans direct calls to AssetBundle/Resources/custom-cache/vegetation method owners, RIP-relative references to target function entries, and absolute QWORD pointer slots in `.rdata` / `.data`. It emits targeted disassembly plus direct-caller context.
+- The CI validates syntax and evidence parsing only. The full scan needs the user's local GameAssembly.dll and has not run yet.
+- Expected reports: `01_TARGET_METHOD_OWNERS_V29.csv`, `02_DIRECT_CALL_GRAPH_V29.csv`, `03_RIP_FUNCTION_REFERENCES_V29.csv`, `04_METHOD_POINTER_SLOTS_V29.csv`, `05_CUSTOM_TARGET_XREFS_V29.csv`, `06_TARGET_AND_CALLER_DISASSEMBLY_V29.txt`, and `SUMMARY.txt`.
 
 ## Next actions (perform in one batch where possible)
 
-1. Run the V29 focused call-graph runner from the local clone. It scans exact API method bodies, direct callers, RIP references, and `.rdata`/`.data` method-pointer slots in the fingerprinted GameAssembly.dll.
+1. Run `ResearchReports\ANIIMO_BATCH_INVESTIGATION_V29_20261223\RUN_ANIIMO_V29.ps1` once from the local clone. It syncs main, verifies the DLL hash, validates Python/Capstone, scans and publishes reports.
 2. Read all V29 reports from `main`; distinguish direct calls from pointer references and method-table entries.
 3. Determine whether any caller chain connects vegetation/terrain loading to AssetBundle unload/reload or Resources unload. Do not infer a chain if no direct evidence exists.
 4. Preserve the requirement: reload edited existing assets without deleting original files or persistent disk caches. Do not execute unload/reload calls.

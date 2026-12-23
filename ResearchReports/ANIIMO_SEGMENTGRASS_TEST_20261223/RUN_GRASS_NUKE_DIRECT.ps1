@@ -33,6 +33,12 @@ function Write-Report {
 }
 
 try {
+    $identity = [Security.Principal.WindowsIdentity]::GetCurrent()
+    $principal = New-Object Security.Principal.WindowsPrincipal($identity)
+    if (!$principal.IsInRole([Security.Principal.WindowsBuiltInRole]::Administrator)) {
+        throw "Abra o Windows PowerShell 5.1 como Administrador e execute novamente."
+    }
+
     New-Item -ItemType Directory -Force -Path $WorkDir,$StageDir,$ReportDir | Out-Null
     "ANIIMO PROCEDURAL GRASS DIRECT PATCH" | Set-Content -LiteralPath $ReportPath -Encoding UTF8
     Write-Report "DATE=$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
@@ -60,6 +66,18 @@ try {
         if ($hash -ne $spec.Sha) { throw "Bundle hash mismatch for $($spec.Name); game build differs, no files changed." }
     }
     Write-Report "SOURCE_PREFLIGHT=PASS (3/3 exact size and SHA-256)"
+
+    # Confirm this E: volume supports replacement before touching any game file.
+    $probeSource = Join-Path $StageDir "__replace_source.tmp"
+    $probeTarget = Join-Path $StageDir "__replace_target.tmp"
+    [System.IO.File]::WriteAllText($probeSource,"NEW")
+    [System.IO.File]::WriteAllText($probeTarget,"OLD")
+    [System.IO.File]::Replace($probeSource,$probeTarget,$null)
+    if ([System.IO.File]::ReadAllText($probeTarget) -ne "NEW") {
+        throw "Atomic file replacement preflight failed; live game files were not changed."
+    }
+    Remove-Item -LiteralPath $probeTarget -Force
+    Write-Report "DIRECT_REPLACE_PREFLIGHT=PASS"
 
     [Net.ServicePointManager]::SecurityProtocol = [Net.SecurityProtocolType]::Tls12
     Invoke-WebRequest -Uri $ScriptUrl -OutFile $PatchScript -UseBasicParsing

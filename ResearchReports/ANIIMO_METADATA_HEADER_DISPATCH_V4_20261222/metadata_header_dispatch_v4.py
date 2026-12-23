@@ -55,20 +55,21 @@ lines=["ANIIMO METADATA HEADER DISPATCH V4","DLL_SIZE=%d"%len(mm),"IMAGE_BASE=0x
 for s in secs:lines.append("%s RVA=0x%X VS=0x%X RAW=0x%X PTR=0x%X CH=0x%X"%s)
 lines+=["","[TARGET OWNERS AND DISASSEMBLY]"]
 for t in targets:lines+=["","===== TARGET 0x%X ====="%t]+dump(t)
-lines+=["","[DIRECT CALL XREF SCAN]"]
+lines+=["","[DIRECT CALL BYTE-PATTERN CANDIDATES]"]
+targetset=set(targets); xrefs={t:[] for t in targets}
+for n,va,vs,rs,rp,ch in secs:
+ if not(ch&0x20000000) or not rs:continue
+ data=mm[rp:rp+rs];pos=0
+ while True:
+  k=data.find(b"\\xE8",pos)
+  if k<0:break
+  if k+5<=len(data):
+   src=va+k;dest=(src+5+i32(rp+k+1))&0xffffffff
+   if dest in targetset:xrefs[dest].append((src,n))
+  pos=k+1
 for t in targets:
- found=[]
- for n,va,vs,rs,rp,ch in secs:
-  if not(ch&0x20000000) or not rs:continue
-  data=mm[rp:rp+rs];pos=0
-  while True:
-   k=data.find(b"\xE8",pos)
-   if k<0:break
-   if k+5<=len(data):
-    src=va+k;dest=(src+5+i32(rp+k+1))&0xffffffff
-    if dest==t:found.append((src,n))
-   pos=k+1
- lines.append("TARGET 0x%X XREF_COUNT=%d"%(t,len(found)))
+ found=xrefs[t]
+ lines.append("TARGET 0x%X BYTE_CANDIDATES=%d"%(t,len(found)))
  for src,n in found[:300]:lines.append("  %s CALL_RVA=0x%X CALL_VA=0x%X"%(n,src,image_base+src))
 lines+=["","[DISPATCH TABLE RAW]"]
 for r in [0x58EA58,0x58EA64,0x58EC18]:

@@ -1,0 +1,1 @@
+V5 traces direct callers and containing functions for metadata reference-resolution routines, disassembles relevant initialization/parser functions, and interprets dispatch-table offsets relative to the image base. Read-only GameAssembly.dll analysis. Run in PowerShell 5.1.

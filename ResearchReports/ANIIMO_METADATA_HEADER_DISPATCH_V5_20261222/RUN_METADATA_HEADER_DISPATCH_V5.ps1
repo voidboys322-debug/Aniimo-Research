@@ -6,7 +6,7 @@ $Py="C:\Users\milto\AppData\Local\Programs\Python\Python311\python.exe"
 $Cap="C:\Users\milto\Desktop\ANIIMO_METADATA_XREF2_20261222_181313\DEPS"
 $Script=Join-Path $Dir "metadata_header_dispatch_v5.py"
 function GitRun([string[]]$A){$old=$ErrorActionPreference;$ErrorActionPreference="Continue";$o=& git -C $Repo @A 2>&1;$c=$LASTEXITCODE;$ErrorActionPreference=$old;if($c -ne 0){$o|Out-Host;throw "git $($A -join ' ') falhou: $c"};return $o}
-if(!(Test-Path $Dll)-or !(Test-Path $Py)-or !(Test-Path $Script)){throw "Arquivo necessario ausente"}
+if((!(Test-Path $Dll)) -or (!(Test-Path $Py)) -or (!(Test-Path $Script))){throw "Arquivo necessario ausente"}
 GitRun @("fetch","origin")|Out-Host
 GitRun @("pull","--ff-only","origin","main")|Out-Host
 & git -C $Repo diff --cached --quiet;if($LASTEXITCODE -ne 0){throw "Indice Git possui alteracoes staged"}

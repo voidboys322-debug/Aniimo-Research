@@ -93,8 +93,8 @@ foreach ($log in $logs) {
     $fileInfo = Get-Item -LiteralPath $log
     Add-ReportLine ("LOG=" + $log + " SIZE_BYTES=" + $fileInfo.Length)
     try {
-        $matches = @(Select-String -LiteralPath $log -Pattern $logPattern -ErrorAction SilentlyContinue)
-        foreach ($match in $matches) {
+        $logResults = @(Select-String -LiteralPath $log -Pattern $logPattern -ErrorAction SilentlyContinue)
+        foreach ($match in $logResults) {
             if ($match.Line -match $noisePattern) { continue }
             $key = $log.ToLowerInvariant() + "|" + $match.LineNumber + "|" + $match.Line
             if ($seenLogLines.ContainsKey($key)) { continue }
@@ -180,7 +180,17 @@ if (Test-Path -LiteralPath $regRoot) {
             foreach ($prop in $props.PSObject.Properties) {
                 if ($prop.Name -like "PS*") { continue }
                 if ($script:RegistryValues -ge 120) { break }
-                $value = Get-SafeValue $prop.Value
+                $rawValue = $prop.Value
+                $typeName = if ($null -eq $rawValue) { "null" } else { $rawValue.GetType().Name }
+                if ($prop.Name -match '(?i)quality|graphics|render|grass|vegetation|foliage|density|detail|shadow|texture|resolution|vsync|setting|config') {
+                    $value = Get-SafeValue $rawValue
+                } elseif ($rawValue -is [int] -or $rawValue -is [long] -or $rawValue -is [double] -or $rawValue -is [float]) {
+                    $value = Get-SafeValue $rawValue
+                } elseif ($rawValue -is [byte[]]) {
+                    $value = "binary[" + $rawValue.Length + "]"
+                } else {
+                    $value = "[value hidden; type=" + $typeName + "]"
+                }
                 Add-ReportLine ("  VALUE " + $prop.Name + " = " + $value)
                 $script:RegistryValues++
             }

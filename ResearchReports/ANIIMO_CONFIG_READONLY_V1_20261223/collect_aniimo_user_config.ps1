@@ -1,12 +1,14 @@
-# Aniimo user configuration inventory - READ ONLY
-# Compatible with Windows PowerShell 5.1.
-# Reads likely Unity config files, Player.log, and PlayerPrefs registry locations.
-# Does not edit game files, registry values, caches, or process memory.
+# Aniimo user configuration inventory V2 - READ ONLY
+# Windows PowerShell 5.1. Reads logs, file names, text settings and Aniimo registry subtree.
+# Never writes to game files, registry, caches or process memory.
 
 $ErrorActionPreference = "SilentlyContinue"
 $script:Report = New-Object System.Collections.Generic.List[string]
-$script:Hits = 0
-$script:FilesScanned = 0
+$script:FilesListed = 0
+$script:TextFilesScanned = 0
+$script:LogMatches = 0
+$script:ConfigMatches = 0
+$script:RegistryKeys = 0
 $script:RegistryValues = 0
 
 function Add-ReportLine {
@@ -20,40 +22,42 @@ function Get-SafeValue {
     if ($Value -is [byte[]]) {
         if ($Value.Length -eq 0) { return "byte[0]" }
         $n = [Math]::Min($Value.Length - 1, 15)
-        return ("byte[" + $Value.Length + "]=" + ([BitConverter]::ToString($Value[0..$n])))
+        return ("byte[" + $Value.Length + "]=" + [BitConverter]::ToString($Value[0..$n]))
     }
     $s = [string]$Value
     if ($s -match '(?i)token|password|secret|authorization|session|email|account|userid|deviceid|credential') {
-        return "[REDACTED: sensitive-looking value]"
+        return "[REDACTED]"
     }
-    if ($s.Length -gt 160) { $s = $s.Substring(0,160) + "..." }
+    if ($s.Length -gt 180) { $s = $s.Substring(0,180) + "..." }
     return $s
 }
 
-function Get-ConfigFiles {
-    param([string]$Root,[int]$MaxFiles = 800,[int]$MaxDepth = 4)
+function Get-InventoryFiles {
+    param([string]$Root,[int]$MaxFiles=600,[int]$MaxDepth=4)
     if (-not (Test-Path -LiteralPath $Root -PathType Container)) { return }
-    $allowed = @(".ini",".cfg",".json",".xml",".txt",".log",".yaml",".yml",".prefs",".config",".properties")
+    $allowed = @(".ini",".cfg",".json",".xml",".txt",".log",".yaml",".yml",".prefs",".config",".properties",".sav",".dat",".bin")
     $skip = @("cache","shadercache","webcache","crashdumps","temp","tmp","assetbundles")
     $queue = New-Object System.Collections.Queue
     $queue.Enqueue([pscustomobject]@{Path=$Root;Depth=0})
     $seen = @{}
-    $found = 0
-    while ($queue.Count -gt 0 -and $found -lt $MaxFiles) {
+    $count = 0
+    while ($queue.Count -gt 0 -and $count -lt $MaxFiles) {
         $item = $queue.Dequeue()
-        $current = [string]$item.Path
-        $key = $current.ToLowerInvariant()
+        $path = [string]$item.Path
+        $key = $path.ToLowerInvariant()
         if ($seen.ContainsKey($key)) { continue }
         $seen[$key] = $true
-        foreach ($file in (Get-ChildItem -LiteralPath $current -File -Force -ErrorAction SilentlyContinue)) {
-            if ($found -ge $MaxFiles) { break }
-            if (($allowed -contains $file.Extension.ToLowerInvariant()) -and $file.Length -le 1572864) {
-                $found++
+
+        foreach ($file in (Get-ChildItem -LiteralPath $path -File -Force -ErrorAction SilentlyContinue)) {
+            if ($count -ge $MaxFiles) { break }
+            if ($allowed -contains $file.Extension.ToLowerInvariant()) {
+                $count++
                 Write-Output $file
             }
         }
+
         if ([int]$item.Depth -lt $MaxDepth) {
-            foreach ($dir in (Get-ChildItem -LiteralPath $current -Directory -Force -ErrorAction SilentlyContinue)) {
+            foreach ($dir in (Get-ChildItem -LiteralPath $path -Directory -Force -ErrorAction SilentlyContinue)) {
                 if ($skip -notcontains $dir.Name.ToLowerInvariant()) {
                     $queue.Enqueue([pscustomobject]@{Path=$dir.FullName;Depth=([int]$item.Depth + 1)})
                 }
@@ -62,124 +66,160 @@ function Get-ConfigFiles {
     }
 }
 
-$knownLog = Join-Path $env:USERPROFILE "AppData\LocalLow\Aniimo\Aniimo\Player.log"
-$company = $null
-$product = "Aniimo"
+$base = Join-Path $env:USERPROFILE "AppData\LocalLow\Aniimo\Aniimo"
+$logs = @(
+    (Join-Path $base "Player.log"),
+    (Join-Path $base "Player-prev.log")
+)
+$logPattern = '(?i)(PlayerPrefs|persistentDataPath|Company Name|Product Name|companyName|productName|Application Identifier|vegetation|foliage|grass|density|terrainDetail|detail.?density|shadow.?distance|view.?distance|draw.?distance|anti.?alias|texture.?quality|vsync|resolution|quality.?setting|setting.?save|config.?path|save.?path|graphics.?quality|render.?quality)'
+$noisePattern = '(?i)XRender\.Pipeline\.Settings\.XPlatformSupport:Initialize|XRender\.Runtime\.Interface\.XRenderRuntimeInitializeOnLoad'
+$secretPattern = '(?i)token|password|secret|authorization|session|email|account|userid|deviceid|credential'
 
-Add-ReportLine "ANIIMO USER CONFIG READ-ONLY INVENTORY"
+Add-ReportLine "ANIIMO USER CONFIG READ-ONLY INVENTORY V2"
 Add-ReportLine ("DATE=" + (Get-Date -Format "yyyy-MM-dd HH:mm:ss"))
 Add-ReportLine "READ_ONLY=True"
 Add-ReportLine "GAME_FILES_MODIFIED=False"
 Add-ReportLine "REGISTRY_MODIFIED=False"
 Add-ReportLine "PROCESS_MEMORY_ACCESSED=False"
 
-if (Test-Path -LiteralPath $knownLog -PathType Leaf) {
-    Add-ReportLine ""
-    Add-ReportLine "[PLAYER_LOG_IDENTITY]"
-    $head = @(Get-Content -LiteralPath $knownLog -TotalCount 250 -ErrorAction SilentlyContinue)
-    foreach ($line in $head) {
-        if ($line -match '(?i)Company Name:\s*(.+)$') { $company = $Matches[1].Trim() }
-        if ($line -match '(?i)Product Name:\s*(.+)$') { $product = $Matches[1].Trim() }
-        if ($line -match '(?i)persistentDataPath|Company Name:|Product Name:') {
-            if ($line -match '(?i)token|password|secret|email|account|userid|deviceid') {
-                Add-ReportLine "[sensitive Player.log line omitted]"
-            } else {
-                Add-ReportLine ($line.Substring(0,[Math]::Min($line.Length,220)))
-            }
-        }
-    }
-    Add-ReportLine ("PLAYER_LOG=" + $knownLog)
-} else {
-    Add-ReportLine ("PLAYER_LOG_NOT_FOUND=" + $knownLog)
-}
-
 Add-ReportLine ""
-Add-ReportLine "[CONFIG_SEARCH_ROOTS]"
-$roots = New-Object System.Collections.Generic.List[string]
-$roots.Add((Join-Path $env:USERPROFILE "AppData\LocalLow\Aniimo\Aniimo"))
-$roots.Add((Join-Path $env:LOCALAPPDATA "Aniimo"))
-$roots.Add((Join-Path $env:APPDATA "Aniimo"))
-$roots.Add((Join-Path $env:USERPROFILE "Documents\My Games\Aniimo"))
-if ($company -and $product) {
-    $roots.Add((Join-Path (Join-Path $env:USERPROFILE "AppData\LocalLow") (Join-Path $company $product)))
-}
-$uniqueRoots = @($roots | Select-Object -Unique)
-foreach ($root in $uniqueRoots) {
-    Add-ReportLine ($root + " | EXISTS=" + (Test-Path -LiteralPath $root -PathType Container))
-}
-
-Add-ReportLine ""
-Add-ReportLine "[PLAYERPREFS_REGISTRY]"
-$registryPaths = New-Object System.Collections.Generic.List[string]
-if ($company -and $product) {
-    $registryPaths.Add(("HKCU:\Software\" + $company + "\" + $product))
-}
-$registryPaths.Add("HKCU:\Software\Aniimo")
-$registryPaths.Add("HKCU:\Software\Unity\UnityEditor\Aniimo")
-$seenRegistry = @{}
-foreach ($regPath in ($registryPaths | Select-Object -Unique)) {
-    if ($seenRegistry.ContainsKey($regPath.ToLowerInvariant())) { continue }
-    $seenRegistry[$regPath.ToLowerInvariant()] = $true
-    if (-not (Test-Path -LiteralPath $regPath)) {
-        Add-ReportLine ($regPath + " | NOT_FOUND")
+Add-ReportLine "[PLAYER_LOG_TARGETED_SEARCH]"
+$seenLogLines = @{}
+foreach ($log in $logs) {
+    if (-not (Test-Path -LiteralPath $log -PathType Leaf)) {
+        Add-ReportLine ("NOT_FOUND=" + $log)
         continue
     }
-    Add-ReportLine ($regPath + " | FOUND")
-    $props = Get-ItemProperty -LiteralPath $regPath
-    foreach ($prop in $props.PSObject.Properties) {
-        if ($prop.Name -like "PS*") { continue }
-        if ($prop.Name -match '(?i)token|password|secret|auth|session|email|account|userid|deviceid|credential') {
-            Add-ReportLine ("  " + $prop.Name + "=[REDACTED]")
-            continue
+    $fileInfo = Get-Item -LiteralPath $log
+    Add-ReportLine ("LOG=" + $log + " SIZE_BYTES=" + $fileInfo.Length)
+    try {
+        $matches = @(Select-String -LiteralPath $log -Pattern $logPattern -ErrorAction SilentlyContinue)
+        foreach ($match in $matches) {
+            if ($match.Line -match $noisePattern) { continue }
+            $key = $log.ToLowerInvariant() + "|" + $match.LineNumber + "|" + $match.Line
+            if ($seenLogLines.ContainsKey($key)) { continue }
+            $seenLogLines[$key] = $true
+            if ($script:LogMatches -ge 100) { break }
+            if ($match.Line -match $secretPattern) {
+                $line = "[sensitive-looking line omitted]"
+            } else {
+                $line = $match.Line -replace '\s+',' '
+                if ($line.Length -gt 260) { $line = $line.Substring(0,260) + "..." }
+            }
+            Add-ReportLine ("FILE=" + $log + " LINE=" + $match.LineNumber)
+            Add-ReportLine ("  " + $line)
+            $script:LogMatches++
         }
-        $value = Get-SafeValue $prop.Value
-        Add-ReportLine ("  " + $prop.Name + " = " + $value)
-        $script:RegistryValues++
+    } catch {
+        Add-ReportLine ("LOG_READ_ERROR=" + $log)
     }
+}
+if ($script:LogMatches -eq 0) { Add-ReportLine "NO_TARGETED_LOG_MATCHES" }
+
+Add-ReportLine ""
+Add-ReportLine "[LOCALLOW_FILE_INVENTORY]"
+if (Test-Path -LiteralPath $base -PathType Container) {
+    foreach ($file in (Get-InventoryFiles -Root $base -MaxFiles 600 -MaxDepth 4)) {
+        $script:FilesListed++
+        $size = [Math]::Round(($file.Length / 1KB),1)
+        Add-ReportLine ("FILE=" + $file.FullName + " SIZE_KB=" + $size + " LASTWRITE=" + $file.LastWriteTime.ToString("yyyy-MM-dd HH:mm:ss"))
+    }
+} else {
+    Add-ReportLine ("ROOT_NOT_FOUND=" + $base)
 }
 
 Add-ReportLine ""
-Add-ReportLine "[TEXT_CONFIG_MATCHES]"
-$pattern = '(?i)grass|vegetation|foliage|terrain|density|detail|quality|graphics|render|texture|shadow|view.?distance|draw.?distance|cull|lod|anisotropic|anti.?alias|resolution|frame.?rate|fps|vsync|setting'
-$secretPattern = '(?i)token|password|secret|authorization|session|email|account|userid|deviceid|credential'
-foreach ($root in $uniqueRoots) {
-    if (-not (Test-Path -LiteralPath $root -PathType Container)) { continue }
-    foreach ($file in (Get-ConfigFiles -Root $root -MaxFiles 800 -MaxDepth 4)) {
-        $script:FilesScanned++
+Add-ReportLine "[TEXT_CONFIGURATION_CONTENT_MATCHES]"
+$configPattern = '(?i)(grass|vegetation|foliage|terrain|density|detail.?density|quality|graphics|render|texture|shadow|view.?distance|draw.?distance|cull|lod|anisotropic|anti.?alias|resolution|frame.?rate|fps|vsync|setting|PlayerPrefs)'
+foreach ($file in (Get-InventoryFiles -Root $base -MaxFiles 600 -MaxDepth 4)) {
+    if ($file.Length -gt 1048576) { continue }
+    if ($file.Extension.ToLowerInvariant() -notin @(".ini",".cfg",".json",".xml",".txt",".yaml",".yml",".prefs",".config",".properties")) { continue }
+    if ($file.Name -match '^Player(-prev)?\.log$') { continue }
+    $script:TextFilesScanned++
+    try {
+        $lineNo = 0
+        foreach ($line in (Get-Content -LiteralPath $file.FullName -ErrorAction Stop)) {
+            $lineNo++
+            if ($line -match $configPattern) {
+                if ($script:ConfigMatches -ge 100) { break }
+                if ($line -match $secretPattern) {
+                    $snippet = "[sensitive-looking line omitted]"
+                } else {
+                    $snippet = $line -replace '\s+',' '
+                    if ($snippet.Length -gt 260) { $snippet = $snippet.Substring(0,260) + "..." }
+                }
+                Add-ReportLine ("FILE=" + $file.FullName + " LINE=" + $lineNo)
+                Add-ReportLine ("  " + $snippet)
+                $script:ConfigMatches++
+            }
+        }
+    } catch {
+        # Skip locked, binary-looking or unsupported text files.
+    }
+    if ($script:ConfigMatches -ge 100) { break }
+}
+if ($script:ConfigMatches -eq 0) { Add-ReportLine "NO_TEXT_CONFIG_MATCHES" }
+
+Add-ReportLine ""
+Add-ReportLine "[REGISTRY_ANIIMO_SUBTREE]"
+$regRoot = "HKCU:\Software\Aniimo"
+if (Test-Path -LiteralPath $regRoot) {
+    $queue = New-Object System.Collections.Queue
+    $queue.Enqueue([pscustomobject]@{Path=$regRoot;Depth=0})
+    $visited = @{}
+    while ($queue.Count -gt 0 -and $script:RegistryKeys -lt 80) {
+        $item = $queue.Dequeue()
+        $path = [string]$item.Path
+        $key = $path.ToLowerInvariant()
+        if ($visited.ContainsKey($key)) { continue }
+        $visited[$key] = $true
+        $script:RegistryKeys++
+        Add-ReportLine ("KEY=" + $path)
         try {
-            $raw = Get-Content -LiteralPath $file.FullName -Raw -ErrorAction Stop
-            if ($null -eq $raw -or $raw.IndexOf([char]0) -ge 0) { continue }
-            $lineNo = 0
-            foreach ($line in ($raw -split '\r?\n')) {
-                $lineNo++
-                $matches = [regex]::Matches($line,$pattern)
-                foreach ($m in $matches) {
-                    if ($script:Hits -ge 80) { break }
-                    if ($line -match $secretPattern) {
-                        $snippet = "[line omitted: sensitive-looking content]"
-                    } else {
-                        $start = [Math]::Max(0,$m.Index - 100)
-                        $length = [Math]::Min(300,$line.Length - $start)
-                        $snippet = $line.Substring($start,$length)
-                        $snippet = $snippet -replace '\s+',' '
-                    }
-                    Add-ReportLine ("FILE=" + $file.FullName + " LINE=" + $lineNo)
-                    Add-ReportLine ("  " + $snippet)
-                    $script:Hits++
+            $props = Get-ItemProperty -LiteralPath $path
+            foreach ($prop in $props.PSObject.Properties) {
+                if ($prop.Name -like "PS*") { continue }
+                if ($script:RegistryValues -ge 120) { break }
+                $value = Get-SafeValue $prop.Value
+                Add-ReportLine ("  VALUE " + $prop.Name + " = " + $value)
+                $script:RegistryValues++
+            }
+            if ([int]$item.Depth -lt 3) {
+                foreach ($child in (Get-ChildItem -LiteralPath $path -ErrorAction SilentlyContinue)) {
+                    $queue.Enqueue([pscustomobject]@{Path=$child.PSPath;Depth=([int]$item.Depth + 1)})
                 }
             }
         } catch {
-            # Continue read-only collection when a file is locked or has an unsupported encoding.
+            Add-ReportLine ("KEY_READ_ERROR=" + $path)
         }
-        if ($script:Hits -ge 80) { break }
     }
-    if ($script:Hits -ge 80) { break }
+} else {
+    Add-ReportLine "HKCU:\Software\Aniimo NOT_FOUND"
+}
+
+Add-ReportLine ""
+Add-ReportLine "[UNITY_EDITOR_REGISTRY_CANDIDATES]"
+$unityRoot = "HKCU:\Software\Unity\UnityEditor"
+if (Test-Path -LiteralPath $unityRoot) {
+    $candidateCount = 0
+    foreach ($child in (Get-ChildItem -LiteralPath $unityRoot -ErrorAction SilentlyContinue)) {
+        if ($child.Name -match '(?i)aniimo') {
+            Add-ReportLine ("CANDIDATE_KEY=" + $child.PSPath)
+            $candidateCount++
+        }
+    }
+    if ($candidateCount -eq 0) { Add-ReportLine "NO_ANIIMO_NAMED_UNITY_EDITOR_KEYS" }
+} else {
+    Add-ReportLine "UNITY_EDITOR_ROOT_NOT_FOUND"
 }
 
 Add-ReportLine ""
 Add-ReportLine "[SUMMARY]"
-Add-ReportLine ("TEXT_FILES_SCANNED=" + $script:FilesScanned)
-Add-ReportLine ("MATCH_LINES=" + $script:Hits)
+Add-ReportLine ("FILES_LISTED=" + $script:FilesListed)
+Add-ReportLine ("TARGETED_LOG_LINES=" + $script:LogMatches)
+Add-ReportLine ("TEXT_FILES_SCANNED=" + $script:TextFilesScanned)
+Add-ReportLine ("TEXT_CONFIG_MATCHES=" + $script:ConfigMatches)
+Add-ReportLine ("REGISTRY_KEYS_READ=" + $script:RegistryKeys)
 Add-ReportLine ("REGISTRY_VALUES_READ=" + $script:RegistryValues)
 Add-ReportLine "NO_FILES_OR_SETTINGS_WERE_CHANGED"
 

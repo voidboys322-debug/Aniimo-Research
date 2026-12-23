@@ -1,0 +1,101 @@
+ANIIMO V28 CUSTOM CACHE / RESOURCE RELOAD TARGET SUMMARY
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+TARGET_STRINGS_FOUND=57
+TARGETS_WITH_NATIVE_XREFS=47
+NATIVE_XREF_ROWS=50
+UNIQUE_OWNERS=30
+READ_ONLY=True
+
+[TARGET DETAILS]
+TARGET=0x70B0C38 XREF_ROWS=2 OWNERS=2 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ForceReleaseCache called before Clear, some resources may not be released properly"
+TARGET=0x7004678 XREF_ROWS=2 OWNERS=2 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="SetTextureByUrlWithDiskCache"
+TARGET=0x6FCD958 XREF_ROWS=2 OWNERS=2 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] empty cache file removed: group={0}, url={1}"
+TARGET=0x705A590 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ABinLoadFromFileAsync"
+TARGET=0x70BC908 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ClearCache"
+TARGET=0x7056E50 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ClearCacheFiles"
+TARGET=0x7056E40 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ClearCacheResource:"
+TARGET=0x701CB20 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ClearCacheTree"
+TARGET=0x70BC7B8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ClearResCachePolicies"
+TARGET=0x70BC938 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="GetInstanceFromCacheByLua"
+TARGET=0x704E5E8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="LoadFromFileAsync"
+TARGET=0x70BC878 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="PreLoadInstance"
+TARGET=0x70BC818 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="RemoveInstanceToCache"
+TARGET=0x70BC848 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="RemovePreLoadInstance"
+TARGET=0x70BC728 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="RemoveResCachePolicyByLua"
+TARGET=0x70C3520 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj)"
+TARGET=0x70C3550 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)"
+TARGET=0x70BC758 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="SetResCachePolicyByLua"
+TARGET=0x7003F40 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="SetResCachePolicyByLua: 非法的 goCacheType[{0}], resID[{1}]。取值应为 1=Default 2=UI 3=Particle"
+TARGET=0x700CC48 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="TerrainHeightCache-FromTerrain"
+TARGET=0x700CB58 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="TerrainHeightCache-FromVT"
+TARGET=0x700CC28 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="TerrainNormalCache-FromTerrain"
+TARGET=0x700CB40 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="TerrainNormalCache-FromVT"
+TARGET=0x70A8DC0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="UnLoadAllRes"
+TARGET=0x6FCD778 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] cache root unavailable, call Prewarm() on main thread first: root={0}, group={1}"
+TARGET=0x6FCD8C0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] commit failed: group={0}, url={1}, err={2}"
+TARGET=0x6FCD8B0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] commit refused, temp missing or empty: group={0}, url={1}"
+TARGET=0x6FCD6D0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] delete failed: file={0}, err={1}"
+TARGET=0x6FCD798 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] empty url"
+TARGET=0x6FCD840 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] enforce limit failed: group={0}, err={1}"
+TARGET=0x6FCD820 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] evict failed: group={0}, file={1}, err={2}"
+TARGET=0x6FCD7B8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] hash failed: url={0}, err={1}"
+TARGET=0x6FCD750 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] invalid cache root: {0}, group={1}"
+TARGET=0x6FCD850 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] invalid group name: {0}"
+TARGET=0x6FCD7D8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] invalid limit: group={0}, maxBytes={1}"
+TARGET=0x6FCD8A0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] prepare temp failed: group={0}, url={1}, err={2}"
+TARGET=0x6FCD890 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] probe failed: group={0}, url={1}, err={2}"
+TARGET=0x6FCD860 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] read failed: group={0}, url={1}, err={2}"
+TARGET=0x6FCD870 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] refuse to cache empty bytes: group={0}, url={1}"
+TARGET=0x6FCD8D0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] refuse to delete non-temp path: {0}"
+TARGET=0x6FCD7C8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] touch failed: file={0}, err={1}"
+TARGET=0x6FCD880 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="[UrlFileCache] write failed: group={0}, url={1}, err={2}"
+TARGET=0x70BBB58 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua!"
+TARGET=0x70BBBD0 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance!"
+TARGET=0x70BBB40 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache!"
+TARGET=0x70041F8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="invalid arguments to FunPlus.WorldX.Utils.UIUtils.SetTextureByUrlWithDiskCache!"
+TARGET=0x7023CB8 XREF_ROWS=1 OWNERS=1 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="invalid arguments to XGUI.UImage.SetTextureByUrlWithDiskCache!"
+TARGET=0x706E768 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="@fjs ResLoad.UnloadAsset: 111 name[{0}], instID[{1}]"
+TARGET=0x706E738 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="@fjs ResLoad.UnloadAsset: 222 name[{0}], instID[{1}]"
+TARGET=0x706E720 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="@fjs ResLoad.UnloadAsset: 333 name[{0}], instID[{1}], newRefCnt[{2}], oldPath[{3}]"
+TARGET=0x704E5E0 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="LoadFromFileAsync(offset)"
+TARGET=0x704E550 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="LoadFromMemoryAsync"
+TARGET=0x706E750 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="ResLoad.UnloadAsset: instID[{0}], name[{1}], type[{2}], failed(NoPath), savedPath[{3}, {4}]"
+TARGET=0x7002648 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="UnityAssetTable.LoadAssetAsync"
+TARGET=0x7002628 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="UnityAssetTable.UnloadAsset"
+TARGET=0x7049A98 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="XFilePackManager: UnloadUnusedAssets"
+TARGET=0x6FF9EF0 XREF_ROWS=0 OWNERS=0 LOADED_REGISTER_CALL_FOLLOWUPS=0 STRING="XTerrain.ApplyVirtualTexture"
+
+[TOP NATIVE OWNERS]
+OWNER=0x121FC5E XREFS=8 TARGETS=ClearCache | ClearResCachePolicies | GetInstanceFromCacheByLua | PreLoadInstance | RemoveInstanceToCache | RemovePreLoadInstance | RemoveResCachePolicyByLua | SetResCachePolicyByLua
+OWNER=0x1C5FC00 XREFS=3 TARGETS=[UrlFileCache] enforce limit failed: group={0}, err={1} | [UrlFileCache] evict failed: group={0}, file={1}, err={2} | [UrlFileCache] invalid limit: group={0}, maxBytes={1}
+OWNER=0x1C60410 XREFS=3 TARGETS=[UrlFileCache] cache root unavailable, call Prewarm() on main thread first: root={0}, group={1} | [UrlFileCache] invalid cache root: {0}, group={1} | [UrlFileCache] invalid group name: {0}
+OWNER=0x7662C0 XREFS=2 TARGETS=ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)
+OWNER=0x1C5D2A0 XREFS=2 TARGETS=[UrlFileCache] empty cache file removed: group={0}, url={1} | [UrlFileCache] read failed: group={0}, url={1}, err={2}
+OWNER=0x1C5D590 XREFS=2 TARGETS=[UrlFileCache] refuse to cache empty bytes: group={0}, url={1} | [UrlFileCache] write failed: group={0}, url={1}, err={2}
+OWNER=0x1C5E100 XREFS=2 TARGETS=[UrlFileCache] empty cache file removed: group={0}, url={1} | [UrlFileCache] probe failed: group={0}, url={1}, err={2}
+OWNER=0x1C5F4A0 XREFS=2 TARGETS=[UrlFileCache] commit failed: group={0}, url={1}, err={2} | [UrlFileCache] commit refused, temp missing or empty: group={0}, url={1}
+OWNER=0x1C61110 XREFS=2 TARGETS=[UrlFileCache] empty url | [UrlFileCache] hash failed: url={0}, err={1}
+OWNER=0x1F04E20 XREFS=2 TARGETS=TerrainHeightCache-FromTerrain | TerrainNormalCache-FromTerrain
+OWNER=0x1F06AB0 XREFS=2 TARGETS=TerrainHeightCache-FromVT | TerrainNormalCache-FromVT
+OWNER=0x5561790 XREFS=2 TARGETS=ABinLoadFromFileAsync | LoadFromFileAsync
+OWNER=0x813A30 XREFS=1 TARGETS=SetResCachePolicyByLua: 非法的 goCacheType[{0}], resID[{1}]。取值应为 1=Default 2=UI 3=Particle
+OWNER=0x11E9EC1 XREFS=1 TARGETS=UnLoadAllRes
+OWNER=0x1222060 XREFS=1 TARGETS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua!
+OWNER=0x1223110 XREFS=1 TARGETS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache!
+OWNER=0x1223600 XREFS=1 TARGETS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance!
+OWNER=0x1351391 XREFS=1 TARGETS=SetTextureByUrlWithDiskCache
+OWNER=0x13594D0 XREFS=1 TARGETS=invalid arguments to FunPlus.WorldX.Utils.UIUtils.SetTextureByUrlWithDiskCache!
+OWNER=0x14D06D1 XREFS=1 TARGETS=ClearCacheTree
+OWNER=0x1536981 XREFS=1 TARGETS=SetTextureByUrlWithDiskCache
+OWNER=0x15390E0 XREFS=1 TARGETS=invalid arguments to XGUI.UImage.SetTextureByUrlWithDiskCache!
+OWNER=0x1C5E740 XREFS=1 TARGETS=[UrlFileCache] prepare temp failed: group={0}, url={1}, err={2}
+OWNER=0x1C5FAEA XREFS=1 TARGETS=[UrlFileCache] refuse to delete non-temp path: {0}
+OWNER=0x1C618F0 XREFS=1 TARGETS=[UrlFileCache] touch failed: file={0}, err={1}
+OWNER=0x1C61A60 XREFS=1 TARGETS=[UrlFileCache] delete failed: file={0}, err={1}
+OWNER=0x1E0CCE0 XREFS=1 TARGETS=ForceReleaseCache called before Clear, some resources may not be released properly
+OWNER=0x21B88D0 XREFS=1 TARGETS=ForceReleaseCache called before Clear, some resources may not be released properly
+OWNER=0x4AE9070 XREFS=1 TARGETS=ClearCacheFiles
+OWNER=0x5617807 XREFS=1 TARGETS=ClearCacheResource:
+
+INTERPRETATION=String xrefs identify code that references resource/cache labels; they do not alone prove a safe unload call or disk-file deletion.
+NEXT=Use owner disassembly and call relationships to distinguish memory release, cache-policy changes, file-cache deletion, and actual reload paths.

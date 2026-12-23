@@ -46,7 +46,7 @@ def main():
   a=u32(ex+i*12);b=u32(ex+i*12+4)
   if b>a and b-a<=0x20000:funcs.append((a,b,rf(a)))
  labels=collections.defaultdict(set);src_text=open(src,encoding="utf-8",errors="replace").read()
- ptr_re=re.compile(r"(VA64|RVA32) SECTION=(\\S+) DATA_RVA=0x([0-9A-F]+) FILE=0x([0-9A-F]+) TARGET=0x([0-9A-F]+) LABEL=(.*)")
+ ptr_re=re.compile(r"(VA64|RVA32) SECTION=(\S+) DATA_RVA=0x([0-9A-F]+) FILE=0x([0-9A-F]+) TARGET=0x([0-9A-F]+) LABEL=(.*)")
  for line in src_text.splitlines():
   m=ptr_re.match(line)
   if not m:continue

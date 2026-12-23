@@ -1,0 +1,1 @@
+V4: disassembles metadata dispatch targets, scans direct-call references across executable sections, and dumps relative jump-table data. Read-only analysis of GameAssembly.dll. Run RUN_METADATA_HEADER_DISPATCH_V4.ps1 in PowerShell 5.1.

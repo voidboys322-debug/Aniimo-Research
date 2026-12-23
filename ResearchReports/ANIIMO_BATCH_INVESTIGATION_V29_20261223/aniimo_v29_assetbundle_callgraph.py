@@ -108,7 +108,7 @@ def read_custom_targets(path):
  return owners,rows
 
 def main():
- if len(sys.argv)!=7:
+ if len(sys.argv)!=6:
   raise SystemExit("usage: script.py GameAssembly.dll V28_resolver.csv V28_custom_xrefs.csv V26_semantic_xrefs.csv output_dir")
  dll,resolver_csv,custom_csv,v26_csv,out=sys.argv[1:]
  for p in (dll,resolver_csv,custom_csv,v26_csv):

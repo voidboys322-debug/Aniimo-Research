@@ -35,7 +35,7 @@ try{
  $local=(G @("rev-parse","HEAD")).Trim()
  $remote=((G @("ls-remote","origin","refs/heads/main"))-split "\\s+")[0]
  if($local -ne $remote){throw "Hash local/remoto divergente."}
- $url="https://github.com/voidboys322-debug/Aniimo-Research/tree/main/$($Folder -replace '\\\\','/')"
+ $url="https://github.com/voidboys322-debug/Aniimo-Research/tree/main/$($Folder -replace '\\','/')"
  $s=@("ANIIMO METADATA TRANSFORM TRACE","PUBLICACAO=VERIFICADA","LOCAL=$local","REMOTE=$remote","HASH_MATCH=TRUE","REPORT=$url") -join "`n"
  Write-Host $s -ForegroundColor Green
  $s|& clip.exe

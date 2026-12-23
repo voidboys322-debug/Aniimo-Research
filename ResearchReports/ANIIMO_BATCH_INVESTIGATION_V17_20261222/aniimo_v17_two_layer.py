@@ -3,9 +3,9 @@ from capstone import Cs,CS_ARCH_X86,CS_MODE_64,CS_GRP_CALL,CS_GRP_JUMP
 from capstone.x86 import X86_OP_MEM,X86_OP_IMM,X86_REG_RIP
 _MM=_BASE=_TARGETS=None
 def init_worker(dll,base,targets):
- global _MM,_BASE,_TARGETS
+ global _MM,_BASE,_TARGETS,_MD
  f=open(dll,"rb");_MM=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
- _BASE=base;_TARGETS=targets
+ _BASE=base;_TARGETS=targets;_MD=Cs(CS_ARCH_X86,CS_MODE_64);_MD.detail=True
 def scan_chunk(chunk):
  hits=[];decoded=errors=0
  for a,b,off in chunk:
@@ -82,10 +82,10 @@ def main():
   if off is not None:
    for ins in md.disasm(mm[off:off+b-owner],base+owner):lines.append("  %08X %-9s %s"%(ins.address-base,ins.mnemonic,ins.op_str))
  report=os.path.join(out,"01_TWO_LAYER_VEGETATION_XREF_V17.txt")
- with open(report,"w",encoding="utf-8") as z:z.write("\\n".join(lines)+"\\n")
+ with open(report,"w",encoding="utf-8") as z:z.write("\n".join(lines)+"\n")
  summary=["ANIIMO V17 TWO-LAYER VEGETATION XREF TRACE","FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,"WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"ELAPSED_SECONDS=%.1f"%(time.time()-start),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),"UNIQUE_OWNERS=%d"%len(byowner),"DIRECT_CALL_XREFS=%d"%sum(x[6]=="DIRECT" for x in hits),"RIP_XREFS=%d"%sum(x[6]=="RIP" for x in hits),"REPORT_BYTES=%d"%os.path.getsize(report),"READ_ONLY=True"]
- with open(os.path.join(out,"SUMMARY.txt"),"w",encoding="utf-8") as z:z.write("\\n".join(summary)+"\\n")
- print("\\n".join(summary));print("OUTPUT_DIR="+out)
+ with open(os.path.join(out,"SUMMARY.txt"),"w",encoding="utf-8") as z:z.write("\n".join(summary)+"\n")
+ print("\n".join(summary));print("OUTPUT_DIR="+out)
 if __name__=="__main__":
  import multiprocessing
  multiprocessing.freeze_support();main()

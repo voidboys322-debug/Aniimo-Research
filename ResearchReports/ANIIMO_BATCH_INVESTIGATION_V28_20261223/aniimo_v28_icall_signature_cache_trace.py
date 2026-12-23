@@ -233,10 +233,10 @@ def main():
  pass2_time=time.time()-t1
  cache_rows=[row for row in all_target_rows if row[0] in cache_cells]
  custom_xref_rows=[row for row in all_target_rows if row[0] in custom_targets]
-  known_vt_labels={"TerrainHeightCache-FromTerrain","TerrainNormalCache-FromTerrain","TerrainHeightCache-FromVT","TerrainNormalCache-FromVT"}
-  found_vt_labels={custom_targets[row[0]] for row in custom_xref_rows if row[0] in custom_targets and custom_targets[row[0]] in known_vt_labels}
-  if found_vt_labels!=known_vt_labels:
-   raise SystemExit("ADDRESSING_REGRESSION: expected native references to all 4 known terrain cache labels; found "+repr(sorted(found_vt_labels)))
+ known_vt_labels={"TerrainHeightCache-FromTerrain","TerrainNormalCache-FromTerrain","TerrainHeightCache-FromVT","TerrainNormalCache-FromVT"}
+ found_vt_labels={custom_targets[row[0]] for row in custom_xref_rows if row[0] in custom_targets and custom_targets[row[0]] in known_vt_labels}
+ if found_vt_labels!=known_vt_labels:
+  raise SystemExit("ADDRESSING_REGRESSION: expected native references to all 4 known terrain cache labels; found "+repr(sorted(found_vt_labels)))
  uses_by_cell=collections.defaultdict(list); uses_by_owner=collections.defaultdict(list); resolver_by_owner=collections.defaultdict(list)
  for row in cache_rows: uses_by_cell[row[0]].append(row); uses_by_owner[row[1]].append(row)
  for row in resolver_rows: resolver_by_owner[row[0]].append(row)

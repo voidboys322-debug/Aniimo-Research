@@ -1,0 +1,268 @@
+ANIIMO STRING XREF V2
+FILE_SIZE=127854976
+FUNCTIONS=44108
+DECODED=44108 SKIPPED=0 INSTRUCTIONS=1512711
+MEMORY_STRATEGY=mmap; per-function disassembly; no global instruction cache
+
+========== STRING TARGETS ==========
+
+TARGET=BCrypt.dll RVA=0x5974E40 FILE_OFFSET=0x5973240
+STRING='BCrypt.dll'
+XREF_COUNT=0
+
+TARGET=BCryptGenRandom RVA=0x5974E80 FILE_OFFSET=0x5973280
+STRING='BCryptGenRandom'
+XREF_COUNT=0
+
+TARGET=LoadLibraryA RVA=0x59D85F0 FILE_OFFSET=0x59D69F0
+STRING='LoadLibraryA'
+XREF_COUNT=0
+
+TARGET=decryption RVA=0x59D8BFA FILE_OFFSET=0x59D6FFA
+STRING='pandora_video_set_decryption'
+XREF_COUNT=0
+
+TARGET=Zstd_descriptor RVA=0x598CB0D FILE_OFFSET=0x598AF0D
+STRING='UnityEngine.CompressionUtil::DecompressMemoryZstd(System.Void*,System.Int32&,System.Void*,System.Int32&)'
+XREF_COUNT=0
+
+TARGET=Metadata_Unmanaged_descriptor RVA=0x5987080 FILE_OFFSET=0x5985480
+STRING='Unity.Profiling.LowLevel.Unsafe.ProfilerUnsafeUtility::SetMarkerMetadata__Unmanaged(System.IntPtr,System.Int32,System.Byte*,System.Int32,System.Byte,System.Byte)'
+XREF_COUNT=0
+
+TARGET=MetaData_Array_descriptor RVA=0x59AEE53 FILE_OFFSET=0x59AD253
+STRING='UnityEngine.Profiling.Profiler::Internal_EmitGlobalMetaData_Array(System.Void*,System.Int32,System.Int32,System.Array,System.Int32,System.Int32,System.Boolean)'
+XREF_COUNT=0
+
+TARGET=MetaData_Native_descriptor RVA=0x59AEEF3 FILE_OFFSET=0x59AD2F3
+STRING='UnityEngine.Profiling.Profiler::Internal_EmitGlobalMetaData_Native(System.Void*,System.Int32,System.Int32,System.IntPtr,System.Int32,System.Int32,System.Boolean)'
+XREF_COUNT=0
+
+TARGET=global-metadata.dat RVA=0x6615228 FILE_OFFSET=0x6613628
+STRING='global-metadata.dat'
+XREF_COUNT=1
+XREF=0x519174 FUNCTION=0x519080-0x5192DA +0x0 lea rdx, [rip + 0x60fc0ad]
+    0x18051915D mov        r8b, 0x5c
+    0x180519160 mov        edx, 1
+    0x180519165 lea        rcx, [rbp - 9]
+    0x180519169 call       0x1804f4a00
+    0x18051916E mov        r8d, 0x13
+>>> 0x180519174 lea        rdx, [rip + 0x60fc0ad]
+    0x18051917B lea        rcx, [rbp - 9]
+    0x18051917F call       0x1804f44e0
+    0x180519184 nop        
+    0x180519185 mov        dword ptr [rbp + 0x67], esi
+    0x180519188 lea        rax, [rbp + 0x67]
+
+========== METADATA CALLERS ==========
+
+METADATA_FILE_OPEN TARGET=0x519080 COUNT=1
+CALL=0x55CBFC CALLER=0x55CBE0-0x55D75A
+    0x18055CBE9 push       r14
+    0x18055CBEB push       r15
+    0x18055CBED lea        rbp, [rsp - 0x1f]
+    0x18055CBF2 sub        rsp, 0xa8
+    0x18055CBF9 xor        r12d, r12d
+>>> 0x18055CBFC call       0x180519080
+    0x18055CC01 mov        r8, rax
+    0x18055CC04 mov        qword ptr [rip + 0x6e68565], rax
+    0x18055CC0B test       rax, rax
+    0x18055CC0E je         0x18055d6e6
+    0x18055CC14 mov        qword ptr [rip + 0x6e68565], rax
+
+METADATA_INITIALIZER TARGET=0x519570 COUNT=2
+CALL=0x4FD72A CALLER=0x4FD5B0-0x4FD73B
+    0x1804FD70C mov        qword ptr [rsp + 0x20], 0x80
+    0x1804FD715 call       0x1804f1c80
+    0x1804FD71A lea        rcx, [rsp + 0x110]
+    0x1804FD722 call       0x180554890
+    0x1804FD727 mov        rcx, rbx
+>>> 0x1804FD72A call       0x180519570
+    0x1804FD72F movzx      eax, al
+    0x1804FD732 add        rsp, 0x510
+    0x1804FD739 pop        rbx
+    0x1804FD73A ret        
+CALL=0x583374 CALLER=0x583310-0x58376E
+    0x18058335E call       0x1804f2800
+    0x180583363 nop        
+    0x180583364 cmp        byte ptr [rip + 0x6e00ced], sil
+    0x18058336B jne        0x18058338e
+    0x18058336D lea        rcx, [rip + 0x60913cc]
+>>> 0x180583374 call       0x180519570
+    0x180583379 test       al, al
+    0x18058337B jne        0x180583387
+    0x18058337D mov        ebx, 0x80131506
+    0x180583382 jmp        0x1805836f5
+    0x180583387 mov        byte ptr [rip + 0x6e00cca], 1
+
+POST_OPEN_MAPPING TARGET=0x554940 COUNT=4
+CALL=0x4F36F6 CALLER=0x4F3430-0x4F3866
+    0x1804F36E5 call       0x180582dd0
+    0x1804F36EA mov        rdi, rax
+    0x1804F36ED cmp        dword ptr [rbp + 0x6f], 0
+    0x1804F36F1 jne        0x1804f371d
+    0x1804F36F3 mov        rcx, rax
+>>> 0x1804F36F6 call       0x180554940
+    0x1804F36FB mov        rbx, rax
+    0x1804F36FE mov        rcx, rdi
+    0x1804F3701 call       qword ptr [rip + 0x5181981]
+    0x1804F3707 test       eax, eax
+    0x1804F3709 jne        0x1804f3720
+CALL=0x5191D4 CALLER=0x519080-0x5192DA
+    0x1805191BE cmova      rdx, qword ptr [rbp - 9]
+    0x1805191C3 lea        rcx, [rip + 0x60b273e]
+    0x1805191CA call       0x180554890
+    0x1805191CF jmp        0x1805191fb
+    0x1805191D1 mov        rcx, rdi
+>>> 0x1805191D4 call       0x180554940
+    0x1805191D9 mov        rbx, rax
+    0x1805191DC mov        rcx, rdi
+    0x1805191DF call       qword ptr [rip + 0x515bea3]
+    0x1805191E5 test       eax, eax
+    0x1805191E7 jne        0x1805191fe
+CALL=0x56652A CALLER=0x566180-0x56699E
+    0x180566513 movdqu     xmmword ptr [rbp - 0x79], xmm0
+    0x180566518 mov        byte ptr [rsp + 0x30], 0
+    0x18056651D cmp        dword ptr [rbp + 0x67], 0
+    0x180566521 jne        0x180566836
+    0x180566527 mov        rcx, rsi
+>>> 0x18056652A call       0x180554940
+    0x18056652F mov        qword ptr [rip + 0x6e1ac1a], rax
+    0x180566536 lea        rdx, [rbp + 0x67]
+    0x18056653A mov        rcx, rsi
+    0x18056653D call       qword ptr [rip + 0x510ec75]
+    0x180566543 test       eax, eax
+CALL=0x566BF5 CALLER=0x566BB0-0x566C1E
+    0x180566BE7 add        rsp, 0x30
+    0x180566BEB pop        rdi
+    0x180566BEC ret        
+    0x180566BED mov        rcx, rdi
+    0x180566BF0 mov        qword ptr [rsp + 0x40], rbx
+>>> 0x180566BF5 call       0x180554940
+    0x180566BFA mov        rcx, rdi
+    0x180566BFD mov        rbx, rax
+    0x180566C00 call       qword ptr [rip + 0x510e482]
+    0x180566C06 test       eax, eax
+    0x180566C08 jne        0x180566c10
+
+METADATA_HEADER_INITIALIZER TARGET=0x55CBE0 COUNT=1
+CALL=0x5197DF CALLER=0x519570-0x51BC4C
+    0x1805197BC mov        qword ptr [rip + 0x6eab9c5], rax
+    0x1805197C3 mov        qword ptr [rip + 0x6e6b87e], rcx
+    0x1805197CA mov        qword ptr [rip + 0x6e6b887], rax
+    0x1805197D1 lea        rax, [rip + 0x53cc370]
+    0x1805197D8 mov        qword ptr [rip + 0x6e6b861], rax
+>>> 0x1805197DF call       0x18055cbe0
+    0x1805197E4 test       al, al
+    0x1805197E6 jne        0x1805197f0
+    0x1805197E8 dec        dword ptr [rip + 0x6e6aa9a]
+    0x1805197EE jmp        0x1805197f9
+    0x1805197F0 call       0x18058a040
+
+CRYPTO_RANDOM_CONTEXT TARGET=0x59CE20 COUNT=4
+CALL=0x53EC99 CALLER=0x53E910-0x53EE9F
+    0x18053EC86 nop        
+    0x18053EC87 test       al, al
+    0x18053EC89 jne        0x18053ed31
+    0x18053EC8F cmp        qword ptr [rip + 0x6e86571], 0
+    0x18053EC97 jne        0x18053eca5
+>>> 0x18053EC99 call       0x18059ce20
+    0x18053EC9E mov        qword ptr [rip + 0x6e86563], rax
+    0x18053ECA5 mov        rcx, qword ptr [rip + 0x6e45e2c]
+    0x18053ECAC mov        ecx, dword ptr [rcx]
+    0x18053ECAE call       qword ptr [rip + 0x513642c]
+    0x18053ECB4 mov        rbx, rax
+CALL=0x540A31 CALLER=0x5408B0-0x540ADC
+    0x180540A18 movsxd     rdx, dword ptr [rbx + 0x1c4]
+    0x180540A1F shl        rdx, 3
+    0x180540A23 mov        ecx, 1
+    0x180540A28 call       rax
+    0x180540A2A mov        qword ptr [rbx + 0x250], rax
+>>> 0x180540A31 call       0x18059ce20
+    0x180540A36 mov        qword ptr [rbx + 0x260], rax
+    0x180540A3D lea        rcx, [rbx + 0x260]
+    0x180540A44 mov        r8d, dword ptr [rbx + 0x1f8]
+    0x180540A4B mov        edx, dword ptr [rbx + 0x1ec]
+    0x180540A51 call       0x180591e50
+CALL=0x589F15 CALLER=0x589F00-0x589F31
+    0x180589F05 mov        qword ptr [rsp + 0x18], rbp
+    0x180589F0A push       rdi
+    0x180589F0B sub        rsp, 0x20
+    0x180589F0F mov        rdi, rdx
+    0x180589F12 mov        rbp, rcx
+>>> 0x180589F15 call       0x18059ce20
+    0x180589F1A mov        rbx, rax
+    0x180589F1D test       rax, rax
+    0x180589F20 je         0x180589f84
+    0x180589F22 test       rbp, rbp
+    0x180589F25 je         0x180589f84
+CALL=0x591E92 CALLER=0x591E50-0x591F15
+    0x180591E82 cmp        eax, 1
+    0x180591E85 je         0x180591eca
+    0x180591E87 xor        edx, edx
+    0x180591E89 mov        rcx, rdi
+    0x180591E8C call       qword ptr [rip + 0x50e3176]
+>>> 0x180591E92 call       0x18059ce20
+    0x180591E97 lea        r8, [rsp + 0x30]
+    0x180591E9C mov        edx, 4
+    0x180591EA1 mov        rcx, rax
+    0x180591EA4 mov        rdi, rax
+    0x180591EA7 call       qword ptr [rip + 0x50e3163]
+
+FILE_MAPPING TARGET=0x59D360 COUNT=2
+CALL=0x50817B CALLER=0x507FC0-0x508227
+    0x18050816B mov        eax, dword ptr [rbp + 0x6f]
+    0x18050816E mov        dword ptr [rsp + 0x20], eax
+    0x180508172 mov        r9, rsi
+    0x180508175 mov        r8d, r14d
+    0x180508178 mov        rcx, r15
+>>> 0x18050817B call       0x18059d360
+    0x180508180 mov        rbx, rax
+    0x180508183 mov        rdx, qword ptr [rbp + 0x7f]
+    0x180508187 mov        ecx, dword ptr [rbp + 0x57]
+    0x18050818A mov        dword ptr [rdx], ecx
+    0x18050818C mov        rdx, qword ptr [rbp - 0x19]
+CALL=0x5549B3 CALLER=0x554940-0x554BD6
+    0x18055499F mov        dword ptr [rsp + 0x20], 1
+    0x1805549A7 lea        r9, [rbp + 0x6f]
+    0x1805549AB xor        r8d, r8d
+    0x1805549AE xor        edx, edx
+    0x1805549B0 mov        rcx, rbx
+>>> 0x1805549B3 call       0x18059d360
+    0x1805549B8 mov        rsi, rax
+    0x1805549BB cmp        dword ptr [rbp + 0x7f], r15d
+    0x1805549BF je         0x1805549f6
+    0x1805549C1 mov        ebx, r15d
+    0x1805549C4 mov        eax, dword ptr [rip + 0x6e2fb16]
+
+MAP_VIEW TARGET=0x59D860 COUNT=1
+CALL=0x554A1C CALLER=0x554940-0x554BD6
+    0x180554A07 mov        qword ptr [rsp + 0x20], rax
+    0x180554A0C mov        r9d, 1
+    0x180554A12 xor        r8d, r8d
+    0x180554A15 lea        rdx, [rbp - 0x49]
+    0x180554A19 mov        rcx, rsi
+>>> 0x180554A1C call       0x18059d860
+    0x180554A21 mov        rbx, rax
+    0x180554A24 test       rax, rax
+    0x180554A27 je         0x1805549c4
+    0x180554A29 sub        rbx, qword ptr [rbp + 0x77]
+    0x180554A2D mov        rdi, qword ptr [rip + 0x6e2fac4]
+
+========== SUMMARY ==========
+global-metadata.dat XREF=0x519174 FUNCTION=0x519080-0x5192DA
+METADATA_FILE_OPEN CALLER=0x55CBE0 SITE=0x55CBFC
+METADATA_INITIALIZER CALLER=0x4FD5B0 SITE=0x4FD72A
+METADATA_INITIALIZER CALLER=0x583310 SITE=0x583374
+POST_OPEN_MAPPING CALLER=0x4F3430 SITE=0x4F36F6
+POST_OPEN_MAPPING CALLER=0x519080 SITE=0x5191D4
+POST_OPEN_MAPPING CALLER=0x566180 SITE=0x56652A
+POST_OPEN_MAPPING CALLER=0x566BB0 SITE=0x566BF5
+METADATA_HEADER_INITIALIZER CALLER=0x519570 SITE=0x5197DF
+CRYPTO_RANDOM_CONTEXT CALLER=0x53E910 SITE=0x53EC99
+CRYPTO_RANDOM_CONTEXT CALLER=0x5408B0 SITE=0x540A31
+CRYPTO_RANDOM_CONTEXT CALLER=0x589F00 SITE=0x589F15
+CRYPTO_RANDOM_CONTEXT CALLER=0x591E50 SITE=0x591E92
+FILE_MAPPING CALLER=0x507FC0 SITE=0x50817B
+FILE_MAPPING CALLER=0x554940 SITE=0x5549B3
+MAP_VIEW CALLER=0x554940 SITE=0x554A1C

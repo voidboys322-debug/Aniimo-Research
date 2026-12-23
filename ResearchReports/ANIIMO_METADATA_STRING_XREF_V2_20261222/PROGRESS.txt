@@ -1,0 +1,1 @@
+COMPLETE decoded=44108/44108 instructions=1512711 report_bytes=11191 summary_bytes=1439

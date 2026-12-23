@@ -1,0 +1,584 @@
+ANIIMO V22 CORRECTED RVA / SETFLOAT ARGUMENT / PROPERTY TRACE (READ ONLY)
+DLL_SIZE=127854976
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+METADATA_SIZE=31762536
+METADATA_SHA256=213773df1df2feaba74e75252a5823a3fa3a26e161ed6798935054ce9e60ddff
+IMAGE_BASE=0x180000000
+CALLER_RVA=0x1C49BE0 OWNER_END=0x1C4A2D9
+WRAPPER_RVA=0x4451050 OWNER_END=0x44510FF
+CALLS_TO_SETFLOAT=5
+EXPECTED_CELLS_MATCH=True
+EXPECTED_QWORDS_MATCH=True
+CANDIDATE_NAMES=224
+TEXT_FILES_SCANNED=175
+LARGE_FILES_SKIPPED=2
+
+[PE RVA TO FILE MAPPING]
+RVA=0x6FCB2A8 FILE=0x6FC8CA8 SECTION=.data
+RVA=0x6FCB2B8 FILE=0x6FC8CB8 SECTION=.data
+RVA=0x6FCB2C8 FILE=0x6FC8CC8 SECTION=.data
+RVA=0x6FCB2D8 FILE=0x6FC8CD8 SECTION=.data
+RVA=0x6FCB228 FILE=0x6FC8C28 SECTION=.data
+
+[CALLER DISASSEMBLY: FIVE SETFLOAT INVOCATIONS]
+
+CALL_1 SITE_RVA=0x1C49D77 TARGET=0x4451050
+PROPERTY_CELL_RVA=0x6FCB2A8 FILE=0x6FC8CA8
+RDX_INPUT_QWORD=0x00000000A00126BD LOW_DWORD=0xA00126BD PADDING_DWORD=0x00000000
+RDX_DEF_RVA=0x1C49D70 mov rdx, qword ptr [rip + 0x5381531]
+XMM2_DEF_RVA=0x1C49D68 SOURCE=MEMORY=xmm2, dword ptr [rbx + 0x38]
+  01C49D44  je       0x181c4a169
+  01C49D4A  mov      qword ptr [rip + 0x5782317], rax
+  01C49D51  mov      rdx, rbp
+  01C49D54  mov      rcx, rsi
+  01C49D57  call     rax
+  01C49D59  mov      rcx, qword ptr [rbx + 0x28]
+  01C49D5D  mov      esi, eax
+  01C49D5F  test     rcx, rcx
+  01C49D62  je       0x181c4a135
+  01C49D68  movss    xmm2, dword ptr [rbx + 0x38]
+  01C49D6D  xor      r9d, r9d
+  01C49D70  mov      rdx, qword ptr [rip + 0x5381531]
+  01C49D77  call     0x184451050
+  01C49D7C  mov      rcx, qword ptr [rbx + 0x28]
+  01C49D80  test     rcx, rcx
+
+CALL_2 SITE_RVA=0x1C49D98 TARGET=0x4451050
+PROPERTY_CELL_RVA=0x6FCB2B8 FILE=0x6FC8CB8
+RDX_INPUT_QWORD=0x00000000A0012B77 LOW_DWORD=0xA0012B77 PADDING_DWORD=0x00000000
+RDX_DEF_RVA=0x1C49D91 mov rdx, qword ptr [rip + 0x5381520]
+XMM2_DEF_RVA=0x1C49D89 SOURCE=MEMORY=xmm2, dword ptr [rbx + 0x3c]
+  01C49D5F  test     rcx, rcx
+  01C49D62  je       0x181c4a135
+  01C49D68  movss    xmm2, dword ptr [rbx + 0x38]
+  01C49D6D  xor      r9d, r9d
+  01C49D70  mov      rdx, qword ptr [rip + 0x5381531]
+  01C49D77  call     0x184451050
+  01C49D7C  mov      rcx, qword ptr [rbx + 0x28]
+  01C49D80  test     rcx, rcx
+  01C49D83  je       0x181c4a135
+  01C49D89  movss    xmm2, dword ptr [rbx + 0x3c]
+  01C49D8E  xor      r9d, r9d
+  01C49D91  mov      rdx, qword ptr [rip + 0x5381520]
+  01C49D98  call     0x184451050
+  01C49D9D  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DA1  test     rcx, rcx
+
+CALL_3 SITE_RVA=0x1C49DB9 TARGET=0x4451050
+PROPERTY_CELL_RVA=0x6FCB2C8 FILE=0x6FC8CC8
+RDX_INPUT_QWORD=0x00000000A0012615 LOW_DWORD=0xA0012615 PADDING_DWORD=0x00000000
+RDX_DEF_RVA=0x1C49DB2 mov rdx, qword ptr [rip + 0x538150f]
+XMM2_DEF_RVA=0x1C49DAA SOURCE=MEMORY=xmm2, dword ptr [rbx + 0x40]
+  01C49D80  test     rcx, rcx
+  01C49D83  je       0x181c4a135
+  01C49D89  movss    xmm2, dword ptr [rbx + 0x3c]
+  01C49D8E  xor      r9d, r9d
+  01C49D91  mov      rdx, qword ptr [rip + 0x5381520]
+  01C49D98  call     0x184451050
+  01C49D9D  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DA1  test     rcx, rcx
+  01C49DA4  je       0x181c4a135
+  01C49DAA  movss    xmm2, dword ptr [rbx + 0x40]
+  01C49DAF  xor      r9d, r9d
+  01C49DB2  mov      rdx, qword ptr [rip + 0x538150f]
+  01C49DB9  call     0x184451050
+  01C49DBE  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DC2  test     rcx, rcx
+
+CALL_4 SITE_RVA=0x1C49DDA TARGET=0x4451050
+PROPERTY_CELL_RVA=0x6FCB2D8 FILE=0x6FC8CD8
+RDX_INPUT_QWORD=0x00000000A0010539 LOW_DWORD=0xA0010539 PADDING_DWORD=0x00000000
+RDX_DEF_RVA=0x1C49DD3 mov rdx, qword ptr [rip + 0x53814fe]
+XMM2_DEF_RVA=0x1C49DCB SOURCE=MEMORY=xmm2, dword ptr [rbx + 0x44]
+  01C49DA1  test     rcx, rcx
+  01C49DA4  je       0x181c4a135
+  01C49DAA  movss    xmm2, dword ptr [rbx + 0x40]
+  01C49DAF  xor      r9d, r9d
+  01C49DB2  mov      rdx, qword ptr [rip + 0x538150f]
+  01C49DB9  call     0x184451050
+  01C49DBE  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DC2  test     rcx, rcx
+  01C49DC5  je       0x181c4a135
+  01C49DCB  movss    xmm2, dword ptr [rbx + 0x44]
+  01C49DD0  xor      r9d, r9d
+  01C49DD3  mov      rdx, qword ptr [rip + 0x53814fe]
+  01C49DDA  call     0x184451050
+  01C49DDF  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DE3  test     rcx, rcx
+
+CALL_5 SITE_RVA=0x1C49DFB TARGET=0x4451050
+PROPERTY_CELL_RVA=0x6FCB228 FILE=0x6FC8C28
+RDX_INPUT_QWORD=0x00000000A0012FE7 LOW_DWORD=0xA0012FE7 PADDING_DWORD=0x00000000
+RDX_DEF_RVA=0x1C49DF4 mov rdx, qword ptr [rip + 0x538142d]
+XMM2_DEF_RVA=0x1C49DEC SOURCE=MEMORY=xmm2, dword ptr [rbx + 0x48]
+  01C49DC2  test     rcx, rcx
+  01C49DC5  je       0x181c4a135
+  01C49DCB  movss    xmm2, dword ptr [rbx + 0x44]
+  01C49DD0  xor      r9d, r9d
+  01C49DD3  mov      rdx, qword ptr [rip + 0x53814fe]
+  01C49DDA  call     0x184451050
+  01C49DDF  mov      rcx, qword ptr [rbx + 0x28]
+  01C49DE3  test     rcx, rcx
+  01C49DE6  je       0x181c4a135
+  01C49DEC  movss    xmm2, dword ptr [rbx + 0x48]
+  01C49DF1  xor      r9d, r9d
+  01C49DF4  mov      rdx, qword ptr [rip + 0x538142d]
+  01C49DFB  call     0x184451050
+  01C49E00  mov      rcx, qword ptr [rbx + 0x28]
+  01C49E04  test     rcx, rcx
+
+[WRAPPER RESOLVER METHOD-NAME STRINGS]
+LEA_SITE_RVA=0x4451074 TARGET_RVA=0x5995D18 STRING=UnityEngine.Shader::PropertyToID(System.String)
+LEA_SITE_RVA=0x445109F TARGET_RVA=0x59A7E60 STRING=UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)
+LEA_SITE_RVA=0x44510D1 TARGET_RVA=0x5995D18 STRING=UnityEngine.Shader::PropertyToID(System.String)
+LEA_SITE_RVA=0x44510E8 TARGET_RVA=0x59A7E60 STRING=UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)
+
+[WRAPPER IMPLEMENTATION: ARGUMENT FORWARDING]
+  04451050  mov      qword ptr [rsp + 8], rbx
+  04451055  push     rdi
+  04451056  sub      rsp, 0x30
+  0445105A  mov      rax, qword ptr [rip + 0x2f78fe7]
+  04451061  mov      rbx, rdx
+  04451064  movaps   xmmword ptr [rsp + 0x20], xmm6
+  04451069  movaps   xmm6, xmm2
+  0445106C  mov      rdi, rcx
+  0445106F  test     rax, rax
+  04451072  jne      0x18445108c
+  04451074  lea      rcx, [rip + 0x1544c9d]
+  0445107B  call     0x180586220
+  04451080  test     rax, rax
+  04451083  je       0x1844510d1
+  04451085  mov      qword ptr [rip + 0x2f78fbc], rax
+  0445108C  mov      rcx, rbx
+  0445108F  call     rax
+  04451091  mov      ebx, eax
+  04451093  mov      rax, qword ptr [rip + 0x2f7afde]
+  0445109A  test     rax, rax
+  0445109D  jne      0x1844510b7
+  0445109F  lea      rcx, [rip + 0x1556dba]
+  044510A6  call     0x180586220
+  044510AB  test     rax, rax
+  044510AE  je       0x1844510e8
+  044510B0  mov      qword ptr [rip + 0x2f7afc1], rax
+  044510B7  movaps   xmm2, xmm6
+  044510BA  mov      edx, ebx
+  044510BC  mov      rcx, rdi
+  044510BF  mov      rbx, qword ptr [rsp + 0x40]
+  044510C4  movaps   xmm6, xmmword ptr [rsp + 0x20]
+  044510C9  add      rsp, 0x30
+  044510CD  pop      rdi
+  044510CE  jmp      rax
+  044510D1  lea      rcx, [rip + 0x1544c40]
+  044510D8  call     0x180585e20
+  044510DD  mov      rcx, rax
+  044510E0  xor      edx, edx
+  044510E2  call     0x180583e60
+  044510E7  int3     
+  044510E8  lea      rcx, [rip + 0x1556d71]
+  044510EF  call     0x180585e20
+  044510F4  mov      rcx, rax
+  044510F7  xor      edx, edx
+  044510F9  call     0x180583e60
+  044510FE  int3     
+INTERPRETATION: wrapper saves the full RDX QWORD and passes it in RCX to the first dynamically resolved helper.
+INTERPRETATION: the first helper's EAX return is copied into EBX; EBX is then passed in EDX to UnityEngine.ComputeShader.SetFloat.
+INTERPRETATION: neither original DWORD can yet be called the final property nameID; the first helper method name and transformation must be identified.
+INTERPRETATION: XMM2 is preserved as the float argument for SetFloat.
+
+[ENCODED RDX INPUT QWORDS AND THEIR DWORDS]
+CALL_1 CELL_RVA=0x6FCB2A8 QWORD=0x00000000A00126BD LOW_DWORD=0xA00126BD HIGH_DWORD=0x00000000
+CALL_2 CELL_RVA=0x6FCB2B8 QWORD=0x00000000A0012B77 LOW_DWORD=0xA0012B77 HIGH_DWORD=0x00000000
+CALL_3 CELL_RVA=0x6FCB2C8 QWORD=0x00000000A0012615 LOW_DWORD=0xA0012615 HIGH_DWORD=0x00000000
+CALL_4 CELL_RVA=0x6FCB2D8 QWORD=0x00000000A0010539 LOW_DWORD=0xA0010539 HIGH_DWORD=0x00000000
+CALL_5 CELL_RVA=0x6FCB228 QWORD=0x00000000A0012FE7 LOW_DWORD=0xA0012FE7 HIGH_DWORD=0x00000000
+
+[V20 CROSS-CHECK: ORIGINAL CELLS]
+SETFLOAT_CELL RVA=0x6FCB228 FILE=0x6FC8C28 SECTION=.data
+  +0x6FCB208 FILE=0x6FC8C08 41 12 00 A0 00 00 00 00 8B 88 01 A0 00 00 00 00
+  +0x6FCB218 FILE=0x6FC8C18 1F 46 00 A0 00 00 00 00 35 88 01 A0 00 00 00 00
+  +0x6FCB228 FILE=0x6FC8C28 E7 2F 01 A0 00 00 00 00 3F 88 01 A0 00 00 00 00
+  +0x6FCB238 FILE=0x6FC8C38 41 88 01 A0 00 00 00 00 F1 16 01 A0 00 00 00 00
+  +0x6FCB248 FILE=0x6FC8C48 43 88 01 A0 00 00 00 00 A9 1D 01 A0 00 00 00 00
+  +0x6FCB258 FILE=0x6FC8C58 55 88 01 A0 00 00 00 00 59 88 01 A0 00 00 00 00
+  +0x6FCB268 FILE=0x6FC8C68 5B 88 01 A0 00 00 00 00 75 88 01 A0 00 00 00 00
+  +0x6FCB278 FILE=0x6FC8C78 25 88 01 A0 00 00 00 00 27 88 01 A0 00 00 00 00
+  QWORD RVA=0x6FCB228 VALUE=0xA0012FE7 U32=2684432359 F32=-1.094257e-19
+  QWORD RVA=0x6FCB230 VALUE=0xA001883F U32=2684454975 F32=-1.097181e-19
+  QWORD RVA=0x6FCB238 VALUE=0xA0018841 U32=2684454977 F32=-1.097181e-19
+  QWORD RVA=0x6FCB240 VALUE=0xA00116F1 U32=2684425969 F32=-1.093432e-19
+  QWORD RVA=0x6FCB248 VALUE=0xA0018843 U32=2684454979 F32=-1.097181e-19
+  QWORD RVA=0x6FCB250 VALUE=0xA0011DA9 U32=2684427689 F32=-1.093654e-19
+SETFLOAT_CELL RVA=0x6FCB2A8 FILE=0x6FC8CA8 SECTION=.data
+  +0x6FCB288 FILE=0x6FC8C88 29 88 01 A0 00 00 00 00 27 35 00 A0 00 00 00 00
+  +0x6FCB298 FILE=0x6FC8C98 2B 88 01 A0 00 00 00 00 2D 88 01 A0 00 00 00 00
+  +0x6FCB2A8 FILE=0x6FC8CA8 BD 26 01 A0 00 00 00 00 2F 88 01 A0 00 00 00 00
+  +0x6FCB2B8 FILE=0x6FC8CB8 77 2B 01 A0 00 00 00 00 31 88 01 A0 00 00 00 00
+  +0x6FCB2C8 FILE=0x6FC8CC8 15 26 01 A0 00 00 00 00 33 88 01 A0 00 00 00 00
+  +0x6FCB2D8 FILE=0x6FC8CD8 39 05 01 A0 00 00 00 00 15 88 01 A0 00 00 00 00
+  +0x6FCB2E8 FILE=0x6FC8CE8 17 88 01 A0 00 00 00 00 19 88 01 A0 00 00 00 00
+  +0x6FCB2F8 FILE=0x6FC8CF8 1B 88 01 A0 00 00 00 00 1D 88 01 A0 00 00 00 00
+  QWORD RVA=0x6FCB2A8 VALUE=0xA00126BD U32=2684430013 F32=-1.093954e-19
+  QWORD RVA=0x6FCB2B0 VALUE=0xA001882F U32=2684454959 F32=-1.097178e-19
+  QWORD RVA=0x6FCB2B8 VALUE=0xA0012B77 U32=2684431223 F32=-1.094111e-19
+  QWORD RVA=0x6FCB2C0 VALUE=0xA0018831 U32=2684454961 F32=-1.097179e-19
+  QWORD RVA=0x6FCB2C8 VALUE=0xA0012615 U32=2684429845 F32=-1.093933e-19
+  QWORD RVA=0x6FCB2D0 VALUE=0xA0018833 U32=2684454963 F32=-1.097179e-19
+SETFLOAT_CELL RVA=0x6FCB2B8 FILE=0x6FC8CB8 SECTION=.data
+  +0x6FCB298 FILE=0x6FC8C98 2B 88 01 A0 00 00 00 00 2D 88 01 A0 00 00 00 00
+  +0x6FCB2A8 FILE=0x6FC8CA8 BD 26 01 A0 00 00 00 00 2F 88 01 A0 00 00 00 00
+  +0x6FCB2B8 FILE=0x6FC8CB8 77 2B 01 A0 00 00 00 00 31 88 01 A0 00 00 00 00
+  +0x6FCB2C8 FILE=0x6FC8CC8 15 26 01 A0 00 00 00 00 33 88 01 A0 00 00 00 00
+  +0x6FCB2D8 FILE=0x6FC8CD8 39 05 01 A0 00 00 00 00 15 88 01 A0 00 00 00 00
+  +0x6FCB2E8 FILE=0x6FC8CE8 17 88 01 A0 00 00 00 00 19 88 01 A0 00 00 00 00
+  +0x6FCB2F8 FILE=0x6FC8CF8 1B 88 01 A0 00 00 00 00 1D 88 01 A0 00 00 00 00
+  +0x6FCB308 FILE=0x6FC8D08 1F 88 01 A0 00 00 00 00 21 88 01 A0 00 00 00 00
+  QWORD RVA=0x6FCB2B8 VALUE=0xA0012B77 U32=2684431223 F32=-1.094111e-19
+  QWORD RVA=0x6FCB2C0 VALUE=0xA0018831 U32=2684454961 F32=-1.097179e-19
+  QWORD RVA=0x6FCB2C8 VALUE=0xA0012615 U32=2684429845 F32=-1.093933e-19
+  QWORD RVA=0x6FCB2D0 VALUE=0xA0018833 U32=2684454963 F32=-1.097179e-19
+  QWORD RVA=0x6FCB2D8 VALUE=0xA0010539 U32=2684421433 F32=-1.092845e-19
+  QWORD RVA=0x6FCB2E0 VALUE=0xA0018815 U32=2684454933 F32=-1.097175e-19
+SETFLOAT_CELL RVA=0x6FCB2C8 FILE=0x6FC8CC8 SECTION=.data
+  +0x6FCB2A8 FILE=0x6FC8CA8 BD 26 01 A0 00 00 00 00 2F 88 01 A0 00 00 00 00
+  +0x6FCB2B8 FILE=0x6FC8CB8 77 2B 01 A0 00 00 00 00 31 88 01 A0 00 00 00 00
+  +0x6FCB2C8 FILE=0x6FC8CC8 15 26 01 A0 00 00 00 00 33 88 01 A0 00 00 00 00
+  +0x6FCB2D8 FILE=0x6FC8CD8 39 05 01 A0 00 00 00 00 15 88 01 A0 00 00 00 00
+  +0x6FCB2E8 FILE=0x6FC8CE8 17 88 01 A0 00 00 00 00 19 88 01 A0 00 00 00 00
+  +0x6FCB2F8 FILE=0x6FC8CF8 1B 88 01 A0 00 00 00 00 1D 88 01 A0 00 00 00 00
+  +0x6FCB308 FILE=0x6FC8D08 1F 88 01 A0 00 00 00 00 21 88 01 A0 00 00 00 00
+  +0x6FCB318 FILE=0x6FC8D18 23 88 01 A0 00 00 00 00 21 89 01 A0 00 00 00 00
+  QWORD RVA=0x6FCB2C8 VALUE=0xA0012615 U32=2684429845 F32=-1.093933e-19
+  QWORD RVA=0x6FCB2D0 VALUE=0xA0018833 U32=2684454963 F32=-1.097179e-19
+  QWORD RVA=0x6FCB2D8 VALUE=0xA0010539 U32=2684421433 F32=-1.092845e-19
+  QWORD RVA=0x6FCB2E0 VALUE=0xA0018815 U32=2684454933 F32=-1.097175e-19
+  QWORD RVA=0x6FCB2E8 VALUE=0xA0018817 U32=2684454935 F32=-1.097175e-19
+  QWORD RVA=0x6FCB2F0 VALUE=0xA0018819 U32=2684454937 F32=-1.097176e-19
+SETFLOAT_CELL RVA=0x6FCB2D8 FILE=0x6FC8CD8 SECTION=.data
+  +0x6FCB2B8 FILE=0x6FC8CB8 77 2B 01 A0 00 00 00 00 31 88 01 A0 00 00 00 00
+  +0x6FCB2C8 FILE=0x6FC8CC8 15 26 01 A0 00 00 00 00 33 88 01 A0 00 00 00 00
+  +0x6FCB2D8 FILE=0x6FC8CD8 39 05 01 A0 00 00 00 00 15 88 01 A0 00 00 00 00
+  +0x6FCB2E8 FILE=0x6FC8CE8 17 88 01 A0 00 00 00 00 19 88 01 A0 00 00 00 00
+  +0x6FCB2F8 FILE=0x6FC8CF8 1B 88 01 A0 00 00 00 00 1D 88 01 A0 00 00 00 00
+  +0x6FCB308 FILE=0x6FC8D08 1F 88 01 A0 00 00 00 00 21 88 01 A0 00 00 00 00
+  +0x6FCB318 FILE=0x6FC8D18 23 88 01 A0 00 00 00 00 21 89 01 A0 00 00 00 00
+  +0x6FCB328 FILE=0x6FC8D28 23 89 01 A0 00 00 00 00 25 89 01 A0 00 00 00 00
+  QWORD RVA=0x6FCB2D8 VALUE=0xA0010539 U32=2684421433 F32=-1.092845e-19
+  QWORD RVA=0x6FCB2E0 VALUE=0xA0018815 U32=2684454933 F32=-1.097175e-19
+  QWORD RVA=0x6FCB2E8 VALUE=0xA0018817 U32=2684454935 F32=-1.097175e-19
+  QWORD RVA=0x6FCB2F0 VALUE=0xA0018819 U32=2684454937 F32=-1.097176e-19
+  QWORD RVA=0x6FCB2F8 VALUE=0xA001881B U32=2684454939 F32=-1.097176e-19
+  QWORD RVA=0x6FCB300 VALUE=0xA001881D U32=2684454941 F32=-1.097176e-19
+
+[HASH CANDIDATES AGAINST ENCODED INPUT DWORDS - NOT PROVEN PROPERTY IDs]
+FULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=0
+LOW16_HASH_CANDIDATES_TO_INPUT_WORDS=0
+
+[ENCODED TOKEN VALUES - NOT FINAL PROPERTY IDs]
+VALUE=0xA0010539 DLL_OCCURRENCES=1 METADATA_OCCURRENCES=0
+  DLL_FILE=0x6FC8CD8 RVA=0x6FCB2D8 SECTION=.data
+VALUE=0xA0012615 DLL_OCCURRENCES=1 METADATA_OCCURRENCES=0
+  DLL_FILE=0x6FC8CC8 RVA=0x6FCB2C8 SECTION=.data
+VALUE=0xA00126BD DLL_OCCURRENCES=1 METADATA_OCCURRENCES=0
+  DLL_FILE=0x6FC8CA8 RVA=0x6FCB2A8 SECTION=.data
+VALUE=0xA0012B77 DLL_OCCURRENCES=1 METADATA_OCCURRENCES=0
+  DLL_FILE=0x6FC8CB8 RVA=0x6FCB2B8 SECTION=.data
+VALUE=0xA0012FE7 DLL_OCCURRENCES=1 METADATA_OCCURRENCES=0
+  DLL_FILE=0x6FC8C28 RVA=0x6FCB228 SECTION=.data
+
+[VEGETATION / GRASS SHADER REFLECTION]
+DECOMP_ROOT=E:\Aniimo_Lab\GitHubUpload\ResearchReports\ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=223 OBJECT=ComputeShader_VegetationCull_6726514711603263213
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=226 EXPECTED_NAME=VegetationCull
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=227 PEEK_NAME=VegetationCull
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=251 CB | name=$Globals | bytes=48 | params=[{"name":"_FadeCurve","type":0,"offset":0,"arraySize":2,"rowCount":1,"colCount":4},{"name":"_DensityScale","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1}]
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=253 CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_LodInfos","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"ar
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=257 CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=258 CB | name=$Globals | bytes=48 | params=[{"name":"_FadeCurve","type":0,"offset":0,"arraySize":2,"rowCount":1,"colCount":4},{"name":"_DensityScale","type":0,"offset":32,"arraySize":0,"rowCount":1,"colCount":1}]
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=260 CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_LodInfos","type":0,"offset":0,"arraySize":0,"rowCount":1,"colCount":4},{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"ar
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=264 CB | name=_VegetationCullCB | bytes=32 | params=[{"name":"_CullDistance","type":0,"offset":16,"arraySize":0,"rowCount":1,"colCount":1},{"name":"_LodCount","type":1,"offset":20,"arraySize":0,"rowCount":1,"colCount":1}]
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=265 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=4140 | sha256=61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=266 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=7444 | sha256=3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=267 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=9512 | sha256=ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=268 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=5928 | sha256=c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=269 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_005_variants_0_.kernels_4_.uniqueVariants_0_.code.bin | bytes=4140 | sha256=61964011af0361690996e60281ce11a377c9767d9b6142bfbe2f0dd769c462ef
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=270 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_006_variants_0_.kernels_5_.uniqueVariants_0_.code.bin | bytes=7444 | sha256=3ee14a47944ef81b62962998a4d30f6217a20c65924232e32e62ddd151a6b2cf
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=271 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_007_variants_0_.kernels_6_.uniqueVariants_0_.code.bin | bytes=9512 | sha256=ac3b7c3916fb2f8862c86adf4200900250a8051644b1116b3aed7426505b2b5c
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=272 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_008_variants_0_.kernels_7_.uniqueVariants_0_.code.bin | bytes=5928 | sha256=c2d047f1367d8dcb55be00f027c558d45e6a8b7c8bf155b741d1cd8e8e2c9a54
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=273 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_009_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=4344 | sha256=a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=274 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_010_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=5592 | sha256=c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=275 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_011_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=7136 | sha256=b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=276 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_012_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=4900 | sha256=30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=277 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_013_variants_1_.kernels_4_.uniqueVariants_0_.code.bin | bytes=4344 | sha256=a66d3b5b28e3959cbb7b7b395d6a3c39e4e025589286a4fdca0d7bcadffead7b
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=278 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_014_variants_1_.kernels_5_.uniqueVariants_0_.code.bin | bytes=5592 | sha256=c9c4301ba7c17a4ecda93973efe3787adfe323914ff9926ef1bf2321d0cfe89c
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=279 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_015_variants_1_.kernels_6_.uniqueVariants_0_.code.bin | bytes=7136 | sha256=b39a4b3aca7582529655025cef3e3a3320ad7c0d54cdf20e98f3b825428a8ee9
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=280 BINARY | BINARY/ComputeShader_VegetationCull_6726514711603263213_016_variants_1_.kernels_7_.uniqueVariants_0_.code.bin | bytes=4900 | sha256=30ca6baabdc4c0112a5a06fdfafe7002f815a02bf30097c8fbb4bdcf5d46e2fd
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=281 OBJECT_FOLDER=OBJECTS\ComputeShader_VegetationCull_6726514711603263213
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=292 OBJECT=ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=295 EXPECTED_NAME=SegmentGrassInstanceDataGenerator
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=296 PEEK_NAME=SegmentGrassInstanceDataGenerator
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=313 CB | name=$Globals | bytes=96 | params=[{"name":"WindDirection","type":0,"offset":80,"arraySize":0,"rowCount":1,"colCount":2},{"name":"WindStrength","type":0,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"GenerateCount","type":1,"offset":92,"arr
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=315 CB | name=$Globals | bytes=96 | params=[{"name":"WindDirection","type":0,"offset":80,"arraySize":0,"rowCount":1,"colCount":2},{"name":"WindStrength","type":0,"offset":88,"arraySize":0,"rowCount":1,"colCount":1},{"name":"GenerateCount","type":1,"offset":92,"arr
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=316 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin | bytes=1736 | sha256=98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=317 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin | bytes=624 | sha256=9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=318 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin | bytes=1736 | sha256=98bcd4fbdc7c8a637689fe31bd731367c4f931c012cc5c57e3a7f63c0f0a5dec
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=319 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin | bytes=624 | sha256=9cf36487c128594cf0b0572ed4f52cf3ed1c723c044346bc8d051500e8c70524
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=320 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin | bytes=3372 | sha256=2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=321 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin | bytes=2400 | sha256=5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=322 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin | bytes=3372 | sha256=2d1b3008047afd6f8f768e3014f507454dc6edd223b08d6d87af88f98ea56f84
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=323 BINARY | BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin | bytes=2400 | sha256=5c90c81d5c10a8641e1ccfd6137deb0c283ce1cca15788c355ae6fa19d2cc38b
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/00_REPORT.txt line=324 OBJECT_FOLDER=OBJECTS\ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/01_INDEX.csv line=3 allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab,6726514711603263213,ComputeShader,VegetationCull,VegetationCull,OK,107544,f8b50fd97a5349cedf6f4a58208e1bc9a50fbc37eff2f56d1b0446884b0f620a,16,16,OBJECTS\ComputeShader_VegetationCull_6726514711603263213
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/01_INDEX.csv line=4 allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab,-7323951062196972853,ComputeShader,SegmentGrassInstanceDataGenerator,SegmentGrassInstanceDataGenerator,OK,19036,aab6dd79d639e7aceb51f3da9f2e9e7429ad9123d189865082f184e287001ed2,8,8,OBJECTS\ComputeShader_Segm
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/inspect_targets.py line=31 6726514711603263213: ("ComputeShader", "VegetationCull"),
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/inspect_targets.py line=35 -7323951062196972853: ("ComputeShader", "SegmentGrassInstanceDataGenerator"),
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=192 name=_FoliageVoxel_VoxelBufferCount offset=4 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=192 name=_SpawnCount offset=8 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=192 name=_CurrentSpawnIndex offset=12 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=192 name=_XParticlesPlayRandomSeed offset=16 type=5 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=192 name=_ObjectTransform offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_Size offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassParticlesPerVoxel offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassPosNoise offset=36 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassDuration offset=56 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_VoxelCount offset=64 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[0].constantBuffers[2] buffer=$Globals bytes=32 name=_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount offset=0 type=5 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=192 name=_FoliageVoxel_VoxelBufferCount offset=4 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=192 name=_SpawnCount offset=8 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=192 name=_CurrentSpawnIndex offset=12 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=192 name=_XParticlesPlayRandomSeed offset=16 type=5 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=192 name=_ObjectTransform offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_Size offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassParticlesPerVoxel offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassPosNoise offset=36 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassDuration offset=56 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_VoxelCount offset=64 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/kernel_reflection.json variant_path=$.variants[1].constantBuffers[2] buffer=$Globals bytes=32 name=_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount offset=0 type=5 array=0
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=0 name=GenerateInstanceDataGlobal code_size=1736 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=1 name=GenerateInstanceDataPerFrame code_size=624 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=2 name=GenerateInstanceDataGlobal code_size=1736 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=3 name=GenerateInstanceDataPerFrame code_size=624 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=4 name=GenerateInstanceDataGlobal code_size=3372 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=5 name=GenerateInstanceDataPerFrame code_size=2400 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=6 name=GenerateInstanceDataGlobal code_size=3372 threads=[32, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json index=7 name=GenerateInstanceDataPerFrame code_size=2400 threads=[32, 1, 1]
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=OverallColor1 offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=OverallColor2 offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=ColorDither offset=28 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=WidthRange offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=BendRange offset=48 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=RotationRange offset=64 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=96 name=GenerateCount offset=92 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=$Globals bytes=96 name=WindDirection offset=80 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=$Globals bytes=96 name=WindStrength offset=88 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=$Globals bytes=96 name=GenerateCount offset=92 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=OverallColor1 offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=OverallColor2 offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=ColorDither offset=28 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=WidthRange offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=BendRange offset=48 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=RotationRange offset=64 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=96 name=GenerateCount offset=92 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=$Globals bytes=96 name=WindDirection offset=80 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=$Globals bytes=96 name=WindStrength offset=88 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=$Globals bytes=96 name=GenerateCount offset=92 type=1 array=0
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json line=187 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json line=218 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json line=281 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json line=312 "name": "GenerateCount",
+BINARY_TOKEN_HIT file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_original.raw.bin size=19036 tokens=GenerateCount,Grass
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=2 "m_Name": "SegmentGrassInstanceDataGenerator",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=45 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=104 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=163 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=222 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=299 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=329 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=382 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_005_variants_1_.kernels_0_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=441 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_006_variants_1_.kernels_1_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=500 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_007_variants_1_.kernels_2_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=559 "__binary_file": "BINARY/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853_008_variants_1_.kernels_3_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=636 "name": "GenerateCount",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json line=666 "name": "GenerateCount",
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=160 name=_FoliageVoxel_VoxelBufferCount offset=4 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=160 name=_MaxNumberOfParticles offset=148 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[0].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassDuration offset=56 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[0].constantBuffers[3] buffer=$Globals bytes=16 name=_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount offset=0 type=5 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=160 name=_FoliageVoxel_VoxelBufferCount offset=4 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=160 name=_MaxNumberOfParticles offset=148 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[1].constantBuffers[1] buffer=_XParticlesParameters bytes=80 name=_FoliageVoxel_GrassDuration offset=56 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Update_Grass_0_FoliageVoxelParticles_0_neg573603403298850898/kernel_reflection.json variant_path=$.variants[1].constantBuffers[3] buffer=$Globals bytes=16 name=_XP_Mega__FoliageVoxel_VoxelBuffer_MaxCount offset=0 type=5 array=0
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=0 name=Cull code_size=4140 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=1 name=FrustumCull code_size=7444 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=2 name=HiZFrustumCull code_size=9512 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=3 name=ShadowFrustumCull code_size=5928 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=4 name=Cull code_size=4140 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=5 name=FrustumCull code_size=7444 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=6 name=HiZFrustumCull code_size=9512 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=7 name=ShadowFrustumCull code_size=5928 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=8 name=Cull code_size=4344 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=9 name=FrustumCull code_size=5592 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=10 name=HiZFrustumCull code_size=7136 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=11 name=ShadowFrustumCull code_size=4900 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=12 name=Cull code_size=4344 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=13 name=FrustumCull code_size=5592 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=14 name=HiZFrustumCull code_size=7136 threads=[128, 1, 1]
+KERNEL file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json index=15 name=ShadowFrustumCull code_size=4900 threads=[128, 1, 1]
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=48 name=_FadeCurve offset=0 type=0 array=2
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[0] buffer=$Globals bytes=48 name=_DensityScale offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_LodInfos offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_CullDistance offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_LodCount offset=20 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[6] buffer=_VegetationCullCB bytes=32 name=_CullDistance offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[0].constantBuffers[6] buffer=_VegetationCullCB bytes=32 name=_LodCount offset=20 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=48 name=_FadeCurve offset=0 type=0 array=2
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[0] buffer=$Globals bytes=48 name=_DensityScale offset=32 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_LodInfos offset=0 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_CullDistance offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[2] buffer=_VegetationCullCB bytes=32 name=_LodCount offset=20 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[6] buffer=_VegetationCullCB bytes=32 name=_CullDistance offset=16 type=0 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json variant_path=$.variants[1].constantBuffers[6] buffer=_VegetationCullCB bytes=32 name=_LodCount offset=20 type=1 array=0
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=267 "name": "_FadeCurve",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=275 "name": "_DensityScale",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=325 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=329 "name": "_LodInfos",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=337 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=529 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=533 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=556 "name": "_FadeCurve",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=564 "name": "_DensityScale",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=614 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=618 "name": "_LodInfos",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=626 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=818 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json line=822 "name": "_CullDistance",
+BINARY_TOKEN_HIT file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_original.raw.bin size=107544 tokens=_DensityScale,_FadeCurve,VegetationCull
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=2 "m_Name": "VegetationCull",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=33 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=82 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_001_variants_0_.kernels_0_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=129 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=178 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_002_variants_0_.kernels_1_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=225 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=287 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_003_variants_0_.kernels_2_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=334 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=383 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_004_variants_0_.kernels_3_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=430 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=479 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_005_variants_0_.kernels_4_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=526 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=575 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_006_variants_0_.kernels_5_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=622 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=684 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_007_variants_0_.kernels_6_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=731 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=780 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_008_variants_0_.kernels_7_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=809 "name": "_FadeCurve",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=817 "name": "_DensityScale",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=865 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=869 "name": "_LodInfos",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=877 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1065 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1069 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1118 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1167 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_009_variants_1_.kernels_0_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1214 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1263 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_010_variants_1_.kernels_1_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1310 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1372 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_011_variants_1_.kernels_2_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1419 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1468 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_012_variants_1_.kernels_3_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1515 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1564 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_013_variants_1_.kernels_4_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1611 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1660 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_014_variants_1_.kernels_5_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1707 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1769 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_015_variants_1_.kernels_6_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1816 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1865 "__binary_file": "BINARY/ComputeShader_VegetationCull_6726514711603263213_016_variants_1_.kernels_7_.uniqueVariants_0_.code.bin",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1894 "name": "_FadeCurve",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1902 "name": "_DensityScale",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1950 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1954 "name": "_LodInfos",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=1962 "name": "_CullDistance",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=2150 "name": "_VegetationCullCB",
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json line=2154 "name": "_CullDistance",
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[0].constantBuffers[6] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[0].constantBuffers[14] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[0].constantBuffers[15] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[0].constantBuffers[16] buffer=$Globals bytes=128 name=VisibleCullDataCount offset=44 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[1].constantBuffers[6] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[1].constantBuffers[14] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[1].constantBuffers[15] buffer=$Globals bytes=128 name=CullCount offset=80 type=1 array=0
+CB_PARAM file=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationUtil_5565090540497225706/kernel_reflection.json variant_path=$.variants[1].constantBuffers[16] buffer=$Globals bytes=128 name=VisibleCullDataCount offset=44 type=1 array=0
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.asm.log line=9 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.asm
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.hlsl.log line=10 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v0_k0_u0_61964011af03.hlsl
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v1_k0_u0_a66d3b5b28e3.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v1_k0_u0_a66d3b5b28e3.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v1_k0_u0_a66d3b5b28e3.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\Cull_v1_k0_u0_a66d3b5b28e3.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FINAL_REPORT.txt line=1 ANIIMO VEGETATIONCULL DECOMPILATION
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FINAL_REPORT.txt line=29 OUTPUT=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\DECOMPILATION
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.asm.log line=9 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.asm
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.hlsl.log line=10 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v0_k1_u0_3ee14a47944e.hlsl
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v1_k1_u0_c9c4301ba7c1.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v1_k1_u0_c9c4301ba7c1.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v1_k1_u0_c9c4301ba7c1.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\FrustumCull_v1_k1_u0_c9c4301ba7c1.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm.log line=9 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl.log line=10 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v1_k2_u0_b39a4b3aca75.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v1_k2_u0_b39a4b3aca75.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v1_k2_u0_b39a4b3aca75.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\HiZFrustumCull_v1_k2_u0_b39a4b3aca75.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PACKAGE_MANIFEST.txt line=1 ANIIMO VEGETATIONCULL DECOMPILATION PACKAGE
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PACKAGE_MANIFEST.txt line=3 SOURCE=C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PACKAGE_MANIFEST.txt line=18 extract_vegetationcull.py | 2923 bytes | SHA256=1E4C987C1D1AF18E1FCBE645BB6D05211DA77D529285F25D82C660006CEBDE4F
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PUSH_REPORT.txt line=1 ANIIMO VEGETATIONCULL PACKAGE PUSH
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PUSH_REPORT.txt line=7 GITHUB_PATH=ResearchReports\ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PUSH_REPORT.txt line=8 URL=https://github.com/voidboys322-debug/Aniimo-Research/tree/main/ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm.log line=9 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl.log line=10 -> C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.asm.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.dxbc...
+TEXT_MATCH file=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.hlsl.log line=2 C:\Users\milto\Desktop\ANIIMO_VEGETATIONCULL_DXBC_20261222_174348\ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.dxbc...
+VegetationCull: $Globals has _FadeCurve offset 0 and _DensityScale offset 32; cbuffer size 48 bytes.
+VegetationCull: _VegetationCullCB includes _LodInfos offset 0, _CullDistance offset 16, _LodCount offset 20.
+SegmentGrassInstanceDataGenerator: $Globals includes GenerateCount offset 92; this is a separate instance-generation parameter, not automatically the same as VegetationCull density.
+ASSET_MATCHES=47 FILE=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json
+ASSET_MATCHES=14 FILE=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/kernel_reflection.json
+ASSET_MATCHES=13 FILE=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json
+ASSET_MATCHES=4 FILE=ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/kernel_reflection.json
+ASSET_MATCHES=3 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PACKAGE_MANIFEST.txt
+ASSET_MATCHES=3 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/PUSH_REPORT.txt
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.asm.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v0_k0_u0_61964011af03.hlsl.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FINAL_REPORT.txt
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.asm.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v0_k1_u0_3ee14a47944e.hlsl.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.asm.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v0_k2_u0_ac3b7c3916fb.hlsl.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.asm.log
+ASSET_MATCHES=2 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v0_k3_u0_c2d047f1367d.hlsl.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v1_k0_u0_a66d3b5b28e3.asm.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/Cull_v1_k0_u0_a66d3b5b28e3.hlsl.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v1_k1_u0_c9c4301ba7c1.asm.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/FrustumCull_v1_k1_u0_c9c4301ba7c1.hlsl.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v1_k2_u0_b39a4b3aca75.asm.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/HiZFrustumCull_v1_k2_u0_b39a4b3aca75.hlsl.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.asm.log
+ASSET_MATCHES=1 FILE=ResearchReports/ANIIMO_VEGETATIONCULL_DECOMPILATION_20261222_174433/ShadowFrustumCull_v1_k3_u0_30ca6baabdc4.hlsl.log
+
+[OPTIONAL PLAYER LOG MATCHES]
+PLAYER_LOG_PRESENT=True
+PLAYER_LOG_LINE=197 [4.6203][Log]|s_ShouldUseTerrainAstcGeminiCompatibility: False
+PLAYER_LOG_LINE=2183 [55.4753][Log]|[2026-12-22.18:30:44][info][2026-12-22 18:30:44.275462]	[info]	[PHONESTCORE_HOOK]	[0x1fb610e9390 connect to http://announcement-web.funplus.com:443/api/announce/detail]	[HttpClient.cpp:38(phonestcore::HttpClient::connect)]
+PLAYER_LOG_LINE=2287 [60.6177][Log]|[2026-12-22.18:30:49][info][2026-12-22 18:30:49.418439]	[info]	[PHONESTCORE_HOOK]	[0x1fb75c6b6c0 connect to http://announcement-web.funplus.com:443/api/announce/detail]	[HttpClient.cpp:38(phonestcore::HttpClient::connect)]
+
+[SEPARATE SYSTEMS - DO NOT CONFLATE]
+VegetationCull: shader constant-buffer parameter _DensityScale, $Globals byte offset 32, confirmed by V20 reflection report.
+Terrain detail density: Unity Terrain detail density APIs, separate from VegetationCull.
+SegmentGrassInstanceDataGenerator: separate compute shader instance-generation path; GenerateCount is not equivalent to VegetationCull._DensityScale.
+
+[INTERPRETATION LIMITS]
+The five caller-to-wrapper links and full-QWORD helper inputs are statically confirmed.
+Hash matches against either original DWORD are only candidates; final SetFloat nameID is the first helper's EAX return.
+A property name is confirmed only when a full ID mapping, call argument, and matching shader reflection/resource context agree.
+No game file was modified. All inputs were opened read-only.

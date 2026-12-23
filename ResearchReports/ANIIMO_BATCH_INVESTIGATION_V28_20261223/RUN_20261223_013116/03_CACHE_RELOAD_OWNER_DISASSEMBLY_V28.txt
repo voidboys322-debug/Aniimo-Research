@@ -1,0 +1,40 @@
+ANIIMO V28 CUSTOM RESOURCE CACHE / RELOAD OWNER TRACE (STATIC READ ONLY)
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+CUSTOM_TARGET_STRINGS=57
+CUSTOM_XREF_ROWS=1
+CUSTOM_XREF_OWNERS=1
+READ_ONLY=True
+
+
+OWNER=0x3089B0 END=0x308A26 SIZE=118 TARGET_XREFS=1
+  TARGET_XREF SITE=0x4 TARGET=0x70BC908 KIND=RIP_REFERENCE STRING="ClearCache"
+  003089B0 sub       rsp, 0x28
+  003089B4 mov       r11, qword ptr [rip + 0x70bc8fd]
+  003089BB mov       r8, rcx
+  003089BE add       rcx, 0x10
+  003089C2 mov       r10d, 1
+  003089C8 mov       qword ptr [rcx], rdx
+  003089CB shr       rcx, 0xc
+  003089CF and       ecx, 0x1fffff
+  003089D5 mov       r9d, ecx
+  003089D8 and       cl, 0x3f
+  003089DB shr       r9, 6
+  003089DF shl       r10, cl
+  003089E2 mov       rax, qword ptr [r11 + r9*8]
+  003089E6 test      r10, rax
+  003089E9 jne       0x1803089f0
+  003089EB lock or   qword ptr [r11 + r9*8], r10
+  003089F0 test      rdx, rdx
+  003089F3 je        0x180308a20
+  003089F5 mov       eax, dword ptr [rdx + 0x1c]
+  003089F8 xorps     xmm0, xmm0
+  003089FB mov       dword ptr [r8 + 0x18], eax
+  003089FF mov       dword ptr [r8 + 0x1c], 0xfffffffe
+  00308A07 movups    xmmword ptr [r8 + 0x20], xmm0
+  00308A0C movups    xmmword ptr [r8 + 0x30], xmm0
+  00308A11 movups    xmmword ptr [r8 + 0x40], xmm0
+  00308A16 movups    xmmword ptr [r8 + 0x50], xmm0
+  00308A1B add       rsp, 0x28
+  00308A1F ret       
+  00308A20 call      0x1804f9fb0
+  00308A25 int3      

@@ -1,0 +1,2 @@
+﻿target_rva,target_string,owner_rva,site_rva,xref_kind,mnemonic,operands,indirect_call_rva,call_register
+0x70bc908,ClearCache,0x3089b0,0x4,RIP_REFERENCE,mov,"r11, qword ptr [rip + 0x70bc8fd]",,

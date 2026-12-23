@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import ast, importlib.util, pathlib
+          import ast, importlib.util, pathlib, csv
           root = pathlib.Path(".")
           script = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/aniimo_v29_assetbundle_callgraph.py"
           source = script.read_text(encoding="utf-8")
@@ -54,7 +54,10 @@ jobs:
           assert 0x7662C0 in custom, "V28 ResLoad.UnloadAsset owner missing"
           assert any("ResLoad.UnloadAsset" in s for s in custom[0x7662C0]), "ResLoad unload log evidence missing"
           assert 0x121FC5E in custom, "V28 resource-manager Lua registration owner missing"
-          assert mod.VEGETATION_OWNERS.issubset(set(mod.VEGETATION_OWNERS))
+          v26 = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V26_20261223/RUN_20261223_005909/02_SEMANTIC_STRING_NATIVE_XREFS_V26.csv"
+          with v26.open(encoding="utf-8-sig", newline="") as f:
+              v26_owners = {int(row[2], 16) for row in csv.reader(f) if len(row) > 3 and row[2].startswith("0x")}
+          assert mod.VEGETATION_OWNERS.issubset(v26_owners), "One or more V26 vegetation owners missing"
           assert "if len(sys.argv)!=6" in source, "V29 CLI argument guard mismatch"
           print("PYTHON_SYNTAX_AND_COMPILE=PASS")
           print(f"V28_API_METHOD_LABELS={len(found_api)} EXPECTED={len(expected_api)}")

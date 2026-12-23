@@ -126,7 +126,7 @@ def main():
         a=u32(mm,ex+i*12);b=u32(mm,ex+i*12+4)
         if b>a and b-a<=0x20000:
             funcs.append((a,b,rf(a)))
-    funcs.sort();starts=[x[0] for x in funcs]
+    funcs.sort();starts=[x[0] for x in funcs];func_by_start={x[0]:x for x in funcs}
     if len(funcs)<300000:raise SystemExit("FUNCTION_TABLE_INCOMPLETE="+str(len(funcs)))
 
     # Targets include direct .data StringLiteral cells and .rdata pointer slots that point to them.
@@ -185,7 +185,7 @@ def main():
     owner_strings=collections.defaultdict(set);owner_apis=collections.defaultdict(set)
     string_xrefs=[];api_xrefs=[]
     for h in hits:
-        target,owner,fb,fe,site,mn,ops,kind,oi=h
+        target,owner,fe,site,mn,ops,kind,oi=h
         for tag,val in target_labels.get(target,()):
             if tag=="STRING_CELL":
                 st=strings.get(val)
@@ -245,23 +245,26 @@ def main():
     outl+=["","[OWNER DISASSEMBLY: SEMANTIC STRING OR COMPUTE-SHADER CONNECTION]"]
     owner_list=sorted(candidate_owners,key=lambda o:(0 if o in joint else 1 if o in semantic_owners else 2,o))[:MAX_OWNER_DISASM]
     for owner in owner_list:
-        fn=next((x for x in funcs if x[0]==owner),None)
+        fn=func_by_start.get(owner)
         if not fn:continue
         a,b,off=fn
         ownstr=sorted(owner_strings.get(owner,set()),key=lambda x:(x[0],x[1]))
         ownapi=sorted(owner_apis.get(owner,set()),key=lambda x:(x[0],x[1]))
         ownhits=byowner.get(owner,[])
-        outl.append("\nOWNER=0x%X END=0x%X XREFS=%d SEMANTIC_STRINGS=%d COMPUTE_API_REFS=%d JOINT=%s"%(owner,b,len(ownhits),sum(1 for _,s in ownstr if semantic.search(s)),len(ownapi),owner in joint))
+        owner_lines=[]
+        owner_lines.append("\nOWNER=0x%X END=0x%X XREFS=%d SEMANTIC_STRINGS=%d COMPUTE_API_REFS=%d JOINT=%s"%(owner,b,len(ownhits),sum(1 for _,s in ownstr if semantic.search(s)),len(ownapi),owner in joint))
         for cell,st in ownstr:
-            if semantic.search(st):outl.append("  STRING_CELL=0x%X STRING=%s"%(cell,json.dumps(st,ensure_ascii=False)))
-        for tr,tag,val in ownapi:outl.append("  API_TARGET=0x%X TYPE=%s LABEL=%s"%(tr,tag,val))
+            if semantic.search(st):owner_lines.append("  STRING_CELL=0x%X STRING=%s"%(cell,json.dumps(st,ensure_ascii=False)))
+        for tr,tag,val in ownapi:owner_lines.append("  API_TARGET=0x%X TYPE=%s LABEL=%s"%(tr,tag,val))
         if off is not None:
             md=Cs(CS_ARCH_X86,CS_MODE_64)
             for ins in md.disasm(mm[off:off+b-a],base+a):
-                outl.append("  %08X %-9s %s"%(ins.address-base,ins.mnemonic,ins.op_str))
-        if sum(len(x)+1 for x in outl)>MAX_REPORT_BYTES:
+                owner_lines.append("  %08X %-9s %s"%(ins.address-base,ins.mnemonic,ins.op_str))
+        owner_bytes=sum(len(x)+1 for x in owner_lines)
+        if sum(len(x)+1 for x in outl)+owner_bytes>MAX_REPORT_BYTES:
             outl.append("REPORT_TRUNCATED_AT_MAX_OWNER_DISASM_BYTES")
             break
+        outl.extend(owner_lines)
     with open(rp,"w",encoding="utf-8") as rfout:rfout.write("\n".join(outl)+"\n")
 
     summary=os.path.join(out,"SUMMARY.txt")

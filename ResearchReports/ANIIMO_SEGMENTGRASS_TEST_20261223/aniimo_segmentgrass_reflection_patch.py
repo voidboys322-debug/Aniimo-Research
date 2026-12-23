@@ -1,251 +1,142 @@
 #!/usr/bin/env python3
-"""Experimental, reversible SegmentGrass ComputeShader reflection patch.
+"""Prepare and reload-validate three targeted Aniimo vegetation shader bundles.
 
-The experiment renames the four serialized GenerateCount reflection entries to
-DisabledCount while preserving their cbuffer layout and shader bytecode. The
-hypothesis is that the game's SetInt(PropertyToID("GenerateCount"), ...) calls
-will no longer match the ComputeShader reflection entry, leaving the integer
-uniform at its zero-initialized value and suppressing SegmentGrass generation.
-
-This is not a proven engine behavior. The tool writes a separate output bundle;
-the PowerShell wrapper performs the backed-up installation only after reload
-validation succeeds.
+This script writes only staged outputs. The PowerShell wrapper replaces live
+bundles only after all outputs have passed reload validation.
 """
 from __future__ import annotations
-
-import argparse
-import copy
-import hashlib
-import json
-import sys
+import argparse, copy, hashlib, json, sys
 from pathlib import Path
 from typing import Any
 
-TARGET_SHADER_NAME = "SegmentGrassInstanceDataGenerator"
-OLD_PARAMETER_NAME = "GenerateCount"
-NEW_PARAMETER_NAME = "DisabledCount"
-EXPECTED_BUNDLE_SHA256 = "018474cbda8f739078aa1a653b8746f215b365e197266c9d7bb52e75567480bc"
-EXPECTED_BUNDLE_SIZE = 763178
-EXPECTED_RENAMES = 4
-MAX_OUTPUT_BYTES = 100_000_000
+MAX_FILE_BYTES = 100_000_000
+SPECS = [
+ {"file":"allshaders_cs_r_0f31810f2733bb60e95915dd855746c0.uab","size":763178,"sha256":"018474cbda8f739078aa1a653b8746f215b365e197266c9d7bb52e75567480bc","shader":"SegmentGrassInstanceDataGenerator","old":"GenerateCount","new":"DisabledCount","buffer":"$Globals","offset":92,"type":1,"count":4},
+ {"file":"allshaders_cs_l_5c1dae35c80aa8e779cddece14c41dd9.uab","size":624506,"sha256":"a4a8946494236540f49d553e53df01aaebb518a9022c5812925d7fd456989283","shader":"VegetationCull","old":"_DensityScale","new":"_DensityScale_DISABLED","buffer":"$Globals","offset":32,"type":0,"count":2},
+ {"file":"allshaders_cs_0_50681c9c1ea5fe7f0f5b5d5b16dbbdce.uab","size":1140988,"sha256":"2b6fc663f8b412cd318d0dfd1b247420efacd93ecb9339b0193faa15a1ac3d5a","shader":"Initialize_Grass_0_FoliageVoxelParticles_0","old":"_FoliageVoxel_GrassParticlesPerVoxel","new":"_FoliageVoxel_GrassParticlesPerVoxel_DISABLED","buffer":"_XParticlesParameters","offset":32,"type":0,"count":2},
+]
 
+def walk(tree):
+    for vi,v in enumerate(tree.get("variants",[])):
+        for bi,cb in enumerate(v.get("constantBuffers",[])):
+            for pi,p in enumerate(cb.get("params",[])):
+                yield vi,bi,pi,cb,p
 
-def sha256_bytes(data: bytes) -> str:
-    return hashlib.sha256(data).hexdigest()
+def count_name(tree,name):
+    return sum(1 for *_x,p in walk(tree) if p.get("name")==name)
 
+def transform(tree,spec):
+    if tree.get("m_Name") != spec["shader"]:
+        raise ValueError(f"{spec['file']}: expected {spec['shader']}, got {tree.get('m_Name')!r}")
+    out=copy.deepcopy(tree); n=0
+    for _vi,_bi,_pi,cb,p in walk(out):
+        if p.get("name") != spec["old"]: continue
+        if cb.get("name") != spec["buffer"] or p.get("offset") != spec["offset"] or p.get("type") != spec["type"]:
+            raise ValueError(f"{spec['shader']}: parameter layout changed; refusing patch")
+        p["name"]=spec["new"]; n+=1
+    if n != spec["count"] or count_name(out,spec["old"]) != 0 or count_name(out,spec["new"]) != n:
+        raise ValueError(f"{spec['shader']}: expected {spec['count']} names, transformed {n}")
+    return out,n
 
-def walk_parameters(tree: dict[str, Any]):
-    for variant_index, variant in enumerate(tree.get("variants", [])):
-        for buffer_index, cbuffer in enumerate(variant.get("constantBuffers", [])):
-            for parameter_index, parameter in enumerate(cbuffer.get("params", [])):
-                yield variant_index, buffer_index, parameter_index, cbuffer, parameter
-
-
-def count_parameter(tree: dict[str, Any], name: str) -> int:
-    return sum(1 for *_prefix, parameter in walk_parameters(tree)
-               if parameter.get("name") == name)
-
-
-def rename_generate_count(tree: dict[str, Any]) -> tuple[dict[str, Any], int]:
-    """Return a copied typetree with exactly four targeted property names changed."""
-    if tree.get("m_Name") != TARGET_SHADER_NAME:
-        raise ValueError(
-            f"Unexpected ComputeShader name: {tree.get('m_Name')!r}"
-        )
-
-    patched = copy.deepcopy(tree)
-    found = 0
-    locations = []
-
-    for variant_index, buffer_index, parameter_index, cbuffer, parameter in walk_parameters(patched):
-        if parameter.get("name") != OLD_PARAMETER_NAME:
-            continue
-        if cbuffer.get("name") != "$Globals":
-            raise ValueError("GenerateCount appeared outside the expected $Globals buffer")
-        if parameter.get("offset") != 92 or parameter.get("type") != 1:
-            raise ValueError(
-                "GenerateCount layout changed: expected int32 at cbuffer byte offset 92"
-            )
-        parameter["name"] = NEW_PARAMETER_NAME
-        found += 1
-        locations.append((variant_index, buffer_index, parameter_index))
-
-    if found != EXPECTED_RENAMES:
-        raise ValueError(
-            f"Expected {EXPECTED_RENAMES} GenerateCount entries, found {found}; "
-            "refusing to patch an unexpected game build."
-        )
-    if count_parameter(patched, OLD_PARAMETER_NAME) != 0:
-        raise ValueError("Original GenerateCount names remain after patch")
-    if count_parameter(patched, NEW_PARAMETER_NAME) != EXPECTED_RENAMES:
-        raise ValueError("Patched parameter count does not match expectation")
-
-    return patched, found
-
-
-def summarize_code_hashes(tree: dict[str, Any]) -> list[str]:
-    """Hash bytecode blobs when UnityPy exposes them as bytes-like objects."""
-    hashes: list[str] = []
-    for variant in tree.get("variants", []):
-        for kernel in variant.get("kernels", []):
-            for unique in kernel.get("uniqueVariants", []):
-                code = unique.get("code")
-                if isinstance(code, (bytes, bytearray, memoryview)):
-                    hashes.append(sha256_bytes(bytes(code)))
-    return hashes
-
-
-def self_test(fixture: Path) -> None:
-    original = json.loads(fixture.read_text(encoding="utf-8"))
-    patched, found = rename_generate_count(original)
-
-    assert found == 4
-    assert count_parameter(original, OLD_PARAMETER_NAME) == 4
-    assert count_parameter(original, NEW_PARAMETER_NAME) == 0
-    assert count_parameter(patched, OLD_PARAMETER_NAME) == 0
-    assert count_parameter(patched, NEW_PARAMETER_NAME) == 4
-
-    # Reverting only the four changed labels must reproduce the exact fixture.
-    reverted = copy.deepcopy(patched)
-    for _vi, _bi, _pi, _cb, parameter in walk_parameters(reverted):
-        if parameter.get("name") == NEW_PARAMETER_NAME:
-            parameter["name"] = OLD_PARAMETER_NAME
-    assert reverted == original, "The transformation changed fields beyond the four names"
-
-    try:
-        from importlib.metadata import version
-        unitypy_version = version("UnityPy")
-    except Exception:
-        unitypy_version = "not-installed"
-    if unitypy_version != "1.25.4":
-        raise RuntimeError(
-            f"Expected UnityPy 1.25.4 for this experiment; found {unitypy_version}"
-        )
-
-    print("SELF_TEST=PASS")
-    print(f"UNITYPY_VERSION={unitypy_version}")
-    print(f"REFLECTION_RENAMES={found}")
-    print("CBUFFER_OFFSET=92")
-    print("CBUFFER_TYPE=int32")
-    print("NON_TARGET_FIELDS_CHANGED=0")
-    print("PATCH_HYPOTHESIS=UNVERIFIED_UNTIL_IN_GAME_TEST")
-
-
-def find_shader(environment: Any):
-    matches = []
-    for obj in environment.objects:
+def find_shader(env,name):
+    matches=[]
+    for obj in env.objects:
         try:
-            if obj.type.name == "ComputeShader" and obj.peek_name() == TARGET_SHADER_NAME:
-                matches.append(obj)
-        except Exception:
-            continue
-    if len(matches) != 1:
-        raise RuntimeError(
-            f"Expected exactly one {TARGET_SHADER_NAME} ComputeShader; found {len(matches)}"
-        )
+            if obj.type.name=="ComputeShader" and obj.peek_name()==name: matches.append(obj)
+        except Exception: pass
+    if len(matches)!=1: raise RuntimeError(f"{name}: expected one shader object, found {len(matches)}")
     return matches[0]
 
+def reverse(tree,spec):
+    out=copy.deepcopy(tree)
+    for *_x,p in walk(out):
+        if p.get("name")==spec["new"]: p["name"]=spec["old"]
+    return out
 
-def patch_bundle(source: Path, output: Path) -> None:
+def self_test(root):
+    from importlib.metadata import version
+    uv=version("UnityPy")
+    if uv!="1.25.4": raise RuntimeError(f"Expected UnityPy 1.25.4, got {uv}")
+    fixtures=[
+      "ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_SegmentGrassInstanceDataGenerator_neg7323951062196972853/object_typetree.json",
+      "ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_VegetationCull_6726514711603263213/object_typetree.json",
+      "ResearchReports/ANIIMO_VEGETATION_TARGET_DUMP_20261222_160722/OBJECTS/ComputeShader_Initialize_Grass_0_FoliageVoxelParticles_0_5450669085432269151/object_typetree.json",
+    ]
+    for spec,rel in zip(SPECS,fixtures):
+        original=json.loads((root/rel).read_text(encoding="utf-8"))
+        changed,n=transform(original,spec)
+        assert n==spec["count"] and reverse(changed,spec)==original
+        print(f"SELF_TEST=PASS SHADER={spec['shader']} RENAMES={n}")
+    print(f"UNITYPY_VERSION={uv}")
+    print("NON_TARGET_FIELDS_CHANGED=0")
+    print("STATIC_FIXTURES=3/3 PASS")
+    print("RUNTIME_EFFECT=UNVERIFIED_UNTIL_IN_GAME_TEST")
+
+def patch_one(source,out,spec,UnityPy):
+    if not source.is_file(): raise FileNotFoundError(source)
+    raw=source.read_bytes()
+    if len(raw)!=spec["size"] or hashlib.sha256(raw).hexdigest()!=spec["sha256"]:
+        raise RuntimeError(f"{source.name}: source size/hash differs from researched build; refusing")
+    env=UnityPy.load(raw)
+    bundle=getattr(env,"file",None)
+    if bundle is None or not hasattr(bundle,"save"): raise RuntimeError(f"{source.name}: no writable Unity bundle")
+    if getattr(bundle,"decryptor",None) is not None: raise RuntimeError(f"{source.name}: encrypted bundle; refusing")
+    shader=find_shader(env,spec["shader"])
+    original=shader.parse_as_dict()
+    changed,n=transform(original,spec)
+    shader.patch(changed)
+    payload=bytes(bundle.save(packer="original"))
+    if not payload or len(payload)>MAX_FILE_BYTES: raise RuntimeError(f"{source.name}: invalid output size")
+    out.parent.mkdir(parents=True,exist_ok=True); out.write_bytes(payload)
+    check=UnityPy.load(payload)
+    check_tree=find_shader(check,spec["shader"]).parse_as_dict()
+    if count_name(check_tree,spec["old"])!=0 or count_name(check_tree,spec["new"])!=n or reverse(check_tree,spec)!=original:
+        out.unlink(missing_ok=True)
+        raise RuntimeError(f"{source.name}: reload verification failed or non-target fields changed")
+    return {"file":spec["file"],"output":str(out),"source_sha256":hashlib.sha256(raw).hexdigest(),
+            "patched_sha256":hashlib.sha256(payload).hexdigest(),"source_bytes":len(raw),
+            "patched_bytes":len(payload),"shader":spec["shader"],"renames":n,"reload":"PASS"}
+
+def prepare(game_root,stage):
+    import UnityPy
+    from importlib.metadata import version
+    uv=version("UnityPy")
+    if uv!="1.25.4": raise RuntimeError(f"Expected UnityPy 1.25.4, got {uv}")
+    package=game_root/"Aniimo_Data/StreamingAssets/cvs/res/uab/win/DefaultPackage"
+    if not package.is_dir(): raise FileNotFoundError(package)
+    results=[]
     try:
-        import UnityPy
-    except Exception as exc:
-        raise RuntimeError(
-            "UnityPy is unavailable. Install it with: python -m pip install UnityPy==1.25.4"
-        ) from exc
+        for spec in SPECS:
+            result=patch_one(package/spec["file"],stage/spec["file"],spec,UnityPy)
+            results.append(result)
+            print(f"PREPARED={result['file']} SHA256={result['patched_sha256']} BYTES={result['patched_bytes']} RENAMES={result['renames']} RELOAD=PASS")
+    except Exception:
+        for item in results:
+            try: Path(item["output"]).unlink(missing_ok=True)
+            except Exception: pass
+        raise
+    report={"unitypy_version":uv,"package":str(package),"bundles":results,
+            "all_reload_validations_pass":len(results)==3 and all(x["reload"]=="PASS" for x in results),
+            "live_game_files_modified":False,"runtime_effect":"UNVERIFIED_UNTIL_IN_GAME_TEST"}
+    (stage/"PREPARE_REPORT.json").write_text(json.dumps(report,indent=2),encoding="utf-8")
+    print("ALL_THREE_BUNDLES=READY")
+    print("LIVE_GAME_FILES_MODIFIED=False")
 
-    source = source.resolve()
-    output = output.resolve()
-
-    if not source.is_file():
-        raise FileNotFoundError(source)
-    if source.stat().st_size != EXPECTED_BUNDLE_SIZE:
-        raise RuntimeError(
-            f"Unexpected bundle size {source.stat().st_size}; expected {EXPECTED_BUNDLE_SIZE}. "
-            "The game may have updated. No output was written."
-        )
-
-    actual_sha = hashlib.sha256(source.read_bytes()).hexdigest()
-    if actual_sha.lower() != EXPECTED_BUNDLE_SHA256:
-        raise RuntimeError(
-            f"Unexpected source SHA-256: {actual_sha}. "
-            "Expected {EXPECTED_BUNDLE_SHA256}. No output was written."
-        )
-
-    environment = UnityPy.load(str(source))
-    shader = find_shader(environment)
-    original_tree = shader.parse_as_dict()
-    original_code_hashes = summarize_code_hashes(original_tree)
-    patched_tree, rename_count = rename_generate_count(original_tree)
-
-    # Only the serialized parameter labels are altered; shader bytecode is not edited.
-    shader.patch(patched_tree)
-
-    bundle_file = getattr(environment, "file", None)
-    if bundle_file is None or not hasattr(bundle_file, "save"):
-        raise RuntimeError("UnityPy did not expose a writable root bundle file")
-
-    payload = bytes(bundle_file.save())
-    if not payload or len(payload) > MAX_OUTPUT_BYTES:
-        raise RuntimeError(f"Invalid output bundle size: {len(payload)}")
-
-    output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_bytes(payload)
-
-    # Re-open the exact output before it is allowed to replace the live game file.
-    check_environment = UnityPy.load(str(output))
-    check_shader = find_shader(check_environment)
-    check_tree = check_shader.parse_as_dict()
-
-    old_count = count_parameter(check_tree, OLD_PARAMETER_NAME)
-    new_count = count_parameter(check_tree, NEW_PARAMETER_NAME)
-    if old_count != 0 or new_count != EXPECTED_RENAMES:
-        output.unlink(missing_ok=True)
-        raise RuntimeError(
-            f"Reload validation failed: GenerateCount={old_count}, "
-            f"DisabledCount={new_count}. Output removed."
-        )
-
-    new_code_hashes = summarize_code_hashes(check_tree)
-    if original_code_hashes and new_code_hashes and original_code_hashes != new_code_hashes:
-        output.unlink(missing_ok=True)
-        raise RuntimeError("Shader bytecode changed unexpectedly. Output removed.")
-
-    print("BUNDLE_PATCH=PASS")
-    print(f"UNITYPY_VERSION={getattr(UnityPy, '__version__', '1.25.4')}")
-    print(f"SOURCE_SHA256={actual_sha}")
-    print(f"OUTPUT_SHA256={hashlib.sha256(payload).hexdigest()}")
-    print(f"OUTPUT_BYTES={len(payload)}")
-    print(f"SHADER={TARGET_SHADER_NAME}")
-    print(f"PARAMETER_RENAMES={rename_count}")
-    print(f"RELOAD_VALIDATION=PASS")
-    print(f"BYTECODE_HASH_CHECK={'PASS' if original_code_hashes and new_code_hashes else 'NOT_EXPOSED_BY_TYPETREE'}")
-    print("GAME_FILE_MODIFIED_BY_PYTHON=False")
-    print("PATCH_HYPOTHESIS=UNVERIFIED_UNTIL_IN_GAME_TEST")
-
-
-def main() -> int:
-    parser = argparse.ArgumentParser()
-    parser.add_argument("--self-test", action="store_true")
-    parser.add_argument("--fixture", type=Path)
-    parser.add_argument("--input", type=Path)
-    parser.add_argument("--output", type=Path)
-    args = parser.parse_args()
-
+def main():
+    ap=argparse.ArgumentParser()
+    ap.add_argument("--self-test",action="store_true")
+    ap.add_argument("--fixture-root",type=Path,default=Path("."))
+    ap.add_argument("--prepare",action="store_true")
+    ap.add_argument("--game-root",type=Path)
+    ap.add_argument("--stage",type=Path)
+    a=ap.parse_args()
     try:
-        if args.self_test:
-            if not args.fixture:
-                parser.error("--self-test requires --fixture")
-            self_test(args.fixture)
-            return 0
-        if not args.input or not args.output:
-            parser.error("actual patch requires --input and --output")
-        patch_bundle(args.input, args.output)
-        return 0
-    except Exception as exc:
-        print(f"ERROR={type(exc).__name__}: {exc}", file=sys.stderr)
-        return 2
+        if a.self_test: self_test(a.fixture_root); return 0
+        if a.prepare:
+            if not a.game_root or not a.stage: ap.error("--prepare needs --game-root and --stage")
+            prepare(a.game_root,a.stage); return 0
+        ap.error("select --self-test or --prepare")
+    except Exception as e:
+        print(f"ERROR={type(e).__name__}: {e}",file=sys.stderr); return 2
 
-
-if __name__ == "__main__":
-    raise SystemExit(main())
+if __name__=="__main__": raise SystemExit(main())

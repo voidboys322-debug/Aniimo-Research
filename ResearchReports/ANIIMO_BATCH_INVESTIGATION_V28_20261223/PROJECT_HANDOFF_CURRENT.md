@@ -43,7 +43,7 @@ Determine how to make Aniimo release already-loaded vegetation/terrain resources
 - Key owners: `0x1EC5480` culling/property identifiers; `0x1ECCD30` instance/index/transform buffers; `0x1EE4BD0` leaf AABB/sort/group compression; `0x1F0AB20` SegmentGrass instance buffers and GenerateCount; `0x52994D0` vegetation scaling distance/maximum scale.
 - V27 established that owner `0x1F0AB20` resolves `Shader.PropertyToID(System.String)` for grass-related property names. This is property-ID initialization, not proof of ComputeShader setter invocation. The cached pointer at `0x73CA048` must not be misclassified as a ComputeShader call.
 - V27 found five direct calls to wrapper `0x4451050`, all in `0x1C49BE0`; their strings are EXR/tone-mapping properties, not vegetation.
-- V28 initial zero resolver counts were caused by incorrect Capstone decode base address. The source was patched and then validated by an automated Python 3.11 GitHub Actions run (`51249677390`), which passed `ast.parse` and `compile` on the exact committed analyzer. The same CI run confirmed two real resolver calls in anchor owner `0x8799C0` and four direct V26 RIP_READ references for the terrain/VT labels. Full binary analysis is still pending. See `V28_PRE_EXECUTION_VALIDATION_20261223.txt`.
+- V28 initial zero resolver counts were caused by an incorrect Capstone decode base address. The corrected analyzer passed Python 3.11 CI (`51249677390`) and the full local scan completed in `RUN_20261223_014602`: 54,892 resolver sites, 4,897 signatures/cache cells, 109,597 cache-reference rows, 50 custom cache/reload string xrefs in 30 owners, and zero decode errors. The result was reread from GitHub and summarized in `V28_RESULT_REVIEW_20261223.md`. The strongest vegetation compute path is owner `0x1EE4BD0` (FindKernel / SetInt / SetVector_Injected / Dispatch for `GroupInstanceCompress`, `SortInstanceCompress`, `GenerateLeafAABBCompress`).
 
 ### Virtual texture and cache strings
 
@@ -61,15 +61,15 @@ Determine how to make Aniimo release already-loaded vegetation/terrain resources
 - CI workflow: `.github/workflows/aniimo-v28-validation.yml`; latest workflow blob SHA `b0ef759d29e2f57f9a97be125046125609918f60`.
 - Validation report: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/V28_PRE_EXECUTION_VALIDATION_20261223.txt`.
 - Static evidence tests passed: V25 target strings 4/4; V26 native RIP_READ xrefs 4/4; V27 resolver calls in owner `0x8799C0` exactly 2.
-- The latest full V28 scan output has **not** yet been received. Earlier local runs failed on indentation at lines 216 and 236; both fixes are now covered by CI syntax validation.
+- Latest full scan: `RUN_20261223_014602`; summary and detailed outputs are in the repository. Review: `V28_RESULT_REVIEW_20261223.md`.
 - The analyzer/runner are unchanged by the CI/docs additions. The local runner performs a fast-forward sync, hash-checks GameAssembly.dll, parses Python syntax again, executes the scan, commits reports, pushes, and verifies local/remote hashes.
 
 ## Next actions (perform in one batch where possible)
 
-1. Have the user run the existing V28 runner exactly once from the local clone; it automatically fast-forwards from `origin/main`, checks the binary hash, syntax-checks Python 3.11, analyzes, publishes reports, and verifies local/remote commit hashes.
-2. Read the newly published V28 `SUMMARY.txt`, `01_ICALL_SIGNATURE_AND_CACHE_MAP_V28.txt`, `02_VEGETATION_ICALL_AND_CACHE_USAGE_V28.txt`, `03_CACHE_RELOAD_OWNER_DISASSEMBLY_V28.txt`, `07_CACHE_RELOAD_TARGET_SUMMARY_V28.txt`, and CSV files directly from `main`.
-3. Prioritize native callers and indirect invocation sites for unload/load/cache methods. Classify each path as in-memory release, asset reload, cache-policy mutation, or persistent disk mutation. Identify narrow safe reload options; do not execute them.
-4. Keep the user's central requirement: reload modified existing files without deleting them or persistent cache contents.
+1. Run the V29 focused call-graph runner from the local clone. It scans exact API method bodies, direct callers, RIP references, and `.rdata`/`.data` method-pointer slots in the fingerprinted GameAssembly.dll.
+2. Read all V29 reports from `main`; distinguish direct calls from pointer references and method-table entries.
+3. Determine whether any caller chain connects vegetation/terrain loading to AssetBundle unload/reload or Resources unload. Do not infer a chain if no direct evidence exists.
+4. Preserve the requirement: reload edited existing assets without deleting original files or persistent disk caches. Do not execute unload/reload calls.
 
 ## User workflow preferences
 

@@ -26,7 +26,6 @@ WRAPPERS = {
   0x4507960:"Vegetation culling wrapper 5",
   0x43F87B0:"terrainDetailDensityScale setter wrapper",
   0x43F8760:"terrainDetailDensityScale getter wrapper",
-  0x4509140:"Terrain detail object density wrapper"
 }
 INTEREST = re.compile(r"segmentgrass|generatecount|vegetationvisibility|vegetationcull|vegetationnew|vegetationdensity|densityscale|foliage|grass|plantspawn|leaf|culldistance|homegrass|m_enablevegetation|setvegetationshow|setvegetationvisible|instancebuffer|instancecount|densitymap", re.I)
 API_RE = re.compile(r"ComputeShader::(SetFloat|SetInt|SetFloatArray|SetVector|SetTexture|Internal_SetBuffer|Internal_SetGraphicsBuffer|Dispatch|FindKernel|GetKernelThreadGroupSizes)|QualitySettings::(set_softVegetation|set_terrainDetailDensityScale|set_terrainDetailDistance)|Terrain::set_detailObjectDensity|TerrainData::set_detailObjectDensity|VegetationMultiDraw::|ScheduleVegetationCullingJob", re.I)

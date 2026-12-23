@@ -175,7 +175,7 @@ def main():
   rdx_rva=mem_rva(rdx_def,rdx_def.operands[1]) if rdx_def and len(rdx_def.operands)>1 else None
   rdx_file=rva_to_file(rdx_rva) if rdx_rva is not None else None
   qword=u64(data,rdx_file) if rdx_file is not None and rdx_file+8<=len(data) else None
-  prop_id=(qword&0xffffffff) if qword is not None else None
+  low_word=(qword&0xffffffff) if qword is not None else None
   aux=(qword>>32) if qword is not None else None
   xmm_src="UNKNOWN"; xmm_rva=None; xmm_file=None; xmm_bytes=b""
   if xmm_def and len(xmm_def.operands)>1:
@@ -191,11 +191,11 @@ def main():
    elif src.type==X86_OP_IMM: xmm_src="IMMEDIATE=0x%X"%src.imm
    else: xmm_src=xmm_def.op_str
   call_records.append({"ordinal":ordinal,"site":ins_rva(call),"rdx_def":rdx_def,"rdx_site":ins_rva(rdx_def) if rdx_def else None,
-    "cell_rva":rdx_rva,"cell_file":rdx_file,"qword":qword,"id":prop_id,"aux":aux,
+    "cell_rva":rdx_rva,"cell_file":rdx_file,"qword":qword,"low32":low_word,"aux":aux,
     "xmm_def":xmm_def,"xmm_site":ins_rva(xmm_def) if xmm_def else None,"xmm_src":xmm_src,"xmm_rva":xmm_rva,"xmm_file":xmm_file,"xmm_bytes":xmm_bytes})
  if [x["cell_rva"] for x in call_records]!=EXPECTED_CELLS:
   raise SystemExit("CALLER_CELL_ORDER_MISMATCH="+",".join("0x%X"%(x["cell_rva"] or 0) for x in call_records))
- if any(x["id"] is None or (x["id"]>>16)!=0xA001 or x["aux"] is None or (x["aux"]>>16)!=0xA001 for x in call_records):
+ if any(x["low32"] is None or (x["low32"]>>16)!=0xA001 or x["aux"] is None or (x["aux"]>>16)!=0xA001 for x in call_records):
   raise SystemExit("ENCODED_INPUT_TAG_VALIDATION_FAILED")
 
  # Extract shader property names from every readable research text/resource report.
@@ -220,7 +220,7 @@ def main():
      names[nm].add(str(p.relative_to(repo)))
  for nm in ["_DensityScale","_FadeCurve","_LodInfos","_CullDistance","_LodCount","_EvWeather_FoliageHeightOffset","_VariationIntensity01"]:
   names[nm].add("V22_BUILTIN_CANDIDATE")
- input_words=sorted(set(w for x in call_records for w in (x["id"],x["aux"])))
+ input_words=sorted(set(w for x in call_records for w in (x["low32"],x["aux"])))
  hash_matches=[]; full_matches=[]
  for nm,sources in sorted(names.items()):
   for encoding in ("utf-8","utf-16le"):
@@ -239,7 +239,7 @@ def main():
  dll_occ=collections.defaultdict(list); meta_occ=collections.defaultdict(list)
  needles=set()
  for x in call_records:
-  needles.add(x["id"]); needles.add(x["aux"])
+  needles.add(x["low32"]); needles.add(x["aux"])
  for val in sorted(needles):
   needle=struct.pack("<I",val)
   start=0
@@ -300,7 +300,7 @@ def main():
   for x,(idx,call) in zip(call_records,calls):
    w("\nCALL_%d SITE_RVA=0x%X TARGET=0x%X"%(x["ordinal"],x["site"],WRAPPER_RVA))
    w("PROPERTY_CELL_RVA=0x%X FILE=0x%X"%(x["cell_rva"],x["cell_file"]))
-   w("RDX_INPUT_QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["qword"],x["id"],x["aux"]))
+   w("RDX_INPUT_QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["qword"],x["low32"],x["aux"]))
    w("RDX_DEF_RVA=0x%X %s"%(x["rdx_site"],x["rdx_def"].mnemonic+" "+x["rdx_def"].op_str))
    w("XMM2_DEF_RVA=%s SOURCE=%s"%(("0x%X"%x["xmm_site"]) if x["xmm_site"] is not None else "UNKNOWN",x["xmm_src"]))
    for j in range(max(0,idx-12),min(len(caller_ins),idx+3)):
@@ -316,7 +316,7 @@ def main():
   w("INTERPRETATION: XMM2 is preserved as the float argument for SetFloat.")
   w("\n[ENCODED RDX INPUT QWORDS AND THEIR DWORDS]")
   for x in call_records:
-   w("CALL_%d CELL_RVA=0x%X QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["ordinal"],x["cell_rva"],x["qword"],x["id"],x["aux"]))
+   w("CALL_%d CELL_RVA=0x%X QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["ordinal"],x["cell_rva"],x["qword"],x["low32"],x["aux"]))
   w("\n[V20 CROSS-CHECK: ORIGINAL CELLS]")
   for line in v20_cell_lines: w(line)
   w("\n[HASH CANDIDATES AGAINST ENCODED INPUT DWORDS - NOT PROVEN PROPERTY IDs]")
@@ -352,7 +352,7 @@ def main():
   f.write("DLL_SHA256=%s\nMETADATA_SHA256=%s\n"%(dsha,msha))
   f.write("CALLS_TO_SETFLOAT=%d\nEXPECTED_CELLS_MATCH=True\n"%(len(call_records)))
   f.write("RVA_FILE_MAPPING=CORRECTED\n")
-  f.write("ENCODED_INPUT_LOW32="+",".join("0x%08X"%x["id"] for x in call_records)+"\n")
+  f.write("ENCODED_INPUT_LOW32="+",".join("0x%08X"%x["low32"] for x in call_records)+"\n")
   f.write("ENCODED_INPUT_HIGH32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
   f.write("CANDIDATE_NAMES=%d\nFULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d\nLOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d\n"%(len(names),len(full_matches),len(hash_matches)))
   f.write("TEXT_FILES_SCANNED=%d\nDLL_TOKEN_VALUES=%d\nMETADATA_TOKEN_VALUES=%d\n"%(scanned_files,len(dll_occ),len(meta_occ)))

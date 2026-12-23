@@ -163,7 +163,7 @@ def main():
                     for mod in mods[:count]:
                         nm=ctypes.create_unicode_buffer(260)
                         if ps.GetModuleBaseNameW(h,mod,nm,260) and nm.value.lower()=="gameassembly.dll":
-                            base=ctypes.cast(mod,ctypes.c_void_p).value
+                            base=(mod if isinstance(mod,int) else ctypes.cast(mod,ctypes.c_void_p).value)
                             break
                     if not base:
                         live.append((pid,"GAMEASSEMBLY_NOT_FOUND",None)); continue

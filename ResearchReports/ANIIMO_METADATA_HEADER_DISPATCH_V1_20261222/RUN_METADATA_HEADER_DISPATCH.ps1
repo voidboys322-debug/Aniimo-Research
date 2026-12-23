@@ -9,9 +9,9 @@ $Script=Join-Path $Out "metadata_header_dispatch.py"
 function G([string[]]$a){$old=$ErrorActionPreference;try{$ErrorActionPreference="Continue";$o=@(& git -C $Repo @a 2>&1);$ec=$LASTEXITCODE}finally{$ErrorActionPreference=$old};if($ec -ne 0){throw ("Git exit "+$ec+": "+($o -join "`n"))};return ($o|ForEach-Object{"$_"}) -join "`n"}
 try{
  if(!(Test-Path (Join-Path $Repo ".git")) -or !(Test-Path $Dll) -or !(Test-Path $Py) -or !(Test-Path $Deps)){throw "Repositorio, DLL, Python ou Capstone ausente."}
- if((G @("branch","--show-current") -join "").Trim() -ne "main"){throw "Branch precisa ser main."}
+  $branch=G @("branch","--show-current");if($branch.Trim() -ne "main"){throw "Branch precisa ser main."}
  G @("fetch","origin")|Write-Host
- $ab=(G @("rev-list","--left-right","--count","HEAD...origin/main") -join "").Trim()-split "\s+"
+ $counts=G @("rev-list","--left-right","--count","HEAD...origin/main");$ab=$counts.Trim() -split "\s+"
  if([int]$ab[0] -gt 0){throw "Commits locais nao publicados; cancelado."}
  if([int]$ab[1] -gt 0){G @("pull","--ff-only","origin","main")|Write-Host}
  if(!(Test-Path $Script)){throw "Script nao encontrado."}

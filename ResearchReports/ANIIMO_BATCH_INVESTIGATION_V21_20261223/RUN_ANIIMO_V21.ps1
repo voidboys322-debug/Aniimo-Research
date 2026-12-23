@@ -1,17 +1,17 @@
 $ErrorActionPreference = "Stop"
-$Repo = "E:\\Aniimo_Lab\\GitHubUpload"
-$Game = "E:\\Program Files (x86)\\Steam\\steamapps\\common\\Aniimo"
-$Python = "C:\\Users\\milto\\AppData\\Local\\Programs\\Python\\Python311\\python.exe"
-$Script = Join-Path $Repo "ResearchReports\\ANIIMO_BATCH_INVESTIGATION_V21_20261223\\aniimo_v21_property_map.py"
+$Repo = "E:\Aniimo_Lab\GitHubUpload"
+$Game = "E:\Program Files (x86)\Steam\steamapps\common\Aniimo"
+$Python = "C:\Users\milto\AppData\Local\Programs\Python\Python311\python.exe"
+$Script = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V21_20261223\aniimo_v21_property_map.py"
 $Dll = Join-Path $Game "GameAssembly.dll"
 $Stamp = Get-Date -Format "yyyyMMdd_HHmmss"
-$Out = Join-Path $Repo "ResearchReports\\ANIIMO_BATCH_INVESTIGATION_V21_20261223\\RUN_$Stamp"
+$Out = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V21_20261223\RUN_$Stamp"
 function Fail($m) { Write-Host "ERRO: $m" -ForegroundColor Red; throw $m }
 if (!(Test-Path $Repo)) { Fail "Repositorio local nao encontrado." }
 if (!(Test-Path $Python)) { Fail "Python 3.11 nao encontrado." }
 if (!(Test-Path $Script)) { Fail "Script V21 nao encontrado." }
 if (!(Test-Path $Dll)) { Fail "GameAssembly.dll nao encontrado." }
-$V20 = Join-Path $Repo "ResearchReports\\ANIIMO_BATCH_INVESTIGATION_V20_20261222\\01_INTEGRATED_NATIVE_XREF_V20.txt"
+$V20 = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V20_20261222\01_INTEGRATED_NATIVE_XREF_V20.txt"
 if (!(Test-Path $V20)) { Fail "Relatorio V20 nao encontrado. Sincronize o repositorio." }
 $Status = git -C $Repo status --porcelain
 if ($LASTEXITCODE -ne 0) { Fail "Falha ao consultar Git." }
@@ -51,5 +51,5 @@ FILES=$($Files.Count)
 $Summary
 "@
 Write-Host $Final
-$Final | & "$env:SystemRoot\\System32\\clip.exe"
+$Final | & "$env:SystemRoot\System32\clip.exe"
 Write-Host "Resumo copiado para a area de transferencia."

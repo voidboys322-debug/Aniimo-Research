@@ -10,7 +10,7 @@ CALLER_RVA=0x1C49BE0
 WRAPPER_RVA=0x4451050
 # Call order in caller 0x1C49BE0: D70, D91, DB2, DD3, DF4.
 EXPECTED_CELLS=[0x6FCB2A8,0x6FCB2B8,0x6FCB2C8,0x6FCB2D8,0x6FCB228]
-EXPECTED_QWORDS=[0xA001882FA00126BD,0xA0018831A0012B77,0xA0018833A0012615,0xA0018815A0010539,0xA001883FA0012FE7]
+EXPECTED_QWORDS=[0x00000000A00126BD,0x00000000A0012B77,0x00000000A0012615,0x00000000A0010539,0x00000000A0012FE7]
 RELEVANT=re.compile(r"grass|foliage|density|cull|lod|vegetation|weather|variation|fade|terrain|detail",re.I)
 NAME_RX=re.compile(r'"name"\s*:\s*"([^"]+)"|(?:^|[\s,;])(_[A-Za-z][A-Za-z0-9_]{1,126})',re.M)
 TEXT_EXT={".json",".txt",".csv",".hlsl",".shader",".compute",".cginc",".md",".xml",".yaml",".yml",".asset",".uss",".html",".log"}
@@ -198,8 +198,8 @@ def main():
   raise SystemExit("CALLER_CELL_ORDER_MISMATCH="+",".join("0x%X"%(x["cell_rva"] or 0) for x in call_records))
  if [x["qword"] for x in call_records]!=EXPECTED_QWORDS:
   raise SystemExit("CALLER_QWORD_VALUE_MISMATCH="+",".join("0x%016X"%(x["qword"] or 0) for x in call_records))
- if any(x["low32"] is None or (x["low32"]>>16)!=0xA001 or x["aux"] is None or (x["aux"]>>16)!=0xA001 for x in call_records):
-  raise SystemExit("ENCODED_INPUT_TAG_VALIDATION_FAILED")
+ if any(x["low32"] is None or (x["low32"]>>16)!=0xA001 or x["aux"]!=0 for x in call_records):
+  raise SystemExit("ENCODED_TOKEN_SLOT_VALIDATION_FAILED")
 
  # Extract shader property names from every readable research text/resource report.
  print("V22_PHASE=PROPERTY_NAME_AND_HASH_CORRELATION",flush=True)
@@ -223,7 +223,7 @@ def main():
      names[nm].add(str(p.relative_to(repo)))
  for nm in ["_DensityScale","_FadeCurve","_LodInfos","_CullDistance","_LodCount","_EvWeather_FoliageHeightOffset","_VariationIntensity01"]:
   names[nm].add("V22_BUILTIN_CANDIDATE")
- input_words=sorted(set(w for x in call_records for w in (x["low32"],x["aux"])))
+ input_words=sorted(set(x["low32"] for x in call_records))
  hash_matches=[]; full_matches=[]
  for nm,sources in sorted(names.items()):
   for encoding in ("utf-8","utf-16le"):
@@ -242,7 +242,8 @@ def main():
  dll_occ=collections.defaultdict(list); meta_occ=collections.defaultdict(list)
  needles=set()
  for x in call_records:
-  needles.add(x["low32"]); needles.add(x["aux"])
+  needles.add(x["low32"])
+  if x["aux"]!=0: needles.add(x["aux"])
  for val in sorted(needles):
   needle=struct.pack("<I",val)
   start=0
@@ -303,7 +304,7 @@ def main():
   for x,(idx,call) in zip(call_records,calls):
    w("\nCALL_%d SITE_RVA=0x%X TARGET=0x%X"%(x["ordinal"],x["site"],WRAPPER_RVA))
    w("PROPERTY_CELL_RVA=0x%X FILE=0x%X"%(x["cell_rva"],x["cell_file"]))
-   w("RDX_INPUT_QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["qword"],x["low32"],x["aux"]))
+   w("RDX_INPUT_QWORD=0x%016X LOW_DWORD=0x%08X PADDING_DWORD=0x%08X"%(x["qword"],x["low32"],x["aux"]))
    w("RDX_DEF_RVA=0x%X %s"%(x["rdx_site"],x["rdx_def"].mnemonic+" "+x["rdx_def"].op_str))
    w("XMM2_DEF_RVA=%s SOURCE=%s"%(("0x%X"%x["xmm_site"]) if x["xmm_site"] is not None else "UNKNOWN",x["xmm_src"]))
    for j in range(max(0,idx-12),min(len(caller_ins),idx+3)):
@@ -329,7 +330,7 @@ def main():
   w("LOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d"%len(hash_matches))
   for t,a,e,n,h,src in hash_matches:
    w("LOW16_CANDIDATE INPUT_WORD=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
-  w("\n[ENCODED INPUT DWORD OCCURRENCES - NOT FINAL PROPERTY IDs]")
+  w("\n[ENCODED TOKEN VALUES - NOT FINAL PROPERTY IDs]")
   for val in sorted(needles):
    w("VALUE=0x%08X DLL_OCCURRENCES=%d METADATA_OCCURRENCES=%d"%(val,len(dll_occ[val]),len(meta_occ[val])))
    for at,rv,sec in dll_occ[val][:50]:
@@ -356,7 +357,7 @@ def main():
   f.write("CALLS_TO_SETFLOAT=%d\nEXPECTED_CELLS_MATCH=True\nEXPECTED_QWORDS_MATCH=True\n"%(len(call_records)))
   f.write("RVA_FILE_MAPPING=CORRECTED\n")
   f.write("ENCODED_INPUT_LOW32="+",".join("0x%08X"%x["low32"] for x in call_records)+"\n")
-  f.write("ENCODED_INPUT_HIGH32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
+  f.write("ENCODED_INPUT_PADDING32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
   f.write("CANDIDATE_NAMES=%d\nFULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d\nLOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d\n"%(len(names),len(full_matches),len(hash_matches)))
   f.write("TEXT_FILES_SCANNED=%d\nDLL_TOKEN_VALUES=%d\nMETADATA_TOKEN_VALUES=%d\n"%(scanned_files,len(dll_occ),len(meta_occ)))
   for x in call_records:

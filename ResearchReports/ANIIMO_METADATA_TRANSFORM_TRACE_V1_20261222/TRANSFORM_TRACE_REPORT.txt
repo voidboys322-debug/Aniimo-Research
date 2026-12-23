@@ -1,0 +1,726 @@
+
+====================================================================================================
+FUNCTION CALLER_OF_HEADER_HELPER_A,CALLER_OF_HEADER_HELPER_B,CALLER_OF_HEADER_HELPER_C,CALLER_OF_HEADER_HELPER_D,CALLER_OF_HEADER_HELPER_E RVA=0x55CBE0 RANGE=0x55CBE0-0x55D75A INSTRUCTIONS=717
+CALLER_SITE target=HEADER_HELPER_A RVA=0x55CD17
+    0x55CCB7 call       r8
+    0x55CCBA mov        qword ptr [rip + 0x6e68627], rax
+    0x55CCC1 mov        r8, qword ptr [rip + 0x6e23e78]
+    0x55CCC8 mov        rax, qword ptr [rip + 0x6e684b1]
+    0x55CCCF movsxd     rcx, dword ptr [rax + 0x34]
+    0x55CCD3 movabs     rax, 0xe38e38e38e38e38f
+    0x55CCDD mul        rcx
+    0x55CCE0 mov        rcx, rdx
+    0x55CCE3 shr        rcx, 5
+    0x55CCE7 mov        edx, 8
+    0x55CCEC call       r8
+    0x55CCEF mov        qword ptr [rip + 0x6e685e2], rax
+    0x55CCF6 mov        r8, qword ptr [rip + 0x6e23e43]
+    0x55CCFD mov        rax, qword ptr [rip + 0x6e68484]
+    0x55CD04 movsxd     rcx, dword ptr [rax + 0x40]
+    0x55CD08 mov        edx, 8
+    0x55CD0D call       r8
+    0x55CD10 mov        qword ptr [rip + 0x6e685b1], rax
+>>> 0x55CD17 call       0x18058e9d0
+    0x55CD1C mov        rax, qword ptr [rip + 0x6e28335]
+    0x55CD23 movsxd     rsi, dword ptr [rax]
+    0x55CD26 mov        rdi, qword ptr [rax + 8]
+    0x55CD2A mov        qword ptr [rbp + 0x67], rdi
+    0x55CD2E mov        eax, esi
+    0x55CD30 cdq        
+    0x55CD31 sub        eax, edx
+    0x55CD33 sar        eax, 1
+    0x55CD35 inc        eax
+    0x55CD37 movsxd     rbx, eax
+    0x55CD3A cmp        byte ptr [rip + 0x6e244d7], r12b
+    0x55CD41 jne        0x18055cd47
+CALLER_SITE target=HEADER_HELPER_B RVA=0x55CD47
+    0x55CD08 mov        edx, 8
+    0x55CD0D call       r8
+    0x55CD10 mov        qword ptr [rip + 0x6e685b1], rax
+    0x55CD17 call       0x18058e9d0
+    0x55CD1C mov        rax, qword ptr [rip + 0x6e28335]
+    0x55CD23 movsxd     rsi, dword ptr [rax]
+    0x55CD26 mov        rdi, qword ptr [rax + 8]
+    0x55CD2A mov        qword ptr [rbp + 0x67], rdi
+    0x55CD2E mov        eax, esi
+    0x55CD30 cdq        
+    0x55CD31 sub        eax, edx
+    0x55CD33 sar        eax, 1
+    0x55CD35 inc        eax
+    0x55CD37 movsxd     rbx, eax
+    0x55CD3A cmp        byte ptr [rip + 0x6e244d7], r12b
+    0x55CD41 jne        0x18055cd47
+    0x55CD43 test       eax, eax
+    0x55CD45 jne        0x18055cd4c
+>>> 0x55CD47 call       0x18056be70
+    0x55CD4C mov        rax, qword ptr [rip + 0x6e244ed]
+    0x55CD53 cmp        rbx, rax
+    0x55CD56 jbe        0x18055cd63
+    0x55CD58 sub        rbx, rax
+    0x55CD5B mov        rdx, rbx
+    0x55CD5E call       0x18056bc30
+    0x55CD63 test       esi, esi
+    0x55CD65 jle        0x18055ce3e
+    0x55CD6B mov        r14, r12
+    0x55CD6E mov        r13, rsi
+    0x55CD71 movabs     rsi, 0xfffffffffffffff
+    0x55CD7B nop        dword ptr [rax + rax]
+CALLER_SITE target=HEADER_HELPER_C RVA=0x55CD5E
+    0x55CD26 mov        rdi, qword ptr [rax + 8]
+    0x55CD2A mov        qword ptr [rbp + 0x67], rdi
+    0x55CD2E mov        eax, esi
+    0x55CD30 cdq        
+    0x55CD31 sub        eax, edx
+    0x55CD33 sar        eax, 1
+    0x55CD35 inc        eax
+    0x55CD37 movsxd     rbx, eax
+    0x55CD3A cmp        byte ptr [rip + 0x6e244d7], r12b
+    0x55CD41 jne        0x18055cd47
+    0x55CD43 test       eax, eax
+    0x55CD45 jne        0x18055cd4c
+    0x55CD47 call       0x18056be70
+    0x55CD4C mov        rax, qword ptr [rip + 0x6e244ed]
+    0x55CD53 cmp        rbx, rax
+    0x55CD56 jbe        0x18055cd63
+    0x55CD58 sub        rbx, rax
+    0x55CD5B mov        rdx, rbx
+>>> 0x55CD5E call       0x18056bc30
+    0x55CD63 test       esi, esi
+    0x55CD65 jle        0x18055ce3e
+    0x55CD6B mov        r14, r12
+    0x55CD6E mov        r13, rsi
+    0x55CD71 movabs     rsi, 0xfffffffffffffff
+    0x55CD7B nop        dword ptr [rax + rax]
+    0x55CD80 mov        r15, qword ptr [rdi + r14*8]
+    0x55CD84 cmp        qword ptr [r15], 0
+    0x55CD88 je         0x18055ce32
+    0x55CD8E mov        dword ptr [rbp - 0x59], r12d
+    0x55CD92 mov        qword ptr [rbp - 0x51], r15
+    0x55CD96 mov        edx, 1
+CALLER_SITE target=HEADER_HELPER_C RVA=0x55CD9B
+    0x55CD4C mov        rax, qword ptr [rip + 0x6e244ed]
+    0x55CD53 cmp        rbx, rax
+    0x55CD56 jbe        0x18055cd63
+    0x55CD58 sub        rbx, rax
+    0x55CD5B mov        rdx, rbx
+    0x55CD5E call       0x18056bc30
+    0x55CD63 test       esi, esi
+    0x55CD65 jle        0x18055ce3e
+    0x55CD6B mov        r14, r12
+    0x55CD6E mov        r13, rsi
+    0x55CD71 movabs     rsi, 0xfffffffffffffff
+    0x55CD7B nop        dword ptr [rax + rax]
+    0x55CD80 mov        r15, qword ptr [rdi + r14*8]
+    0x55CD84 cmp        qword ptr [r15], 0
+    0x55CD88 je         0x18055ce32
+    0x55CD8E mov        dword ptr [rbp - 0x59], r12d
+    0x55CD92 mov        qword ptr [rbp - 0x51], r15
+    0x55CD96 mov        edx, 1
+>>> 0x55CD9B call       0x18056bc30
+    0x55CDA0 lea        r8, [rbp - 0x59]
+    0x55CDA4 lea        rdx, [rbp - 0x49]
+    0x55CDA8 call       0x18056ba50
+    0x55CDAD cmp        qword ptr [rbp - 0x49], -1
+    0x55CDB2 jne        0x18055ce32
+    0x55CDB4 mov        rdi, qword ptr [rip + 0x6e24485]
+    0x55CDBB mov        rax, rdi
+    0x55CDBE mov        rbx, qword ptr [rip + 0x6e24473]
+    0x55CDC5 sub        rax, rbx
+    0x55CDC8 cmp        rax, rsi
+    0x55CDCB jae        0x18055d70f
+    0x55CDD1 mov        r12, qword ptr [rip + 0x6e24488]
+CALLER_SITE target=HEADER_HELPER_D RVA=0x55CDA8
+    0x55CD58 sub        rbx, rax
+    0x55CD5B mov        rdx, rbx
+    0x55CD5E call       0x18056bc30
+    0x55CD63 test       esi, esi
+    0x55CD65 jle        0x18055ce3e
+    0x55CD6B mov        r14, r12
+    0x55CD6E mov        r13, rsi
+    0x55CD71 movabs     rsi, 0xfffffffffffffff
+    0x55CD7B nop        dword ptr [rax + rax]
+    0x55CD80 mov        r15, qword ptr [rdi + r14*8]
+    0x55CD84 cmp        qword ptr [r15], 0
+    0x55CD88 je         0x18055ce32
+    0x55CD8E mov        dword ptr [rbp - 0x59], r12d
+    0x55CD92 mov        qword ptr [rbp - 0x51], r15
+    0x55CD96 mov        edx, 1
+    0x55CD9B call       0x18056bc30
+    0x55CDA0 lea        r8, [rbp - 0x59]
+    0x55CDA4 lea        rdx, [rbp - 0x49]
+>>> 0x55CDA8 call       0x18056ba50
+    0x55CDAD cmp        qword ptr [rbp - 0x49], -1
+    0x55CDB2 jne        0x18055ce32
+    0x55CDB4 mov        rdi, qword ptr [rip + 0x6e24485]
+    0x55CDBB mov        rax, rdi
+    0x55CDBE mov        rbx, qword ptr [rip + 0x6e24473]
+    0x55CDC5 sub        rax, rbx
+    0x55CDC8 cmp        rax, rsi
+    0x55CDCB jae        0x18055d70f
+    0x55CDD1 mov        r12, qword ptr [rip + 0x6e24488]
+    0x55CDD8 mov        rsi, qword ptr [rbp - 0x41]
+    0x55CDDC test       rbx, rbx
+    0x55CDDF je         0x18055ce07
+CALLER_SITE target=HEADER_HELPER_E RVA=0x55CDF2
+    0x55CDA4 lea        rdx, [rbp - 0x49]
+    0x55CDA8 call       0x18056ba50
+    0x55CDAD cmp        qword ptr [rbp - 0x49], -1
+    0x55CDB2 jne        0x18055ce32
+    0x55CDB4 mov        rdi, qword ptr [rip + 0x6e24485]
+    0x55CDBB mov        rax, rdi
+    0x55CDBE mov        rbx, qword ptr [rip + 0x6e24473]
+    0x55CDC5 sub        rax, rbx
+    0x55CDC8 cmp        rax, rsi
+    0x55CDCB jae        0x18055d70f
+    0x55CDD1 mov        r12, qword ptr [rip + 0x6e24488]
+    0x55CDD8 mov        rsi, qword ptr [rbp - 0x41]
+    0x55CDDC test       rbx, rbx
+    0x55CDDF je         0x18055ce07
+    0x55CDE1 mov        rdx, rsi
+    0x55CDE4 shl        rdx, 4
+    0x55CDE8 add        rdx, r12
+    0x55CDEB lea        rcx, [rip + 0x6e2440e]
+>>> 0x55CDF2 call       0x18056c330
+    0x55CDF7 test       al, al
+    0x55CDF9 je         0x18055ce07
+    0x55CDFB dec        rbx
+    0x55CDFE mov        qword ptr [rip + 0x6e24433], rbx
+    0x55CE05 jmp        0x18055ce11
+    0x55CE07 inc        rdi
+    0x55CE0A mov        qword ptr [rip + 0x6e2442f], rdi
+    0x55CE11 add        rsi, rsi
+    0x55CE14 mov        dword ptr [r12 + rsi*8], 0
+    0x55CE1C mov        qword ptr [r12 + rsi*8 + 8], r15
+    0x55CE21 mov        rdi, qword ptr [rbp + 0x67]
+    0x55CE25 xor        r12d, r12d
+
+====================================================================================================
+FUNCTION CALLER_OF_HEADER_HELPER_D RVA=0x56AE20 RANGE=0x56AE20-0x56AFBC INSTRUCTIONS=107
+CALLER_SITE target=HEADER_HELPER_D RVA=0x56AED4
+    0x56AE8D cmp        rax, qword ptr [rip + 0x6e163a4]
+    0x56AE94 jne        0x18056aecc
+    0x56AE96 mov        qword ptr [rbp - 0x40], rsi
+    0x56AE9A mov        rax, rdi
+    0x56AE9D shl        rax, 4
+    0x56AEA1 mov        rsi, qword ptr [rip + 0x6e163b8]
+    0x56AEA8 add        rax, rsi
+    0x56AEAB mov        qword ptr [rbp - 0x38], rax
+    0x56AEAF mov        rax, rdi
+    0x56AEB2 shl        rax, 4
+    0x56AEB6 add        rax, rsi
+    0x56AEB9 mov        qword ptr [rbp - 0x30], rax
+    0x56AEBD lea        rcx, [rbp - 0x40]
+    0x56AEC1 call       0x18056b9b0
+    0x56AEC6 mov        rbx, qword ptr [rbp - 0x38]
+    0x56AECA jmp        0x18056aef1
+    0x56AECC lea        r8, [rbp - 0x50]
+    0x56AED0 lea        rdx, [rbp - 0x40]
+>>> 0x56AED4 call       0x18056ba50
+    0x56AED9 mov        rbx, qword ptr [rbp - 0x40]
+    0x56AEDD cmp        rbx, -1
+    0x56AEE1 je         0x18056ae96
+    0x56AEE3 shl        rbx, 4
+    0x56AEE7 mov        rsi, qword ptr [rip + 0x6e16372]
+    0x56AEEE add        rbx, rsi
+    0x56AEF1 lea        rax, [rip + 0x6e16308]
+    0x56AEF8 mov        qword ptr [rbp - 0x40], rax
+    0x56AEFC mov        rax, rdi
+    0x56AEFF shl        rax, 4
+    0x56AF03 add        rax, rsi
+    0x56AF06 mov        qword ptr [rbp - 0x38], rax
+
+====================================================================================================
+FUNCTION CALLER_OF_HEADER_HELPER_C,CALLER_OF_HEADER_HELPER_D RVA=0x56B7F0 RANGE=0x56B7F0-0x56B887 INSTRUCTIONS=33
+CALLER_SITE target=HEADER_HELPER_C RVA=0x56B813
+    0x56B7F0 mov        qword ptr [rsp + 0x10], rbx
+    0x56B7F5 mov        qword ptr [rsp + 0x18], rbp
+    0x56B7FA mov        qword ptr [rsp + 0x20], rsi
+    0x56B7FF push       rdi
+    0x56B800 push       r12
+    0x56B802 push       r14
+    0x56B804 sub        rsp, 0x30
+    0x56B808 mov        rsi, rdx
+    0x56B80B mov        r14, r8
+    0x56B80E mov        edx, 1
+>>> 0x56B813 call       0x18056bc30
+    0x56B818 mov        r8, r14
+    0x56B81B lea        rdx, [rsp + 0x20]
+    0x56B820 call       0x18056ba50
+    0x56B825 mov        rbx, qword ptr [rsp + 0x20]
+    0x56B82A lea        r12, [rip + 0x6e159cf]
+    0x56B831 cmp        rbx, -1
+    0x56B835 je         0x18056b85b
+    0x56B837 mov        rcx, qword ptr [rip + 0x6e15a0a]
+    0x56B83E shl        rcx, 4
+    0x56B842 add        rcx, qword ptr [rip + 0x6e15a17]
+    0x56B849 shl        rbx, 4
+    0x56B84D add        rbx, qword ptr [rip + 0x6e15a0c]
+CALLER_SITE target=HEADER_HELPER_D RVA=0x56B820
+    0x56B7F0 mov        qword ptr [rsp + 0x10], rbx
+    0x56B7F5 mov        qword ptr [rsp + 0x18], rbp
+    0x56B7FA mov        qword ptr [rsp + 0x20], rsi
+    0x56B7FF push       rdi
+    0x56B800 push       r12
+    0x56B802 push       r14
+    0x56B804 sub        rsp, 0x30
+    0x56B808 mov        rsi, rdx
+    0x56B80B mov        r14, r8
+    0x56B80E mov        edx, 1
+    0x56B813 call       0x18056bc30
+    0x56B818 mov        r8, r14
+    0x56B81B lea        rdx, [rsp + 0x20]
+>>> 0x56B820 call       0x18056ba50
+    0x56B825 mov        rbx, qword ptr [rsp + 0x20]
+    0x56B82A lea        r12, [rip + 0x6e159cf]
+    0x56B831 cmp        rbx, -1
+    0x56B835 je         0x18056b85b
+    0x56B837 mov        rcx, qword ptr [rip + 0x6e15a0a]
+    0x56B83E shl        rcx, 4
+    0x56B842 add        rcx, qword ptr [rip + 0x6e15a17]
+    0x56B849 shl        rbx, 4
+    0x56B84D add        rbx, qword ptr [rip + 0x6e15a0c]
+    0x56B854 xor        al, al
+    0x56B856 jmp        0x18056b8fe
+    0x56B85B mov        rbp, qword ptr [rip + 0x6e159de]
+
+====================================================================================================
+FUNCTION CALLER_OF_HEADER_HELPER_E RVA=0x56B887 RANGE=0x56B887-0x56B8FE INSTRUCTIONS=29
+CALLER_SITE target=HEADER_HELPER_E RVA=0x56B8A5
+    0x56B887 mov        qword ptr [rsp + 0x50], r15
+    0x56B88C mov        r15, qword ptr [rip + 0x6e159cd]
+    0x56B893 test       rdi, rdi
+    0x56B896 je         0x18056b8ba
+    0x56B898 mov        rdx, rbx
+    0x56B89B mov        rcx, r12
+    0x56B89E shl        rdx, 4
+    0x56B8A2 add        rdx, r15
+>>> 0x56B8A5 call       0x18056c330
+    0x56B8AA test       al, al
+    0x56B8AC je         0x18056b8ba
+    0x56B8AE dec        rdi
+    0x56B8B1 mov        qword ptr [rip + 0x6e15980], rdi
+    0x56B8B8 jmp        0x18056b8c4
+    0x56B8BA inc        rbp
+    0x56B8BD mov        qword ptr [rip + 0x6e1597c], rbp
+    0x56B8C4 mov        eax, dword ptr [r14]
+    0x56B8C7 mov        rcx, rbx
+    0x56B8CA add        rcx, rcx
+    0x56B8CD shl        rbx, 4
+    0x56B8D1 mov        dword ptr [r15 + rcx*8], eax
+
+====================================================================================================
+FUNCTION CALLER_OF_HEADER_HELPER_E RVA=0x56B9C7 RANGE=0x56B9C7-0x56BA4A INSTRUCTIONS=37
+CALLER_SITE target=HEADER_HELPER_E RVA=0x56BA27
+    0x56B9EB cmp        dword ptr [rdi + 0x50], 0
+    0x56B9EF jne        0x18056ba30
+    0x56B9F1 mov        r11, qword ptr [rcx + 8]
+    0x56B9F5 mov        rsi, qword ptr [rdi + 0x58]
+    0x56B9F9 mov        rdx, qword ptr [r11]
+    0x56B9FC mov        rcx, qword ptr [rsi]
+    0x56B9FF call       0x18057cad0
+    0x56BA04 test       eax, eax
+    0x56BA06 jne        0x18056ba19
+    0x56BA08 mov        rdx, qword ptr [r11 + 8]
+    0x56BA0C mov        rcx, qword ptr [rsi + 8]
+    0x56BA10 call       0x18058e0f0
+    0x56BA15 test       al, al
+    0x56BA17 jne        0x18056ba30
+    0x56BA19 cmp        qword ptr [rdi + 0x38], 0
+    0x56BA1E jbe        0x18056ba3b
+    0x56BA20 mov        rdx, qword ptr [rbx + 8]
+    0x56BA24 mov        rcx, rdi
+>>> 0x56BA27 call       0x18056c330
+    0x56BA2C test       al, al
+    0x56BA2E je         0x18056ba3b
+    0x56BA30 add        qword ptr [rbx + 8], 0x10
+    0x56BA35 cmp        qword ptr [rbx + 8], rbp
+    0x56BA39 jne        0x18056b9e0
+    0x56BA3B mov        rsi, qword ptr [rsp + 0x38]
+    0x56BA40 mov        rbp, qword ptr [rsp + 0x30]
+    0x56BA45 mov        rdi, qword ptr [rsp + 0x40]
+
+====================================================================================================
+FUNCTION HEADER_HELPER_D,CALLER_OF_HEADER_HELPER_E RVA=0x56BA50 RANGE=0x56BA50-0x56BC29 INSTRUCTIONS=129
+TARGET_RVA=0x56BA50 OFFSET_FROM_FUNCTION=0x0
+0x56BA50 mov        qword ptr [rsp + 0x10], rbx
+0x56BA55 mov        qword ptr [rsp + 0x18], rbp
+0x56BA5A mov        qword ptr [rsp + 0x20], rsi
+0x56BA5F mov        qword ptr [rsp + 8], rcx
+0x56BA64 push       rdi
+0x56BA65 push       r12
+0x56BA67 push       r13
+0x56BA69 push       r14
+0x56BA6B push       r15
+0x56BA6D sub        rsp, 0x20
+0x56BA71 mov        r11, qword ptr [r8 + 8]
+0x56BA75 mov        r15, r8
+0x56BA78 mov        rdi, qword ptr [rip + 0x6e157c9]
+0x56BA7F mov        r14, rdx
+0x56BA82 dec        rdi
+0x56BA85 xor        ebp, ebp
+0x56BA87 mov        qword ptr [rsp + 0x50], rdi
+0x56BA8C mov        rbx, qword ptr [r11 + 8]
+0x56BA90 mov        rcx, qword ptr [r11]
+0x56BA93 shr        rbx, 3
+0x56BA97 call       0x18058e160
+0x56BA9C mov        r8, qword ptr [r11 + 0x10]
+0x56BAA0 mov        rcx, rbx
+0x56BAA3 mov        r13, qword ptr [rip + 0x6e157ae]
+0x56BAAA mov        rdx, rbx
+0x56BAAD mov        r12, qword ptr [rip + 0x6e1579c]
+0x56BAB4 mov        r9, rax
+0x56BAB7 shl        rcx, 6
+0x56BABB movabs     rax, 0x9e3779b97f4a7c15
+0x56BAC5 shr        r8, 3
+0x56BAC9 mov        rsi, 0xffffffffffffffff
+0x56BAD0 add        r8, rcx
+0x56BAD3 shr        rdx, 2
+0x56BAD7 add        r8, rax
+0x56BADA mov        rcx, r9
+0x56BADD shl        rcx, 6
+0x56BAE1 add        r8, rdx
+0x56BAE4 xor        rbx, r8
+0x56BAE7 add        rbx, rcx
+0x56BAEA mov        rcx, r9
+0x56BAED add        rbx, rax
+0x56BAF0 shr        rcx, 2
+0x56BAF4 add        rbx, rcx
+0x56BAF7 xor        rbx, r9
+0x56BAFA and        rbx, rdi
+0x56BAFD mov        rdi, qword ptr [rip + 0x6e1575c]
+0x56BB04 mov        rax, rbx
+0x56BB07 add        rax, rax
+0x56BB0A cmp        r12d, dword ptr [rdi + rax*8]
+0x56BB0E jne        0x18056bb49
+0x56BB10 test       r12d, r12d
+0x56BB13 jne        0x18056bbe2
+0x56BB19 mov        rcx, qword ptr [r13]
+0x56BB1D mov        rax, rbx
+0x56BB20 add        rax, rax
+0x56BB23 mov        r11, qword ptr [rdi + rax*8 + 8]
+0x56BB28 mov        rdx, qword ptr [r11]
+0x56BB2B call       0x18057cad0
+0x56BB30 test       eax, eax
+0x56BB32 jne        0x18056bb49
+0x56BB34 mov        rdx, qword ptr [r11 + 8]
+0x56BB38 mov        rcx, qword ptr [r13 + 8]
+0x56BB3C call       0x18058e0f0
+0x56BB41 test       al, al
+0x56BB43 jne        0x18056bbe2
+0x56BB49 cmp        qword ptr [rip + 0x6e156e7], 0
+0x56BB51 jbe        0x18056bb8b
+0x56BB53 mov        rdx, rbx
+0x56BB56 lea        rcx, [rip + 0x6e156a3]
+0x56BB5D shl        rdx, 4
+0x56BB61 add        rdx, rdi
+0x56BB64 call       0x18056c330
+0x56BB69 test       al, al
+0x56BB6B je         0x18056bb8b
+0x56BB6D cmp        rsi, -1
+0x56BB71 mov        rax, rbx
+0x56BB74 cmovne     rax, rsi
+0x56BB78 inc        rbp
+0x56BB7B add        rbx, rbp
+0x56BB7E mov        rsi, rax
+0x56BB81 and        rbx, qword ptr [rsp + 0x50]
+0x56BB86 jmp        0x18056bb04
+0x56BB8B mov        rax, rbx
+0x56BB8E add        rax, rax
+0x56BB91 mov        eax, dword ptr [rdi + rax*8]
+0x56BB94 cmp        dword ptr [r15], eax
+0x56BB97 jne        0x18056bbd2
+0x56BB99 cmp        dword ptr [r15], 0
+0x56BB9D jne        0x18056bbfe
+0x56BB9F mov        rax, rbx
+0x56BBA2 add        rax, rax
+0x56BBA5 mov        r11, qword ptr [rdi + rax*8 + 8]
+0x56BBAA mov        rax, qword ptr [r15 + 8]
+0x56BBAE mov        rdx, qword ptr [r11]
+0x56BBB1 mov        rcx, qword ptr [rax]
+0x56BBB4 call       0x18057cad0
+0x56BBB9 test       eax, eax
+0x56BBBB jne        0x18056bbd2
+0x56BBBD mov        rax, qword ptr [r15 + 8]
+0x56BBC1 mov        rdx, qword ptr [r11 + 8]
+0x56BBC5 mov        rcx, qword ptr [rax + 8]
+0x56BBC9 call       0x18058e0f0
+0x56BBCE test       al, al
+0x56BBD0 jne        0x18056bbfe
+0x56BBD2 inc        rbp
+0x56BBD5 add        rbx, rbp
+0x56BBD8 and        rbx, qword ptr [rsp + 0x50]
+0x56BBDD jmp        0x18056bb04
+0x56BBE2 mov        qword ptr [r14], 0xffffffffffffffff
+0x56BBE9 mov        rax, r14
+0x56BBEC cmp        rsi, -1
+0x56BBF0 jne        0x18056bbf8
+0x56BBF2 mov        qword ptr [r14 + 8], rbx
+0x56BBF6 jmp        0x18056bc0c
+0x56BBF8 mov        qword ptr [r14 + 8], rsi
+0x56BBFC jmp        0x18056bc0c
+0x56BBFE mov        qword ptr [r14], rbx
+0x56BC01 mov        rax, r14
+0x56BC04 mov        qword ptr [r14 + 8], 0xffffffffffffffff
+0x56BC0C mov        rbx, qword ptr [rsp + 0x58]
+0x56BC11 mov        rbp, qword ptr [rsp + 0x60]
+0x56BC16 mov        rsi, qword ptr [rsp + 0x68]
+0x56BC1B add        rsp, 0x20
+0x56BC1F pop        r15
+0x56BC21 pop        r14
+0x56BC23 pop        r13
+0x56BC25 pop        r12
+0x56BC27 pop        rdi
+0x56BC28 ret        
+
+====================================================================================================
+FUNCTION HEADER_HELPER_C,CALLER_OF_HEADER_HELPER_B RVA=0x56BC30 RANGE=0x56BC30-0x56BE64 INSTRUCTIONS=136
+TARGET_RVA=0x56BC30 OFFSET_FROM_FUNCTION=0x0
+0x56BC30 mov        qword ptr [rsp + 8], rbx
+0x56BC35 mov        qword ptr [rsp + 0x10], rbp
+0x56BC3A push       rdi
+0x56BC3B sub        rsp, 0x90
+0x56BC42 mov        rdi, rdx
+0x56BC45 xor        bl, bl
+0x56BC47 cmp        byte ptr [rip + 0x6e155cb], bl
+0x56BC4D je         0x18056bc61
+0x56BC4F call       0x18056be70
+0x56BC54 movzx      ebx, bl
+0x56BC57 mov        ecx, 1
+0x56BC5C test       al, al
+0x56BC5E cmovne     ebx, ecx
+0x56BC61 mov        rax, rdi
+0x56BC64 not        rax
+0x56BC67 mov        r11, qword ptr [rip + 0x6e155d2]
+0x56BC6E cmp        r11, rax
+0x56BC71 jae        0x18056be59
+0x56BC77 cmp        qword ptr [rip + 0x6e155c9], 4
+0x56BC7F jb         0x18056bc8e
+0x56BC81 lea        rcx, [r11 + rdi]
+0x56BC85 cmp        rcx, qword ptr [rip + 0x6e15574]
+0x56BC8C jbe        0x18056bcaa
+0x56BC8E lea        rdx, [r11 + rdi]
+0x56BC92 xor        r8d, r8d
+0x56BC95 lea        rcx, [rip + 0x6e15564]
+0x56BC9C call       0x180510960
+0x56BCA1 cmp        rax, qword ptr [rip + 0x6e155a0]
+0x56BCA8 ja         0x18056bcb2
+0x56BCAA movzx      eax, bl
+0x56BCAD jmp        0x18056be44
+0x56BCB2 mov        rdx, r11
+0x56BCB5 mov        rbp, qword ptr [rip + 0x6e1557c]
+0x56BCBC sub        rdx, rbp
+0x56BCBF add        rdx, rdi
+0x56BCC2 mov        r8, qword ptr [rip + 0x6e1557f]
+0x56BCC9 lea        rcx, [rip + 0x6e15530]
+0x56BCD0 call       0x180510960
+0x56BCD5 mov        rbx, rax
+0x56BCD8 mov        rax, rbp
+0x56BCDB shr        rax, 2
+0x56BCDF mov        rdx, r11
+0x56BCE2 sub        rdx, rax
+0x56BCE5 add        rdx, rdi
+0x56BCE8 xor        r8d, r8d
+0x56BCEB lea        rcx, [rip + 0x6e1550e]
+0x56BCF2 call       0x180510960
+0x56BCF7 cmp        rbx, rax
+0x56BCFA jae        0x18056bd79
+0x56BCFC movabs     rax, 0x7fffffffffffffff
+0x56BD06 cmp        rbx, rax
+0x56BD09 jae        0x18056bd79
+0x56BD0B lea        rcx, [rbx + rbx]
+0x56BD0F xorps      xmm0, xmm0
+0x56BD12 test       rcx, rcx
+0x56BD15 js         0x18056bd1e
+0x56BD17 cvtsi2ss   xmm0, rcx
+0x56BD1C jmp        0x18056bd33
+0x56BD1E mov        rax, rcx
+0x56BD21 shr        rax, 1
+0x56BD24 and        ecx, 1
+0x56BD27 or         rax, rcx
+0x56BD2A cvtsi2ss   xmm0, rax
+0x56BD2F addss      xmm0, xmm0
+0x56BD33 mulss      xmm0, dword ptr [rip + 0x6e154d9]
+0x56BD3B xor        eax, eax
+0x56BD3D movss      xmm1, dword ptr [rip + 0x610ae73]
+0x56BD45 comiss     xmm0, xmm1
+0x56BD48 jb         0x18056bd60
+0x56BD4A subss      xmm0, xmm1
+0x56BD4E comiss     xmm0, xmm1
+0x56BD51 jae        0x18056bd60
+0x56BD53 movabs     rcx, 0x8000000000000000
+0x56BD5D mov        rax, rcx
+0x56BD60 cvttss2si  rcx, xmm0
+0x56BD65 add        rcx, rax
+0x56BD68 mov        rax, r11
+0x56BD6B sub        rax, rbp
+0x56BD6E add        rax, rdi
+0x56BD71 cmp        rax, rcx
+0x56BD74 jb         0x18056bd79
+0x56BD76 add        rbx, rbx
+0x56BD79 movaps     xmm0, xmmword ptr [rip + 0x6e15480]
+0x56BD80 movaps     xmmword ptr [rsp + 0x20], xmm0
+0x56BD85 movaps     xmm1, xmmword ptr [rip + 0x6e15484]
+0x56BD8C movaps     xmmword ptr [rsp + 0x30], xmm1
+0x56BD91 movzx      eax, byte ptr [rip + 0x6e15489]
+0x56BD98 mov        byte ptr [rsp + 0x41], al
+0x56BD9C mov        eax, dword ptr [rip + 0x6e15486]
+0x56BDA2 mov        dword ptr [rsp + 0x48], eax
+0x56BDA6 mov        rax, qword ptr [rip + 0x6e15483]
+0x56BDAD mov        qword ptr [rsp + 0x50], rax
+0x56BDB2 xor        ecx, ecx
+0x56BDB4 mov        qword ptr [rsp + 0x58], rcx
+0x56BDB9 mov        qword ptr [rsp + 0x60], rcx
+0x56BDBE mov        qword ptr [rsp + 0x68], rcx
+0x56BDC3 mov        eax, dword ptr [rip + 0x6e15487]
+0x56BDC9 mov        dword ptr [rsp + 0x70], eax
+0x56BDCD mov        rax, qword ptr [rip + 0x6e15484]
+0x56BDD4 mov        qword ptr [rsp + 0x78], rax
+0x56BDD9 mov        qword ptr [rsp + 0x80], rcx
+0x56BDE1 cmp        byte ptr [rip + 0x6e15432], cl
+0x56BDE7 lea        rcx, [rsp + 0x20]
+0x56BDEC jne        0x18056be10
+0x56BDEE sub        r11, rbp
+0x56BDF1 mov        r8, rbx
+0x56BDF4 mov        rdx, r11
+0x56BDF7 call       0x180510960
+0x56BDFC mov        qword ptr [rsp + 0x68], rax
+0x56BE01 mov        rdx, rax
+0x56BE04 lea        rcx, [rsp + 0x20]
+0x56BE09 call       0x1805109e0
+0x56BE0E jmp        0x18056be24
+0x56BE10 xor        edx, edx
+0x56BE12 call       0x1805109e0
+0x56BE17 mov        r8, rbx
+0x56BE1A lea        rcx, [rsp + 0x20]
+0x56BE1F call       0x18056c160
+0x56BE24 lea        rdx, [rsp + 0x20]
+0x56BE29 call       0x18056bf70
+0x56BE2E nop        
+0x56BE2F mov        rcx, qword ptr [rsp + 0x80]
+0x56BE37 test       rcx, rcx
+0x56BE3A je         0x18056be42
+0x56BE3C call       0x1805bd760
+0x56BE41 nop        
+0x56BE42 mov        al, 1
+0x56BE44 lea        r11, [rsp + 0x90]
+0x56BE4C mov        rbx, qword ptr [r11 + 0x10]
+0x56BE50 mov        rbp, qword ptr [r11 + 0x18]
+0x56BE54 mov        rsp, r11
+0x56BE57 pop        rdi
+0x56BE58 ret        
+0x56BE59 mov        ecx, 0xffffffff
+0x56BE5E call       0x1805b63d0
+0x56BE63 int3       
+
+====================================================================================================
+FUNCTION HEADER_HELPER_B RVA=0x56BE70 RANGE=0x56BE70-0x56BF66 INSTRUCTIONS=62
+TARGET_RVA=0x56BE70 OFFSET_FROM_FUNCTION=0x0
+0x56BE70 sub        rsp, 0x98
+0x56BE77 mov        rcx, qword ptr [rip + 0x6e153c2]
+0x56BE7E sub        rcx, qword ptr [rip + 0x6e153b3]
+0x56BE85 mov        rax, qword ptr [rip + 0x6e1537c]
+0x56BE8C test       rax, rax
+0x56BE8F je         0x18056bf56
+0x56BE95 cmp        rcx, rax
+0x56BE98 jae        0x18056bf56
+0x56BE9E mov        r8, qword ptr [rip + 0x6e153a3]
+0x56BEA5 cmp        r8, 0x20
+0x56BEA9 jbe        0x18056bf56
+0x56BEAF shr        r8, 1
+0x56BEB2 cmp        r8, 0x20
+0x56BEB6 jbe        0x18056bf1d
+0x56BEB8 xorps      xmm1, xmm1
+0x56BEBB test       rcx, rcx
+0x56BEBE js         0x18056bec7
+0x56BEC0 cvtsi2ss   xmm1, rcx
+0x56BEC5 jmp        0x18056bedc
+0x56BEC7 mov        rax, rcx
+0x56BECA shr        rax, 1
+0x56BECD and        ecx, 1
+0x56BED0 or         rax, rcx
+0x56BED3 cvtsi2ss   xmm1, rax
+0x56BED8 addss      xmm1, xmm1
+0x56BEDC movss      xmm2, dword ptr [rip + 0x6e15330]
+0x56BEE4 xorps      xmm0, xmm0
+0x56BEE7 test       r8, r8
+0x56BEEA js         0x18056bef3
+0x56BEEC cvtsi2ss   xmm0, r8
+0x56BEF1 jmp        0x18056bf0b
+0x56BEF3 mov        rcx, r8
+0x56BEF6 shr        rcx, 1
+0x56BEF9 mov        rax, r8
+0x56BEFC and        eax, 1
+0x56BEFF or         rcx, rax
+0x56BF02 cvtsi2ss   xmm0, rcx
+0x56BF07 addss      xmm0, xmm0
+0x56BF0B mulss      xmm0, xmm2
+0x56BF0F comiss     xmm0, xmm1
+0x56BF12 jbe        0x18056bf1d
+0x56BF14 shr        r8, 1
+0x56BF17 cmp        r8, 0x20
+0x56BF1B ja         0x18056bee4
+0x56BF1D lea        rcx, [rsp + 0x20]
+0x56BF22 call       0x18056c0a0
+0x56BF27 lea        rdx, [rsp + 0x20]
+0x56BF2C call       0x18056bf70
+0x56BF31 nop        
+0x56BF32 mov        rcx, qword ptr [rsp + 0x80]
+0x56BF3A test       rcx, rcx
+0x56BF3D je         0x18056bf45
+0x56BF3F call       0x1805bd760
+0x56BF44 nop        
+0x56BF45 mov        al, 1
+0x56BF47 mov        byte ptr [rip + 0x6e152ca], 0
+0x56BF4E add        rsp, 0x98
+0x56BF55 ret        
+0x56BF56 xor        al, al
+0x56BF58 mov        byte ptr [rip + 0x6e152ba], al
+0x56BF5E add        rsp, 0x98
+0x56BF65 ret        
+
+====================================================================================================
+FUNCTION HEADER_HELPER_E RVA=0x56C330 RANGE=0x56C330-0x56C353 INSTRUCTIONS=13
+TARGET_RVA=0x56C330 OFFSET_FROM_FUNCTION=0x0
+0x56C330 sub        rsp, 0x28
+0x56C334 mov        eax, dword ptr [rdx]
+0x56C336 cmp        dword ptr [rcx + 0x28], eax
+0x56C339 je         0x18056c342
+0x56C33B xor        al, al
+0x56C33D add        rsp, 0x28
+0x56C341 ret        
+0x56C342 cmp        dword ptr [rcx + 0x28], 0
+0x56C346 je         0x18056c34f
+0x56C348 mov        al, 1
+0x56C34A add        rsp, 0x28
+0x56C34E ret        
+0x56C34F mov        r11, qword ptr [rdx + 8]
+
+====================================================================================================
+FUNCTION HEADER_HELPER_A RVA=0x58E9D0 RANGE=0x58E9D0-0x58E9E5 INSTRUCTIONS=6
+TARGET_RVA=0x58E9D0 OFFSET_FROM_FUNCTION=0x0
+0x58E9D0 push       rbx
+0x58E9D2 sub        rsp, 0x20
+0x58E9D6 mov        r8, qword ptr [rip + 0x6e367ab]
+0x58E9DD xor        ebx, ebx
+0x58E9DF cmp        dword ptr [r8 + 0x30], ebx
+0x58E9E3 jle        0x18058ea52
+
+DIRECT_CALLER_INDEX
+HEADER_HELPER_A TARGET=0x58E9D0 COUNT=1
+CALLER=0x55CBE0 SITE=0x55CD17
+HEADER_HELPER_B TARGET=0x56BE70 COUNT=2
+CALLER=0x55CBE0 SITE=0x55CD47
+CALLER=0x56BC30 SITE=0x56BC4F
+HEADER_HELPER_C TARGET=0x56BC30 COUNT=3
+CALLER=0x55CBE0 SITE=0x55CD5E
+CALLER=0x55CBE0 SITE=0x55CD9B
+CALLER=0x56B7F0 SITE=0x56B813
+HEADER_HELPER_D TARGET=0x56BA50 COUNT=3
+CALLER=0x55CBE0 SITE=0x55CDA8
+CALLER=0x56AE20 SITE=0x56AED4
+CALLER=0x56B7F0 SITE=0x56B820
+HEADER_HELPER_E TARGET=0x56C330 COUNT=4
+CALLER=0x55CBE0 SITE=0x55CDF2
+CALLER=0x56B887 SITE=0x56B8A5
+CALLER=0x56B9C7 SITE=0x56BA27
+CALLER=0x56BA50 SITE=0x56BB64

@@ -42,8 +42,8 @@ def murmur3(data,seed=0):
  return h
 
 def main():
- if len(sys.argv)!=4: raise SystemExit("usage: aniimo_v21_property_map.py GameAssembly.dll repo_root output_dir")
- dll,repo,out=map(os.path.abspath,sys.argv[1:]); os.makedirs(out,exist_ok=True)
+ if len(sys.argv)!=5: raise SystemExit("usage: aniimo_v21_property_map.py GameAssembly.dll global-metadata.dat repo_root output_dir")
+ dll,metadata,repo,out=map(os.path.abspath,sys.argv[1:]); os.makedirs(out,exist_ok=True)
  v20=Path(repo)/"ResearchReports/ANIIMO_BATCH_INVESTIGATION_V20_20261222"
  native=(v20/"01_INTEGRATED_NATIVE_XREF_V20.txt").read_text(encoding="utf-8",errors="replace")
  assets=(v20/"02_SHADER_ASSET_REFLECTION_V20.txt").read_text(encoding="utf-8",errors="replace")
@@ -54,6 +54,8 @@ def main():
  tokens={}
  with open(dll,"rb") as f:
   mm=f.read()
+ with open(metadata,"rb") as f:
+  md=f.read()
  for cell in cells:
   vals=[]
   for off in range(cell,cell+0x100,4):

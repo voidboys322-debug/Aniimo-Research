@@ -21,13 +21,16 @@ CALL ORDER IN NATIVE FUNCTION 0x1C49BE0
 4. RVA 0x6FCB2D8
 5. RVA 0x6FCB228
 
-EXPECTED QWORD VALUES FROM V20
-------------------------------
-0x6FCB2A8: 0xA001882FA00126BD
-0x6FCB2B8: 0xA0018831A0012B77
-0x6FCB2C8: 0xA0018833A0012615
-0x6FCB2D8: 0xA0018815A0010539
-0x6FCB228: 0xA001883FA0012FE7
+EXPECTED ZERO-EXTENDED QWORD VALUES FROM V20
+-------------------------------------------
+Each 64-bit slot contains one tagged 32-bit value followed by a zero DWORD.
+The next tagged value is in the following 8-byte slot, not in the upper
+half of the same QWORD.
+0x6FCB2A8: 0x00000000A00126BD (padding DWORD = 0)
+0x6FCB2B8: 0x00000000A0012B77 (padding DWORD = 0)
+0x6FCB2C8: 0x00000000A0012615 (padding DWORD = 0)
+0x6FCB2D8: 0x00000000A0010539 (padding DWORD = 0)
+0x6FCB228: 0x00000000A0012FE7 (padding DWORD = 0)
 
 The wrapper at RVA 0x4451050 receives a full QWORD in RDX and passes it
 unchanged in RCX to a first dynamically resolved helper. The helper's EAX

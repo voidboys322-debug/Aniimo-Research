@@ -198,16 +198,26 @@ def main():
    meta_hits.append((token.decode("ascii","replace"),pos));pos+=1;count+=1
 
  # Derive static property-ID/data cells from the known SetFloat caller before the one full scan.
- setfloat_caller=owner_of(0x1C49BE0);setfloat_cells=set();caller_instructions=[]
+ setfloat_caller=owner_of(0x1C49BE0);setfloat_cells=set();caller_data_cells=set();caller_instructions=[]
  if setfloat_caller:
   a,b,off=setfloat_caller;mdis=Cs(CS_ARCH_X86,CS_MODE_64);mdis.detail=True
-  for ins in mdis.disasm(mm[off:off+b-a],base+a):
-   caller_instructions.append(ins)
+  caller_instructions=list(mdis.disasm(mm[off:off+b-a],base+a))
+  for idx,ins in enumerate(caller_instructions):
    for op in ins.operands:
     if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
      cell=ins.address+ins.size+op.mem.disp-base
      if sec(cell) and sec(cell)[0] in (".data",".rdata"):
-      setfloat_cells.add(cell);add(cell,"SETFLOAT_CALLER_RIP_CELL_0x%X"%ins.address);data_cells.add(cell)
+      caller_data_cells.add(cell);add(cell,"SETFLOAT_CALLER_CONTEXT_CELL_0x%X"%ins.address);data_cells.add(cell)
+   # The five property-ID inputs are the qword loaded into RDX immediately before a direct SetFloat wrapper call.
+   if (ins.group(CS_GRP_CALL) and ins.operands and ins.operands[0].type==X86_OP_IMM
+       and ins.operands[0].imm-base==0x4451050 and idx>0):
+    prev=caller_instructions[idx-1]
+    if prev.mnemonic=="mov" and prev.op_str.startswith("rdx, qword ptr [rip"):
+     for op in prev.operands:
+      if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
+       cell=prev.address+prev.size+op.mem.disp-base
+       if sec(cell) and sec(cell)[0] in (".data",".rdata"):
+        setfloat_cells.add(cell);add(cell,"SETFLOAT_PROPERTY_ID_CELL_0x%X"%prev.address);data_cells.add(cell)
  # Decode nearby method-slot qwords to find further native methods and data-structure pointers.
  slot_value_rows=[];slot_value_targets=set()
  for r in sorted(method_slots):
@@ -221,7 +231,7 @@ def main():
     tx=sec(target)
     if tx and tx[0] in (".text","il2cpp"):
      slot_value_targets.add(target);add(target,"METHOD_SLOT_NEARBY_CODE_POINTER_FROM_0x%X"%r)
-     slot_value_rows.append((r,p-sx[4],val,target,tx[0]))
+     slot_value_rows.append((r,p-off,val,target,tx[0]))
     elif tx and tx[0] in (".data",".rdata"):
      add(target,"METHOD_SLOT_NEARBY_DATA_POINTER_FROM_0x%X"%r)
    p+=8
@@ -248,7 +258,7 @@ def main():
        "FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,"INDIRECT_CALLS_OR_JUMPS=%d"%indirect,
        "WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"ELAPSED_SECONDS=%.1f"%elapsed,
        "V15_POINTER_ROWS=%d"%len(pointer_rows),"V15_METHOD_SLOT_CELLS=%d"%len(method_slots),
-       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_CALLER_CELLS=%d"%len(setfloat_cells),
+       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
        "V17_OWNER_SEEDS=%d"%len(v17_owners),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),
        "UNIQUE_OWNERS=%d"%len(byowner),"DIRECT_CALLS=%d"%sum(n for (k,r),n in bytarget.items() if k=="DIRECT_CALL"),
        "RIP_ADDRESSES=%d"%sum(n for (k,r),n in bytarget.items() if k=="RIP_ADDRESS"),
@@ -395,7 +405,7 @@ def main():
  res+=["","[GLOBAL-METADATA STRING OCCURRENCES]"]
  for token,pos in meta_hits:res.append("STRING=%s FILE_OFFSET=0x%X"%(token,pos))
  res+=["","[RELEVANT GAME FILE NAMES]"]
- game_root=os.path.dirname(os.path.dirname(dll))
+ game_root=os.path.dirname(dll)
  if os.path.isdir(game_root):
   matched=[];walk_count=0
   for cur,dirs,files in os.walk(game_root):
@@ -430,7 +440,7 @@ def main():
  "FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,
  "WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"FULL_SCAN_SECONDS=%.1f"%elapsed,
  "V15_POINTER_ROWS=%d"%len(pointer_rows),"METHOD_SLOT_CELLS=%d"%len(method_slots),
- "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_CALLER_CELLS=%d"%len(setfloat_cells),
+ "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),
  "V17_OWNER_SEEDS=%d"%len(v17_owners),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),
  "UNIQUE_OWNERS=%d"%len(byowner),"STRING_OCCURRENCES_DLL=%d"%len(string_hits),
  "STRING_OCCURRENCES_METADATA=%d"%len(meta_hits),"ASSET_TEXT_FILES=%d"%asset_files,

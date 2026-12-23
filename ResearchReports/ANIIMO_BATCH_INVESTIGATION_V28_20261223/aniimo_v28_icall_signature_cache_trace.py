@@ -137,7 +137,7 @@ def scan_resolver_chunk(chunk):
  for a,b,off in chunk:
   if off is None: continue
   try:
-   insns=list(_WMD.disasm(_WMM[off:off+b-a],_WBASE)); decoded+=len(insns)
+   insns=list(_WMD.disasm(_WMM[off:off+b-a],_WBASE+a)); decoded+=len(insns)
    for i,ins in enumerate(insns):
     if not ins.group(CS_GRP_CALL) or not ins.operands: continue
     op0=ins.operands[0]
@@ -169,7 +169,7 @@ def scan_cache_chunk(chunk):
  for a,b,off in chunk:
   if off is None: continue
   try:
-   insns=list(_WMD.disasm(_WMM[off:off+b-a],_WBASE)); decoded+=len(insns)
+   insns=list(_WMD.disasm(_WMM[off:off+b-a],_WBASE+a)); decoded+=len(insns)
    for i,ins in enumerate(insns):
     target=rip_rva(ins,_WBASE)
     if target not in _WTARGETS: continue
@@ -213,6 +213,9 @@ def main():
    decoded+=dd; errors+=ee; resolver_rows.extend(rr); wrapper_rows.extend(ww); done+=1
    if done%24==0: print("V28_PASS1=%d/%d INSNS=%d RESOLVER_SITES=%d ELAPSED=%.1f"%(done,len(chunks),decoded,len(resolver_rows),time.time()-t0),flush=True)
  pass1_time=time.time()-t0
+  known_anchor_sites=sum(1 for row in resolver_rows if row[0]==0x8799C0)
+  if known_anchor_sites<2:
+   raise SystemExit("ADDRESSING_REGRESSION: expected >=2 resolver calls in known owner 0x8799C0; found "+str(known_anchor_sites))
  sig_cache=collections.defaultdict(set); sig_owners=collections.defaultdict(set); sig_counts=collections.Counter()
  for owner,site,sigr,cache,cache_site,callsite,callreg in resolver_rows:
   sig=cstring(mm,rva_file(sigr)) if sigr is not None else None
@@ -230,6 +233,10 @@ def main():
  pass2_time=time.time()-t1
  cache_rows=[row for row in all_target_rows if row[0] in cache_cells]
  custom_xref_rows=[row for row in all_target_rows if row[0] in custom_targets]
+  known_vt_labels={"TerrainHeightCache-FromTerrain","TerrainNormalCache-FromTerrain","TerrainHeightCache-FromVT","TerrainNormalCache-FromVT"}
+  found_vt_labels={custom_targets[row[0]] for row in custom_xref_rows if row[0] in custom_targets and custom_targets[row[0]] in known_vt_labels}
+  if found_vt_labels!=known_vt_labels:
+   raise SystemExit("ADDRESSING_REGRESSION: expected native references to all 4 known terrain cache labels; found "+repr(sorted(found_vt_labels)))
  uses_by_cell=collections.defaultdict(list); uses_by_owner=collections.defaultdict(list); resolver_by_owner=collections.defaultdict(list)
  for row in cache_rows: uses_by_cell[row[0]].append(row); uses_by_owner[row[1]].append(row)
  for row in resolver_rows: resolver_by_owner[row[0]].append(row)
@@ -365,7 +372,7 @@ def main():
   "RESOLVER_SITES=%d"%len(resolver_rows),"UNIQUE_SIGNATURES=%d"%len(sig_counts),"CACHE_CELLS=%d"%len(cache_cells),
   "PASS2_INSTRUCTIONS=%d"%decoded2,"PASS2_DECODE_ERRORS=%d"%errors2,"CACHE_REFERENCE_ROWS=%d"%len(cache_rows),
   "DIRECT_WRAPPER_CALLS=%d"%len(wrapper_rows),"WORKERS=%d"%workers,
-  "PASS1_SECONDS=%.1f"%pass1_time,"PASS2_SECONDS=%.1f"%pass2_time,"READ_ONLY=True","","[RESOLVED ICALL SIGNATURES]"]
+  "PASS1_SECONDS=%.1f"%pass1_time,"PASS2_SECONDS=%.1f"%pass2_time,"KNOWN_ANCHOR_RESOLVER_SITES=%d"%known_anchor_sites,"KNOWN_VT_CACHE_LABELS_FOUND=%d"%len(found_vt_labels),"READ_ONLY=True","","[RESOLVED ICALL SIGNATURES]"]
  for sig,count in sorted(sig_counts.items(),key=lambda x:(-x[1],x[0])):
   cells=[c for c,ss in sig_cache.items() if sig in ss]
   ap.append("SIGNATURE=%s RESOLVER_SITES=%d CACHE_CELLS=%s CACHE_USE_ROWS=%d OWNERS=%d"%(
@@ -391,5 +398,6 @@ def main():
  with open(summary,"r",encoding="utf-8") as sf: print(sf.read(),end="")
 
 if __name__=="__main__": main()
+
 
 

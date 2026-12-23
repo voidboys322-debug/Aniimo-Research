@@ -27,8 +27,9 @@ WHY V22 SAW NO TOKEN IN METADATA
 -------------------------------
 The encoded usage token lives in GameAssembly.dll's writable .data slot.
 The actual text is stored indirectly in global-metadata.dat's StringLiteral
-table and StringLiteral data block. IL2CPP resolves the token into a runtime
-Il2CppString pointer when the slot is initialized.
+table and StringLiteral data block. The standard IL2CPP resolver constructs
+or retrieves an Il2CppString for the decoded index. V23 separately checks
+whether these exact .data cells appear as metadata-usage destination pointers.
 
 EXECUTION
 ---------

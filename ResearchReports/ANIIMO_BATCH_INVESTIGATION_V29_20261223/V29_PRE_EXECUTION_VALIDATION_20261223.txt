@@ -1,0 +1,64 @@
+ANIIMO V29 PRE-EXECUTION VALIDATION
+DATE=2026-12-23
+STATUS=PASS
+SCOPE=Python 3.11 syntax/compile, Capstone dependency, and V28/V26 evidence validation.
+THIS_DID_NOT_EXECUTE_THE_FULL_GAMEASSEMBLY_SCAN=True
+
+[COMMITTED FILES]
+ANALYZER=ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/aniimo_v29_assetbundle_callgraph.py
+ANALYZER_BLOB_SHA=3ef6d13cfe3ad22c40f5e254c0aa80f0309e03ea
+RUNNER=ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/RUN_ANIIMO_V29.ps1
+RUNNER_BLOB_SHA=bd8f562582f0955061527bf82eecc01218fb94b2
+WORKFLOW=.github/workflows/aniimo-v29-validation.yml
+WORKFLOW_BLOB_SHA=fa35329fed6d91e5fb02dfb6f93cf482310eea91
+VALIDATION_COMMIT=84da93f2c7d7782a17a1b8955efc3c243c152aed
+ACTIONS_RUN_ID=51251232413
+ACTIONS_RUN_URL=https://github.com/voidboys322-debug/Aniimo-Research/actions/runs/51251232413
+ACTIONS_JOB_ID=158310873136
+ACTIONS_CONCLUSION=success
+PYTHON_VERSION=3.11.18
+CAPSTONE_VERSION=5.0.3
+
+[CI OUTPUT]
+PYTHON_SYNTAX_AND_COMPILE=PASS
+V28_API_METHOD_LABELS=9 EXPECTED=8
+V28_API_OWNER_ROWS=21
+V28_CUSTOM_XREF_ROWS=29
+RESLOAD_UNLOAD_OWNER=0x7662C0
+RESOURCE_MANAGER_BINDING_OWNER=0x121FC5E
+V26_VEGETATION_OWNERS=7/7
+V29_VALIDATION=PASS
+
+[ANALYZER SCOPE]
+- Fingerprint-checks GameAssembly.dll SHA-256 before scanning.
+- Parses the x64 exception function table.
+- Performs one full Capstone pass over all native functions.
+- Collects direct CALL edges to AssetBundle/Resources/custom-cache/vegetation target methods.
+- Collects RIP-relative references to target function entries.
+- Scans aligned QWORD slots in .rdata/.data for absolute function pointers to targets.
+- Emits target-owner disassembly and +/-10-instruction context around each direct call edge.
+- Includes static V26 semantic strings on target owners.
+
+[EXPECTED OUTPUTS]
+01_TARGET_METHOD_OWNERS_V29.csv
+02_DIRECT_CALL_GRAPH_V29.csv
+03_RIP_FUNCTION_REFERENCES_V29.csv
+04_METHOD_POINTER_SLOTS_V29.csv
+05_CUSTOM_TARGET_XREFS_V29.csv
+06_TARGET_AND_CALLER_DISASSEMBLY_V29.txt
+SUMMARY.txt
+
+[SAFETY]
+READ_ONLY=True
+NO_GAME_PROCESS_ACCESS=True
+NO_PROCESS_MEMORY_WRITE=True
+NO_GAME_FILE_MODIFICATION=True
+NO_CACHE_DELETE=True
+NO_UNLOAD_OR_RELOAD_INVOKED=True
+NO_FILE_GE_100000000_BYTES_IN_REPOSITORY=True
+
+[INTERPRETATION LIMIT]
+CI validated syntax and committed evidence inputs, but did not run the full native GameAssembly scan. The local V29 runner must run once on the user's PC to produce caller graph outputs. Direct calls, RIP references and data pointer slots must remain separately classified; references/table entries are not proof of runtime execution.
+
+[NEXT]
+Run ResearchReports/ANIIMO_BATCH_INVESTIGATION_V29_20261223/RUN_ANIIMO_V29.ps1 from the local repository clone. The runner fast-forwards main, checks the exact DLL hash, validates Python/Capstone, scans, commits, pushes and verifies local/remote hashes.

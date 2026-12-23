@@ -4,7 +4,7 @@ $Game = "E:\Program Files (x86)\Steam\steamapps\common\Aniimo"
 $Python = "C:\Users\milto\AppData\Local\Programs\Python\Python311\python.exe"
 $Script = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V21_20261223\aniimo_v21_property_map.py"
 $Dll = Join-Path $Game "GameAssembly.dll"
-$Metadata = Join-Path $Game "Aniimo_Data\\il2cpp_data\\Metadata\\global-metadata.dat"
+$Metadata = Join-Path $Game "Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat"
 $Stamp = Get-Date -Format "yyyyMMdd_HHmmss"
 $Out = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V21_20261223\RUN_$Stamp"
 function Fail($m) { Write-Host "ERRO: $m" -ForegroundColor Red; throw $m }

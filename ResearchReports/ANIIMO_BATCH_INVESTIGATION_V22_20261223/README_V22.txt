@@ -29,11 +29,14 @@ EXPECTED QWORD VALUES FROM V20
 0x6FCB2D8: 0xA0018815A0010539
 0x6FCB228: 0xA001883FA0012FE7
 
-The wrapper at RVA 0x4451050 receives the property value in RDX, preserves
-XMM2, resolves the implementation, then moves EBX to EDX before the final
-tail jump. Therefore the low 32 bits are the SetFloat nameID. The companion
-high DWORD is used as part of the wrapper resolver key and is reported
-separately.
+The wrapper at RVA 0x4451050 receives a full QWORD in RDX and passes it
+unchanged in RCX to a first dynamically resolved helper. The helper's EAX
+return is copied into EBX. The wrapper then resolves the internal call
+UnityEngine.ComputeShader.SetFloat(System.Int32,System.Single), places that
+helper return in EDX, preserves XMM2 as the float argument, and tail-jumps
+to SetFloat. Neither original DWORD can therefore be called the final
+property nameID. V22 reports the helper method-name string so its behavior
+can be identified before assigning names to the five parameters.
 
 EXECUTION
 ---------

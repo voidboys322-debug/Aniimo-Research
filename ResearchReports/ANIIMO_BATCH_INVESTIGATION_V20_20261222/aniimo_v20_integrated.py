@@ -258,7 +258,7 @@ def main():
        "FUNCTIONS=%d"%len(funcs),"INSTRUCTIONS=%d"%decoded,"DECODE_ERRORS=%d"%errors,"INDIRECT_CALLS_OR_JUMPS=%d"%indirect,
        "WORKERS=%d"%workers,"CHUNKS=%d"%len(chunks),"ELAPSED_SECONDS=%.1f"%elapsed,
        "V15_POINTER_ROWS=%d"%len(pointer_rows),"V15_METHOD_SLOT_CELLS=%d"%len(method_slots),
-       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
+       "METHOD_SLOT_CODE_POINTERS=%d"%len(slot_value_targets),"SETFLOAT_PROPERTY_ID_CELLS=%d"%len(setfloat_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),"SETFLOAT_CALLER_CONTEXT_CELLS=%d"%len(caller_data_cells),
        "V17_OWNER_SEEDS=%d"%len(v17_owners),"TARGETS=%d"%len(targets),"TOTAL_XREFS=%d"%len(hits),
        "UNIQUE_OWNERS=%d"%len(byowner),"DIRECT_CALLS=%d"%sum(n for (k,r),n in bytarget.items() if k=="DIRECT_CALL"),
        "RIP_ADDRESSES=%d"%sum(n for (k,r),n in bytarget.items() if k=="RIP_ADDRESS"),
@@ -286,6 +286,12 @@ def main():
    elif val:lines.append("  QWORD RVA=0x%X VALUE=0x%X U32=%d F32=%.7g"%(rr,val,val&0xffffffff,struct.unpack("<f",struct.pack("<I",val&0xffffffff))[0]))
    p+=8
   return lines
+ outl+=["","[METHOD SLOT RAW TABLE WINDOWS]"]
+ for r in sorted(method_slots):
+  outl+=dump_window(r,"METHOD_SLOT_DATA",before=0x10,after=0x60)
+ outl+=["","[SETFLOAT CALLER CONTEXT DATA CELLS]"]
+ for r in sorted(caller_data_cells)[:100]:
+  if r not in setfloat_cells:outl+=dump_window(r,"CALLER_CONTEXT_DATA",before=0x10,after=0x30)
  outl+=["","[SETFLOAT PROPERTY-ID CELLS: RAW VALUES AND XREFS]"]
  for r in sorted(setfloat_cells):
   outl+=dump_window(r,"SETFLOAT_CELL")

@@ -1,0 +1,86 @@
+name: Aniimo V28 static validation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/aniimo_v28_icall_signature_cache_trace.py"
+      - ".github/workflows/aniimo-v28-validation.yml"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V25_20261223/RUN_20261223_005122/01_WHOLE_DATA_STRINGLITERAL_LIVE_MAP_V25.txt"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V26_20261223/RUN_20261223_005909/02_SEMANTIC_STRING_NATIVE_XREFS_V26.csv"
+      - "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V27_20261223/RUN_20261223_011241/02_VEGETATION_OWNER_DISASSEMBLY_V27.txt"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-v28:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile V28 analyzer and validate its static evidence assumptions
+        shell: bash
+        run: |
+          python - <<'PY'
+          import ast, csv, pathlib, re
+
+          root = pathlib.Path(".")
+          analyzer = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/aniimo_v28_icall_signature_cache_trace.py"
+          source = analyzer.read_text(encoding="utf-8")
+          ast.parse(source, filename=str(analyzer))
+          compile(source, str(analyzer), "exec")
+
+          v25 = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V25_20261223/RUN_20261223_005122/01_WHOLE_DATA_STRINGLITERAL_LIVE_MAP_V25.txt"
+          v26 = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V26_20261223/RUN_20261223_005909/02_SEMANTIC_STRING_NATIVE_XREFS_V26.csv"
+          v27 = root / "ResearchReports/ANIIMO_BATCH_INVESTIGATION_V27_20261223/RUN_20261223_011241/02_VEGETATION_OWNER_DISASSEMBLY_V27.txt"
+
+          labels = {
+              "TerrainHeightCache-FromTerrain": "0x1f04e20",
+              "TerrainNormalCache-FromTerrain": "0x1f04e20",
+              "TerrainHeightCache-FromVT": "0x1f06ab0",
+              "TerrainNormalCache-FromVT": "0x1f06ab0",
+          }
+
+          live_map = v25.read_text(encoding="utf-8", errors="replace")
+          for label in labels:
+              matches = re.findall(r'CELL_RVA=(0x[0-9A-Fa-f]+).*?LIVE_STRING=(".*?")$', live_map, re.M)
+              decoded = {}
+              for cell, raw in matches:
+                  try:
+                      import json
+                      decoded[json.loads(raw)] = cell
+                  except Exception:
+                      pass
+              assert label in decoded, f"V25 target absent or parser-incompatible: {label}"
+
+          rows = list(csv.DictReader(v26.open(encoding="utf-8-sig", newline="")))
+          for label, owner in labels.items():
+              matches = [r for r in rows if r["live_string"] == label]
+              assert len(matches) == 1, f"Expected exactly one V26 xref row for {label}, got {len(matches)}"
+              assert matches[0]["owner_rva"].lower() == owner, f"Unexpected owner for {label}: {matches[0]['owner_rva']}"
+              assert matches[0]["xref_kind"] == "RIP_READ", f"Unexpected xref kind for {label}: {matches[0]['xref_kind']}"
+
+          detail = v27.read_text(encoding="utf-8", errors="replace")
+          start = detail.find("OWNER=0x8799C0 ")
+          assert start >= 0, "Known resolver anchor owner 0x8799C0 missing from V27 detail"
+          end = detail.find("\\nOWNER=", start + 1)
+          section = detail[start:] if end < 0 else detail[start:end]
+          resolver_calls = re.findall(r"V27_API_XREF SITE=0x[0-9A-Fa-f]+ TARGET=0x586220 KIND=DIRECT_CALL", section)
+          assert len(resolver_calls) == 2, f"Expected 2 resolver calls in known anchor owner; found {len(resolver_calls)}"
+
+          assert "known_anchor_sites<2" in source.replace(" ", ""), "V28 anchor guard changed; review validation"
+          assert "known_vt_labels" in source, "V28 VT label accounting missing"
+          print("PYTHON_SYNTAX=PASS")
+          print("V25_TARGET_STRINGS=4/4")
+          print("V26_NATIVE_RIP_XREFS=4/4")
+          print("V27_KNOWN_ANCHOR_RESOLVER_CALLS=2")
+          print("V28_VALIDATION=PASS")
+          PY

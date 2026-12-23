@@ -1,0 +1,1030 @@
+ANIIMO DYNAMIC API / CRYPTO RESOLUTION ANALYSIS
+GAMEASSEMBLY_SIZE=127854976
+METADATA_SIZE=31762536
+TEXT_RVA=0x1000 TEXT_SIZE=6192640
+FUNCTIONS=383875
+IAT_ENTRIES=238
+RELEVANT_IAT_SITES=44
+
+========== RELEVANT IMPORT SYMBOLS ==========
+ADVAPI32.dll!CryptAcquireContextW
+ADVAPI32.dll!CryptGenRandom
+ADVAPI32.dll!CryptReleaseContext
+KERNEL32.dll!CreateFileMappingW
+KERNEL32.dll!GetModuleHandleExW
+KERNEL32.dll!GetModuleHandleW
+KERNEL32.dll!GetProcAddress
+KERNEL32.dll!LoadLibraryExW
+KERNEL32.dll!LoadLibraryW
+KERNEL32.dll!MapViewOfFile
+KERNEL32.dll!UnmapViewOfFile
+
+====================================================================================================
+========== DYNAMIC API CALL SITES AND ARGUMENT STRINGS ==========
+
+FUNCTION 0x4E8151-0x4E8652
+TOTAL_INSTRUCTIONS=276
+
+CALL SITE=0x4E816C SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x1804E8151 mov        qword ptr [rsp + 0x50], rbx
+     0x1804E8156 lea        rcx, [rip + 0x51a088b]
+     0x1804E815D mov        qword ptr [rsp + 0x30], rbp
+     0x1804E8162 mov        ebx, 0x40000
+     0x1804E8167 mov        qword ptr [rsp + 0x20], rdi
+ >>> 0x1804E816C call       qword ptr [rip + 0x518cf46]
+     0x1804E8172 test       rax, rax
+     0x1804E8175 je         0x1804e819c
+STRING_REF FROM=0x1804E8156 TARGET_RVA=0x56889E8 OPERAND=rcx, [rip + 0x51a088b] VALUE=UTF16:kernel32.dll
+
+CALL SITE=0x4E8181 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1804E8151 mov        qword ptr [rsp + 0x50], rbx
+     0x1804E8156 lea        rcx, [rip + 0x51a088b]
+     0x1804E815D mov        qword ptr [rsp + 0x30], rbp
+     0x1804E8162 mov        ebx, 0x40000
+     0x1804E8167 mov        qword ptr [rsp + 0x20], rdi
+     0x1804E816C call       qword ptr [rip + 0x518cf46]
+     0x1804E8172 test       rax, rax
+     0x1804E8175 je         0x1804e819c
+     0x1804E8177 lea        rdx, [rip + 0x60c1d5a]
+     0x1804E817E mov        rcx, rax
+ >>> 0x1804E8181 call       qword ptr [rip + 0x518cf21]
+     0x1804E8187 test       rax, rax
+     0x1804E818A je         0x1804e819c
+STRING_REF FROM=0x1804E8156 TARGET_RVA=0x56889E8 OPERAND=rcx, [rip + 0x51a088b] VALUE=UTF16:kernel32.dll
+STRING_REF FROM=0x1804E8177 TARGET_RVA=0x65A9ED8 OPERAND=rdx, [rip + 0x60c1d5a] VALUE=ASCII:InitializeCriticalSectionAndSpinCount
+LIKELY_PROC_NAME=ASCII:InitializeCriticalSectionAndSpinCount
+
+FUNCTION 0x4F6150-0x4F6204
+TOTAL_INSTRUCTIONS=45
+
+CALL SITE=0x4F616D SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x1804F6150 mov        qword ptr [rsp + 0x10], rbx
+     0x1804F6155 mov        qword ptr [rsp + 0x18], rsi
+     0x1804F615A push       rdi
+     0x1804F615B sub        rsp, 0x40
+     0x1804F615F mov        rbx, rdx
+     0x1804F6162 mov        rdi, qword ptr [rcx + 8]
+     0x1804F6166 lea        rcx, [rip + 0x5192c0b]
+ >>> 0x1804F616D call       qword ptr [rip + 0x517ef45]
+     0x1804F6173 mov        rcx, rax
+     0x1804F6176 lea        rdx, [rip + 0x60d62d3]
+STRING_REF FROM=0x1804F6166 TARGET_RVA=0x5688D78 OPERAND=rcx, [rip + 0x5192c0b] VALUE=UTF16:kernel32
+STRING_REF FROM=0x1804F6176 TARGET_RVA=0x65CC450 OPERAND=rdx, [rip + 0x60d62d3] VALUE=ASCII:SetThreadDescription
+
+CALL SITE=0x4F617D SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1804F6150 mov        qword ptr [rsp + 0x10], rbx
+     0x1804F6155 mov        qword ptr [rsp + 0x18], rsi
+     0x1804F615A push       rdi
+     0x1804F615B sub        rsp, 0x40
+     0x1804F615F mov        rbx, rdx
+     0x1804F6162 mov        rdi, qword ptr [rcx + 8]
+     0x1804F6166 lea        rcx, [rip + 0x5192c0b]
+     0x1804F616D call       qword ptr [rip + 0x517ef45]
+     0x1804F6173 mov        rcx, rax
+     0x1804F6176 lea        rdx, [rip + 0x60d62d3]
+ >>> 0x1804F617D call       qword ptr [rip + 0x517ef25]
+     0x1804F6183 mov        rsi, rax
+     0x1804F6186 test       rax, rax
+STRING_REF FROM=0x1804F6166 TARGET_RVA=0x5688D78 OPERAND=rcx, [rip + 0x5192c0b] VALUE=UTF16:kernel32
+STRING_REF FROM=0x1804F6176 TARGET_RVA=0x65CC450 OPERAND=rdx, [rip + 0x60d62d3] VALUE=ASCII:SetThreadDescription
+LIKELY_PROC_NAME=ASCII:SetThreadDescription
+
+FUNCTION 0x519570-0x51BC4C
+TOTAL_INSTRUCTIONS=2080
+
+CALL SITE=0x519617 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x1805195DF mov        qword ptr [rip + 0x6e6adc2], r14
+     0x1805195E6 mov        dword ptr [rip + 0x6e6adc3], r14d
+     0x1805195ED mov        rcx, r13
+     0x1805195F0 call       0x1804f2780
+     0x1805195F5 jmp        0x1805195ff
+     0x1805195F7 dec        eax
+     0x1805195F9 mov        dword ptr [rip + 0x6e6adb1], eax
+     0x1805195FF jmp        0x18051bbe2
+     0x180519604 mov        rax, qword ptr [rip + 0x6eabbc5]
+     0x18051960B test       rax, rax
+     0x18051960E jne        0x180519647
+     0x180519610 lea        rcx, [rip + 0x60b2eb9]
+ >>> 0x180519617 call       qword ptr [rip + 0x515ba9b]
+     0x18051961D test       rax, rax
+     0x180519620 jne        0x18051962b
+STRING_REF FROM=0x180519610 TARGET_RVA=0x65CC4D0 OPERAND=rcx, [rip + 0x60b2eb9] VALUE=UTF16:api-ms-win-core-winrt-error-l1-1-0.dll
+
+CALL SITE=0x519635 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805195FF jmp        0x18051bbe2
+     0x180519604 mov        rax, qword ptr [rip + 0x6eabbc5]
+     0x18051960B test       rax, rax
+     0x18051960E jne        0x180519647
+     0x180519610 lea        rcx, [rip + 0x60b2eb9]
+     0x180519617 call       qword ptr [rip + 0x515ba9b]
+     0x18051961D test       rax, rax
+     0x180519620 jne        0x18051962b
+     0x180519622 mov        qword ptr [rip + 0x6eabba7], r14
+     0x180519629 jmp        0x18051964e
+     0x18051962B lea        rdx, [rip + 0x60b2e76]
+     0x180519632 mov        rcx, rax
+ >>> 0x180519635 call       qword ptr [rip + 0x515ba6d]
+     0x18051963B mov        qword ptr [rip + 0x6eabb8e], rax
+     0x180519642 test       rax, rax
+STRING_REF FROM=0x180519610 TARGET_RVA=0x65CC4D0 OPERAND=rcx, [rip + 0x60b2eb9] VALUE=UTF16:api-ms-win-core-winrt-error-l1-1-0.dll
+STRING_REF FROM=0x18051962B TARGET_RVA=0x65CC4A8 OPERAND=rdx, [rip + 0x60b2e76] VALUE=ASCII:RoSetErrorReportingFlags
+LIKELY_PROC_NAME=ASCII:RoSetErrorReportingFlags
+
+FUNCTION 0x5314E0-0x53167B
+TOTAL_INSTRUCTIONS=106
+
+CALL SITE=0x531639 SYMBOL=KERNEL32.dll!LoadLibraryW
+     0x180531609 jne        0x180531611
+     0x18053160B mov        dword ptr [rsi + 0xc8], ebx
+     0x180531611 add        rsp, 0x20
+     0x180531615 pop        rdi
+     0x180531616 pop        rsi
+     0x180531617 pop        rbx
+     0x180531618 ret        
+     0x180531619 lea        rcx, [rip + 0x6e9f4f8]
+     0x180531620 call       0x1805b0620
+     0x180531625 cmp        dword ptr [rip + 0x6e9f4ec], -1
+     0x18053162C jne        0x180531530
+     0x180531632 lea        rcx, [rip + 0x609adff]
+ >>> 0x180531639 call       qword ptr [rip + 0x5143ac9]
+     0x18053163F mov        qword ptr [rip + 0x6e9f4da], rax
+     0x180531646 lea        rdx, [rip + 0x609add3]
+STRING_REF FROM=0x180531619 TARGET_RVA=0x73D0B18 OPERAND=rcx, [rip + 0x6e9f4f8] VALUE=BYTES:f6 92 37 00 d4 e1 9d 06 00 93 37 00 7b 93 37 00 c4 15 9e 06 80 93 37 00 10 94 37 00 28 47 9f 06
+STRING_REF FROM=0x180531632 TARGET_RVA=0x65CC438 OPERAND=rcx, [rip + 0x609adff] VALUE=UTF16:ole32.dll
+STRING_REF FROM=0x180531646 TARGET_RVA=0x65CC420 OPERAND=rdx, [rip + 0x609add3] VALUE=ASCII:CoGetApartmentType
+LIKELY_DLL_NAME=UTF16:ole32.dll
+
+CALL SITE=0x531650 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x180531616 pop        rsi
+     0x180531617 pop        rbx
+     0x180531618 ret        
+     0x180531619 lea        rcx, [rip + 0x6e9f4f8]
+     0x180531620 call       0x1805b0620
+     0x180531625 cmp        dword ptr [rip + 0x6e9f4ec], -1
+     0x18053162C jne        0x180531530
+     0x180531632 lea        rcx, [rip + 0x609adff]
+     0x180531639 call       qword ptr [rip + 0x5143ac9]
+     0x18053163F mov        qword ptr [rip + 0x6e9f4da], rax
+     0x180531646 lea        rdx, [rip + 0x609add3]
+     0x18053164D mov        rcx, rax
+ >>> 0x180531650 call       qword ptr [rip + 0x5143a52]
+     0x180531656 mov        qword ptr [rip + 0x6e9f4cb], rax
+     0x18053165D lea        rcx, [rip + 0xb676c]
+STRING_REF FROM=0x180531619 TARGET_RVA=0x73D0B18 OPERAND=rcx, [rip + 0x6e9f4f8] VALUE=BYTES:f6 92 37 00 d4 e1 9d 06 00 93 37 00 7b 93 37 00 c4 15 9e 06 80 93 37 00 10 94 37 00 28 47 9f 06
+STRING_REF FROM=0x180531632 TARGET_RVA=0x65CC438 OPERAND=rcx, [rip + 0x609adff] VALUE=UTF16:ole32.dll
+STRING_REF FROM=0x180531646 TARGET_RVA=0x65CC420 OPERAND=rdx, [rip + 0x609add3] VALUE=ASCII:CoGetApartmentType
+STRING_REF FROM=0x18053165D TARGET_RVA=0x5E7DD0 OPERAND=rcx, [rip + 0xb676c] VALUE=BYTES:48 83 ec 28 48 8b 0d 45 8d de 06 ff 15 37 d3 08 05 90 48 83 c4 28 c3 cc cc cc cc cc cc cc cc cc
+LIKELY_PROC_NAME=ASCII:CoGetApartmentType
+
+FUNCTION 0x531680-0x53170B
+TOTAL_INSTRUCTIONS=36
+
+CALL SITE=0x5316A3 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180531680 mov        qword ptr [rsp + 8], rbx
+     0x180531685 push       rdi
+     0x180531686 sub        rsp, 0x20
+     0x18053168A mov        rax, qword ptr [rip + 0x6e93b5f]
+     0x180531691 mov        rbx, rdx
+     0x180531694 mov        rdi, rcx
+     0x180531697 test       rax, rax
+     0x18053169A jne        0x1805316f1
+     0x18053169C lea        rcx, [rip + 0x609ad1d]
+ >>> 0x1805316A3 call       qword ptr [rip + 0x5143a0f]
+     0x1805316A9 test       rax, rax
+     0x1805316AC jne        0x1805316c5
+STRING_REF FROM=0x18053169C TARGET_RVA=0x65CC3C0 OPERAND=rcx, [rip + 0x609ad1d] VALUE=UTF16:api-ms-win-core-winrt-l1-1-0.dll
+
+CALL SITE=0x5316CF SYMBOL=KERNEL32.dll!GetProcAddress
+     0x18053169C lea        rcx, [rip + 0x609ad1d]
+     0x1805316A3 call       qword ptr [rip + 0x5143a0f]
+     0x1805316A9 test       rax, rax
+     0x1805316AC jne        0x1805316c5
+     0x1805316AE mov        qword ptr [rip + 0x6e93b3b], rax
+     0x1805316B5 mov        eax, 0x80040154
+     0x1805316BA mov        rbx, qword ptr [rsp + 0x30]
+     0x1805316BF add        rsp, 0x20
+     0x1805316C3 pop        rdi
+     0x1805316C4 ret        
+     0x1805316C5 lea        rdx, [rip + 0x609ad3c]
+     0x1805316CC mov        rcx, rax
+ >>> 0x1805316CF call       qword ptr [rip + 0x51439d3]
+     0x1805316D5 mov        qword ptr [rip + 0x6e93b14], rax
+     0x1805316DC test       rax, rax
+STRING_REF FROM=0x18053169C TARGET_RVA=0x65CC3C0 OPERAND=rcx, [rip + 0x609ad1d] VALUE=UTF16:api-ms-win-core-winrt-l1-1-0.dll
+STRING_REF FROM=0x1805316C5 TARGET_RVA=0x65CC408 OPERAND=rdx, [rip + 0x609ad3c] VALUE=ASCII:RoGetActivationFactory
+LIKELY_PROC_NAME=ASCII:RoGetActivationFactory
+
+FUNCTION 0x531710-0x531892
+TOTAL_INSTRUCTIONS=94
+
+CALL SITE=0x531746 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180531715 mov        qword ptr [rsp + 0x10], rbp
+     0x18053171A mov        qword ptr [rsp + 0x18], rsi
+     0x18053171F push       rdi
+     0x180531720 sub        rsp, 0x70
+     0x180531724 mov        rdi, r8
+     0x180531727 mov        rsi, rdx
+     0x18053172A mov        rbx, rcx
+     0x18053172D xor        ebp, ebp
+     0x18053172F mov        rax, qword ptr [rip + 0x6e93aa2]
+     0x180531736 test       rax, rax
+     0x180531739 jne        0x18053183c
+     0x18053173F lea        rcx, [rip + 0x609ac0a]
+ >>> 0x180531746 call       qword ptr [rip + 0x514396c]
+     0x18053174C test       rax, rax
+     0x18053174F jne        0x180531755
+STRING_REF FROM=0x18053173F TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x609ac0a] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+
+CALL SITE=0x53175F SYMBOL=KERNEL32.dll!GetProcAddress
+     0x18053172D xor        ebp, ebp
+     0x18053172F mov        rax, qword ptr [rip + 0x6e93aa2]
+     0x180531736 test       rax, rax
+     0x180531739 jne        0x18053183c
+     0x18053173F lea        rcx, [rip + 0x609ac0a]
+     0x180531746 call       qword ptr [rip + 0x514396c]
+     0x18053174C test       rax, rax
+     0x18053174F jne        0x180531755
+     0x180531751 mov        eax, ebp
+     0x180531753 jmp        0x180531765
+     0x180531755 lea        rdx, [rip + 0x609ab9c]
+     0x18053175C mov        rcx, rax
+ >>> 0x18053175F call       qword ptr [rip + 0x5143943]
+     0x180531765 mov        qword ptr [rip + 0x6e93a6c], rax
+     0x18053176C test       rax, rax
+STRING_REF FROM=0x18053173F TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x609ac0a] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+STRING_REF FROM=0x180531755 TARGET_RVA=0x65CC2F8 OPERAND=rdx, [rip + 0x609ab9c] VALUE=ASCII:WindowsGetStringRawBuffer
+LIKELY_PROC_NAME=ASCII:WindowsGetStringRawBuffer
+
+FUNCTION 0x554BE0-0x554D31
+TOTAL_INSTRUCTIONS=99
+
+CALL SITE=0x554C6F SYMBOL=KERNEL32.dll!UnmapViewOfFile
+     0x180554C47 cmp        rdx, rcx
+     0x180554C4A je         0x180554c67
+     0x180554C4C lea        rcx, [rip + 0x6e2f895]
+     0x180554C53 call       0x180555690
+     0x180554C58 nop        
+     0x180554C59 mov        edx, 0x30
+     0x180554C5E mov        rcx, rax
+     0x180554C61 call       0x1805b0570
+     0x180554C66 nop        
+     0x180554C67 test       rbx, rbx
+     0x180554C6A je         0x180554c7d
+     0x180554C6C mov        rcx, rbx
+ >>> 0x180554C6F call       qword ptr [rip + 0x5120673]
+     0x180554C75 test       eax, eax
+     0x180554C77 jne        0x180554c7d
+STRING_REF FROM=0x180554C4C TARGET_RVA=0x73844E8 OPERAND=rcx, [rip + 0x6e2f895] VALUE=BYTES:b0 83 01 00 64 84 01 00 50 a3 9d 06 70 84 01 00 24 85 01 00 50 a3 9d 06 30 85 01 00 e4 85 01 00
+
+FUNCTION 0x556CF0-0x556E2C
+TOTAL_INSTRUCTIONS=91
+
+CALL SITE=0x556D12 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180556CF0 mov        qword ptr [rsp + 8], rbx
+     0x180556CF5 push       rdi
+     0x180556CF6 sub        rsp, 0x50
+     0x180556CFA mov        rbx, rcx
+     0x180556CFD xor        edi, edi
+     0x180556CFF mov        rax, qword ptr [rip + 0x6e6e4fa]
+     0x180556D06 test       rax, rax
+     0x180556D09 jne        0x180556d51
+     0x180556D0B lea        rcx, [rip + 0x607563e]
+ >>> 0x180556D12 call       qword ptr [rip + 0x511e3a0]
+     0x180556D18 test       rax, rax
+     0x180556D1B jne        0x180556d35
+STRING_REF FROM=0x180556D0B TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x607563e] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+
+CALL SITE=0x556D3F SYMBOL=KERNEL32.dll!GetProcAddress
+     0x180556D12 call       qword ptr [rip + 0x511e3a0]
+     0x180556D18 test       rax, rax
+     0x180556D1B jne        0x180556d35
+     0x180556D1D mov        qword ptr [rip + 0x6e6e4dc], rdi
+     0x180556D24 mov        qword ptr [rbx], rdi
+     0x180556D27 mov        rax, rbx
+     0x180556D2A mov        rbx, qword ptr [rsp + 0x60]
+     0x180556D2F add        rsp, 0x50
+     0x180556D33 pop        rdi
+     0x180556D34 ret        
+     0x180556D35 lea        rdx, [rip + 0x6075664]
+     0x180556D3C mov        rcx, rax
+ >>> 0x180556D3F call       qword ptr [rip + 0x511e363]
+     0x180556D45 mov        qword ptr [rip + 0x6e6e4b4], rax
+     0x180556D4C test       rax, rax
+STRING_REF FROM=0x180556D35 TARGET_RVA=0x65CC3A0 OPERAND=rdx, [rip + 0x6075664] VALUE=ASCII:WindowsCreateStringReference
+LIKELY_PROC_NAME=ASCII:WindowsCreateStringReference
+
+FUNCTION 0x583290-0x583301
+TOTAL_INSTRUCTIONS=33
+
+CALL SITE=0x5832C1 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180583296 mov        rbx, rcx
+     0x180583299 mov        rax, qword ptr [rcx]
+     0x18058329C mov        rdx, qword ptr [rax]
+     0x18058329F mov        rcx, rax
+     0x1805832A2 call       qword ptr [rdx + 0x10]
+     0x1805832A5 mov        rbx, qword ptr [rbx + 8]
+     0x1805832A9 test       rbx, rbx
+     0x1805832AC je         0x1805832fb
+     0x1805832AE mov        rax, qword ptr [rip + 0x6e41f33]
+     0x1805832B5 test       rax, rax
+     0x1805832B8 jne        0x1805832f5
+     0x1805832BA lea        rcx, [rip + 0x604908f]
+ >>> 0x1805832C1 call       qword ptr [rip + 0x50f1df1]
+     0x1805832C7 test       rax, rax
+     0x1805832CA jne        0x1805832d9
+STRING_REF FROM=0x1805832BA TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x604908f] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+
+CALL SITE=0x5832E3 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805832B5 test       rax, rax
+     0x1805832B8 jne        0x1805832f5
+     0x1805832BA lea        rcx, [rip + 0x604908f]
+     0x1805832C1 call       qword ptr [rip + 0x50f1df1]
+     0x1805832C7 test       rax, rax
+     0x1805832CA jne        0x1805832d9
+     0x1805832CC mov        qword ptr [rip + 0x6e41f15], rax
+     0x1805832D3 add        rsp, 0x20
+     0x1805832D7 pop        rbx
+     0x1805832D8 ret        
+     0x1805832D9 lea        rdx, [rip + 0x6049038]
+     0x1805832E0 mov        rcx, rax
+ >>> 0x1805832E3 call       qword ptr [rip + 0x50f1dbf]
+     0x1805832E9 mov        qword ptr [rip + 0x6e41ef8], rax
+     0x1805832F0 test       rax, rax
+STRING_REF FROM=0x1805832BA TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x604908f] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+STRING_REF FROM=0x1805832D9 TARGET_RVA=0x65CC318 OPERAND=rdx, [rip + 0x6049038] VALUE=ASCII:WindowsDeleteString
+LIKELY_PROC_NAME=ASCII:WindowsDeleteString
+
+FUNCTION 0x583310-0x58376E
+TOTAL_INSTRUCTIONS=287
+
+CALL SITE=0x583536 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180583503 mov        rsi, rbx
+     0x180583506 shl        r12, 4
+     0x18058350A add        r12, r14
+     0x18058350D cmp        rsi, r12
+     0x180583510 je         0x180583693
+     0x180583516 mov        rsi, qword ptr [rsi + 8]
+     0x18058351A test       rsi, rsi
+     0x18058351D je         0x180583693
+     0x180583523 mov        rax, qword ptr [rip + 0x6e41cce]
+     0x18058352A test       rax, rax
+     0x18058352D jne        0x18058358c
+     0x18058352F lea        rcx, [rip + 0x6048e1a]
+ >>> 0x180583536 call       qword ptr [rip + 0x50f1b7c]
+     0x18058353C test       rax, rax
+     0x18058353F jne        0x18058355c
+STRING_REF FROM=0x18058352F TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x6048e1a] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+
+CALL SITE=0x583566 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x18058352D jne        0x18058358c
+     0x18058352F lea        rcx, [rip + 0x6048e1a]
+     0x180583536 call       qword ptr [rip + 0x50f1b7c]
+     0x18058353C test       rax, rax
+     0x18058353F jne        0x18058355c
+     0x180583541 mov        qword ptr [rip + 0x6e41cb0], rax
+     0x180583548 mov        ebx, 0x80131539
+     0x18058354D mov        r13, qword ptr [rsp + 0x68]
+     0x180583552 mov        rdi, qword ptr [rsp + 0x50]
+     0x180583557 jmp        0x180583698
+     0x18058355C lea        rdx, [rip + 0x6048dcd]
+     0x180583563 mov        rcx, rax
+ >>> 0x180583566 call       qword ptr [rip + 0x50f1b3c]
+     0x18058356C mov        qword ptr [rip + 0x6e41c85], rax
+     0x180583573 test       rax, rax
+STRING_REF FROM=0x18058352F TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x6048e1a] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+STRING_REF FROM=0x18058355C TARGET_RVA=0x65CC330 OPERAND=rdx, [rip + 0x6048dcd] VALUE=ASCII:WindowsDuplicateString
+LIKELY_PROC_NAME=ASCII:WindowsDuplicateString
+
+FUNCTION 0x583FE0-0x584734
+TOTAL_INSTRUCTIONS=446
+
+CALL SITE=0x58403A SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x180584002 xor        r13d, r13d
+     0x180584005 mov        dword ptr [rbp + 0x77], r13d
+     0x180584009 xorps      xmm0, xmm0
+     0x18058400C movups     xmmword ptr [rbp - 0x59], xmm0
+     0x180584010 mov        qword ptr [rbp - 0x49], r13
+     0x180584014 mov        qword ptr [rbp - 0x41], 7
+     0x18058401C mov        word ptr [rbp - 0x59], r13w
+     0x180584021 mov        r14d, 1
+     0x180584027 mov        rax, qword ptr [rip + 0x6e411b2]
+     0x18058402E test       rax, rax
+     0x180584031 jne        0x180584071
+     0x180584033 lea        rcx, [rip + 0x6048216]
+ >>> 0x18058403A call       qword ptr [rip + 0x50f1078]
+     0x180584040 test       rax, rax
+     0x180584043 jne        0x180584051
+STRING_REF FROM=0x180584033 TARGET_RVA=0x65CC250 OPERAND=rcx, [rip + 0x6048216] VALUE=UTF16:api-ms-win-core-winrt-error-l1-1-1.dll
+
+CALL SITE=0x58405B SYMBOL=KERNEL32.dll!GetProcAddress
+     0x180584021 mov        r14d, 1
+     0x180584027 mov        rax, qword ptr [rip + 0x6e411b2]
+     0x18058402E test       rax, rax
+     0x180584031 jne        0x180584071
+     0x180584033 lea        rcx, [rip + 0x6048216]
+     0x18058403A call       qword ptr [rip + 0x50f1078]
+     0x180584040 test       rax, rax
+     0x180584043 jne        0x180584051
+     0x180584045 mov        qword ptr [rip + 0x6e41194], r13
+     0x18058404C jmp        0x180584231
+     0x180584051 lea        rdx, [rip + 0x6048248]
+     0x180584058 mov        rcx, rax
+ >>> 0x18058405B call       qword ptr [rip + 0x50f1047]
+     0x180584061 mov        qword ptr [rip + 0x6e41178], rax
+     0x180584068 test       rax, rax
+STRING_REF FROM=0x180584033 TARGET_RVA=0x65CC250 OPERAND=rcx, [rip + 0x6048216] VALUE=UTF16:api-ms-win-core-winrt-error-l1-1-1.dll
+STRING_REF FROM=0x180584051 TARGET_RVA=0x65CC2A0 OPERAND=rdx, [rip + 0x6048248] VALUE=ASCII:GetRestrictedErrorInfo
+LIKELY_PROC_NAME=ASCII:GetRestrictedErrorInfo
+
+FUNCTION 0x587940-0x587AF2
+TOTAL_INSTRUCTIONS=98
+
+CALL SITE=0x587A0A SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x1805879CF mov        r8d, dword ptr [rsp + 0xd0]
+     0x1805879D7 mov        rdx, qword ptr [rsp + 0x80]
+     0x1805879DF lea        rcx, [rsp + 0x30]
+     0x1805879E4 call       0x1805691f0
+     0x1805879E9 nop        
+     0x1805879EA mov        rbx, qword ptr [rsp + 0xe0]
+     0x1805879F2 test       rbx, rbx
+     0x1805879F5 je         0x180587a3f
+     0x1805879F7 mov        rax, qword ptr [rip + 0x6e3d7ea]
+     0x1805879FE test       rax, rax
+     0x180587A01 jne        0x180587a3a
+     0x180587A03 lea        rcx, [rip + 0x6044946]
+ >>> 0x180587A0A call       qword ptr [rip + 0x50ed6a8]
+     0x180587A10 test       rax, rax
+     0x180587A13 jne        0x180587a1e
+STRING_REF FROM=0x180587A03 TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x6044946] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+
+CALL SITE=0x587A28 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805879F5 je         0x180587a3f
+     0x1805879F7 mov        rax, qword ptr [rip + 0x6e3d7ea]
+     0x1805879FE test       rax, rax
+     0x180587A01 jne        0x180587a3a
+     0x180587A03 lea        rcx, [rip + 0x6044946]
+     0x180587A0A call       qword ptr [rip + 0x50ed6a8]
+     0x180587A10 test       rax, rax
+     0x180587A13 jne        0x180587a1e
+     0x180587A15 mov        qword ptr [rip + 0x6e3d7cc], rax
+     0x180587A1C jmp        0x180587a3f
+     0x180587A1E lea        rdx, [rip + 0x60448f3]
+     0x180587A25 mov        rcx, rax
+ >>> 0x180587A28 call       qword ptr [rip + 0x50ed67a]
+     0x180587A2E mov        qword ptr [rip + 0x6e3d7b3], rax
+     0x180587A35 test       rax, rax
+STRING_REF FROM=0x180587A03 TARGET_RVA=0x65CC350 OPERAND=rcx, [rip + 0x6044946] VALUE=UTF16:api-ms-win-core-winrt-string-l1-1-0.dll
+STRING_REF FROM=0x180587A1E TARGET_RVA=0x65CC318 OPERAND=rdx, [rip + 0x60448f3] VALUE=ASCII:WindowsDeleteString
+LIKELY_PROC_NAME=ASCII:WindowsDeleteString
+
+FUNCTION 0x589F31-0x589F84
+TOTAL_INSTRUCTIONS=23
+
+CALL SITE=0x589F60 SYMBOL=ADVAPI32.dll!CryptGenRandom
+     0x180589F39 mov        rsi, rax
+     0x180589F3C test       rax, rax
+     0x180589F3F je         0x180589f7c
+     0x180589F41 mov        r8, rdi
+     0x180589F44 mov        rdx, rbp
+     0x180589F47 mov        rcx, rax
+     0x180589F4A call       0x1805e3500
+     0x180589F4F mov        edx, 0xffffffff
+     0x180589F54 mov        r8, rsi
+     0x180589F57 cmp        rdi, rdx
+     0x180589F5A mov        rcx, rbx
+     0x180589F5D cmovl      edx, edi
+ >>> 0x180589F60 call       qword ptr [rip + 0x50eb0aa]
+     0x180589F66 mov        r8, rdi
+     0x180589F69 xor        edx, edx
+
+FUNCTION 0x58C140-0x58C3B7
+TOTAL_INSTRUCTIONS=160
+
+CALL SITE=0x58C17F SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x18058C149 push       r15
+     0x18058C14B mov        rbp, rsp
+     0x18058C14E sub        rsp, 0x40
+     0x18058C152 xor        r12d, r12d
+     0x18058C155 mov        dword ptr [rbp + 0x48], r12d
+     0x18058C159 call       0x18058e4d0
+     0x18058C15E mov        rcx, rax
+     0x18058C161 call       0x180591fc0
+     0x18058C166 mov        qword ptr [rip + 0x6e38fe3], rax
+     0x18058C16D mov        rax, qword ptr [rip + 0x6e38fd4]
+     0x18058C174 mov        rdi, qword ptr [rax + 8]
+     0x18058C178 lea        rcx, [rip + 0x50fcbf9]
+ >>> 0x18058C17F call       qword ptr [rip + 0x50e8f33]
+     0x18058C185 mov        rcx, rax
+     0x18058C188 lea        rdx, [rip + 0x60402c1]
+STRING_REF FROM=0x18058C178 TARGET_RVA=0x5688D78 OPERAND=rcx, [rip + 0x50fcbf9] VALUE=UTF16:kernel32
+STRING_REF FROM=0x18058C188 TARGET_RVA=0x65CC450 OPERAND=rdx, [rip + 0x60402c1] VALUE=ASCII:SetThreadDescription
+
+CALL SITE=0x58C18F SYMBOL=KERNEL32.dll!GetProcAddress
+     0x18058C152 xor        r12d, r12d
+     0x18058C155 mov        dword ptr [rbp + 0x48], r12d
+     0x18058C159 call       0x18058e4d0
+     0x18058C15E mov        rcx, rax
+     0x18058C161 call       0x180591fc0
+     0x18058C166 mov        qword ptr [rip + 0x6e38fe3], rax
+     0x18058C16D mov        rax, qword ptr [rip + 0x6e38fd4]
+     0x18058C174 mov        rdi, qword ptr [rax + 8]
+     0x18058C178 lea        rcx, [rip + 0x50fcbf9]
+     0x18058C17F call       qword ptr [rip + 0x50e8f33]
+     0x18058C185 mov        rcx, rax
+     0x18058C188 lea        rdx, [rip + 0x60402c1]
+ >>> 0x18058C18F call       qword ptr [rip + 0x50e8f13]
+     0x18058C195 mov        rsi, rax
+     0x18058C198 lea        r15, [rip + 0x6088d51]
+STRING_REF FROM=0x18058C178 TARGET_RVA=0x5688D78 OPERAND=rcx, [rip + 0x50fcbf9] VALUE=UTF16:kernel32
+STRING_REF FROM=0x18058C188 TARGET_RVA=0x65CC450 OPERAND=rdx, [rip + 0x60402c1] VALUE=ASCII:SetThreadDescription
+STRING_REF FROM=0x18058C198 TARGET_RVA=0x6614EF0 OPERAND=r15, [rip + 0x6088d51] VALUE=ASCII:GC Finalizer
+LIKELY_PROC_NAME=ASCII:SetThreadDescription
+
+FUNCTION 0x591E50-0x591F15
+TOTAL_INSTRUCTIONS=51
+
+CALL SITE=0x591E7C SYMBOL=ADVAPI32.dll!CryptGenRandom
+     0x180591E50 mov        qword ptr [rsp + 0x10], rbx
+     0x180591E55 mov        qword ptr [rsp + 0x18], rbp
+     0x180591E5A mov        qword ptr [rsp + 0x20], rsi
+     0x180591E5F push       rdi
+     0x180591E60 sub        rsp, 0x20
+     0x180591E64 mov        rdi, qword ptr [rcx]
+     0x180591E67 mov        ebx, r8d
+     0x180591E6A mov        ebp, edx
+     0x180591E6C lea        r8, [rsp + 0x30]
+     0x180591E71 mov        rsi, rcx
+     0x180591E74 mov        edx, 4
+     0x180591E79 mov        rcx, rdi
+ >>> 0x180591E7C call       qword ptr [rip + 0x50e318e]
+     0x180591E82 cmp        eax, 1
+     0x180591E85 je         0x180591eca
+
+CALL SITE=0x591E8C SYMBOL=ADVAPI32.dll!CryptReleaseContext
+     0x180591E64 mov        rdi, qword ptr [rcx]
+     0x180591E67 mov        ebx, r8d
+     0x180591E6A mov        ebp, edx
+     0x180591E6C lea        r8, [rsp + 0x30]
+     0x180591E71 mov        rsi, rcx
+     0x180591E74 mov        edx, 4
+     0x180591E79 mov        rcx, rdi
+     0x180591E7C call       qword ptr [rip + 0x50e318e]
+     0x180591E82 cmp        eax, 1
+     0x180591E85 je         0x180591eca
+     0x180591E87 xor        edx, edx
+     0x180591E89 mov        rcx, rdi
+ >>> 0x180591E8C call       qword ptr [rip + 0x50e3176]
+     0x180591E92 call       0x18059ce20
+     0x180591E97 lea        r8, [rsp + 0x30]
+
+CALL SITE=0x591EA7 SYMBOL=ADVAPI32.dll!CryptGenRandom
+     0x180591E79 mov        rcx, rdi
+     0x180591E7C call       qword ptr [rip + 0x50e318e]
+     0x180591E82 cmp        eax, 1
+     0x180591E85 je         0x180591eca
+     0x180591E87 xor        edx, edx
+     0x180591E89 mov        rcx, rdi
+     0x180591E8C call       qword ptr [rip + 0x50e3176]
+     0x180591E92 call       0x18059ce20
+     0x180591E97 lea        r8, [rsp + 0x30]
+     0x180591E9C mov        edx, 4
+     0x180591EA1 mov        rcx, rax
+     0x180591EA4 mov        rdi, rax
+ >>> 0x180591EA7 call       qword ptr [rip + 0x50e3163]
+     0x180591EAD cmp        eax, 1
+     0x180591EB0 je         0x180591eca
+
+CALL SITE=0x591EB7 SYMBOL=ADVAPI32.dll!CryptReleaseContext
+     0x180591E89 mov        rcx, rdi
+     0x180591E8C call       qword ptr [rip + 0x50e3176]
+     0x180591E92 call       0x18059ce20
+     0x180591E97 lea        r8, [rsp + 0x30]
+     0x180591E9C mov        edx, 4
+     0x180591EA1 mov        rcx, rax
+     0x180591EA4 mov        rdi, rax
+     0x180591EA7 call       qword ptr [rip + 0x50e3163]
+     0x180591EAD cmp        eax, 1
+     0x180591EB0 je         0x180591eca
+     0x180591EB2 xor        edx, edx
+     0x180591EB4 mov        rcx, rdi
+ >>> 0x180591EB7 call       qword ptr [rip + 0x50e314b]
+     0x180591EBD mov        eax, dword ptr [rsp + 0x30]
+     0x180591EC1 mov        qword ptr [rsi], 0
+
+FUNCTION 0x59CE20-0x59CE82
+TOTAL_INSTRUCTIONS=24
+
+CALL SITE=0x59CE45 SYMBOL=ADVAPI32.dll!CryptAcquireContextW
+     0x18059CE20 sub        rsp, 0x38
+     0x18059CE24 mov        r9d, 0x16
+     0x18059CE2A mov        qword ptr [rsp + 0x40], 0
+     0x18059CE33 xor        r8d, r8d
+     0x18059CE36 mov        dword ptr [rsp + 0x20], 0xf0000000
+     0x18059CE3E xor        edx, edx
+     0x18059CE40 lea        rcx, [rsp + 0x40]
+ >>> 0x18059CE45 call       qword ptr [rip + 0x50d81cd]
+     0x18059CE4B test       eax, eax
+     0x18059CE4D jne        0x18059ce78
+
+CALL SITE=0x59CE67 SYMBOL=ADVAPI32.dll!CryptAcquireContextW
+     0x18059CE33 xor        r8d, r8d
+     0x18059CE36 mov        dword ptr [rsp + 0x20], 0xf0000000
+     0x18059CE3E xor        edx, edx
+     0x18059CE40 lea        rcx, [rsp + 0x40]
+     0x18059CE45 call       qword ptr [rip + 0x50d81cd]
+     0x18059CE4B test       eax, eax
+     0x18059CE4D jne        0x18059ce78
+     0x18059CE4F mov        r9d, 1
+     0x18059CE55 mov        dword ptr [rsp + 0x20], 0xf0000000
+     0x18059CE5D xor        r8d, r8d
+     0x18059CE60 lea        rcx, [rsp + 0x40]
+     0x18059CE65 xor        edx, edx
+ >>> 0x18059CE67 call       qword ptr [rip + 0x50d81ab]
+     0x18059CE6D test       eax, eax
+     0x18059CE6F jne        0x18059ce78
+
+FUNCTION 0x59D360-0x59D855
+TOTAL_INSTRUCTIONS=344
+
+CALL SITE=0x59D626 SYMBOL=KERNEL32.dll!CreateFileMappingW
+     0x18059D5F6 mov        r8d, 0x20
+     0x18059D5FC jmp        0x18059d611
+     0x18059D5FE mov        r8d, 8
+     0x18059D604 jmp        0x18059d611
+     0x18059D606 mov        r8d, 2
+     0x18059D60C jmp        0x18059d611
+     0x18059D60E mov        r8d, ebx
+     0x18059D611 or         r8d, r12d
+     0x18059D614 mov        qword ptr [rsp + 0x28], r10
+     0x18059D619 mov        dword ptr [rsp + 0x20], edx
+     0x18059D61D xor        edx, edx
+     0x18059D61F mov        rcx, 0xffffffffffffffff
+ >>> 0x18059D626 call       qword ptr [rip + 0x50d7ce4]
+     0x18059D62C mov        rsi, rax
+     0x18059D62F test       rax, rax
+
+CALL SITE=0x59D7B2 SYMBOL=KERNEL32.dll!CreateFileMappingW
+     0x18059D788 jmp        0x18059d79d
+     0x18059D78A mov        r13d, 8
+     0x18059D790 jmp        0x18059d79d
+     0x18059D792 mov        r13d, 2
+     0x18059D798 jmp        0x18059d79d
+     0x18059D79A mov        r13d, ebx
+     0x18059D79D or         r13d, dword ptr [rbp + 0x77]
+     0x18059D7A1 mov        qword ptr [rsp + 0x28], r10
+     0x18059D7A6 mov        dword ptr [rsp + 0x20], edx
+     0x18059D7AA mov        r8d, r13d
+     0x18059D7AD xor        edx, edx
+     0x18059D7AF mov        rcx, r12
+ >>> 0x18059D7B2 call       qword ptr [rip + 0x50d7b58]
+     0x18059D7B8 mov        rsi, rax
+     0x18059D7BB test       rax, rax
+
+FUNCTION 0x59D860-0x59DAAF
+TOTAL_INSTRUCTIONS=164
+
+CALL SITE=0x59D8F6 SYMBOL=KERNEL32.dll!MapViewOfFile
+     0x18059D8CC jmp        0x18059d8d0
+     0x18059D8CE xor        ebp, ebp
+     0x18059D8D0 mov        rax, qword ptr [rsp + 0xd0]
+     0x18059D8D8 mov        r8, rbx
+     0x18059D8DB mov        ecx, edi
+     0x18059D8DD shr        r8, 0x20
+     0x18059D8E1 mov        qword ptr [rax], rbx
+     0x18059D8E4 call       0x18059d300
+     0x18059D8E9 mov        edx, eax
+     0x18059D8EB mov        qword ptr [rsp + 0x20], rbp
+     0x18059D8F0 mov        rcx, r15
+     0x18059D8F3 mov        r9d, ebx
+ >>> 0x18059D8F6 call       qword ptr [rip + 0x50d7a1c]
+     0x18059D8FC mov        r14, rax
+     0x18059D8FF test       rax, rax
+
+FUNCTION 0x5B5C5C-0x5B5DAB
+TOTAL_INSTRUCTIONS=88
+
+CALL SITE=0x5B5CE1 SYMBOL=KERNEL32.dll!LoadLibraryExW
+     0x1805B5CB2 mov        esi, dword ptr [rbp]
+     0x1805B5CB5 mov        rbx, qword ptr [r15 + rsi*8 + 0x73827d8]
+     0x1805B5CBD nop        
+     0x1805B5CBE test       rbx, rbx
+     0x1805B5CC1 je         0x1805b5cce
+     0x1805B5CC3 cmp        rbx, r14
+     0x1805B5CC6 jne        0x1805b5d8d
+     0x1805B5CCC jmp        0x1805b5d39
+     0x1805B5CCE mov        r15, qword ptr [r15 + rsi*8 + 0x567a498]
+     0x1805B5CD6 xor        edx, edx
+     0x1805B5CD8 mov        rcx, r15
+     0x1805B5CDB mov        r8d, 0x800
+ >>> 0x1805B5CE1 call       qword ptr [rip + 0x50bf749]
+     0x1805B5CE7 mov        rbx, rax
+     0x1805B5CEA test       rax, rax
+DLL_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+CALL SITE=0x5B5D19 SYMBOL=KERNEL32.dll!LoadLibraryExW
+     0x1805B5CEF call       qword ptr [rip + 0x50bf36b]
+     0x1805B5CF5 cmp        eax, 0x57
+     0x1805B5CF8 jne        0x1805b5d27
+     0x1805B5CFA lea        r8d, [rbx + 7]
+     0x1805B5CFE mov        rcx, r15
+     0x1805B5D01 lea        rdx, [rip + 0x50c4828]
+     0x1805B5D08 call       0x1805c95b0
+     0x1805B5D0D test       eax, eax
+     0x1805B5D0F je         0x1805b5d27
+     0x1805B5D11 xor        r8d, r8d
+     0x1805B5D14 xor        edx, edx
+     0x1805B5D16 mov        rcx, r15
+ >>> 0x1805B5D19 call       qword ptr [rip + 0x50bf711]
+     0x1805B5D1F mov        rbx, rax
+     0x1805B5D22 test       rax, rax
+STRING_REF FROM=0x1805B5D01 TARGET_RVA=0x567A530 OPERAND=rdx, [rip + 0x50c4828] VALUE=UTF16:api-ms-
+DLL_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+CALL SITE=0x5B5D93 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805B5D69 pop        r12
+     0x1805B5D6B pop        rdi
+     0x1805B5D6C ret        
+     0x1805B5D6D mov        rax, rbx
+     0x1805B5D70 lea        r15, [rip - 0x5b5d77]
+     0x1805B5D77 xchg       qword ptr [r15 + rsi*8 + 0x73827d8], rax
+     0x1805B5D7F test       rax, rax
+     0x1805B5D82 je         0x1805b5d8d
+     0x1805B5D84 mov        rcx, rbx
+     0x1805B5D87 call       qword ptr [rip + 0x50bf38b]
+     0x1805B5D8D mov        rdx, r13
+     0x1805B5D90 mov        rcx, rbx
+ >>> 0x1805B5D93 call       qword ptr [rip + 0x50bf30f]
+     0x1805B5D99 test       rax, rax
+     0x1805B5D9C je         0x1805b5d46
+STRING_REF FROM=0x1805B5D70 TARGET_RVA=0x0 OPERAND=r15, [rip - 0x5b5d77] VALUE=BYTES:4d 5a 90 00 03 00 00 00 04 00 00 00 ff ff 00 00 b8 00 00 00 00 00 00 00 40 00 00 00 00 00 00 00
+PROC_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+FUNCTION 0x5B622C-0x5B630F
+TOTAL_INSTRUCTIONS=65
+
+CALL SITE=0x5B6253 SYMBOL=KERNEL32.dll!GetModuleHandleW
+     0x1805B622C mov        dword ptr [rsp + 0x18], r8d
+     0x1805B6231 mov        dword ptr [rsp + 0x10], edx
+     0x1805B6235 push       rbp
+     0x1805B6236 mov        rbp, rsp
+     0x1805B6239 sub        rsp, 0x50
+     0x1805B623D mov        qword ptr [rbp - 0x20], 0xfffffffffffffffe
+     0x1805B6245 mov        qword ptr [rsp + 0x60], rbx
+     0x1805B624A mov        ebx, ecx
+     0x1805B624C test       r8d, r8d
+     0x1805B624F jne        0x1805b629b
+     0x1805B6251 xor        ecx, ecx
+ >>> 0x1805B6253 call       qword ptr [rip + 0x50bee5f]
+     0x1805B6259 test       rax, rax
+     0x1805B625C je         0x1805b629b
+
+FUNCTION 0x5B6340-0x5B63A4
+TOTAL_INSTRUCTIONS=26
+
+CALL SITE=0x5B6365 SYMBOL=KERNEL32.dll!GetModuleHandleExW
+     0x1805B6340 push       rbx
+     0x1805B6342 sub        rsp, 0x30
+     0x1805B6346 mov        qword ptr [rsp + 0x20], 0xfffffffffffffffe
+     0x1805B634F mov        ebx, ecx
+     0x1805B6351 and        qword ptr [rsp + 0x48], 0
+     0x1805B6357 lea        r8, [rsp + 0x48]
+     0x1805B635C lea        rdx, [rip + 0x50c42ad]
+     0x1805B6363 xor        ecx, ecx
+ >>> 0x1805B6365 call       qword ptr [rip + 0x50bf0b5]
+     0x1805B636B mov        rcx, qword ptr [rsp + 0x48]
+     0x1805B6370 test       eax, eax
+STRING_REF FROM=0x1805B635C TARGET_RVA=0x567A610 OPERAND=rdx, [rip + 0x50c42ad] VALUE=UTF16:mscoree.dll
+
+CALL SITE=0x5B637B SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805B6342 sub        rsp, 0x30
+     0x1805B6346 mov        qword ptr [rsp + 0x20], 0xfffffffffffffffe
+     0x1805B634F mov        ebx, ecx
+     0x1805B6351 and        qword ptr [rsp + 0x48], 0
+     0x1805B6357 lea        r8, [rsp + 0x48]
+     0x1805B635C lea        rdx, [rip + 0x50c42ad]
+     0x1805B6363 xor        ecx, ecx
+     0x1805B6365 call       qword ptr [rip + 0x50bf0b5]
+     0x1805B636B mov        rcx, qword ptr [rsp + 0x48]
+     0x1805B6370 test       eax, eax
+     0x1805B6372 je         0x1805b6392
+     0x1805B6374 lea        rdx, [rip + 0x50c42ad]
+ >>> 0x1805B637B call       qword ptr [rip + 0x50bed27]
+     0x1805B6381 test       rax, rax
+     0x1805B6384 je         0x1805b638d
+STRING_REF FROM=0x1805B635C TARGET_RVA=0x567A610 OPERAND=rdx, [rip + 0x50c42ad] VALUE=UTF16:mscoree.dll
+STRING_REF FROM=0x1805B6374 TARGET_RVA=0x567A628 OPERAND=rdx, [rip + 0x50c42ad] VALUE=ASCII:CorExitProcess
+LIKELY_PROC_NAME=ASCII:CorExitProcess
+
+FUNCTION 0x5C9E04-0x5C9FB6
+TOTAL_INSTRUCTIONS=114
+
+CALL SITE=0x5C9E71 SYMBOL=KERNEL32.dll!LoadLibraryExW
+     0x1805C9E40 mov        edi, dword ptr [rsi]
+     0x1805C9E42 mov        rbx, qword ptr [r13 + rdi*8 + 0x7382c30]
+     0x1805C9E4A nop        
+     0x1805C9E4B test       rbx, rbx
+     0x1805C9E4E je         0x1805c9e5e
+     0x1805C9E50 cmp        rbx, rax
+     0x1805C9E53 jne        0x1805c9f9c
+     0x1805C9E59 jmp        0x1805c9ee7
+     0x1805C9E5E mov        rbp, qword ptr [r13 + rdi*8 + 0x567c060]
+     0x1805C9E66 xor        edx, edx
+     0x1805C9E68 mov        rcx, rbp
+     0x1805C9E6B mov        r8d, 0x800
+ >>> 0x1805C9E71 call       qword ptr [rip + 0x50ab5b9]
+     0x1805C9E77 mov        rbx, rax
+     0x1805C9E7A test       rax, rax
+DLL_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+CALL SITE=0x5C9EC5 SYMBOL=KERNEL32.dll!LoadLibraryExW
+     0x1805C9E9E call       0x1805c95b0
+     0x1805C9EA3 test       eax, eax
+     0x1805C9EA5 je         0x1805c9ed7
+     0x1805C9EA7 mov        r8d, ebx
+     0x1805C9EAA lea        rdx, [rip + 0x50b2787]
+     0x1805C9EB1 mov        rcx, rbp
+     0x1805C9EB4 call       0x1805c95b0
+     0x1805C9EB9 test       eax, eax
+     0x1805C9EBB je         0x1805c9ed7
+     0x1805C9EBD xor        r8d, r8d
+     0x1805C9EC0 xor        edx, edx
+     0x1805C9EC2 mov        rcx, rbp
+ >>> 0x1805C9EC5 call       qword ptr [rip + 0x50ab565]
+     0x1805C9ECB mov        rbx, rax
+     0x1805C9ECE test       rax, rax
+STRING_REF FROM=0x1805C9EAA TARGET_RVA=0x567C638 OPERAND=rdx, [rip + 0x50b2787] VALUE=UTF16:ext-ms-
+DLL_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+CALL SITE=0x5C9FA2 SYMBOL=KERNEL32.dll!GetProcAddress
+     0x1805C9F7D pop        r13
+     0x1805C9F7F pop        r12
+     0x1805C9F81 pop        rdi
+     0x1805C9F82 ret        
+     0x1805C9F83 mov        rax, rbx
+     0x1805C9F86 xchg       qword ptr [r13 + rdi*8 + 0x7382c30], rax
+     0x1805C9F8E test       rax, rax
+     0x1805C9F91 je         0x1805c9f9c
+     0x1805C9F93 mov        rcx, rbx
+     0x1805C9F96 call       qword ptr [rip + 0x50ab17c]
+     0x1805C9F9C mov        rdx, r15
+     0x1805C9F9F mov        rcx, rbx
+ >>> 0x1805C9FA2 call       qword ptr [rip + 0x50ab100]
+     0x1805C9FA8 mov        rbx, rax
+     0x1805C9FAB jmp        0x1805c9ef6
+PROC_NAME_NOT_RESOLVED_FROM_LOCAL_RIP_REFERENCE
+
+====================================================================================================
+========== DIRECT CALLERS OF KEY FUNCTIONS ==========
+
+LARGE_INITIALIZER_0x519570 RVA=0x519570
+  CALLER_SITE=0x4FD72A OWNER=0x4FD5B0-0x4FD73B
+  CALLER_SITE=0x583374 OWNER=0x583310-0x58376E
+  VERIFIED_CALLER_COUNT=2
+
+RANDOM_BUFFER_HELPER_0x589F31 RVA=0x589F31
+  VERIFIED_CALLER_COUNT=0
+
+RANDOM_INTEGER_HELPER_0x591E50 RVA=0x591E50
+  CALLER_SITE=0x53ECF5 OWNER=0x53E910-0x53EE9F
+  CALLER_SITE=0x540A51 OWNER=0x5408B0-0x540ADC
+  CALLER_SITE=0x541235 OWNER=0x5411E0-0x541256
+  CALLER_SITE=0x541B97 OWNER=0x541410-0x541C66
+  VERIFIED_CALLER_COUNT=4
+
+CRYPTO_CONTEXT_HELPER_0x59CE20 RVA=0x59CE20
+  CALLER_SITE=0x53EC99 OWNER=0x53E910-0x53EE9F
+  CALLER_SITE=0x540A31 OWNER=0x5408B0-0x540ADC
+  CALLER_SITE=0x589F15 OWNER=0x589F00-0x589F31
+  CALLER_SITE=0x591E92 OWNER=0x591E50-0x591F15
+  VERIFIED_CALLER_COUNT=4
+
+METADATA_POST_OPEN_0x554940 RVA=0x554940
+  CALLER_SITE=0x4F36F6 OWNER=0x4F3430-0x4F3866
+  CALLER_SITE=0x5191D4 OWNER=0x519080-0x5192DA
+  CALLER_SITE=0x56652A OWNER=0x566180-0x56699E
+  CALLER_SITE=0x566BF5 OWNER=0x566BB0-0x566C1E
+  VERIFIED_CALLER_COUNT=4
+
+METADATA_INITIALIZER_0x55CBE0 RVA=0x55CBE0
+  CALLER_SITE=0x5197DF OWNER=0x519570-0x51BC4C
+  VERIFIED_CALLER_COUNT=1
+
+====================================================================================================
+========== RELEVANT STATIC STRING HITS ==========
+OFFSET=0x4D80D68 SECTION=il2cpp MATCH=lz4 TYPE=ASCII STRING=lz4H�H �jz4D�y��u$L�5Sz4A9F\uI�����y�A�~\
+OFFSET=0x51B1760 SECTION=il2cpp MATCH=lz4 TYPE=ASCII STRING=Lz4�������������@WH�� ���H����u/H�\$0H����9C\uH�����6��{\
+OFFSET=0x5685ABD SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata
+OFFSET=0x5687168 SECTION=.rdata MATCH=getprocaddress TYPE=ASCII STRING=GetProcAddress
+OFFSET=0x5973010 SECTION=.rdata MATCH=loadlibrary TYPE=ASCII STRING=LoadLibraryExW
+OFFSET=0x5973240 SECTION=.rdata MATCH=bcrypt TYPE=UTF16 STRING=BCrypt.dll
+OFFSET=0x5973242 SECTION=.rdata MATCH=crypt TYPE=UTF16 STRING=Crypt.dll
+OFFSET=0x5973280 SECTION=.rdata MATCH=bcrypt TYPE=ASCII STRING=BCryptGenRandom
+OFFSET=0x5973281 SECTION=.rdata MATCH=crypt TYPE=ASCII STRING=CryptGenRandom
+OFFSET=0x5985480 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata__Unmanaged(System.IntPtr,System.Int32,System.Byte*,System.Int32,System.Byte,System.Byte)
+OFFSET=0x598AF0D SECTION=.rdata MATCH=zstd TYPE=ASCII STRING=Zstd(System.Void*,System.Int32&,System.Void*,System.Int32&)
+OFFSET=0x59AD253 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetaData_Array(System.Void*,System.Int32,System.Int32,System.Array,System.Int32,System.Int32,System.
+OFFSET=0x59AD2F3 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetaData_Native(System.Void*,System.Int32,System.Int32,System.IntPtr,System.Int32,System.Int32,Syste
+OFFSET=0x59D69F0 SECTION=.rdata MATCH=loadlibrary TYPE=ASCII STRING=LoadLibraryA
+OFFSET=0x59D6FFA SECTION=.rdata MATCH=decrypt TYPE=ASCII STRING=decryption
+OFFSET=0x59D6FFC SECTION=.rdata MATCH=crypt TYPE=ASCII STRING=cryption
+OFFSET=0x65ABC6E SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata
+OFFSET=0x65AC218 SECTION=.rdata MATCH=inflate TYPE=ASCII STRING=Inflated type count: 
+OFFSET=0x65AC230 SECTION=.rdata MATCH=inflate TYPE=ASCII STRING=Inflated method count: 
+OFFSET=0x65C9D28 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata
+OFFSET=0x65C9F43 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=metadata/class/RGCTX pool storage.
+
+OFFSET=0x65CA2CD SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata
+OFFSET=0x65CD1A0 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataAllocInitialize (allocator swap after pool init causes cross-callback free pairing -- Region
+OFFSET=0x65EEE7B SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataToken - "This icall is not supported by il2cpp."
+OFFSET=0x65EFA15 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata: interface_offsets_count overflow (count=%zu > IL2CPP_MAX_INTERFACE_OFFSETS_COUNT=%u). Clas
+OFFSET=0x65EFAD5 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=Metadata: vtable slot count overflow (slots=%zu > IL2CPP_MAX_VTABLE_COUNT=%u). Element: %s.%s, rank=
+OFFSET=0x65F6E34 SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aestantalessalirsuelopesosfinesllamabusco��stalleganegroplazahumorpagarjuntadobleislasbolsaba��ohabl
+OFFSET=0x65F95A9 SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aestadopuedenjuegoscontraest��nnombretienenperfilmaneraamigosciudadcentroaunquepuedesdentroprimerpre
+OFFSET=0x65F95C1 SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aest��nnombretienenperfilmaneraamigosciudadcentroaunquepuedesdentroprimerprecioseg��nbuenosvolverpun
+OFFSET=0x65F98A3 SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aestiloguerraentrar��xitol��pezagendav��deoevitarpaginametrosjavierpadresf��cilcabeza��reassalidaenv
+OFFSET=0x65FD4B3 SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aespa��amensajeusuariotrabajom��xicop��ginasiempresistemaoctubredurantea��adirempresamomentonuestrop
+OFFSET=0x65FD63B SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aespaciofamiliaantoniopermiteguardaralgunaspreciosalguiensentidovisitast��tuloconocersegundoconsejof
+OFFSET=0x65FD73E SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aestamosoficialtambienning��nsaludospodemosmejorarpositionbusinesshomepagesecuritylanguagestandardca
+OFFSET=0x65FEE3F SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aestudiosp��blicaobjetivoalicantebuscadorcantidadentradasaccionesarchivossuperiormayor��aalemaniafun
+OFFSET=0x65FF01F SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aescribirmedicinalicenciaconsultaaspectoscr��ticad��laresjusticiadeber��nper��odonecesitamantenerpeq
+OFFSET=0x6603B6D SECTION=.rdata MATCH=aes TYPE=ASCII STRING=aespecialesdisponibleactualidadreferenciavalladolidbibliotecarelacionescalendariopol��ticasanteriore
+OFFSET=0x6613118 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataAlloc] %s
+
+OFFSET=0x6613130 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataCallocClassWithPrefix: pool returned non-64B-aligned storage
+OFFSET=0x6613178 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataAllocRGCTX: count*sizeof overflow
+OFFSET=0x66131B0 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataAllocSidecar: storage not 64B-aligned (alignas(64) Il2CppClass_Sidecar invariant violated)
+OFFSET=0x6613628 SECTION=.rdata MATCH=global-metadata TYPE=ASCII STRING=global-metadata.dat
+OFFSET=0x661362F SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=metadata.dat
+OFFSET=0x6642B9A SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=MetadataLock after shutdown tombstone; embedder must release all Il2CppGenericClass* before il2cpp_s
+OFFSET=0x6642CBE SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=metadata
+OFFSET=0x6902198 SECTION=.rdata MATCH=lz4 TYPE=ASCII STRING=lZ4�Z4�Z4�Z4�Z4�Z4P]4�]4�]4�]4�^4�^4`4`4�`4�`4a4a4�a4�a4�a4�a4-c46c4�c4
+OFFSET=0x69B442C SECTION=.rdata MATCH=lz4 TYPE=ASCII STRING=lZ4�Z4�Z46[4l[4�[4�[4:\4s\4�\4�\4V]4�]4�]4�]4*^4c^4�^4�^44_4e_4�_4�_4�_4�_4
+OFFSET=0x6DF9B00 SECTION=.rdata MATCH=zlib TYPE=ASCII STRING=zlib65ycrd5vr3nm09367s
+OFFSET=0x6DFA952 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=metadata_free_mh
+OFFSET=0x6DFA968 SECTION=.rdata MATCH=metadata TYPE=ASCII STRING=metadata_generic_class_is_valuetype
+OFFSET=0x6DFAABD SECTION=.rdata MATCH=inflate TYPE=ASCII STRING=inflated
+OFFSET=0x6DFB85C SECTION=.rdata MATCH=getprocaddress TYPE=ASCII STRING=GetProcAddress
+OFFSET=0x6DFB938 SECTION=.rdata MATCH=loadlibrary TYPE=ASCII STRING=LoadLibraryW
+OFFSET=0x6DFBF32 SECTION=.rdata MATCH=crypt TYPE=ASCII STRING=CryptReleaseContext
+OFFSET=0x6DFBF48 SECTION=.rdata MATCH=crypt TYPE=ASCII STRING=CryptGenRandom
+OFFSET=0x6DFBF5A SECTION=.rdata MATCH=crypt TYPE=ASCII STRING=CryptAcquireContextW
+OFFSET=0x6DFC816 SECTION=.rdata MATCH=loadlibrary TYPE=ASCII STRING=LoadLibraryExW
+OFFSET=0x6DFC8BC SECTION=.rdata MATCH=virtualprotect TYPE=ASCII STRING=VirtualProtect
+
+====================================================================================================
+========== METADATA HEADER ==========
+FIRST_128_BYTES=AF 1B B1 FA 68 A8 E4 01 9E 3D 62 F3 C0 74 20 F2 F9 CD 05 F8 CF C1 7E 9D 2E 94 DA B3 CB 19 A1 AF C1 98 62 E0 08 A7 9F F4 63 53 E9 C0 81 D9 B5 FF E5 E0 E2 99 79 A7 4D 4E 4D 1B 7F F4 7F F9 79 35 1E BF 42 EB 64 07 8A 51 94 31 59 90 74 7E E3 92 06 CD 81 13 43 64 8A BC C9 D9 67 C8 E7 F1 B0 DF 1F 21 FF 77 2C 6C 27 A5 9B FB 7B 5C EF 12 75 63 95 1F B3 81 6A 50 90 E3 D6 10 43 56 30 0F D9 DC
+FIELD_0x0=0xFAB11BAF DEC=4205910959
+FIELD_0x4=0x01E4A868 DEC=31762536
+FIELD_0x8=0xF3623D9E DEC=4083301790
+FIELD_0xAC=0x50FECD42 DEC=1358875970
+FIELD_0xB4=0x1B2FE1DD DEC=456122845
+
+====================================================================================================
+========== SUMMARY ==========
+RELEVANT_CALLER_FUNCTIONS=22
+STATIC_STRING_MATCHES=57
+KERNEL32.dll!GetModuleHandleW SITE=0x4E816C OWNER=0x4E8151-0x4E8652
+KERNEL32.dll!GetProcAddress SITE=0x4E8181 OWNER=0x4E8151-0x4E8652
+KERNEL32.dll!GetModuleHandleW SITE=0x4F616D OWNER=0x4F6150-0x4F6204
+KERNEL32.dll!GetProcAddress SITE=0x4F617D OWNER=0x4F6150-0x4F6204
+KERNEL32.dll!GetModuleHandleW SITE=0x519617 OWNER=0x519570-0x51BC4C
+KERNEL32.dll!GetProcAddress SITE=0x519635 OWNER=0x519570-0x51BC4C
+KERNEL32.dll!LoadLibraryW SITE=0x531639 OWNER=0x5314E0-0x53167B
+KERNEL32.dll!GetProcAddress SITE=0x531650 OWNER=0x5314E0-0x53167B
+KERNEL32.dll!GetModuleHandleW SITE=0x5316A3 OWNER=0x531680-0x53170B
+KERNEL32.dll!GetProcAddress SITE=0x5316CF OWNER=0x531680-0x53170B
+KERNEL32.dll!GetModuleHandleW SITE=0x531746 OWNER=0x531710-0x531892
+KERNEL32.dll!GetProcAddress SITE=0x53175F OWNER=0x531710-0x531892
+KERNEL32.dll!UnmapViewOfFile SITE=0x554C6F OWNER=0x554BE0-0x554D31
+KERNEL32.dll!GetModuleHandleW SITE=0x556D12 OWNER=0x556CF0-0x556E2C
+KERNEL32.dll!GetProcAddress SITE=0x556D3F OWNER=0x556CF0-0x556E2C
+KERNEL32.dll!GetModuleHandleW SITE=0x5832C1 OWNER=0x583290-0x583301
+KERNEL32.dll!GetProcAddress SITE=0x5832E3 OWNER=0x583290-0x583301
+KERNEL32.dll!GetModuleHandleW SITE=0x583536 OWNER=0x583310-0x58376E
+KERNEL32.dll!GetProcAddress SITE=0x583566 OWNER=0x583310-0x58376E
+KERNEL32.dll!GetModuleHandleW SITE=0x58403A OWNER=0x583FE0-0x584734
+KERNEL32.dll!GetProcAddress SITE=0x58405B OWNER=0x583FE0-0x584734
+KERNEL32.dll!GetModuleHandleW SITE=0x587A0A OWNER=0x587940-0x587AF2
+KERNEL32.dll!GetProcAddress SITE=0x587A28 OWNER=0x587940-0x587AF2
+ADVAPI32.dll!CryptGenRandom SITE=0x589F60 OWNER=0x589F31-0x589F84
+KERNEL32.dll!GetModuleHandleW SITE=0x58C17F OWNER=0x58C140-0x58C3B7
+KERNEL32.dll!GetProcAddress SITE=0x58C18F OWNER=0x58C140-0x58C3B7
+ADVAPI32.dll!CryptGenRandom SITE=0x591E7C OWNER=0x591E50-0x591F15
+ADVAPI32.dll!CryptReleaseContext SITE=0x591E8C OWNER=0x591E50-0x591F15
+ADVAPI32.dll!CryptGenRandom SITE=0x591EA7 OWNER=0x591E50-0x591F15
+ADVAPI32.dll!CryptReleaseContext SITE=0x591EB7 OWNER=0x591E50-0x591F15
+ADVAPI32.dll!CryptAcquireContextW SITE=0x59CE45 OWNER=0x59CE20-0x59CE82
+ADVAPI32.dll!CryptAcquireContextW SITE=0x59CE67 OWNER=0x59CE20-0x59CE82
+KERNEL32.dll!CreateFileMappingW SITE=0x59D626 OWNER=0x59D360-0x59D855
+KERNEL32.dll!CreateFileMappingW SITE=0x59D7B2 OWNER=0x59D360-0x59D855
+KERNEL32.dll!MapViewOfFile SITE=0x59D8F6 OWNER=0x59D860-0x59DAAF
+KERNEL32.dll!LoadLibraryExW SITE=0x5B5CE1 OWNER=0x5B5C5C-0x5B5DAB
+KERNEL32.dll!LoadLibraryExW SITE=0x5B5D19 OWNER=0x5B5C5C-0x5B5DAB
+KERNEL32.dll!GetProcAddress SITE=0x5B5D93 OWNER=0x5B5C5C-0x5B5DAB
+KERNEL32.dll!GetModuleHandleW SITE=0x5B6253 OWNER=0x5B622C-0x5B630F
+KERNEL32.dll!GetModuleHandleExW SITE=0x5B6365 OWNER=0x5B6340-0x5B63A4
+KERNEL32.dll!GetProcAddress SITE=0x5B637B OWNER=0x5B6340-0x5B63A4
+KERNEL32.dll!LoadLibraryExW SITE=0x5C9E71 OWNER=0x5C9E04-0x5C9FB6
+KERNEL32.dll!LoadLibraryExW SITE=0x5C9EC5 OWNER=0x5C9E04-0x5C9FB6
+KERNEL32.dll!GetProcAddress SITE=0x5C9FA2 OWNER=0x5C9E04-0x5C9FB6

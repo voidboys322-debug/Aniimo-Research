@@ -65,6 +65,7 @@ try {
     Write-Report "DATE=$(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
     Write-Report "GAME_ROOT=$GameRoot"
     Write-Report "MODE=DIRECT_REPLACE_NO_AUTOMATIC_BACKUP"
+    Write-Report "PATCHER_VERSION=2026-12-23-R2-NATIVE-REPLACEFILEW"
 
     if (!(Test-Path -LiteralPath $Python -PathType Leaf)) {
         throw "Python 3.11 not found at $Python"
@@ -200,7 +201,7 @@ public static class AniimoGrassNativeReplace20261223
 }
 catch {
     $msg = "ERROR=$($_.Exception.Message)"
-    try { Write-Report $msg } catch { Write-Host $msg }
+    try { Write-Report $msg; Write-Report ("ERROR_TYPE=" + $_.Exception.GetType().FullName); if ($_.InvocationInfo -and $_.InvocationInfo.PositionMessage) { Write-Report ("ERROR_LOCATION=" + $_.InvocationInfo.PositionMessage.Trim()) } } catch { Write-Host $msg }
     if ($ReplacementCount -gt 0) {
         try { Write-Report "WARNING=PARTIAL_REPLACEMENT_COUNT=$ReplacementCount of $($Specs.Count). Do not launch the game; verify/restore files before proceeding." } catch {}
         try { Write-Report "STAGING_RETAINED=$StageDir" } catch {}

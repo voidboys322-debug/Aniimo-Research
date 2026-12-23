@@ -1,0 +1,672 @@
+ANIIMO V23 IL2CPP STRINGLITERAL RESOLUTION / METADATA USAGE TRACE (READ ONLY)
+DLL_SIZE=127854976
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+METADATA_SIZE=31762536
+METADATA_SHA256=213773df1df2feaba74e75252a5823a3fa3a26e161ed6798935054ce9e60ddff
+METADATA_MAGIC=0xFAB11BAF
+METADATA_DWORD_4=31762536
+METADATA_VERSION_FIELD=NONSTANDARD_OR_OBFUSCATED
+IL2CPP_TOKEN_USAGE_TYPE=5 (StringLiteral) for all five input tokens
+TOKEN_REGION_RVA=0x6FCB208-0x6FCB340 REGION_TOKENS=39 UNIQUE_TOKENS=39
+
+[METADATA HEADER DWORDS: FIRST 0x300 BYTES]
+HEADER+0x000 0xFAB11BAF 0x01E4A868 0xF3623D9E 0xF22074C0
+HEADER+0x010 0xF805CDF9 0x9D7EC1CF 0xB3DA942E 0xAFA119CB
+HEADER+0x020 0xE06298C1 0xF49FA708 0xC0E95363 0xFFB5D981
+HEADER+0x030 0x99E2E0E5 0x4E4DA779 0xF47F1B4D 0x3579F97F
+HEADER+0x040 0xEB42BF1E 0x518A0764 0x90593194 0x92E37E74
+HEADER+0x050 0x1381CD06 0xBC8A6443 0xC867D9C9 0xDFB0F1E7
+HEADER+0x060 0x77FF211F 0xA5276C2C 0x5C7BFB9B 0x637512EF
+HEADER+0x070 0x81B31F95 0xE390506A 0x564310D6 0xDCD90F30
+HEADER+0x080 0x7C4153A2 0x3F27F652 0xFD9227A9 0x5E04E52A
+HEADER+0x090 0xACF5C877 0x0629C80F 0x07B1E25D 0x85E4B292
+HEADER+0x0A0 0xA3978321 0x7B34E001 0x71ADE4CA 0x50FECD42
+HEADER+0x0B0 0x09F47D3F 0x1B2FE1DD 0x4A4A5711 0xF0E5F99F
+HEADER+0x0C0 0xAE8A4C79 0xBEB2DABB 0x06788BD7 0xB10D39E1
+HEADER+0x0D0 0xD33B40C9 0xBC1068D0 0x1FEF6D3F 0x7E5AFEF6
+HEADER+0x0E0 0xE9BA3DE5 0x70B12ACA 0xFA87E175 0x00EB8C02
+HEADER+0x0F0 0xAB7189CE 0x185EAE36 0x2050D008 0x015A84FB
+HEADER+0x100 0xB35932E8 0x7AB646CB 0xE7FF8C67 0xD80C1B52
+HEADER+0x110 0x640B6043 0xABF19994 0x8857DBAE 0x8564C4D0
+HEADER+0x120 0xA9804E81 0x69D4D29B 0xB7C1063A 0x4B14F571
+HEADER+0x130 0x8E3BDD32 0x4E5B26F5 0xD3F04192 0xF8A4012E
+HEADER+0x140 0x1C44591A 0x2939E231 0x3AFFC8E2 0x76B50A3B
+HEADER+0x150 0x7A80F9C0 0x3A1E061F 0x7ECF4E15 0xE626EF5C
+HEADER+0x160 0xCF90D3E1 0xC3B86FFB 0x595E22A1 0x941F8D9D
+HEADER+0x170 0xC48ADCAF 0xB03E785F 0x21805B67 0x542E5C7E
+HEADER+0x180 0x1E92FD2C 0xC17D7F69 0x61C3E838 0x5E307FFB
+HEADER+0x190 0xF8092DEB 0x187B635B 0x0E6BBFF8 0x19668876
+HEADER+0x1A0 0x8608F8E6 0x69D4D381 0x1E75D406 0xCD28903B
+HEADER+0x1B0 0x0807B96E 0x4E5B27C1 0x55CC2582 0xF8A40025
+HEADER+0x1C0 0x33CCEF11 0x9AB318A8 0x15777E83 0xDF01D9EB
+HEADER+0x1D0 0x4F366642 0xBC2263C0 0x4B79D196 0x601A8A9B
+HEADER+0x1E0 0xE018659E 0xEC30D80E 0xDF6246EA 0x1223E854
+HEADER+0x1F0 0xC48ADCB8 0x8588E65D 0x21805B6A 0x542E5DE3
+HEADER+0x200 0xAD1806F5 0x72F785C4 0xE7FF8C04 0xD80C1AD8
+HEADER+0x210 0x640B6048 0xABF19879 0x8857DBBE 0x8564C52E
+HEADER+0x220 0xA9804E85 0x69D4D09D 0xB7C10635 0x4B14F76F
+HEADER+0x230 0x8E3BDD34 0x4E5B24FA 0xD3F041D0 0xF8A4031B
+HEADER+0x240 0x1C445970 0x2939E046 0x3AFFC8E5 0x76B508EA
+HEADER+0x250 0x7A80F9C3 0x3A1E04C9 0x7ECF4E16 0xE626EDAF
+HEADER+0x260 0xCF90D3E9 0xC3B86D07 0x595E22A4 0x941F8F59
+HEADER+0x270 0xC48ADCA8 0xB03E7A9C 0x21805B6C 0x542E5EBA
+HEADER+0x280 0x1E92FD2B 0xC17D7DA4 0xE7FF8C64 0xD80C1969
+HEADER+0x290 0x640B604F 0xABF19BA8 0x8857DBA8 0x8564C690
+HEADER+0x2A0 0xA9804E85 0x69D4D0D5 0xB7C10635 0x4B14F737
+HEADER+0x2B0 0x8E3BDD34 0x4E5B24A2 0xD3F041D0 0xF8A40343
+HEADER+0x2C0 0x1C445912 0x2939E01E 0x3AFFC867 0x76B5085C
+HEADER+0x2D0 0x7A80F9C4 0x3A1E05FD 0x7ECF4E6A 0xE626ECBE
+HEADER+0x2E0 0xCF90D3ED 0xC3B86C8A 0x595E22AE 0x941F8ED0
+HEADER+0x2F0 0xC48ADCAB 0xB03E7B03 0x21805B38 0x542E5F26
+
+[FIVE TOKEN INDEX INTERPRETATIONS]
+TOKEN=0xA00126BD TYPE=5 INDEX_PRE_V27=75453 INDEX_V27_PLUS=37726 LOW_BIT=1
+TOKEN=0xA0012B77 TYPE=5 INDEX_PRE_V27=76663 INDEX_V27_PLUS=38331 LOW_BIT=1
+TOKEN=0xA0012615 TYPE=5 INDEX_PRE_V27=75285 INDEX_V27_PLUS=37642 LOW_BIT=1
+TOKEN=0xA0010539 TYPE=5 INDEX_PRE_V27=66873 INDEX_V27_PLUS=33436 LOW_BIT=1
+TOKEN=0xA0012FE7 TYPE=5 INDEX_PRE_V27=77799 INDEX_V27_PLUS=38899 LOW_BIT=1
+
+[STRINGLITERAL HEADER LAYOUT CANDIDATES]
+VALID_LAYOUT_CANDIDATES=0
+
+NO_STRINGLITERAL_TABLE_LAYOUT_VALIDATED=True
+No table/data offset pair in the initial metadata header region decoded all five StringLiteral indices as valid UTF-8 strings.
+
+[REFERENCES TO THE FIVE METADATA USAGE DESTINATION CELLS]
+VA64 CELL_RVA=0x6FCB2A8 HITS=1
+  FILE=0x58C4E30 RVA=0x58C6A30 SECTION=.rdata
+RVA64 CELL_RVA=0x6FCB2A8 HITS=0
+RVA32 CELL_RVA=0x6FCB2A8 HITS=0
+VA64 CELL_RVA=0x6FCB2B8 HITS=1
+  FILE=0x58C6118 RVA=0x58C7D18 SECTION=.rdata
+RVA64 CELL_RVA=0x6FCB2B8 HITS=0
+RVA32 CELL_RVA=0x6FCB2B8 HITS=0
+VA64 CELL_RVA=0x6FCB2C8 HITS=1
+  FILE=0x58C4B90 RVA=0x58C6790 SECTION=.rdata
+RVA64 CELL_RVA=0x6FCB2C8 HITS=0
+RVA32 CELL_RVA=0x6FCB2C8 HITS=0
+VA64 CELL_RVA=0x6FCB2D8 HITS=1
+  FILE=0x58BC820 RVA=0x58BE420 SECTION=.rdata
+RVA64 CELL_RVA=0x6FCB2D8 HITS=0
+RVA32 CELL_RVA=0x6FCB2D8 HITS=0
+VA64 CELL_RVA=0x6FCB228 HITS=1
+  FILE=0x58C72D8 RVA=0x58C8ED8 SECTION=.rdata
+RVA64 CELL_RVA=0x6FCB228 HITS=0
+RVA32 CELL_RVA=0x6FCB228 HITS=0
+
+[CALLER REFERENCES TO THE FIVE CELLS]
+SITE_RVA=0x1C49D70 mov rdx, qword ptr [rip + 0x5381531] CELL_RVA=0x6FCB2A8 ACCESS=1
+SITE_RVA=0x1C49D91 mov rdx, qword ptr [rip + 0x5381520] CELL_RVA=0x6FCB2B8 ACCESS=1
+SITE_RVA=0x1C49DB2 mov rdx, qword ptr [rip + 0x538150f] CELL_RVA=0x6FCB2C8 ACCESS=1
+SITE_RVA=0x1C49DD3 mov rdx, qword ptr [rip + 0x53814fe] CELL_RVA=0x6FCB2D8 ACCESS=1
+SITE_RVA=0x1C49DF4 mov rdx, qword ptr [rip + 0x538142d] CELL_RVA=0x6FCB228 ACCESS=1
+
+[CALLER DIRECT / INDIRECT CALLS]
+SITE_RVA=0x1C49C4A TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49C6D TARGET_RVA=INDIRECT OPERAND=r8
+SITE_RVA=0x1C49C7A TARGET_RVA=0x56D500 OPERAND=0x18056d500
+SITE_RVA=0x1C49CA9 TARGET_RVA=0x442FAF0 OPERAND=0x18442faf0
+SITE_RVA=0x1C49CCA TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49CE6 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49CFB TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49D13 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49D3C TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49D57 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49D77 TARGET_RVA=0x4451050 OPERAND=0x184451050
+SITE_RVA=0x1C49D98 TARGET_RVA=0x4451050 OPERAND=0x184451050
+SITE_RVA=0x1C49DB9 TARGET_RVA=0x4451050 OPERAND=0x184451050
+SITE_RVA=0x1C49DDA TARGET_RVA=0x4451050 OPERAND=0x184451050
+SITE_RVA=0x1C49DFB TARGET_RVA=0x4451050 OPERAND=0x184451050
+SITE_RVA=0x1C49E1F TARGET_RVA=0x4451770 OPERAND=0x184451770
+SITE_RVA=0x1C49E42 TARGET_RVA=0x4451770 OPERAND=0x184451770
+SITE_RVA=0x1C49E7E TARGET_RVA=0x4450820 OPERAND=0x184450820
+SITE_RVA=0x1C49E8A TARGET_RVA=0x56D500 OPERAND=0x18056d500
+SITE_RVA=0x1C49EC4 TARGET_RVA=0x4425F10 OPERAND=0x184425f10
+SITE_RVA=0x1C49EDC TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49EF1 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49F09 TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49F21 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49F7D TARGET_RVA=0x4427260 OPERAND=0x184427260
+SITE_RVA=0x1C49F8F TARGET_RVA=0x4426FF0 OPERAND=0x184426ff0
+SITE_RVA=0x1C49FA7 TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49FBF TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C49FD4 TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C49FF1 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C4A010 TARGET_RVA=0x51D390 OPERAND=0x18051d390
+SITE_RVA=0x1C4A035 TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C4A04A TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C4A05D TARGET_RVA=0x3679950 OPERAND=0x183679950
+SITE_RVA=0x1C4A087 TARGET_RVA=0x37C21B0 OPERAND=0x1837c21b0
+SITE_RVA=0x1C4A09F TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C4A0B7 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C4A0CC TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C4A0E6 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C4A0FB TARGET_RVA=0x586220 OPERAND=0x180586220
+SITE_RVA=0x1C4A115 TARGET_RVA=INDIRECT OPERAND=rax
+SITE_RVA=0x1C4A135 TARGET_RVA=0x4F9FB0 OPERAND=0x1804f9fb0
+SITE_RVA=0x1C4A142 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A14C TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A159 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A163 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A170 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A17A TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A187 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A191 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A19E TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A1A8 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A1B5 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A1BF TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A1CC TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A1D6 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A1E3 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A1ED TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A1FA TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A204 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A211 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A21B TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A228 TARGET_RVA=0x585E20 OPERAND=0x180585e20
+SITE_RVA=0x1C4A232 TARGET_RVA=0x583E60 OPERAND=0x180583e60
+SITE_RVA=0x1C4A23F TARGET_RVA=0x4F9F50 OPERAND=0x1804f9f50
+SITE_RVA=0x1C4A254 TARGET_RVA=0x3790BC0 OPERAND=0x183790bc0
+SITE_RVA=0x1C4A263 TARGET_RVA=0x4F9F60 OPERAND=0x1804f9f60
+SITE_RVA=0x1C4A270 TARGET_RVA=0x4F9F50 OPERAND=0x1804f9f50
+SITE_RVA=0x1C4A28C TARGET_RVA=0x3790990 OPERAND=0x183790990
+SITE_RVA=0x1C4A29B TARGET_RVA=0x4F9F60 OPERAND=0x1804f9f60
+SITE_RVA=0x1C4A2A8 TARGET_RVA=0x4F9F50 OPERAND=0x1804f9f50
+SITE_RVA=0x1C4A2C4 TARGET_RVA=0x3790C30 OPERAND=0x183790c30
+SITE_RVA=0x1C4A2D3 TARGET_RVA=0x4F9F60 OPERAND=0x1804f9f60
+
+[CALLER FULL DISASSEMBLY]
+01C49BE0 mov      qword ptr [rsp + 8], rbx
+01C49BE5 mov      qword ptr [rsp + 0x10], rbp
+01C49BEA mov      qword ptr [rsp + 0x18], rsi
+01C49BEF push     rdi
+01C49BF0 push     r12
+01C49BF2 push     r13
+01C49BF4 push     r14
+01C49BF6 push     r15
+01C49BF8 sub      rsp, 0x70
+01C49BFC mov      rax, qword ptr [rcx + 0x20]
+01C49C00 mov      rbx, rcx
+01C49C03 test     rax, rax
+01C49C06 je       0x181c49c14
+01C49C08 cmp      qword ptr [rax + 0x10], 0
+01C49C0D je       0x181c49c14
+01C49C0F mov      rcx, rax
+01C49C12 jmp      0x181c49c39
+01C49C14 mov      rax, qword ptr [rcx + 0x28]
+01C49C18 test     rax, rax
+01C49C1B je       0x181c4a117
+01C49C21 cmp      qword ptr [rax + 0x10], 0
+01C49C26 je       0x181c4a117
+01C49C2C mov      rcx, qword ptr [rcx + 0x20]
+01C49C30 test     rcx, rcx
+01C49C33 je       0x181c4a135
+01C49C39 mov      rdx, qword ptr [rcx]
+01C49C3C mov      rax, qword ptr [rdx + 0xd0]
+01C49C43 mov      rdx, qword ptr [rdx + 0xd8]
+01C49C4A call     rax
+01C49C4C mov      rcx, qword ptr [rbx + 0x20]
+01C49C50 mov      r14d, eax
+01C49C53 test     rcx, rcx
+01C49C56 je       0x181c4a135
+01C49C5C mov      rdx, qword ptr [rcx]
+01C49C5F mov      r8, qword ptr [rdx + 0xf0]
+01C49C66 mov      rdx, qword ptr [rdx + 0xf8]
+01C49C6D call     r8
+01C49C70 mov      rcx, qword ptr [rip + 0x540cdc9]
+01C49C77 mov      r12d, eax
+01C49C7A call     0x18056d500
+01C49C7F xor      r13d, r13d
+01C49C82 mov      r15d, 1
+01C49C88 mov      qword ptr [rsp + 0x30], r13
+01C49C8D xor      r9d, r9d
+01C49C90 mov      dword ptr [rsp + 0x28], r15d
+01C49C95 mov      r8d, r12d
+01C49C98 mov      edx, r14d
+01C49C9B mov      dword ptr [rsp + 0x20], 0xb
+01C49CA3 mov      rcx, rax
+01C49CA6 mov      rdi, rax
+01C49CA9 call     0x18442faf0
+01C49CAE test     rdi, rdi
+01C49CB1 je       0x181c4a135
+01C49CB7 mov      rax, qword ptr [rip + 0x5781952]
+01C49CBE test     rax, rax
+01C49CC1 jne      0x181c49cdf
+01C49CC3 lea      rcx, [rip + 0x3d58076]
+01C49CCA call     0x180586220
+01C49CCF test     rax, rax
+01C49CD2 je       0x181c4a13b
+01C49CD8 mov      qword ptr [rip + 0x5781931], rax
+01C49CDF movzx    edx, r15b
+01C49CE3 mov      rcx, rdi
+01C49CE6 call     rax
+01C49CE8 mov      rax, qword ptr [rip + 0x57819a1]
+01C49CEF test     rax, rax
+01C49CF2 jne      0x181c49d10
+01C49CF4 lea      rcx, [rip + 0x3d57c9d]
+01C49CFB call     0x180586220
+01C49D00 test     rax, rax
+01C49D03 je       0x181c4a152
+01C49D09 mov      qword ptr [rip + 0x5781980], rax
+01C49D10 mov      rcx, rdi
+01C49D13 call     rax
+01C49D15 mov      rsi, qword ptr [rbx + 0x28]
+01C49D19 test     rsi, rsi
+01C49D1C je       0x181c4a135
+01C49D22 mov      rax, qword ptr [rip + 0x578233f]
+01C49D29 mov      rbp, qword ptr [rip + 0x5381560]
+01C49D30 test     rax, rax
+01C49D33 jne      0x181c49d51
+01C49D35 lea      rcx, [rip + 0x3d5e0ac]
+01C49D3C call     0x180586220
+01C49D41 test     rax, rax
+01C49D44 je       0x181c4a169
+01C49D4A mov      qword ptr [rip + 0x5782317], rax
+01C49D51 mov      rdx, rbp
+01C49D54 mov      rcx, rsi
+01C49D57 call     rax
+01C49D59 mov      rcx, qword ptr [rbx + 0x28]
+01C49D5D mov      esi, eax
+01C49D5F test     rcx, rcx
+01C49D62 je       0x181c4a135
+01C49D68 movss    xmm2, dword ptr [rbx + 0x38]
+01C49D6D xor      r9d, r9d
+01C49D70 mov      rdx, qword ptr [rip + 0x5381531]
+01C49D77 call     0x184451050
+01C49D7C mov      rcx, qword ptr [rbx + 0x28]
+01C49D80 test     rcx, rcx
+01C49D83 je       0x181c4a135
+01C49D89 movss    xmm2, dword ptr [rbx + 0x3c]
+01C49D8E xor      r9d, r9d
+01C49D91 mov      rdx, qword ptr [rip + 0x5381520]
+01C49D98 call     0x184451050
+01C49D9D mov      rcx, qword ptr [rbx + 0x28]
+01C49DA1 test     rcx, rcx
+01C49DA4 je       0x181c4a135
+01C49DAA movss    xmm2, dword ptr [rbx + 0x40]
+01C49DAF xor      r9d, r9d
+01C49DB2 mov      rdx, qword ptr [rip + 0x538150f]
+01C49DB9 call     0x184451050
+01C49DBE mov      rcx, qword ptr [rbx + 0x28]
+01C49DC2 test     rcx, rcx
+01C49DC5 je       0x181c4a135
+01C49DCB movss    xmm2, dword ptr [rbx + 0x44]
+01C49DD0 xor      r9d, r9d
+01C49DD3 mov      rdx, qword ptr [rip + 0x53814fe]
+01C49DDA call     0x184451050
+01C49DDF mov      rcx, qword ptr [rbx + 0x28]
+01C49DE3 test     rcx, rcx
+01C49DE6 je       0x181c4a135
+01C49DEC movss    xmm2, dword ptr [rbx + 0x48]
+01C49DF1 xor      r9d, r9d
+01C49DF4 mov      rdx, qword ptr [rip + 0x538142d]
+01C49DFB call     0x184451050
+01C49E00 mov      rcx, qword ptr [rbx + 0x28]
+01C49E04 test     rcx, rcx
+01C49E07 je       0x181c4a135
+01C49E0D mov      r9, qword ptr [rbx + 0x20]
+01C49E11 mov      edx, esi
+01C49E13 mov      r8, qword ptr [rip + 0x5381426]
+01C49E1A mov      qword ptr [rsp + 0x20], r13
+01C49E1F call     0x184451770
+01C49E24 mov      rcx, qword ptr [rbx + 0x28]
+01C49E28 test     rcx, rcx
+01C49E2B je       0x181c4a135
+01C49E31 mov      r8, qword ptr [rip + 0x5381418]
+01C49E38 mov      r9, rdi
+01C49E3B mov      edx, esi
+01C49E3D mov      qword ptr [rsp + 0x20], r13
+01C49E42 call     0x184451770
+01C49E47 mov      rcx, qword ptr [rbx + 0x28]
+01C49E4B test     rcx, rcx
+01C49E4E je       0x181c4a135
+01C49E54 mov      eax, r12d
+01C49E57 mov      qword ptr [rsp + 0x28], r13
+01C49E5C cdq      
+01C49E5D mov      dword ptr [rsp + 0x20], r15d
+01C49E62 and      edx, 7
+01C49E65 lea      r9d, [rdx + rax]
+01C49E69 mov      eax, r14d
+01C49E6C cdq      
+01C49E6D sar      r9d, 3
+01C49E71 and      edx, 7
+01C49E74 lea      r8d, [rdx + rax]
+01C49E78 mov      edx, esi
+01C49E7A sar      r8d, 3
+01C49E7E call     0x184450820
+01C49E83 mov      rcx, qword ptr [rip + 0x53c4b1e]
+01C49E8A call     0x18056d500
+01C49E8F mov      rbp, rax
+01C49E92 mov      qword ptr [rsp + 0x50], r13
+01C49E97 mov      r9d, 0x14
+01C49E9D mov      qword ptr [rsp + 0x48], r13
+01C49EA2 mov      r8d, r12d
+01C49EA5 mov      byte ptr [rsp + 0x40], r13b
+01C49EAA mov      edx, r14d
+01C49EAD mov      byte ptr [rsp + 0x38], r13b
+01C49EB2 mov      rcx, rax
+01C49EB5 mov      qword ptr [rsp + 0x30], r13
+01C49EBA mov      byte ptr [rsp + 0x28], r13b
+01C49EBF mov      dword ptr [rsp + 0x20], r15d
+01C49EC4 call     0x184425f10
+01C49EC9 mov      rax, qword ptr [rip + 0x5781770]
+01C49ED0 test     rax, rax
+01C49ED3 jne      0x181c49ef1
+01C49ED5 lea      rcx, [rip + 0x3d57bfc]
+01C49EDC call     0x180586220
+01C49EE1 test     rax, rax
+01C49EE4 je       0x181c4a180
+01C49EEA mov      qword ptr [rip + 0x578174f], rax
+01C49EF1 call     rax
+01C49EF3 mov      rsi, rax
+01C49EF6 mov      rax, qword ptr [rip + 0x578174b]
+01C49EFD test     rax, rax
+01C49F00 jne      0x181c49f1e
+01C49F02 lea      rcx, [rip + 0x3d57bf7]
+01C49F09 call     0x180586220
+01C49F0E test     rax, rax
+01C49F11 je       0x181c4a197
+01C49F17 mov      qword ptr [rip + 0x578172a], rax
+01C49F1E mov      rcx, rdi
+01C49F21 call     rax
+01C49F23 movd     xmm2, r14d
+01C49F28 movd     xmm3, r12d
+01C49F2D cvtdq2ps xmm2, xmm2
+01C49F30 cvtdq2ps xmm3, xmm3
+01C49F33 test     rbp, rbp
+01C49F36 je       0x181c4a135
+01C49F3C mov      qword ptr [rsp + 0x60], r13
+01C49F41 lea      rdx, [rsp + 0x60]
+01C49F46 movups   xmm1, xmmword ptr [rsp + 0x60]
+01C49F4B mov      qword ptr [rsp + 0x28], r13
+01C49F50 xor      r9d, r9d
+01C49F53 xor      r8d, r8d
+01C49F56 mov      byte ptr [rsp + 0x20], r15b
+01C49F5B shufps   xmm1, xmm1, 0xd2
+01C49F5F mov      rcx, rbp
+01C49F62 movss    xmm1, xmm2
+01C49F66 shufps   xmm1, xmm1, 0x27
+01C49F6A movss    xmm1, xmm3
+01C49F6E shufps   xmm1, xmm1, 0x39
+01C49F72 movups   xmmword ptr [rsp + 0x60], xmm1
+01C49F77 movdqa   xmmword ptr [rsp + 0x60], xmm1
+01C49F7D call     0x184427260
+01C49F82 xor      r9d, r9d
+01C49F85 xor      r8d, r8d
+01C49F88 movzx    edx, r15b
+01C49F8C mov      rcx, rbp
+01C49F8F call     0x184426ff0
+01C49F94 mov      rax, qword ptr [rip + 0x57816ad]
+01C49F9B test     rax, rax
+01C49F9E jne      0x181c49fbc
+01C49FA0 lea      rcx, [rip + 0x3d57b59]
+01C49FA7 call     0x180586220
+01C49FAC test     rax, rax
+01C49FAF je       0x181c4a1ae
+01C49FB5 mov      qword ptr [rip + 0x578168c], rax
+01C49FBC mov      rcx, rsi
+01C49FBF call     rax
+01C49FC1 mov      rax, qword ptr [rip + 0x5783620]
+01C49FC8 test     rax, rax
+01C49FCB jne      0x181c49fe9
+01C49FCD lea      rcx, [rip + 0x3d6e1ec]
+01C49FD4 call     0x180586220
+01C49FD9 test     rax, rax
+01C49FDC je       0x181c4a1c5
+01C49FE2 mov      qword ptr [rip + 0x57835ff], rax
+01C49FE9 mov      edx, 2
+01C49FEE mov      rcx, rbp
+01C49FF1 call     rax
+01C49FF3 mov      ecx, dword ptr [rip + 0x53fd5ef]
+01C49FF9 mov      r14, rax
+01C49FFC test     ecx, ecx
+01C49FFE jne      0x181c4a022
+01C4A000 mov      rsi, qword ptr [rip + 0x53fd5d9]
+01C4A007 cmp      dword ptr [rsi + 0x5c], r13d
+01C4A00B jne      0x181c4a01b
+01C4A00D mov      rcx, rsi
+01C4A010 call     0x18051d390
+01C4A015 cmp      dword ptr [rsi + 0x5c], r13d
+01C4A019 je       0x181c4a022
+01C4A01B xchg     dword ptr [rip + 0x53fd5c6], r15d
+01C4A022 mov      rax, qword ptr [rip + 0x577eabf]
+01C4A029 test     rax, rax
+01C4A02C jne      0x181c4a04a
+01C4A02E lea      rcx, [rip + 0x3d3fa23]
+01C4A035 call     0x180586220
+01C4A03A test     rax, rax
+01C4A03D je       0x181c4a1dc
+01C4A043 mov      qword ptr [rip + 0x577ea9e], rax
+01C4A04A call     rax
+01C4A04C mov      r8, qword ptr [rip + 0x53811b5]
+01C4A053 xor      r9d, r9d
+01C4A056 mov      rdx, qword ptr [rbx + 0x30]
+01C4A05A mov      rcx, rax
+01C4A05D call     0x183679950
+01C4A062 test     rax, rax
+01C4A065 je       0x181c4a2a1
+01C4A06B cmp      dword ptr [rax + 0x10], r13d
+01C4A06F je       0x181c4a269
+01C4A075 test     r14, r14
+01C4A078 je       0x181c4a238
+01C4A07E xor      r8d, r8d
+01C4A081 mov      rdx, r14
+01C4A084 mov      rcx, rax
+01C4A087 call     0x1837c21b0
+01C4A08C mov      rax, qword ptr [rip + 0x5781605]
+01C4A093 test     rax, rax
+01C4A096 jne      0x181c4a0b4
+01C4A098 lea      rcx, [rip + 0x3d57921]
+01C4A09F call     0x180586220
+01C4A0A4 test     rax, rax
+01C4A0A7 je       0x181c4a1f3
+01C4A0AD mov      qword ptr [rip + 0x57815e4], rax
+01C4A0B4 mov      rcx, rdi
+01C4A0B7 call     rax
+01C4A0B9 mov      rax, qword ptr [rip + 0x5781ea8]
+01C4A0C0 test     rax, rax
+01C4A0C3 jne      0x181c4a0e1
+01C4A0C5 lea      rcx, [rip + 0x3d5d2b4]
+01C4A0CC call     0x180586220
+01C4A0D1 test     rax, rax
+01C4A0D4 je       0x181c4a20a
+01C4A0DA mov      qword ptr [rip + 0x5781e87], rax
+01C4A0E1 xor      edx, edx
+01C4A0E3 mov      rcx, rdi
+01C4A0E6 call     rax
+01C4A0E8 mov      rax, qword ptr [rip + 0x5781e79]
+01C4A0EF test     rax, rax
+01C4A0F2 jne      0x181c4a110
+01C4A0F4 lea      rcx, [rip + 0x3d5d285]
+01C4A0FB call     0x180586220
+01C4A100 test     rax, rax
+01C4A103 je       0x181c4a221
+01C4A109 mov      qword ptr [rip + 0x5781e58], rax
+01C4A110 xor      edx, edx
+01C4A112 mov      rcx, rbp
+01C4A115 call     rax
+01C4A117 lea      r11, [rsp + 0x70]
+01C4A11C mov      rbx, qword ptr [r11 + 0x30]
+01C4A120 mov      rbp, qword ptr [r11 + 0x38]
+01C4A124 mov      rsi, qword ptr [r11 + 0x40]
+01C4A128 mov      rsp, r11
+01C4A12B pop      r15
+01C4A12D pop      r14
+01C4A12F pop      r13
+01C4A131 pop      r12
+01C4A133 pop      rdi
+01C4A134 ret      
+01C4A135 call     0x1804f9fb0
+01C4A13A int3     
+01C4A13B lea      rcx, [rip + 0x3d57bfe]
+01C4A142 call     0x180585e20
+01C4A147 mov      rcx, rax
+01C4A14A xor      edx, edx
+01C4A14C call     0x180583e60
+01C4A151 int3     
+01C4A152 lea      rcx, [rip + 0x3d5783f]
+01C4A159 call     0x180585e20
+01C4A15E mov      rcx, rax
+01C4A161 xor      edx, edx
+01C4A163 call     0x180583e60
+01C4A168 int3     
+01C4A169 lea      rcx, [rip + 0x3d5dc78]
+01C4A170 call     0x180585e20
+01C4A175 mov      rcx, rax
+01C4A178 xor      edx, edx
+01C4A17A call     0x180583e60
+01C4A17F int3     
+01C4A180 lea      rcx, [rip + 0x3d57951]
+01C4A187 call     0x180585e20
+01C4A18C mov      rcx, rax
+01C4A18F xor      edx, edx
+01C4A191 call     0x180583e60
+01C4A196 int3     
+01C4A197 lea      rcx, [rip + 0x3d57962]
+01C4A19E call     0x180585e20
+01C4A1A3 mov      rcx, rax
+01C4A1A6 xor      edx, edx
+01C4A1A8 call     0x180583e60
+01C4A1AD int3     
+01C4A1AE lea      rcx, [rip + 0x3d5794b]
+01C4A1B5 call     0x180585e20
+01C4A1BA mov      rcx, rax
+01C4A1BD xor      edx, edx
+01C4A1BF call     0x180583e60
+01C4A1C4 int3     
+01C4A1C5 lea      rcx, [rip + 0x3d6dff4]
+01C4A1CC call     0x180585e20
+01C4A1D1 mov      rcx, rax
+01C4A1D4 xor      edx, edx
+01C4A1D6 call     0x180583e60
+01C4A1DB int3     
+01C4A1DC lea      rcx, [rip + 0x3d3f875]
+01C4A1E3 call     0x180585e20
+01C4A1E8 mov      rcx, rax
+01C4A1EB xor      edx, edx
+01C4A1ED call     0x180583e60
+01C4A1F2 int3     
+01C4A1F3 lea      rcx, [rip + 0x3d577c6]
+01C4A1FA call     0x180585e20
+01C4A1FF mov      rcx, rax
+01C4A202 xor      edx, edx
+01C4A204 call     0x180583e60
+01C4A209 int3     
+01C4A20A lea      rcx, [rip + 0x3d5d16f]
+01C4A211 call     0x180585e20
+01C4A216 mov      rcx, rax
+01C4A219 xor      edx, edx
+01C4A21B call     0x180583e60
+01C4A220 int3     
+01C4A221 lea      rcx, [rip + 0x3d5d158]
+01C4A228 call     0x180585e20
+01C4A22D mov      rcx, rax
+01C4A230 xor      edx, edx
+01C4A232 call     0x180583e60
+01C4A237 int3     
+01C4A238 mov      rcx, qword ptr [rip + 0x541c3f1]
+01C4A23F call     0x1804f9f50
+01C4A244 mov      rdx, qword ptr [rip + 0x537f1bd]
+01C4A24B xor      r8d, r8d
+01C4A24E mov      rcx, rax
+01C4A251 mov      rbx, rax
+01C4A254 call     0x183790bc0
+01C4A259 mov      rdx, qword ptr [rip + 0x543c768]
+01C4A260 mov      rcx, rbx
+01C4A263 call     0x1804f9f60
+01C4A268 int3     
+01C4A269 mov      rcx, qword ptr [rip + 0x541b648]
+01C4A270 call     0x1804f9f50
+01C4A275 mov      r8, qword ptr [rip + 0x54ad234]
+01C4A27C xor      r9d, r9d
+01C4A27F mov      rdx, qword ptr [rip + 0x5409722]
+01C4A286 mov      rcx, rax
+01C4A289 mov      rbx, rax
+01C4A28C call     0x183790990
+01C4A291 mov      rdx, qword ptr [rip + 0x543c730]
+01C4A298 mov      rcx, rbx
+01C4A29B call     0x1804f9f60
+01C4A2A0 int3     
+01C4A2A1 mov      rcx, qword ptr [rip + 0x541c388]
+01C4A2A8 call     0x1804f9f50
+01C4A2AD mov      r8, qword ptr [rip + 0x53fe9d4]
+01C4A2B4 xor      r9d, r9d
+01C4A2B7 mov      rdx, qword ptr [rip + 0x54ad1f2]
+01C4A2BE mov      rcx, rax
+01C4A2C1 mov      rbx, rax
+01C4A2C4 call     0x183790c30
+01C4A2C9 mov      rdx, qword ptr [rip + 0x543c6f8]
+01C4A2D0 mov      rcx, rbx
+01C4A2D3 call     0x1804f9f60
+01C4A2D8 int3     
+
+[WRAPPER METHOD RESOLVER STRINGS]
+SITE_RVA=0x4451074 TARGET_RVA=0x5995D18 STRING=UnityEngine.Shader::PropertyToID(System.String)
+SITE_RVA=0x445109F TARGET_RVA=0x59A7E60 STRING=UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)
+SITE_RVA=0x44510D1 TARGET_RVA=0x5995D18 STRING=UnityEngine.Shader::PropertyToID(System.String)
+SITE_RVA=0x44510E8 TARGET_RVA=0x59A7E60 STRING=UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)
+
+[WRAPPER DISASSEMBLY]
+04451050 mov      qword ptr [rsp + 8], rbx
+04451055 push     rdi
+04451056 sub      rsp, 0x30
+0445105A mov      rax, qword ptr [rip + 0x2f78fe7]
+04451061 mov      rbx, rdx
+04451064 movaps   xmmword ptr [rsp + 0x20], xmm6
+04451069 movaps   xmm6, xmm2
+0445106C mov      rdi, rcx
+0445106F test     rax, rax
+04451072 jne      0x18445108c
+04451074 lea      rcx, [rip + 0x1544c9d]
+0445107B call     0x180586220
+04451080 test     rax, rax
+04451083 je       0x1844510d1
+04451085 mov      qword ptr [rip + 0x2f78fbc], rax
+0445108C mov      rcx, rbx
+0445108F call     rax
+04451091 mov      ebx, eax
+04451093 mov      rax, qword ptr [rip + 0x2f7afde]
+0445109A test     rax, rax
+0445109D jne      0x1844510b7
+0445109F lea      rcx, [rip + 0x1556dba]
+044510A6 call     0x180586220
+044510AB test     rax, rax
+044510AE je       0x1844510e8
+044510B0 mov      qword ptr [rip + 0x2f7afc1], rax
+044510B7 movaps   xmm2, xmm6
+044510BA mov      edx, ebx
+044510BC mov      rcx, rdi
+044510BF mov      rbx, qword ptr [rsp + 0x40]
+044510C4 movaps   xmm6, xmmword ptr [rsp + 0x20]
+044510C9 add      rsp, 0x30
+044510CD pop      rdi
+044510CE jmp      rax
+044510D1 lea      rcx, [rip + 0x1544c40]
+044510D8 call     0x180585e20
+044510DD mov      rcx, rax
+044510E0 xor      edx, edx
+044510E2 call     0x180583e60
+044510E7 int3     
+044510E8 lea      rcx, [rip + 0x1556d71]
+044510EF call     0x180585e20
+044510F4 mov      rcx, rax
+044510F7 xor      edx, edx
+044510F9 call     0x180583e60
+044510FE int3     
+
+[PLAYER.LOG ENGINE / IL2CPP IDENTITY]
+PLAYER_LOG_PRESENT=True
+PLAYER_LOG_LINE=4 Initialize engine version: 2022.3.62f1 (0f8149f95d4d)
+
+[PLAYER.LOG VEGETATION MATCHES]
+PLAYER_LOG_LINE=197 [4.6203][Log]|s_ShouldUseTerrainAstcGeminiCompatibility: False
+PLAYER_LOG_LINE=2183 [55.4753][Log]|[2026-12-22.18:30:44][info][2026-12-22 18:30:44.275462]	[info]	[PHONESTCORE_HOOK]	[0x1fb610e9390 connect to http://announcement-web.funplus.com:443/api/announce/detail]	[HttpClient.cpp:38(phonestcore::HttpClient::connect)]
+PLAYER_LOG_LINE=2287 [60.6177][Log]|[2026-12-22.18:30:49][info][2026-12-22 18:30:49.418439]	[info]	[PHONESTCORE_HOOK]	[0x1fb75c6b6c0 connect to http://announcement-web.funplus.com:443/api/announce/detail]	[HttpClient.cpp:38(phonestcore::HttpClient::connect)]
+
+[INTERPRETATION]
+All five values have IL2CPP metadata-usage type 5 (StringLiteral), not shader PropertyToID hashes.
+For metadata versions below 27, the literal index is the low 29 bits; for versions 27+, the low bit is a not-yet-initialized marker and the index is the remaining low 28 bits shifted right by one.
+The standard IL2CPP StringLiteral resolution path uses the decoded index to construct/retrieve an Il2CppString and publish it into a metadata-use slot. The pointer scan separately tests whether these five exact .data cells appear as registration destinations.
+The metadata header's version field is nonstandard in this build report; V23 attempts to validate the table/data offsets rather than assume a version.
+No game files were modified. DLL and metadata were opened read-only.

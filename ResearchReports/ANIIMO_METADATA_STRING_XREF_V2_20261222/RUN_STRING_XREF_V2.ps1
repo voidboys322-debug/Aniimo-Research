@@ -26,7 +26,7 @@ try {
   G @("fetch","origin") | Write-Host
   $ab=(G @("rev-list","--left-right","--count","HEAD...origin/main")).Trim() -split "\s+"
   $ahead=[int]$ab[0]; $behind=[int]$ab[1]
-  if($ahead -gt 0 -and $behind -gt 0){throw "Historico local/remoto divergente; cancelado."}
+  if($ahead -gt 0){throw "Ha commits locais ainda nao publicados. A execucao foi cancelada para nao enviar commits alheios junto com esta analise."}
   if($behind -gt 0){G @("pull","--ff-only","origin","main") | Write-Host}
 
   # O teste do script ocorre depois do pull, pois ele pode existir apenas no GitHub.

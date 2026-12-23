@@ -61,7 +61,7 @@ for n,va,vs,rs,rp,ch in secs:
  if not(ch&0x20000000) or not rs:continue
  data=mm[rp:rp+rs];pos=0
  while True:
-  k=data.find(b"\\xE8",pos)
+  k=data.find(b"\xE8",pos)
   if k<0:break
   if k+5<=len(data):
    src=va+k;dest=(src+5+i32(rp+k+1))&0xffffffff

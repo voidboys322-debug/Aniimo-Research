@@ -1,0 +1,22 @@
+﻿owner_rva,labels,signature,resolver_call_rva,indirect_call_rva,indirect_call_register
+0x7a2928,Resources.UnloadUnusedAssets,UnityEngine.Resources::UnloadUnusedAssets(),0x7a2cc8,0x7a2cdd,rax
+0x1626e30,AssetBundle.Unload,UnityEngine.AssetBundle::Unload(System.Boolean),0x1627033,0x1627049,rax
+0x3a797a0,AssetBundle.Unload,UnityEngine.AssetBundle::Unload(System.Boolean),0x3a7985d,0x3a79879,rax
+0x3ba1170,Resources.UnloadUnusedAssets,UnityEngine.Resources::UnloadUnusedAssets(),0x3ba11e3,0x3ba11f8,rax
+0x43d16f0,AssetBundle.LoadFromFileAsync,"UnityEngine.AssetBundle::LoadFromFileAsync_Internal(System.String,System.UInt32,System.UInt64)",0x43d171a,,
+0x43d1760,AssetBundle.LoadFromFileAsync,"UnityEngine.AssetBundle::LoadFromFileAsync_Internal(System.String,System.UInt32,System.UInt64)",0x43d177c,,
+0x43d17c0,AssetBundle.LoadFromFile,"UnityEngine.AssetBundle::LoadFromFile_Internal(System.String,System.UInt32,System.UInt64)",0x43d17ea,,
+0x43d1830,AssetBundle.LoadFromFile,"UnityEngine.AssetBundle::LoadFromFile_Internal(System.String,System.UInt32,System.UInt64)",0x43d184c,,
+0x43d1d70,AssetBundle.LoadAsset,"UnityEngine.AssetBundle::LoadAsset_Internal(System.String,System.Type)",0x43d1deb,,
+0x43d1ed0,AssetBundle.LoadAsset,"UnityEngine.AssetBundle::LoadAsset_Internal(System.String,System.Type)",0x43d1efb,,
+0x43d1fc0,AssetBundle.LoadAssetAsync,"UnityEngine.AssetBundle::LoadAssetAsync_Internal(System.String,System.Type)",0x43d203b,,
+0x43d2960,AssetBundle.LoadAssetAsync,"UnityEngine.AssetBundle::LoadAssetAsync_Internal(System.String,System.Type)",0x43d298b,,
+0x43d29d0,AssetBundle.Unload,UnityEngine.AssetBundle::Unload(System.Boolean),0x43d29f3,,
+0x43d2a30,AssetBundle.LoadAssetWithSubAssets,"UnityEngine.AssetBundle::LoadAssetWithSubAssets_Internal(System.String,System.Type)",0x43d2a5b,,
+0x43d2aa0,AssetBundle.LoadAssetWithSubAssets,"UnityEngine.AssetBundle::LoadAssetWithSubAssetsAsync_Internal(System.String,System.Type)",0x43d2acb,,
+0x443de40,ResourcesAPI.UnloadAsset,UnityEngine.ResourcesAPIInternal::UnloadAsset(UnityEngine.Object),0x443de5c,,
+0x443e210,ResourcesAPI.UnloadAsset,UnityEngine.ResourcesAPIInternal::UnloadAsset(UnityEngine.Object),0x443e22c,,
+0x443e720,Resources.UnloadAssetImpl,UnityEngine.Resources::UnloadAssetImplResourceManager(UnityEngine.Object),0x443e73c,,
+0x443e770,Resources.UnloadUnusedAssets,UnityEngine.Resources::UnloadUnusedAssets(),0x443e787,,
+0x5557af0,Resources.UnloadUnusedAssets,UnityEngine.Resources::UnloadUnusedAssets(),0x5557d76,0x5557d87,rax
+0x5561790,AssetBundle.LoadFromFile | CUSTOM:ABinLoadFromFileAsync | CUSTOM:LoadFromFileAsync,"UnityEngine.AssetBundle::LoadFromFile_Internal(System.String,System.UInt32,System.UInt64)",0x5562241,0x556225e,rax

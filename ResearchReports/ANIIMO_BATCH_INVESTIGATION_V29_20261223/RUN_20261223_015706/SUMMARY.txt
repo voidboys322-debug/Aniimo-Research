@@ -1,0 +1,68 @@
+ANIIMO V29 FOCUSED ASSETBUNDLE UNLOAD/RELOAD CALL GRAPH
+DLL_SHA256=74504bbf1935d68c1d534387350cfc8a162c9d94451f5fad2aaafda8b54cd242
+FUNCTIONS=383875
+FULL_SCAN_INSTRUCTIONS=22566937
+DECODE_ERRORS=0
+API_TARGET_OWNERS=21
+CUSTOM_TARGET_OWNERS=19
+VEGETATION_TARGET_OWNERS=7
+TOTAL_TARGET_OWNERS=44
+DIRECT_CALL_EDGES=47
+RIP_FUNCTION_REFERENCES=0
+METHOD_POINTER_SLOTS=38
+READ_ONLY=True
+FULL_SCAN_SECONDS=347.4
+MISSING_TARGET_OWNERS=
+
+[API TARGETS]
+AssetBundle.Unload OWNERS=0x1626e30;0x3a797a0;0x43d29d0 DIRECT_CALLS=9
+AssetBundle.LoadFromFile OWNERS=0x43d17c0;0x43d1830;0x5561790 DIRECT_CALLS=2
+AssetBundle.LoadFromFileAsync OWNERS=0x43d16f0;0x43d1760 DIRECT_CALLS=5
+AssetBundle.LoadAsset OWNERS=0x43d1d70;0x43d1ed0 DIRECT_CALLS=3
+AssetBundle.LoadAssetAsync OWNERS=0x43d1fc0;0x43d2960 DIRECT_CALLS=1
+AssetBundle.LoadAssetWithSubAssets OWNERS=0x43d2a30;0x43d2aa0 DIRECT_CALLS=4
+Resources.UnloadUnusedAssets OWNERS=0x7a2928;0x3ba1170;0x443e770;0x5557af0 DIRECT_CALLS=5
+ResourcesAPI.UnloadAsset OWNERS=0x443de40;0x443e210 DIRECT_CALLS=0
+Resources.UnloadAssetImpl OWNERS=0x443e720 DIRECT_CALLS=0
+
+[DIRECT CALLS BY TARGET]
+OWNER=0x7662C0 LABELS=CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo) DIRECT_CALLERS=8
+OWNER=0x443E770 LABELS=Resources.UnloadUnusedAssets DIRECT_CALLERS=4
+OWNER=0x1626E30 LABELS=AssetBundle.Unload DIRECT_CALLERS=3
+OWNER=0x3A797A0 LABELS=AssetBundle.Unload DIRECT_CALLERS=3
+OWNER=0x43D1760 LABELS=AssetBundle.LoadFromFileAsync DIRECT_CALLERS=3
+OWNER=0x43D1D70 LABELS=AssetBundle.LoadAsset DIRECT_CALLERS=3
+OWNER=0x43D29D0 LABELS=AssetBundle.Unload DIRECT_CALLERS=3
+OWNER=0x1EE4BD0 LABELS=VEGETATION_OWNER DIRECT_CALLERS=2
+OWNER=0x43D16F0 LABELS=AssetBundle.LoadFromFileAsync DIRECT_CALLERS=2
+OWNER=0x43D17C0 LABELS=AssetBundle.LoadFromFile DIRECT_CALLERS=2
+OWNER=0x43D2A30 LABELS=AssetBundle.LoadAssetWithSubAssets DIRECT_CALLERS=2
+OWNER=0x43D2AA0 LABELS=AssetBundle.LoadAssetWithSubAssets DIRECT_CALLERS=2
+OWNER=0x813A30 LABELS=CUSTOM:SetResCachePolicyByLua: 非法的 goCacheType[{0}], resID[{1}]。取值应为 1=Default 2=UI 3=Particle DIRECT_CALLERS=1
+OWNER=0x1222060 LABELS=CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua! DIRECT_CALLERS=1
+OWNER=0x1223110 LABELS=CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache! DIRECT_CALLERS=1
+OWNER=0x1223600 LABELS=CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance! DIRECT_CALLERS=1
+OWNER=0x13594D0 LABELS=CUSTOM:invalid arguments to FunPlus.WorldX.Utils.UIUtils.SetTextureByUrlWithDiskCache! DIRECT_CALLERS=1
+OWNER=0x15390E0 LABELS=CUSTOM:invalid arguments to XGUI.UImage.SetTextureByUrlWithDiskCache! DIRECT_CALLERS=1
+OWNER=0x1F04E20 LABELS=CUSTOM:TerrainHeightCache-FromTerrain | CUSTOM:TerrainNormalCache-FromTerrain | VEGETATION_OWNER DIRECT_CALLERS=1
+OWNER=0x1F06AB0 LABELS=CUSTOM:TerrainHeightCache-FromVT | CUSTOM:TerrainNormalCache-FromVT | VEGETATION_OWNER DIRECT_CALLERS=1
+OWNER=0x43D1FC0 LABELS=AssetBundle.LoadAssetAsync DIRECT_CALLERS=1
+OWNER=0x5557AF0 LABELS=Resources.UnloadUnusedAssets DIRECT_CALLERS=1
+
+[SEMANTIC STRINGS ON TARGET OWNERS]
+OWNER=0x121FC5E STRINGS=ChangeGrassCullDistance | ChangeImpostorCullDistance | ChangeTreeCullDistance | GetInstanceFromCacheByLua | PreLoadInstance | RemoveInstanceToCache | RemovePreLoadInstance
+OWNER=0x1222060 STRINGS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua!
+OWNER=0x1223110 STRINGS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache!
+OWNER=0x1223600 STRINGS=invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance!
+OWNER=0x1EC5480 STRINGS=CullCount | CullPlanes | DstCustomCullMap | DstInstanceAABB | DstInstanceChunkIndexAndType | DstInstanceData | GlobalInstanceCounter | InstanceAABB | InstanceBuffer | InstanceChunkIndexAndType | InstanceCount | InstanceDynamicBuffer | InstanceOffset | RWIndirectBuffer | RWIndirectOffsetBuffer | RWInstanceDynamicBuffer | SrcCullDataBuffer | SrcInstanceData | VegetationIndex | VisibleCullDataCount | _CustomCullMap | _VegetationVisibility
+OWNER=0x1ECCD30 STRINGS=_InstanceDynamicBuffer | _InstanceIndexBuffer | _InstanceStartIndex | _InstanceTransformBufferCompress
+OWNER=0x1EE4BD0 STRINGS=GenerateLeafAABBCompress | GroupInstanceCompress | SortInstanceCompress
+OWNER=0x1F04E20 STRINGS=TerrainHeightCache-FromTerrain | TerrainNormalCache-FromTerrain
+OWNER=0x1F06AB0 STRINGS=TerrainHeightCache-FromVT | TerrainNormalCache-FromVT
+OWNER=0x1F0AB20 STRINGS=GenerateCount | InstanceDataGlobalBuffer | InstanceTransformBuffer | OutInstanceData | OutInstanceDataPerFrame | SegmentGrass | WindDirection | WindStrength
+OWNER=0x52994D0 STRINGS=_VegetationScale_MaximumEffectiveDistance | _VegetationScale_MaximumScale
+
+[INTERPRETATION]
+Direct calls establish static native call edges; RIP references and method-pointer slots establish references only, not execution.
+Unity API resolver rows establish that the managed wrapper resolves an ICall; they do not establish that the wrapper is used for terrain/vegetation.
+No function was invoked; no game memory, game file, or persistent cache was modified.

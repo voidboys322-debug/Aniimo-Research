@@ -1,0 +1,39 @@
+﻿section,file_offset,slot_rva,target_owner_rva,target_labels
+.data,0x6e9d7d0,0x6e9fdd0,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)"
+.data,0x6eaa278,0x6eac878,0x1222060,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua!
+.data,0x6eaa288,0x6eac888,0x1223110,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache!
+.data,0x6eaa298,0x6eac898,0x1223600,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance!
+.data,0x6eae160,0x6eb0760,0x13594d0,CUSTOM:invalid arguments to FunPlus.WorldX.Utils.UIUtils.SetTextureByUrlWithDiskCache!
+.data,0x6eb4a28,0x6eb7028,0x15390e0,CUSTOM:invalid arguments to XGUI.UImage.SetTextureByUrlWithDiskCache!
+.data,0x6edbf00,0x6ede500,0x813a30,"CUSTOM:SetResCachePolicyByLua: 非法的 goCacheType[{0}], resID[{1}]。取值应为 1=Default 2=UI 3=Particle"
+.data,0x6f23848,0x6f25e48,0x1e0cce0,"CUSTOM:ForceReleaseCache called before Clear, some resources may not be released properly"
+.data,0x6f28030,0x6f2a630,0x1ec5480,VEGETATION_OWNER
+.data,0x6f28200,0x6f2a800,0x1eccd30,VEGETATION_OWNER
+.data,0x6f287a0,0x6f2ada0,0x1ee4bd0,VEGETATION_OWNER
+.data,0x6f292e0,0x6f2b8e0,0x1f04e20,CUSTOM:TerrainHeightCache-FromTerrain | CUSTOM:TerrainNormalCache-FromTerrain | VEGETATION_OWNER
+.data,0x6f29358,0x6f2b958,0x1f06ab0,CUSTOM:TerrainHeightCache-FromVT | CUSTOM:TerrainNormalCache-FromVT | VEGETATION_OWNER
+.data,0x6f29420,0x6f2ba20,0x1f0ab20,VEGETATION_OWNER
+.data,0x6f375c0,0x6f39bc0,0x21b88d0,"CUSTOM:ForceReleaseCache called before Clear, some resources may not be released properly"
+.data,0x728d9c0,0x728ffc0,0x3a797a0,AssetBundle.Unload
+.data,0x7299cf0,0x729c2f0,0x3ba1170,Resources.UnloadUnusedAssets
+.data,0x72e6f18,0x72e9518,0x43d16f0,AssetBundle.LoadFromFileAsync
+.data,0x72e6f20,0x72e9520,0x43d1760,AssetBundle.LoadFromFileAsync
+.data,0x72e6f28,0x72e9528,0x43d16f0,AssetBundle.LoadFromFileAsync
+.data,0x72e6f30,0x72e9530,0x43d17c0,AssetBundle.LoadFromFile
+.data,0x72e6f38,0x72e9538,0x43d1830,AssetBundle.LoadFromFile
+.data,0x72e6f40,0x72e9540,0x43d17c0,AssetBundle.LoadFromFile
+.data,0x72e6fa0,0x72e95a0,0x43d1d70,AssetBundle.LoadAsset
+.data,0x72e6fa8,0x72e95a8,0x43d1ed0,AssetBundle.LoadAsset
+.data,0x72e6fc0,0x72e95c0,0x43d1fc0,AssetBundle.LoadAssetAsync
+.data,0x72e7008,0x72e9608,0x43d2960,AssetBundle.LoadAssetAsync
+.data,0x72e7010,0x72e9610,0x43d29d0,AssetBundle.Unload
+.data,0x72e7018,0x72e9618,0x43d2a30,AssetBundle.LoadAssetWithSubAssets
+.data,0x72e7020,0x72e9620,0x43d2aa0,AssetBundle.LoadAssetWithSubAssets
+.data,0x72ef848,0x72f1e48,0x443de40,ResourcesAPI.UnloadAsset
+.data,0x72ef890,0x72f1e90,0x443e210,ResourcesAPI.UnloadAsset
+.data,0x72ef918,0x72f1f18,0x443e720,Resources.UnloadAssetImpl
+.data,0x72ef920,0x72f1f20,0x443e770,Resources.UnloadUnusedAssets
+.data,0x7334d48,0x7337348,0x4ae9070,CUSTOM:ClearCacheFiles
+.data,0x7370560,0x7372b60,0x52994d0,VEGETATION_OWNER
+.data,0x7376870,0x7378e70,0x5557af0,Resources.UnloadUnusedAssets
+.data,0x7376c40,0x7379240,0x5561790,AssetBundle.LoadFromFile | CUSTOM:ABinLoadFromFileAsync | CUSTOM:LoadFromFileAsync

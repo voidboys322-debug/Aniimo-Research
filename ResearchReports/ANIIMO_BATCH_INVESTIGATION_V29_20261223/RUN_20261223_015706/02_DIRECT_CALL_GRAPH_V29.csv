@@ -1,0 +1,48 @@
+﻿caller_owner_rva,call_site_rva,target_owner_rva,target_labels,mnemonic,operands
+0x9ea40,0x9ea88,0x1222060,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.GetInstanceFromCacheByLua!,call,0x181222060
+0x9eb40,0x9eb88,0x1223110,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.RemoveInstanceToCache!,call,0x181223110
+0x9ec40,0x9ec88,0x1223600,CUSTOM:invalid arguments to FunPlus.WorldX.Load.ResourcesManager.PreLoadInstance!,call,0x181223600
+0xda590,0xda5d8,0x13594d0,CUSTOM:invalid arguments to FunPlus.WorldX.Utils.UIUtils.SetTextureByUrlWithDiskCache!,call,0x1813594d0
+0x13ac30,0x13ac78,0x15390e0,CUSTOM:invalid arguments to XGUI.UImage.SetTextureByUrlWithDiskCache!,call,0x1815390e0
+0x167280,0x16728d,0x1626e30,AssetBundle.Unload,call,0x181626e30
+0x7488a4,0x7488de,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x748980,0x7489b2,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x75e75a,0x75e794,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x75e806,0x75e838,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x7661d0,0x76620a,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x766270,0x7662a2,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x814e00,0x814ed7,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x87ead0,0x87f11d,0x443e770,Resources.UnloadUnusedAssets,call,0x18443e770
+0x1223aa0,0x1223bf8,0x813a30,"CUSTOM:SetResCachePolicyByLua: 非法的 goCacheType[{0}], resID[{1}]。取值应为 1=Default 2=UI 3=Particle",call,0x180813a30
+0x1626d50,0x1626dce,0x1626e30,AssetBundle.Unload,call,0x181626e30
+0x1626d50,0x1626dda,0x1626e30,AssetBundle.Unload,call,0x181626e30
+0x18c4930,0x18c4a88,0x7662c0,"CUSTOM:ResLoad.UnloadAsset: cacheKey[{0}], failed(NoObj) | CUSTOM:ResLoad.UnloadAsset: resID[{0}], failed(NoInfo)",call,0x1807662c0
+0x1ee3420,0x1ee379d,0x1ee4bd0,VEGETATION_OWNER,call,0x181ee4bd0
+0x1ee3420,0x1ee3889,0x1ee4bd0,VEGETATION_OWNER,call,0x181ee4bd0
+0x1f09750,0x1f09a32,0x1f04e20,CUSTOM:TerrainHeightCache-FromTerrain | CUSTOM:TerrainNormalCache-FromTerrain | VEGETATION_OWNER,call,0x181f04e20
+0x1f09750,0x1f09a7e,0x1f06ab0,CUSTOM:TerrainHeightCache-FromVT | CUSTOM:TerrainNormalCache-FromVT | VEGETATION_OWNER,call,0x181f06ab0
+0x27964c0,0x279653e,0x43d1d70,AssetBundle.LoadAsset,call,0x1843d1d70
+0x3a783b0,0x3a783ef,0x3a797a0,AssetBundle.Unload,call,0x183a797a0
+0x3a78501,0x3a785a4,0x3a797a0,AssetBundle.Unload,call,0x183a797a0
+0x3a78700,0x3a7884d,0x43d1760,AssetBundle.LoadFromFileAsync,call,0x1843d1760
+0x3a7fedc,0x3a7ff9a,0x3a797a0,AssetBundle.Unload,call,0x183a797a0
+0x4b152cc,0x4b15336,0x443e770,Resources.UnloadUnusedAssets,call,0x18443e770
+0x4c8ed10,0x4c8ee96,0x443e770,Resources.UnloadUnusedAssets,call,0x18443e770
+0x4c8ffaa,0x4c90097,0x443e770,Resources.UnloadUnusedAssets,call,0x18443e770
+0x54688d0,0x5468aac,0x5557af0,Resources.UnloadUnusedAssets,call,0x185557af0
+0x5561790,0x5561fab,0x43d16f0,AssetBundle.LoadFromFileAsync,call,0x1843d16f0
+0x5561790,0x5562099,0x43d1760,AssetBundle.LoadFromFileAsync,call,0x1843d1760
+0x5561790,0x5562140,0x43d17c0,AssetBundle.LoadFromFile,call,0x1843d17c0
+0x5562b30,0x5562d8c,0x43d1760,AssetBundle.LoadFromFileAsync,call,0x1843d1760
+0x55640a0,0x5564111,0x43d29d0,AssetBundle.Unload,call,0x1843d29d0
+0x5564280,0x55642c7,0x43d29d0,AssetBundle.Unload,call,0x1843d29d0
+0x5564590,0x5564638,0x43d17c0,AssetBundle.LoadFromFile,call,0x1843d17c0
+0x5564750,0x55647f8,0x43d16f0,AssetBundle.LoadFromFileAsync,call,0x1843d16f0
+0x55668f0,0x5566aa2,0x43d2aa0,AssetBundle.LoadAssetWithSubAssets,call,0x1843d2aa0
+0x55668f0,0x5566ba4,0x43d2a30,AssetBundle.LoadAssetWithSubAssets,call,0x1843d2a30
+0x5566df0,0x5566fa4,0x43d1fc0,AssetBundle.LoadAssetAsync,call,0x1843d1fc0
+0x5566df0,0x5567033,0x43d1d70,AssetBundle.LoadAsset,call,0x1843d1d70
+0x5566df0,0x556709b,0x43d1d70,AssetBundle.LoadAsset,call,0x1843d1d70
+0x5567dd0,0x5567faa,0x43d2aa0,AssetBundle.LoadAssetWithSubAssets,call,0x1843d2aa0
+0x5567dd0,0x55680c5,0x43d2a30,AssetBundle.LoadAssetWithSubAssets,call,0x1843d2a30
+0x556b270,0x556b357,0x43d29d0,AssetBundle.Unload,call,0x1843d29d0

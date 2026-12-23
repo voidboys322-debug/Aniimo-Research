@@ -1,0 +1,25 @@
+﻿ANIIMO STRING XREF - DIAGNOSTICO DE EXECUCAO
+DATA=2026-12-22 22:09:26
+ORIGEM=C:\Users\milto\Desktop\ANIIMO_METADATA_STRING_XREF_20261222_215448
+DESTINO=E:\Aniimo_Lab\GitHubUpload\ResearchReports\ANIIMO_METADATA_STRING_XREF_20261222_215448
+SCRIPT=C:\Users\milto\Desktop\ANIIMO_METADATA_STRING_XREF_20261222_215448\string_xref.py
+
+PROCESSOS IDENTIFICADOS:
+
+
+ARQUIVOS COPIADOS:
+
+Arquivo        Bytes SHA256                                                           Status 
+-------        ----- ------                                                           ------ 
+string_xref.py 10879 C7B912D76CC7253F0DCFE3EB5A03A9A693D20D230E1B6BC14B8802019AD73CA7 COPIADO
+
+
+
+
+ARQUIVOS IGNORADOS POR LIMITE:
+
+
+OBSERVACAO:
+O processo string_xref.py foi encerrado, caso estivesse ativo.
+Os arquivos originais foram preservados.
+Nenhum arquivo do jogo foi alterado.

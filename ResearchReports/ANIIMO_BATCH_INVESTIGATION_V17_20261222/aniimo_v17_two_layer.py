@@ -31,10 +31,10 @@ def main():
  def u32(o):return struct.unpack_from("<I",mm,o)[0]
  def u64(o):return struct.unpack_from("<Q",mm,o)[0]
  pe=u32(0x3c);ns=u16(pe+6);osz=u16(pe+20);op=pe+24
- if mm[:2]!=b"MZ" or mm[pe:pe+4]!=b"PE\\0\\0" or u16(op)!=0x20b:raise SystemExit("INVALID_PE")
+ if mm[:2]!=b"MZ" or mm[pe:pe+4]!=b"PE\0\0" or u16(op)!=0x20b:raise SystemExit("INVALID_PE")
  base=u64(op+24);dd=op+112;exr=u32(dd+24);exs=u32(dd+28);secs=[]
  for i in range(ns):
-  o=op+osz+i*40;secs.append((mm[o:o+8].split(b"\\0")[0].decode("ascii","replace"),u32(o+12),u32(o+8),u32(o+16),u32(o+20)))
+  o=op+osz+i*40;secs.append((mm[o:o+8].split(b"\0")[0].decode("ascii","replace"),u32(o+12),u32(o+8),u32(o+16),u32(o+20)))
  def rf(r):
   for n,va,vs,rs,rp in secs:
    if va<=r<va+max(vs,rs) and r-va<rs:return rp+r-va

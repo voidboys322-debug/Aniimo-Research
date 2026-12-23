@@ -17,7 +17,7 @@ try{
  if(!(Test-Path (Join-Path $Repo ".git")) -or !(Test-Path $Dll) -or !(Test-Path $Py) -or !(Test-Path $Deps)){throw "Repositorio, DLL, Python ou Capstone ausente."}
  if((G @("branch","--show-current")).Trim() -ne "main"){throw "Branch precisa ser main."}
  G @("fetch","origin")|Write-Host
- $ab=(G @("rev-list","--left-right","--count","HEAD...origin/main")).Trim()-split "\\s+"
+ $ab=(G @("rev-list","--left-right","--count","HEAD...origin/main")).Trim()-split "\s+"
  if([int]$ab[0] -gt 0){throw "Commits locais nao publicados; cancelado."}
  if([int]$ab[1] -gt 0){G @("pull","--ff-only","origin","main")|Write-Host}
  if(!(Test-Path $Script)){throw "transform_trace.py nao encontrado."}
@@ -33,7 +33,7 @@ try{
  if($staged.Trim()){G @("commit","-m","Trace Aniimo metadata transform helper call graph")|Write-Host}
  G @("push","origin","main")|Write-Host
  $local=(G @("rev-parse","HEAD")).Trim()
- $remote=((G @("ls-remote","origin","refs/heads/main"))-split "\\s+")[0]
+ $remote=((G @("ls-remote","origin","refs/heads/main"))-split "\s+")[0]
  if($local -ne $remote){throw "Hash local/remoto divergente."}
  $url="https://github.com/voidboys322-debug/Aniimo-Research/tree/main/$($Folder -replace '\\','/')"
  $s=@("ANIIMO METADATA TRANSFORM TRACE","PUBLICACAO=VERIFICADA","LOCAL=$local","REMOTE=$remote","HASH_MATCH=TRUE","REPORT=$url") -join "`n"

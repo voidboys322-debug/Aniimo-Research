@@ -10,10 +10,12 @@ $V26Csv = Join-Path $V26Base "02_SEMANTIC_STRING_NATIVE_XREFS_V26.csv"
 $V26Summary = Join-Path $V26Base "SUMMARY.txt"
 $V20 = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V20_20261222\01_INTEGRATED_NATIVE_XREF_V20.txt"
 $V27Summary = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V27_20261223\RUN_20261223_011241\SUMMARY.txt"
+$V25Base = Join-Path $Repo "ResearchReports\ANIIMO_BATCH_INVESTIGATION_V25_20261223\RUN_20261223_005122"
+$V25Map = Join-Path $V25Base "01_WHOLE_DATA_STRINGLITERAL_LIVE_MAP_V25.txt"
 $Stamp = Get-Date -Format "yyyyMMdd_HHmmss"
 $Out = Join-Path $Base "RUN_$Stamp"
 function Fail($m) { Write-Host "ERRO: $m" -ForegroundColor Red; throw $m }
-foreach ($p in @($Repo,$Python,$Script,$Dll,$V26Csv,$V26Summary,$V20,$V27Summary)) {
+foreach ($p in @($Repo,$Python,$Script,$Dll,$V26Csv,$V26Summary,$V20,$V27Summary,$V25Map)) {
     if (!(Test-Path $p)) { Fail "Caminho obrigatorio nao encontrado: $p" }
 }
 git -C $Repo fetch origin
@@ -36,15 +38,16 @@ Write-Host "Validando sintaxe Python da V28..."
 if ($LASTEXITCODE -ne 0) { Fail "Sintaxe Python V28 invalida." }
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
 Write-Host "V28 PASSO 1: resolver assinaturas reais do IL2CPP e identificar celulas de cache."
-Write-Host "V28 PASSO 2: procurar todos os usos dessas celulas e chamadas indiretas reais."
-& $Python $Script $Dll $V26Csv $V26Summary $V20 $V27Summary $Out
+Write-Host "V28 PASSO 2: rastrear celulas ICall e alvos internos de cache/recarga."
+Write-Host "V28 PASSO 3: disassemblar donos de ClearCache, ForceReleaseCache, UnloadAsset e Virtual Texturing."
+& $Python $Script $Dll $V26Csv $V26Summary $V20 $V27Summary $V25Map $Out
 if ($LASTEXITCODE -ne 0) { Fail "Analise Python V28 falhou." }
 $Files = Get-ChildItem $Out -File -Recurse
 $TooBig = $Files | Where-Object { $_.Length -ge 100000000 }
 if ($TooBig) { Fail "Arquivo excede limite de 100.000.000 bytes." }
 git -C $Repo add -- $Out
 if ($LASTEXITCODE -ne 0) { Fail "git add falhou." }
-git -C $Repo -c core.quotePath=false commit --only -m "Publish Aniimo resolved IL2CPP signature and cache call trace V28" -- $Out
+git -C $Repo -c core.quotePath=false commit --only -m "Publish Aniimo IL2CPP and custom resource cache reload trace V28" -- $Out
 if ($LASTEXITCODE -ne 0) { Fail "git commit falhou." }
 git -C $Repo push origin main
 if ($LASTEXITCODE -ne 0) { Fail "git push falhou; publicacao nao confirmada." }
@@ -56,7 +59,7 @@ $Match = ($Local -eq $Remote)
 if (!$Match) { Fail "Hash local/remoto divergente apos push." }
 $Summary = Get-Content (Join-Path $Out "SUMMARY.txt") -Raw
 $Final = @"
-ANIIMO V28 IL2CPP ICALL SIGNATURE / CACHED POINTER TRACE
+ANIIMO V28 IL2CPP + CUSTOM RESOURCE CACHE RELOAD TRACE
 PUBLICACAO=VERIFICADA
 LOCAL=$Local
 REMOTE=$Remote
@@ -67,3 +70,4 @@ $Summary
 Write-Host $Final
 $Final | & "$env:SystemRoot\System32\clip.exe"
 Write-Host "Resumo copiado para a area de transferencia."
+

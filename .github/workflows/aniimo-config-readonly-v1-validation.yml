@@ -22,7 +22,8 @@ jobs:
         run: |
           $paths = @(
             "ResearchReports/ANIIMO_CONFIG_READONLY_V1_20261223/collect_aniimo_user_config.ps1",
-            "ResearchReports/ANIIMO_CONFIG_READONLY_V1_20261223/probe_aniimo_playerprefs_registry.ps1"
+            "ResearchReports/ANIIMO_CONFIG_READONLY_V1_20261223/probe_aniimo_playerprefs_registry.ps1",
+            "ResearchReports/ANIIMO_CONFIG_READONLY_V1_20261223/inspect_aniimo_graphics_preferences.ps1"
           )
           $blockedCommands = @(
             "Set-Content","Add-Content","Clear-Content","Remove-Item",

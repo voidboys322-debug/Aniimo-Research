@@ -30,6 +30,9 @@ if($LASTEXITCODE -ne 0){throw "Analise V11 falhou"}
 $files=@(Get-ChildItem $Dir -File -Recurse)
 $large=@($files|Where-Object{$_.Length -gt 100000000})
 if($large.Count -gt 0){$large|Select-Object FullName,Length|Format-Table|Out-Host;throw "Arquivo acima de 100 MB"}
+$totalBytes=0
+foreach($f in $files){$totalBytes+=$f.Length}
+if($totalBytes -gt 100000000){throw "Lote acima de 100 MB; interrompido"}
 GitRun @("add",$Rel)|Out-Host
 $staged=@(& git -C $Repo diff --cached --name-only)
 if($staged.Count -eq 0){throw "Nenhum arquivo preparado"}

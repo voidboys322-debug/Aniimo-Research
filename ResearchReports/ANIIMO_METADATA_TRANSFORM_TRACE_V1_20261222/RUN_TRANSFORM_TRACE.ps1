@@ -28,6 +28,8 @@ try{
  if($LASTEXITCODE -ne 0){throw "Python exit=$LASTEXITCODE"}
  $big=Get-ChildItem $Out -File -Recurse|Where-Object{$_.Length -gt 100000000}
  if($big){throw "Arquivo acima de 100 MB; push cancelado."}
+ $preStaged=G @("diff","--cached","--name-only")
+ if($preStaged.Trim()){throw "Index contem alteracoes staged preexistentes; commit cancelado para protege-las."}
  G @("add","--",$Folder)|Write-Host
  $staged=G @("diff","--cached","--name-only","--",$Folder)
  if($staged.Trim()){G @("commit","-m","Trace Aniimo metadata transform helper call graph")|Write-Host}

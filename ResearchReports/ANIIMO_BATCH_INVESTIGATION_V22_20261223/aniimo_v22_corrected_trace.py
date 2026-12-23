@@ -195,8 +195,8 @@ def main():
     "xmm_def":xmm_def,"xmm_site":ins_rva(xmm_def) if xmm_def else None,"xmm_src":xmm_src,"xmm_rva":xmm_rva,"xmm_file":xmm_file,"xmm_bytes":xmm_bytes})
  if [x["cell_rva"] for x in call_records]!=EXPECTED_CELLS:
   raise SystemExit("CALLER_CELL_ORDER_MISMATCH="+",".join("0x%X"%(x["cell_rva"] or 0) for x in call_records))
- if any(x["id"] is None or (x["id"]>>16)!=0xA001 for x in call_records):
-  raise SystemExit("PROPERTY_ID_TAG_VALIDATION_FAILED")
+ if any(x["id"] is None or (x["id"]>>16)!=0xA001 or x["aux"] is None or (x["aux"]>>16)!=0xA001 for x in call_records):
+  raise SystemExit("ENCODED_INPUT_TAG_VALIDATION_FAILED")
 
  # Extract shader property names from every readable research text/resource report.
  print("V22_PHASE=PROPERTY_NAME_AND_HASH_CORRELATION",flush=True)
@@ -220,14 +220,14 @@ def main():
      names[nm].add(str(p.relative_to(repo)))
  for nm in ["_DensityScale","_FadeCurve","_LodInfos","_CullDistance","_LodCount","_EvWeather_FoliageHeightOffset","_VariationIntensity01"]:
   names[nm].add("V22_BUILTIN_CANDIDATE")
- property_ids=sorted(set(x["id"] for x in call_records))
+ input_words=sorted(set(w for x in call_records for w in (x["id"],x["aux"])))
  hash_matches=[]; full_matches=[]
  for nm,sources in sorted(names.items()):
   for encoding in ("utf-8","utf-16le"):
    raw=nm.encode(encoding)
    for alg,fn in HASHES.items():
     h=fn(raw)
-    for target in property_ids:
+    for target in input_words:
      if h==target: full_matches.append((target,alg,encoding,nm,h,sorted(sources)[:3]))
      if (h&0xffff)==(target&0xffff):
       hash_matches.append((target,alg,encoding,nm,h,sorted(sources)[:3]))
@@ -273,6 +273,16 @@ def main():
       if len(player_hits)>=300: break
   except Exception: pass
 
+ def cstring_at_rva(rva):
+  pos=rva_to_file(rva)
+  if pos is None: return "<UNMAPPED>"
+  raw=data[pos:min(pos+1024,len(data))].split(b"\0",1)[0]
+  return raw.decode("utf-8",errors="replace")
+ wrapper_leas=[]
+ for ins in wrapper_ins:
+  if ins.mnemonic=="lea" and dst_name(ins)=="rcx" and len(ins.operands)>1:
+   rr=mem_rva(ins,ins.operands[1])
+   if rr is not None: wrapper_leas.append((ins_rva(ins),rr,cstring_at_rva(rr)))
  # Compose report.
  report=out/"01_CORRECTED_RVA_CALLSITE_PROPERTY_TRACE_V22.txt"
  with report.open("w",encoding="utf-8") as f:
@@ -290,30 +300,33 @@ def main():
   for x,(idx,call) in zip(call_records,calls):
    w("\nCALL_%d SITE_RVA=0x%X TARGET=0x%X"%(x["ordinal"],x["site"],WRAPPER_RVA))
    w("PROPERTY_CELL_RVA=0x%X FILE=0x%X"%(x["cell_rva"],x["cell_file"]))
-   w("RDX_QWORD=0x%016X PROPERTY_NAMEID_EDX=0x%08X COMPANION_HIGH_DWORD=0x%08X"%(x["qword"],x["id"],x["aux"]))
+   w("RDX_INPUT_QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["qword"],x["id"],x["aux"]))
    w("RDX_DEF_RVA=0x%X %s"%(x["rdx_site"],x["rdx_def"].mnemonic+" "+x["rdx_def"].op_str))
    w("XMM2_DEF_RVA=%s SOURCE=%s"%(("0x%X"%x["xmm_site"]) if x["xmm_site"] is not None else "UNKNOWN",x["xmm_src"]))
    for j in range(max(0,idx-12),min(len(caller_ins),idx+3)):
     ins=caller_ins[j]; w("  %08X  %-8s %s"%(ins_rva(ins),ins.mnemonic,ins.op_str))
+  w("\n[WRAPPER RESOLVER METHOD-NAME STRINGS]")
+  for site,target,name in wrapper_leas: w("LEA_SITE_RVA=0x%X TARGET_RVA=0x%X STRING=%s"%(site,target,name))
   w("\n[WRAPPER IMPLEMENTATION: ARGUMENT FORWARDING]")
   for ins in wrapper_ins:
    w("  %08X  %-8s %s"%(ins_rva(ins),ins.mnemonic,ins.op_str))
-  w("INTERPRETATION: wrapper preserves XMM2 as the float argument and eventually moves EBX to EDX before tail-jumping to the resolved implementation.")
-  w("INTERPRETATION: the property nameID passed to the final SetFloat implementation is the low 32-bit value from the QWORD read into RDX.")
-  w("INTERPRETATION: the companion high DWORD participates in the wrapper's resolver key; it must not be merged into the Unity property nameID.")
-  w("\n[TRUE PROPERTY ID VALUES AND COMPANION DWORDS]")
+  w("INTERPRETATION: wrapper saves the full RDX QWORD and passes it in RCX to the first dynamically resolved helper.")
+  w("INTERPRETATION: the first helper's EAX return is copied into EBX; EBX is then passed in EDX to UnityEngine.ComputeShader.SetFloat.")
+  w("INTERPRETATION: neither original DWORD can yet be called the final property nameID; the first helper method name and transformation must be identified.")
+  w("INTERPRETATION: XMM2 is preserved as the float argument for SetFloat.")
+  w("\n[ENCODED RDX INPUT QWORDS AND THEIR DWORDS]")
   for x in call_records:
-   w("CALL_%d CELL_RVA=0x%X QWORD=0x%016X ID=0x%08X AUX=0x%08X"%(x["ordinal"],x["cell_rva"],x["qword"],x["id"],x["aux"]))
+   w("CALL_%d CELL_RVA=0x%X QWORD=0x%016X LOW_DWORD=0x%08X HIGH_DWORD=0x%08X"%(x["ordinal"],x["cell_rva"],x["qword"],x["id"],x["aux"]))
   w("\n[V20 CROSS-CHECK: ORIGINAL CELLS]")
   for line in v20_cell_lines: w(line)
-  w("\n[PROPERTY HASH CORRELATION]")
-  w("FULL_32BIT_HASH_MATCHES=%d"%len(full_matches))
+  w("\n[HASH CANDIDATES AGAINST ENCODED INPUT DWORDS - NOT PROVEN PROPERTY IDs]")
+  w("FULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d"%len(full_matches))
   for t,a,e,n,h,src in full_matches:
    w("FULL_MATCH ID=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
-  w("LOW16_HASH_CANDIDATES=%d"%len(hash_matches))
+  w("LOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d"%len(hash_matches))
   for t,a,e,n,h,src in hash_matches:
    w("LOW16_CANDIDATE ID=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
-  w("\n[TRUE ID AND COMPANION TOKEN OCCURRENCES]")
+  w("\n[ENCODED INPUT DWORD OCCURRENCES - NOT FINAL PROPERTY IDs]")
   for val in sorted(needles):
    w("VALUE=0x%08X DLL_OCCURRENCES=%d METADATA_OCCURRENCES=%d"%(val,len(dll_occ[val]),len(meta_occ[val])))
    for at,rv,sec in dll_occ[val][:50]:
@@ -329,8 +342,8 @@ def main():
   w("Terrain detail density: Unity Terrain detail density APIs, separate from VegetationCull.")
   w("SegmentGrassInstanceDataGenerator: separate compute shader instance-generation path; GenerateCount is not equivalent to VegetationCull._DensityScale.")
   w("\n[INTERPRETATION LIMITS]")
-  w("The five caller-to-wrapper links and low-32-bit nameID forwarding are statically confirmed.")
-  w("A low-16 hash hit is only a candidate because 16-bit collisions are common; it does not identify a property by itself.")
+  w("The five caller-to-wrapper links and full-QWORD helper inputs are statically confirmed.")
+  w("Hash matches against either original DWORD are only candidates; final SetFloat nameID is the first helper's EAX return.")
   w("A property name is confirmed only when a full ID mapping, call argument, and matching shader reflection/resource context agree.")
   w("No game file was modified. All inputs were opened read-only.")
  summary=out/"SUMMARY.txt"
@@ -339,9 +352,9 @@ def main():
   f.write("DLL_SHA256=%s\nMETADATA_SHA256=%s\n"%(dsha,msha))
   f.write("CALLS_TO_SETFLOAT=%d\nEXPECTED_CELLS_MATCH=True\n"%(len(call_records)))
   f.write("RVA_FILE_MAPPING=CORRECTED\n")
-  f.write("PROPERTY_IDS="+",".join("0x%08X"%x["id"] for x in call_records)+"\n")
-  f.write("COMPANION_DWORDS="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
-  f.write("CANDIDATE_NAMES=%d\nFULL_32BIT_HASH_MATCHES=%d\nLOW16_HASH_CANDIDATES=%d\n"%(len(names),len(full_matches),len(hash_matches)))
+  f.write("ENCODED_INPUT_LOW32="+",".join("0x%08X"%x["id"] for x in call_records)+"\n")
+  f.write("ENCODED_INPUT_HIGH32="+",".join("0x%08X"%x["aux"] for x in call_records)+"\n")
+  f.write("CANDIDATE_NAMES=%d\nFULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d\nLOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d\n"%(len(names),len(full_matches),len(hash_matches)))
   f.write("TEXT_FILES_SCANNED=%d\nDLL_TOKEN_VALUES=%d\nMETADATA_TOKEN_VALUES=%d\n"%(scanned_files,len(dll_occ),len(meta_occ)))
   f.write("PLAYER_LOG_PRESENT=%s\n"%(bool(playerlog and os.path.isfile(playerlog))))
   f.write("REPORT=%s\nREPORT_BYTES=%d\nREAD_ONLY=True\n"%(report,report.stat().st_size))

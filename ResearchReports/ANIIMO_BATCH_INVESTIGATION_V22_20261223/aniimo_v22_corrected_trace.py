@@ -322,10 +322,10 @@ def main():
   w("\n[HASH CANDIDATES AGAINST ENCODED INPUT DWORDS - NOT PROVEN PROPERTY IDs]")
   w("FULL_32BIT_HASH_MATCHES_TO_INPUT_WORDS=%d"%len(full_matches))
   for t,a,e,n,h,src in full_matches:
-   w("FULL_MATCH ID=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
+   w("FULL_MATCH INPUT_WORD=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
   w("LOW16_HASH_CANDIDATES_TO_INPUT_WORDS=%d"%len(hash_matches))
   for t,a,e,n,h,src in hash_matches:
-   w("LOW16_CANDIDATE ID=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
+   w("LOW16_CANDIDATE INPUT_WORD=0x%08X ALGORITHM=%s ENCODING=%s NAME=%s HASH=0x%08X SOURCES=%s"%(t,a,e,n,h,";".join(src)))
   w("\n[ENCODED INPUT DWORD OCCURRENCES - NOT FINAL PROPERTY IDs]")
   for val in sorted(needles):
    w("VALUE=0x%08X DLL_OCCURRENCES=%d METADATA_OCCURRENCES=%d"%(val,len(dll_occ[val]),len(meta_occ[val])))

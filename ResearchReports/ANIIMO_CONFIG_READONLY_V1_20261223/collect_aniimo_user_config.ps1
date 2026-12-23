@@ -152,8 +152,8 @@ foreach ($root in $uniqueRoots) {
             $lineNo = 0
             foreach ($line in ($raw -split '\r?\n')) {
                 $lineNo++
-                $m = [regex]::Match($line,$pattern)
-                if ($m.Success) {
+                $matches = [regex]::Matches($line,$pattern)
+                foreach ($m in $matches) {
                     if ($script:Hits -ge 80) { break }
                     if ($line -match $secretPattern) {
                         $snippet = "[line omitted: sensitive-looking content]"

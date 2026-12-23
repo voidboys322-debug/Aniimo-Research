@@ -213,9 +213,9 @@ def main():
    decoded+=dd; errors+=ee; resolver_rows.extend(rr); wrapper_rows.extend(ww); done+=1
    if done%24==0: print("V28_PASS1=%d/%d INSNS=%d RESOLVER_SITES=%d ELAPSED=%.1f"%(done,len(chunks),decoded,len(resolver_rows),time.time()-t0),flush=True)
  pass1_time=time.time()-t0
-  known_anchor_sites=sum(1 for row in resolver_rows if row[0]==0x8799C0)
-  if known_anchor_sites<2:
-   raise SystemExit("ADDRESSING_REGRESSION: expected >=2 resolver calls in known owner 0x8799C0; found "+str(known_anchor_sites))
+ known_anchor_sites=sum(1 for row in resolver_rows if row[0]==0x8799C0)
+ if known_anchor_sites<2:
+  raise SystemExit("ADDRESSING_REGRESSION: expected >=2 resolver calls in known owner 0x8799C0; found "+str(known_anchor_sites))
  sig_cache=collections.defaultdict(set); sig_owners=collections.defaultdict(set); sig_counts=collections.Counter()
  for owner,site,sigr,cache,cache_site,callsite,callreg in resolver_rows:
   sig=cstring(mm,rva_file(sigr)) if sigr is not None else None

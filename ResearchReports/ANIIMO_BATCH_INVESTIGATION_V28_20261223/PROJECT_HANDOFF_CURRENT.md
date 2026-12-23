@@ -43,7 +43,7 @@ Determine how to make Aniimo release already-loaded vegetation/terrain resources
 - Key owners: `0x1EC5480` culling/property identifiers; `0x1ECCD30` instance/index/transform buffers; `0x1EE4BD0` leaf AABB/sort/group compression; `0x1F0AB20` SegmentGrass instance buffers and GenerateCount; `0x52994D0` vegetation scaling distance/maximum scale.
 - V27 established that owner `0x1F0AB20` resolves `Shader.PropertyToID(System.String)` for grass-related property names. This is property-ID initialization, not proof of ComputeShader setter invocation. The cached pointer at `0x73CA048` must not be misclassified as a ComputeShader call.
 - V27 found five direct calls to wrapper `0x4451050`, all in `0x1C49BE0`; their strings are EXR/tone-mapping properties, not vegetation.
-- V28 initial zero resolver counts were caused by incorrect Capstone decode base address. The V28 source was then patched, but subsequent Python indentation errors were found and corrected in commits `9c9e785...` and `3e24fb4...`. Do not assume the whole script has passed Python syntax validation yet.
+- V28 initial zero resolver counts were caused by incorrect Capstone decode base address. The source was patched and then validated by an automated Python 3.11 GitHub Actions run (`51249677390`), which passed `ast.parse` and `compile` on the exact committed analyzer. The same CI run confirmed two real resolver calls in anchor owner `0x8799C0` and four direct V26 RIP_READ references for the terrain/VT labels. Full binary analysis is still pending. See `V28_PRE_EXECUTION_VALIDATION_20261223.txt`.
 
 ### Virtual texture and cache strings
 
@@ -56,22 +56,20 @@ Determine how to make Aniimo release already-loaded vegetation/terrain resources
 
 - Analyzer: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/aniimo_v28_icall_signature_cache_trace.py`.
 - Runner: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/RUN_ANIIMO_V28.ps1`.
-- Latest known commit: `3e24fb45a5f1eeeed156e1a33d3a5be2c6af40eb`.
-- Analyzer blob SHA: `8ddfcee16df608823824d72f03624483427194aa`.
-- Latest analyzer fetched from GitHub: 404 lines, 26,025 characters.
-- The latest user execution has **not** yet been received.
-- Previous failed run reported: `IndentationError: unexpected indent` at line 236 (`known_vt_labels`). The latest commit corrected the indentation of the terrain VT validation block. Earlier line 216 (`known_anchor_sites`) was also corrected.
-- Do not ask the user to run again until the complete latest file has been syntax-checked and its hard-coded validation assumptions reviewed.
+- Latest pre-validation analyzer blob SHA: `8ddfcee16df608823824d72f03624483427194aa` (source unchanged by the CI/docs commits).
+- Analyzer: 404 lines / 26,025 characters; actual Python 3.11.18 syntax and compile validation passed in GitHub Actions run `51249677390`.
+- CI workflow: `.github/workflows/aniimo-v28-validation.yml`; latest workflow blob SHA `b0ef759d29e2f57f9a97be125046125609918f60`.
+- Validation report: `ResearchReports/ANIIMO_BATCH_INVESTIGATION_V28_20261223/V28_PRE_EXECUTION_VALIDATION_20261223.txt`.
+- Static evidence tests passed: V25 target strings 4/4; V26 native RIP_READ xrefs 4/4; V27 resolver calls in owner `0x8799C0` exactly 2.
+- The latest full V28 scan output has **not** yet been received. Earlier local runs failed on indentation at lines 216 and 236; both fixes are now covered by CI syntax validation.
+- The analyzer/runner are unchanged by the CI/docs additions. The local runner performs a fast-forward sync, hash-checks GameAssembly.dll, parses Python syntax again, executes the scan, commits reports, pushes, and verifies local/remote hashes.
 
 ## Next actions (perform in one batch where possible)
 
-1. Fetch the complete latest V28 analyzer and runner from `main`; inspect all of `main()`, validation checks, and row tuple/index assumptions.
-2. Run an actual Python 3.11 syntax check (`py_compile` or `ast.parse`) against the exact latest file. If the local container cannot fetch GitHub, use a repository CI workflow or another verifiable route; do not claim validation without execution.
-3. Review whether the anchor-site and four VT-label assertions are supported by existing V26/V25 data. Avoid false-positive aborts; validation should test known facts, not assume unsupported xrefs.
-4. Correct any issues in one coherent commit. Check every committed file is below 100,000,000 bytes. Do not force-push.
-5. Fetch the committed files again and verify commit/blob hashes. Only then give the user a concise instruction to pull/run the one consolidated script.
-6. When V28 output arrives, prioritize the actual callers and indirect invocation sites for unload/load/cache methods. Classify each as in-memory release, asset reload, or persistent disk mutation. Identify a narrow, safe reload path; do not execute it.
-7. Preserve the user's central requirement: reload modified existing files without deleting them or their persistent cache contents.
+1. Have the user run the existing V28 runner exactly once from the local clone; it automatically fast-forwards from `origin/main`, checks the binary hash, syntax-checks Python 3.11, analyzes, publishes reports, and verifies local/remote commit hashes.
+2. Read the newly published V28 `SUMMARY.txt`, `01_ICALL_SIGNATURE_AND_CACHE_MAP_V28.txt`, `02_VEGETATION_ICALL_AND_CACHE_USAGE_V28.txt`, `03_CACHE_RELOAD_OWNER_DISASSEMBLY_V28.txt`, `07_CACHE_RELOAD_TARGET_SUMMARY_V28.txt`, and CSV files directly from `main`.
+3. Prioritize native callers and indirect invocation sites for unload/load/cache methods. Classify each path as in-memory release, asset reload, cache-policy mutation, or persistent disk mutation. Identify narrow safe reload options; do not execute them.
+4. Keep the user's central requirement: reload modified existing files without deleting them or persistent cache contents.
 
 ## User workflow preferences
 

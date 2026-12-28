@@ -196,7 +196,7 @@ def invoke_range(root, start, end, parts_root, crash_root):
         left = invoke_range(root, start, midpoint, parts_root, crash_root)
         right = invoke_range(root, midpoint, end, parts_root, crash_root)
         return left[0] + right[0], left[1] + right[1], {
-            "start": start, "end": end, "bundle_count": end - start,
+            "start": start, "end": end, "bundle_count": left[2]["bundle_count"] + right[2]["bundle_count"],
             "cab_matches": left[2]["cab_matches"] + right[2]["cab_matches"],
             "script_rows": left[2]["script_rows"] + right[2]["script_rows"],
             "bundle_errors": left[2]["bundle_errors"] + right[2]["bundle_errors"],

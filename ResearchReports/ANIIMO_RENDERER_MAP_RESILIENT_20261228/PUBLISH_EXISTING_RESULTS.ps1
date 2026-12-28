@@ -31,9 +31,20 @@ $localReport = Join-Path $Out '00_REPORT.txt'
 if (!(Test-Path -LiteralPath $localReport -PathType Leaf)) { throw 'EXISTING_SCAN_REPORT_NOT_FOUND' }
 
 $reportText = Get-Content -LiteralPath $localReport -Raw
-if ($reportText -notmatch '(?m)^BUNDLES_TOTAL=14336$') { throw 'REPORT_BUNDLE_TOTAL_MISMATCH' }
-if ($reportText -notmatch '(?m)^BUNDLES_COMPLETED=14336$') { throw 'REPORT_BUNDLE_COMPLETION_MISMATCH' }
-if ($reportText -notmatch '(?m)^BUNDLES_SKIPPED=0$') { throw 'REPORT_HAS_SKIPPED_BUNDLES' }
+# Compare complete normalized lines; tolerate CRLF, LF, and CR line endings.
+$reportLines = $reportText -split '\r\n|\n|\r'
+if ($reportLines -notcontains 'BUNDLES_TOTAL=14336') {
+    $found = ($reportLines | Where-Object { $_ -match '^BUNDLES_(TOTAL|COMPLETED|SKIPPED)=' }) -join ';'
+    throw ('REPORT_BUNDLE_TOTAL_MISMATCH; FOUND=' + $found)
+}
+if ($reportLines -notcontains 'BUNDLES_COMPLETED=14336') {
+    $found = ($reportLines | Where-Object { $_ -match '^BUNDLES_(TOTAL|COMPLETED|SKIPPED)=' }) -join ';'
+    throw ('REPORT_BUNDLE_COMPLETION_MISMATCH; FOUND=' + $found)
+}
+if ($reportLines -notcontains 'BUNDLES_SKIPPED=0') {
+    $found = ($reportLines | Where-Object { $_ -match '^BUNDLES_(TOTAL|COMPLETED|SKIPPED)=' }) -join ';'
+    throw ('REPORT_HAS_SKIPPED_BUNDLES; FOUND=' + $found)
+}
 
 $files = Get-ChildItem -LiteralPath $Out -File -Recurse
 if ($files.Count -ne 10) { throw ('OUTPUT_FILE_COUNT_MISMATCH=' + $files.Count) }

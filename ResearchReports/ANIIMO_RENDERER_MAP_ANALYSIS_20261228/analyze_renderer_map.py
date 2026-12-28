@@ -204,50 +204,32 @@ def main():
     print("CONTROL_FIELD_RECORDS={}".format(control_count), flush=True)
     print("CANDIDATE_BUNDLES={}".format(len(candidate_bundles)), flush=True)
 
-    # Pass 2: only build local object/reference graphs for candidate bundles.
+    # Pass 2: stream the renderer map once. Records are ordered by bundle,
+    # so retain only one candidate bundle's objects at a time.
     print("PASS_2=RENDERER_REFERENCE_LINKS", flush=True)
-    links = []
+    graph_candidates = {b for b in candidate_bundles if TARGET_BUNDLE_RE.search(b)}
     graph_bundle_count = 0
-    for bundle in sorted(candidate_bundles):
-        if not TARGET_BUNDLE_RE.search(bundle):
-            continue
-        objects = {}
-        # Re-scan all renderer shards, retaining only this bundle's reference records.
-        for rec in all_records("01_RENDERER_MAP_"):
-            if rec.get("bundle") != bundle:
-                continue
-            typ = str(rec.get("type", ""))
-            path_id = int(rec.get("path_id", 0) or 0)
-            tree = rec.get("tree") or {}
-            objects[path_id] = {
-                "type": typ,
-                "name": str(rec.get("name") or (tree.get("m_Name", "") if isinstance(tree, dict) else "")),
-                "tree": tree
-            }
-            bundle_stats[bundle]["renderer_records"] += 1
-            if typ == "GameObject":
-                bundle_stats[bundle]["gameobjects"] += 1
-            elif typ == "Material":
-                bundle_stats[bundle]["materials"] += 1
+    links = []
 
+    def process_bundle_graph(bundle, objects):
+        nonlocal graph_bundle_count
         if not objects:
-            continue
+            return
         graph_bundle_count += 1
-
         for go_id, go in objects.items():
             if go["type"] != "GameObject":
                 continue
             go_name = go["name"]
             go_refs = collect_refs(find_key(go["tree"], "m_Component"))
             for comp_ref in go_refs:
-                if comp_ref["file_id"] not in (0,):
+                if comp_ref["file_id"] != 0:
                     continue
                 comp = objects.get(comp_ref["path_id"])
                 if not comp:
                     continue
                 if comp["type"] not in {
                     "MeshRenderer", "ParticleSystemRenderer", "MeshFilter",
-                    "Terrain", "TerrainCollider", "LODGroup", "MonoBehaviour"
+                    "Terrain", "TerrainCollider", "LODGroup"
                 }:
                     continue
                 comp_tree = comp["tree"]
@@ -264,9 +246,13 @@ def main():
                         shader = ref_from(find_key(material["tree"], "m_Shader"))
                         if shader:
                             shader_refs.append(str(shader["path_id"]))
+                try:
+                    comp_has_control = bool(EXACT_CONTROL_RE.search(json.dumps(comp_tree, ensure_ascii=False)))
+                except Exception:
+                    comp_has_control = False
                 signal = bool(NAME_RE.search(go_name) or NAME_RE.search(comp["name"]))
                 signal = signal or any(NAME_RE.search(x) for x in mat_names)
-                signal = signal or bool(EXACT_CONTROL_RE.search(json.dumps(comp_tree, ensure_ascii=False)))
+                signal = signal or comp_has_control
                 if signal:
                     links.append({
                         "bundle": bundle,
@@ -281,8 +267,45 @@ def main():
                         "mesh_path_id": (mesh or {}).get("path_id", ""),
                         "evidence": "GO/component/material name or vegetation control field"
                     })
+        print("GRAPH_BUNDLE={} OBJECTS={} TOTAL_LINKS={}".format(
+            bundle, len(objects), len(links)
+        ), flush=True)
 
-        print("GRAPH_BUNDLE={} OBJECTS={} LINKS={}".format(bundle, len(objects), len(links)), flush=True)
+    current_bundle = None
+    objects = {}
+    renderer_seen = 0
+    for rec in all_records("01_RENDERER_MAP_"):
+        bundle = str(rec.get("bundle", ""))
+        if current_bundle is None:
+            current_bundle = bundle
+        if bundle != current_bundle:
+            if current_bundle in graph_candidates:
+                bundle_stats[current_bundle]["renderer_records"] = len(objects)
+                bundle_stats[current_bundle]["gameobjects"] = sum(1 for x in objects.values() if x["type"] == "GameObject")
+                bundle_stats[current_bundle]["materials"] = sum(1 for x in objects.values() if x["type"] == "Material")
+                process_bundle_graph(current_bundle, objects)
+            objects = {}
+            current_bundle = bundle
+        if bundle not in graph_candidates:
+            continue
+        typ = str(rec.get("type", ""))
+        path_id = int(rec.get("path_id", 0) or 0)
+        tree = rec.get("tree") or {}
+        objects[path_id] = {
+            "type": typ,
+            "name": str(rec.get("name") or (tree.get("m_Name", "") if isinstance(tree, dict) else "")),
+            "tree": tree
+        }
+        renderer_seen += 1
+        if renderer_seen % 250000 == 0:
+            print("RENDERER_RECORDS_SCANNED={} CURRENT_BUNDLE={}".format(
+                renderer_seen, current_bundle
+            ), flush=True)
+    if current_bundle in graph_candidates:
+        bundle_stats[current_bundle]["renderer_records"] = len(objects)
+        bundle_stats[current_bundle]["gameobjects"] = sum(1 for x in objects.values() if x["type"] == "GameObject")
+        bundle_stats[current_bundle]["materials"] = sum(1 for x in objects.values() if x["type"] == "Material")
+        process_bundle_graph(current_bundle, objects)
 
     write_csv(
         OUT / "01_STRONG_NAMED_OBJECTS.csv",

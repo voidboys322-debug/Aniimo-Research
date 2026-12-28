@@ -2,6 +2,7 @@ import argparse
 import csv
 import json
 import re
+import traceback
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -68,7 +69,7 @@ def get_script_ref(tree):
     if not isinstance(tree,dict):
         return None
     refs=[]
-    for key,value in walk(tree):
+    for key,_field_path,value in walk(tree):
         if key=="m_Script" and isinstance(value,dict):
             try:
                 refs.append({"file_id":int(value.get("m_FileID",value.get("file_id",0))),
@@ -173,8 +174,15 @@ def main():
                 bundle_name,len(objs),len(script_map),len(pending),sum(1 for r in matches if r["bundle"]==bundle_name)
             ),flush=True)
         except Exception as exc:
-            parse_errors.append({"bundle":bundle_name,"type":"BUNDLE","path_id":"","error":repr(exc)})
+            parse_errors.append({
+                "bundle":bundle_name,
+                "type":"BUNDLE",
+                "path_id":"",
+                "error":repr(exc),
+                "traceback":traceback.format_exc()
+            })
             print("BUNDLE_ERROR={} ERROR={}".format(bundle_name,repr(exc)),flush=True)
+            print(traceback.format_exc(),flush=True)
         finally:
             try: del env
             except Exception: pass
@@ -213,10 +221,18 @@ def main():
     report.extend("{}={}".format(k,v) for k,v in class_counts.most_common(100))
     report += ["","MISSING BUNDLES:"]+missing
     (out/"00_REPORT.txt").write_text("\n".join(report)+"\n",encoding="utf-8")
-    print("TARGETED_RESOLUTION_DONE=TRUE",flush=True)
+    bundle_error_count=sum(1 for x in parse_errors if x["type"]=="BUNDLE")
+    successful_bundle_count=len(bundle_summary)
+    print("TARGETED_RESOLUTION_DONE="+str(successful_bundle_count>0 and bundle_error_count==0),flush=True)
+    print("BUNDLES_SUCCEEDED="+str(successful_bundle_count),flush=True)
+    print("BUNDLES_FAILED="+str(bundle_error_count),flush=True)
     print("TARGET_ROWS="+str(len(matches)),flush=True)
     print("SCRIPT_RESOLVED="+str(sum(1 for r in matches if r["script_resolved"])),flush=True)
     print("REPORT="+str(out/"00_REPORT.txt"),flush=True)
+    if successful_bundle_count==0 or bundle_error_count==len(TARGET_BUNDLES):
+        raise SystemExit("ALL_TARGET_BUNDLES_FAILED_OR_NONE_PROCESSED")
+    if missing:
+        raise SystemExit("TARGET_BUNDLES_MISSING="+str(len(missing)))
 
 if __name__=="__main__":
     main()

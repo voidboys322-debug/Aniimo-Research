@@ -170,6 +170,8 @@ def main():
             continue
         stats = bundle_stats[bundle]
         stats["named_records"] += 1
+        if typ in {"MonoBehaviour", "ScriptableObject"}:
+            stats["scripts"] += 1
         type_counts[typ] += 1
         if is_name:
             name_count += 1
@@ -235,6 +237,11 @@ def main():
                 comp_tree = comp["tree"]
                 mats = collect_refs(find_key(comp_tree, "m_Materials"))
                 mesh = ref_from(find_key(comp_tree, "m_Mesh"))
+                terrain_data = ref_from(find_key(comp_tree, "m_TerrainData"))
+                detail_prototypes = find_key(comp_tree, "m_DetailPrototypes")
+                tree_prototypes = find_key(comp_tree, "m_TreePrototypes")
+                detail_count = len(detail_prototypes) if isinstance(detail_prototypes, list) else ""
+                tree_count = len(tree_prototypes) if isinstance(tree_prototypes, list) else ""
                 mat_names = []
                 shader_refs = []
                 for mr in mats:
@@ -265,6 +272,9 @@ def main():
                         "material_path_ids": " | ".join(str(x["path_id"]) for x in mats[:30]),
                         "shader_path_ids": " | ".join(shader_refs[:30]),
                         "mesh_path_id": (mesh or {}).get("path_id", ""),
+                        "terrain_data_path_id": (terrain_data or {}).get("path_id", ""),
+                        "detail_prototype_count": detail_count,
+                        "tree_prototype_count": tree_count,
                         "evidence": "GO/component/material name or vegetation control field"
                     })
         print("GRAPH_BUNDLE={} OBJECTS={} TOTAL_LINKS={}".format(
@@ -331,7 +341,8 @@ def main():
         OUT / "04_RENDERER_MATERIAL_LINKS.csv",
         ["bundle", "gameobject_path_id", "gameobject_name", "component_path_id",
          "component_type", "component_name", "material_names", "material_path_ids",
-         "shader_path_ids", "mesh_path_id", "evidence"],
+         "shader_path_ids", "mesh_path_id", "terrain_data_path_id",
+         "detail_prototype_count", "tree_prototype_count", "evidence"],
         links
     )
 

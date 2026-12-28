@@ -1,0 +1,49 @@
+name: Aniimo vegetation renderer map analysis
+on:
+  push:
+    branches: [aniimo-renderer-map-resilient-20261228]
+    paths:
+      - 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/**'
+      - 'ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/**'
+      - '.github/workflows/aniimo-renderer-map-analysis.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: aniimo-renderer-map-resilient-20261228
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile analyzer
+        run: python -m py_compile ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/analyze_renderer_map.py
+      - name: Analyze published renderer and named-match maps
+        run: python ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/analyze_renderer_map.py | tee ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/ANALYSIS_LOG.txt
+      - name: Verify output size limits
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          root = Path("ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228")
+          files = [p for p in root.rglob("*") if p.is_file()]
+          oversized = [(str(p), p.stat().st_size) for p in files if p.stat().st_size > 100_000_000]
+          if oversized:
+              raise SystemExit("FILE_OVER_100MB=" + repr(oversized))
+          print("ANALYSIS_OUTPUT_FILES", len(files))
+          print("ANALYSIS_OUTPUT_MB", round(sum(p.stat().st_size for p in files) / 1024 / 1024, 2))
+          PY
+      - name: Publish analysis results to dedicated branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B aniimo-renderer-map-analysis-20261228
+          git add ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228
+          git commit -m "Publish secondary vegetation renderer analysis"
+          git push origin HEAD:refs/heads/aniimo-renderer-map-analysis-20261228

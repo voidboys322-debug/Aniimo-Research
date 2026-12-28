@@ -6,6 +6,7 @@ $SourceBranch = 'aniimo-veg-storage-deepdive-20261228'
 $RawBase = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $SourceBranch
 $FolderRel = 'ResearchReports/ANIIMO_VEGETATION_STORAGE_DEEP_DIVE_20261228'
 $ScriptRel = $FolderRel + '/vegetation_storage_deep_dive.py'
+$Resolver2Rel = $FolderRel + '/resolve_storage_external_refs.py'
 $Work = Join-Path $env:TEMP 'ANIIMO_VEGETATION_STORAGE_DEEP_DIVE_20261228'
 $RunTag = Get-Date -Format 'yyyyMMdd_HHmmss_fff'
 $Out = Join-Path $Work ('OUTPUT_' + $RunTag)
@@ -63,7 +64,7 @@ New-Item -ItemType Directory -Force -Path $Out | Out-Null
 Write-Result ('PYTHON=' + $Python)
 Write-Result 'UNITYPY_EXPECTED=1.25.4'
 Write-Result 'TARGET_BUNDLES=19'
-Write-Result 'SCOPE=Known vegetation-control bundles only; no 14,336-bundle rescan'
+Write-Result 'SCOPE=19-bundle full TypeTrees; external CAB headers scanned by requested keys only'
 if ($Python -eq 'py') {
     & py -3.11 $Script --root $BundleRoot --out $Out
 } else {
@@ -72,6 +73,19 @@ if ($Python -eq 'py') {
 $scanExit = $LASTEXITCODE
 Write-Result ('SCANNER_EXIT_CODE=' + $scanExit)
 if ($scanExit -ne 0) { throw ('VEGETATION_STORAGE_DEEP_DIVE_FAILED_EXIT=' + $scanExit) }
+
+$Resolver2 = Join-Path $Work 'resolve_storage_external_refs.py'
+Invoke-WebRequest -UseBasicParsing -Uri ($RawBase + '/' + $Resolver2Rel) -OutFile $Resolver2
+if (!(Test-Path -LiteralPath $Resolver2 -PathType Leaf)) { throw 'EXTERNAL_REFERENCE_SCRIPT_DOWNLOAD_FAILED' }
+Write-Result 'SECOND_PASS=TARGETED_EXTERNAL_CAB_OWNER_SCAN'
+if ($Python -eq 'py') {
+    & py -3.11 $Resolver2 --root $BundleRoot --out $Out --workers 4 --chunk-size 100
+} else {
+    & $Python $Resolver2 --root $BundleRoot --out $Out --workers 4 --chunk-size 100
+}
+$externalExit = $LASTEXITCODE
+Write-Result ('EXTERNAL_SCAN_EXIT_CODE=' + $externalExit)
+if ($externalExit -ne 0) { throw ('TARGETED_EXTERNAL_REFERENCE_SCAN_FAILED_EXIT=' + $externalExit) }
 
 $Files = Get-ChildItem -LiteralPath $Out -File -Recurse
 $TooLarge = $Files | Where-Object { $_.Length -gt 100000000 }

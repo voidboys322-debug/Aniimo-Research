@@ -1,0 +1,57 @@
+name: Aniimo exact vegetation density control extraction
+on:
+  push:
+    branches: [aniimo-renderer-map-resilient-20261228]
+    paths:
+      - 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/**'
+      - 'ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228/**'
+      - '.github/workflows/aniimo-density-control-extract.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: aniimo-density-control-extract
+  cancel-in-progress: true
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: aniimo-renderer-map-resilient-20261228
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compile exact density extractor
+        run: python -m py_compile ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228/extract_density_controls.py
+      - name: Extract exact vegetation control values
+        shell: bash
+        run: |
+          set -o pipefail
+          python ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228/extract_density_controls.py | tee ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228/EXTRACTION_LOG.txt
+      - name: Verify output size limits
+        shell: bash
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          root = Path("ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228")
+          files = [p for p in root.rglob("*") if p.is_file()]
+          oversized = [(str(p), p.stat().st_size) for p in files if p.stat().st_size > 100_000_000]
+          if oversized:
+              raise SystemExit("FILE_OVER_100MB=" + repr(oversized))
+          print("OUTPUT_FILES", len(files))
+          print("OUTPUT_MB", round(sum(p.stat().st_size for p in files) / 1024 / 1024, 2))
+          PY
+      - name: Publish extracted controls to a commit-specific branch
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          SHORT_SHA="${GITHUB_SHA:0:8}"
+          OUT_BRANCH="aniimo-density-controls-${SHORT_SHA}"
+          git checkout -B "$OUT_BRANCH"
+          git add ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228
+          git commit -m "Publish exact vegetation density control candidates"
+          git push origin "HEAD:refs/heads/$OUT_BRANCH"

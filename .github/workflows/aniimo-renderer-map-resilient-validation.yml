@@ -18,13 +18,21 @@ jobs:
         run: |
           $tokens = $null
           $errors = $null
-          [System.Management.Automation.Language.Parser]::ParseFile(
+          $paths = @(
             "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RUN_RENDERER_MAP_RESILIENT.ps1",
-            [ref]$tokens,
-            [ref]$errors
-          ) | Out-Null
-          if ($errors.Count -gt 0) {
-            $errors | Format-List | Out-String | Write-Error
-            exit 1
+            "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/PUBLISH_EXISTING_RESULTS.ps1"
+          )
+          foreach ($path in $paths) {
+            $tokens = $null
+            $errors = $null
+            [System.Management.Automation.Language.Parser]::ParseFile(
+              $path,
+              [ref]$tokens,
+              [ref]$errors
+            ) | Out-Null
+            if ($errors.Count -gt 0) {
+              $errors | Format-List | Out-String | Write-Error
+              exit 1
+            }
+            Write-Output "POWERSHELL_PARSE_PASS=$path"
           }
-          Write-Output "POWERSHELL_PARSE=PASS"

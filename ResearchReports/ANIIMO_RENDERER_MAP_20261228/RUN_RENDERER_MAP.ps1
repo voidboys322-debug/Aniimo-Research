@@ -9,7 +9,7 @@ $ReportPath = 'ResearchReports/ANIIMO_RENDERER_MAP_20261228/00_REPORT.txt'
 $Py311 = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $Work = Join-Path $env:TEMP 'ANIIMO_RENDERER_MAP_20261228'
 $Out = Join-Path $Work 'OUTPUT'
-$GitWork = Join-Path $Work 'ISOLATED_REPO'
+$GitWork = Join-Path $Work ('ISOLATED_REPO_' + (Get-Date -Format 'yyyyMMdd_HHmmss_fff'))
 $RepoOut = Join-Path $GitWork 'ResearchReports\ANIIMO_RENDERER_MAP_20261228'
 $Report = Join-Path $Work 'RUN_RESULT.txt'
 
@@ -64,7 +64,6 @@ if ($tooLarge) { throw ('FILE_OVER_100MB=' + (($tooLarge | ForEach-Object { $_.N
 
 # Use a disposable clone under TEMP. Never inspect, switch, reset, clean, or write
 # to E:\Aniimo_Lab\GitHubUpload, which may contain unrelated user changes.
-if (Test-Path $GitWork) { Remove-Item -LiteralPath $GitWork -Recurse -Force }
 Invoke-Git @('clone','--single-branch','--branch',$Branch,$RemoteRepo,$GitWork) 'ISOLATED_GIT_CLONE_FAILED'
 $gitStatus = & git -C $GitWork status --porcelain
 if ($LASTEXITCODE -ne 0) { throw 'ISOLATED_GIT_STATUS_FAILED' }

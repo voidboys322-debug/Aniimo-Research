@@ -23,6 +23,8 @@ CANDIDATE_RE = re.compile(
 
 def normalize_cab_key(value):
     text = str(value or "").replace("\\", "/").rsplit("/", 1)[-1].split("?", 1)[0].strip().lower()
+    if text.startswith("cab-") and "." in text:
+        text = text.split(".", 1)[0]
     return text
 
 

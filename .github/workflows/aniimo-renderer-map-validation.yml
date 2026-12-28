@@ -14,3 +14,18 @@ jobs:
       - run: python -m pip install 'UnityPy==1.25.4'
       - run: python -m py_compile ResearchReports/ANIIMO_RENDERER_MAP_20261228/aniimo_renderer_map.py
       - run: python ResearchReports/ANIIMO_RENDERER_MAP_20261228/aniimo_renderer_map.py --help
+      - name: Parse PowerShell runner without executing it
+        shell: pwsh
+        run: |
+          $tokens = $null
+          $errors = $null
+          [System.Management.Automation.Language.Parser]::ParseFile(
+            "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_20261228/RUN_RENDERER_MAP.ps1",
+            [ref]$tokens,
+            [ref]$errors
+          ) | Out-Null
+          if ($errors.Count -gt 0) {
+            $errors | Format-List | Out-String | Write-Error
+            exit 1
+          }
+          Write-Output "POWERSHELL_PARSE=PASS"

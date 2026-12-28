@@ -1,7 +1,7 @@
 name: Aniimo resilient renderer map validation
 on:
   push:
-    branches: [aniimo-renderer-map-resilient-20261228]
+    branches: [aniimo-renderer-map-resilient-20261228, aniimo-external-script-ref-audit-20261228]
   workflow_dispatch:
 jobs:
   validate:
@@ -15,6 +15,8 @@ jobs:
       - run: python ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/aniimo_renderer_map_resilient.py --help
       - run: python -m py_compile ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/resolve_vegetation_controls.py
       - run: python ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/test_resolver.py
+      - run: python -m py_compile ResearchReports/ANIIMO_EXTERNAL_SCRIPT_REFERENCE_AUDIT_20261228/audit_external_script_refs.py
+      - run: python ResearchReports/ANIIMO_EXTERNAL_SCRIPT_REFERENCE_AUDIT_20261228/test_external_script_refs.py
       - name: Parse PowerShell runner without executing it
         shell: pwsh
         run: |
@@ -24,7 +26,8 @@ jobs:
             "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RUN_RENDERER_MAP_RESILIENT.ps1",
             "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/PUBLISH_EXISTING_RESULTS.ps1",
             "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/VERIFY_PUBLISHED_RESULTS.ps1",
-            "$PWD/ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/RUN_TARGETED_RESOLVER.ps1"
+            "$PWD/ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/RUN_TARGETED_RESOLVER.ps1",
+            "$PWD/ResearchReports/ANIIMO_EXTERNAL_SCRIPT_REFERENCE_AUDIT_20261228/RUN_EXTERNAL_REFERENCE_AUDIT.ps1"
           )
           foreach ($path in $paths) {
             $tokens = $null

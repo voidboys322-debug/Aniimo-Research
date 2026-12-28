@@ -229,8 +229,10 @@ def main():
     print("TARGET_ROWS="+str(len(matches)),flush=True)
     print("SCRIPT_RESOLVED="+str(sum(1 for r in matches if r["script_resolved"])),flush=True)
     print("REPORT="+str(out/"00_REPORT.txt"),flush=True)
-    if successful_bundle_count==0 or bundle_error_count==len(TARGET_BUNDLES):
-        raise SystemExit("ALL_TARGET_BUNDLES_FAILED_OR_NONE_PROCESSED")
+    if successful_bundle_count==0:
+        raise SystemExit("NO_TARGET_BUNDLES_PROCESSED")
+    if bundle_error_count>0:
+        raise SystemExit("TARGET_BUNDLE_PROCESSING_ERRORS="+str(bundle_error_count))
     if missing:
         raise SystemExit("TARGET_BUNDLES_MISSING="+str(len(missing)))
 

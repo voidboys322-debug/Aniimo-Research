@@ -278,6 +278,7 @@ def run_range(root, start, end, parts_root, crash_root, successful_parts, failed
     cmd = [
         sys.executable, str(Path(__file__).resolve()),
         "--root", str(root),
+        "--out", str(part),
         "--worker-start", str(start),
         "--worker-end", str(end),
         "--part-out", str(part)

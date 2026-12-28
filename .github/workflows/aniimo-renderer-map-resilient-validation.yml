@@ -14,6 +14,7 @@ jobs:
       - run: python -m py_compile ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/aniimo_renderer_map_resilient.py
       - run: python ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/aniimo_renderer_map_resilient.py --help
       - run: python -m py_compile ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/resolve_vegetation_controls.py
+      - run: python ResearchReports/ANIIMO_TARGETED_VEGETATION_SCRIPT_RESOLVER_20261228/test_resolver.py
       - name: Parse PowerShell runner without executing it
         shell: pwsh
         run: |

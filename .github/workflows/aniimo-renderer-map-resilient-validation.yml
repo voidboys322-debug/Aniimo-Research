@@ -20,7 +20,8 @@ jobs:
           $errors = $null
           $paths = @(
             "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RUN_RENDERER_MAP_RESILIENT.ps1",
-            "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/PUBLISH_EXISTING_RESULTS.ps1"
+            "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/PUBLISH_EXISTING_RESULTS.ps1",
+            "$PWD/ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/VERIFY_PUBLISHED_RESULTS.ps1"
           )
           foreach ($path in $paths) {
             $tokens = $null

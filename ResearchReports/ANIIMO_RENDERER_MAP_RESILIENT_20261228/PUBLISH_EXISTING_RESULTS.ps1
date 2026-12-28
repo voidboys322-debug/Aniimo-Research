@@ -5,8 +5,8 @@ $Branch = 'aniimo-renderer-map-resilient-20261228'
 $Work = Join-Path $env:TEMP 'ANIIMO_RENDERER_MAP_RESILIENT_PUBLISH_20261228'
 $RunTag = Get-Date -Format 'yyyyMMdd_HHmmss_fff'
 $GitWork = Join-Path $env:TEMP ('ANIIMO_RENDERER_MAP_RESILIENT_PUBLISH_REPO_' + $RunTag)
-$RepoOut = Join-Path $GitWork 'ResearchReports\ANIIMO_RENDERER_MAP_RESILIENT_20261228'
-$ReportRel = 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/00_REPORT.txt'
+$RepoOut = Join-Path $GitWork 'ResearchReports\ANIIMO_RENDERER_MAP_RESILIENT_20261228\RESULTS_20261228_170016_806'
+$ReportRel = 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RESULTS_20261228_170016_806/00_REPORT.txt'
 $Report = Join-Path $Work ('PUBLISH_RESULT_' + $RunTag + '.txt')
 
 function Write-Result([string]$Message) {
@@ -60,11 +60,7 @@ if ($gitStatus) { throw 'ISOLATED_GIT_CLONE_NOT_CLEAN' }
 $baseCommit = (& git -C $GitWork rev-parse HEAD).Trim()
 Write-Result ('ISOLATED_BASE_COMMIT=' + $baseCommit)
 
-if (Test-Path -LiteralPath $RepoOut) {
-    Get-ChildItem -LiteralPath $RepoOut -File -Recurse | Remove-Item -Force
-} else {
-    New-Item -ItemType Directory -Force -Path $RepoOut | Out-Null
-}
+New-Item -ItemType Directory -Force -Path $RepoOut | Out-Null
 Copy-Item -Path (Join-Path $Out '*') -Destination $RepoOut -Recurse -Force
 $publishFiles = Get-ChildItem -LiteralPath $RepoOut -File -Recurse
 if ($publishFiles.Count -ne $files.Count) { throw 'COPIED_FILE_COUNT_MISMATCH' }

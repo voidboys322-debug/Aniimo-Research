@@ -1,0 +1,24 @@
+ANIIMO TARGET CAB OWNER DISCOVERY
+UNITYPY_EXPECTED=1.25.4
+TARGET_CAB=cab-4aa1989e5c0c905bf42eb9cf0b4eafa0
+TARGET_SCRIPT_IDS=3829710433768389365;655924731241630425;-5512893279437466124
+BUNDLES_FOUND=14336
+BUNDLES_ATTEMPTED=14336
+BUNDLES_SUCCESSFUL=14336
+CAB_SEARCH_COMPLETE=True
+RANGES_COMPLETED=144
+CAB_OWNER_MATCHES=1
+SCRIPT_OBJECT_ROWS=3
+SCRIPT_OBJECTS_FOUND=3
+SCRIPT_MONOSCRIPT_ROWS=3
+BUNDLE_ERRORS=0
+
+CAB OWNER MATCHES:
+allscripts_defaultpackage_4f55a8b93cd4acada67c84c74dda9f32.uab | cab=cab-4aa1989e5c0c905bf42eb9cf0b4eafa0 | objects=890 | script_ids_found=3
+
+SCRIPT OBJECTS:
+allscripts_defaultpackage_4f55a8b93cd4acada67c84c74dda9f32.uab | path_id=3829710433768389365 | type=MonoScript | name=XCameraData | class=XCameraData | namespace= | assembly=FunPlus.WorldX.XRender.Runtime | found=True | error=
+allscripts_defaultpackage_4f55a8b93cd4acada67c84c74dda9f32.uab | path_id=655924731241630425 | type=MonoScript | name=XGILightComponent | class=XGILightComponent | namespace=XRender.Pipeline.Modules.XGI | assembly=FunPlus.WorldX.XRender.Runtime | found=True | error=
+allscripts_defaultpackage_4f55a8b93cd4acada67c84c74dda9f32.uab | path_id=-5512893279437466124 | type=MonoScript | name=VegetationStorageAsset | class=VegetationStorageAsset | namespace=XRender.Modules.Vegetation | assembly=FunPlus.WorldX.XRender.Runtime | found=True | error=
+
+ERROR_SAMPLE:

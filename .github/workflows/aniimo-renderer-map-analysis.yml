@@ -24,7 +24,10 @@ jobs:
       - name: Compile analyzer
         run: python -m py_compile ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/analyze_renderer_map.py
       - name: Analyze published renderer and named-match maps
-        run: python ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/analyze_renderer_map.py | tee ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/ANALYSIS_LOG.txt
+        shell: bash
+        run: |
+          set -o pipefail
+          python ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/analyze_renderer_map.py | tee ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228/ANALYSIS_LOG.txt
       - name: Verify output size limits
         shell: bash
         run: |

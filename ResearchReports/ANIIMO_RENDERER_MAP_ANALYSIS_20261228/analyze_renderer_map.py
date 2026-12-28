@@ -29,7 +29,8 @@ TARGET_BUNDLE_RE = re.compile(
     r"terrain|xrenderdat|xchunk|static_replac",
     re.I
 )
-MAX_DETAIL_ROWS = 250000
+MAX_DETAIL_ROWS = 50000
+MAX_LINK_ROWS = 100000
 
 def iter_jsonl_gzip(path):
     with gzip.open(path, "rt", encoding="utf-8", errors="replace") as f:
@@ -260,7 +261,7 @@ def main():
                 signal = bool(NAME_RE.search(go_name) or NAME_RE.search(comp["name"]))
                 signal = signal or any(NAME_RE.search(x) for x in mat_names)
                 signal = signal or comp_has_control
-                if signal:
+                if signal and len(links) < MAX_LINK_ROWS:
                     links.append({
                         "bundle": bundle,
                         "gameobject_path_id": go_id,
@@ -355,7 +356,8 @@ def main():
         "CONTROL_FIELD_RECORDS={}".format(control_count),
         "CANDIDATE_BUNDLES={}".format(len(candidate_bundles)),
         "BUNDLES_WITH_RENDERER_GRAPHS={}".format(graph_bundle_count),
-        "TARGET_RENDERER_MATERIAL_LINKS={}".format(len(links)),
+        "TARGET_RENDERER_MATERIAL_LINK_ROWS_WRITTEN={}".format(len(links)),
+        "TARGET_RENDERER_MATERIAL_LINK_ROW_LIMIT={}".format(MAX_LINK_ROWS),
         "STRONG_OBJECT_ROWS_WRITTEN={}".format(len(control_rows)),
         "",
         "TOP CONTROL FIELDS:"

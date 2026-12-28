@@ -200,7 +200,9 @@ def main():
     write_csv(out/"01_RESOLVED_VEGETATION_CONTROL_CLASSES.csv",fields,matches)
     write_csv(out/"02_TARGET_BUNDLE_SUMMARY.csv",
               ["bundle","objects","mono_scripts","mono_behaviours_with_target_fields","types"],bundle_summary)
-    write_csv(out/"03_PARSE_ERRORS.csv",["bundle","type","path_id","error"],parse_errors)
+    write_csv(out/"03_PARSE_ERRORS.csv",["bundle","type","path_id","error","traceback"],parse_errors)
+    enable_rows=sum(1 for r in matches if r["field"]=="m_EnableVegetation")
+    enable_resolved=sum(1 for r in matches if r["field"]=="m_EnableVegetation" and r["script_resolved"])
     report=[
         "ANIIMO TARGETED VEGETATION CONTROL SCRIPT RESOLUTION",
         "UNITYPY="+str(getattr(UnityPy,"__version__","unknown")),
@@ -211,6 +213,8 @@ def main():
         "OBJECTS_WITH_TARGET_FIELDS={}".format(len(set((r["bundle"],r["path_id"]) for r in matches))),
         "TARGET_FIELD_ROWS={}".format(len(matches)),
         "SCRIPT_CLASS_RESOLVED_ROWS={}".format(sum(1 for r in matches if r["script_resolved"])),
+        "ENABLE_VEGETATION_ROWS={}".format(enable_rows),
+        "ENABLE_VEGETATION_SCRIPT_RESOLVED_ROWS={}".format(enable_resolved),
         "",
         "FIELD COUNTS:"
     ]
@@ -235,6 +239,8 @@ def main():
         raise SystemExit("TARGET_BUNDLE_PROCESSING_ERRORS="+str(bundle_error_count))
     if missing:
         raise SystemExit("TARGET_BUNDLES_MISSING="+str(len(missing)))
+    if enable_rows < 100:
+        raise SystemExit("EXPECTED_M_ENABLE_VEGETATION_ROWS_NOT_FOUND="+str(enable_rows))
 
 if __name__=="__main__":
     main()

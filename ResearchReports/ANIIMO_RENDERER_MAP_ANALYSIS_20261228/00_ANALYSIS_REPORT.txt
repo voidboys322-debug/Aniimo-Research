@@ -1,0 +1,217 @@
+ANIIMO VEGETATION RENDERER MAP - SECONDARY ANALYSIS
+SOURCE_COMMIT=1c075c0e924800be710343343a423872536ca067
+SOURCE_BUNDLES=14336
+NAMED_MATCH_RECORDS_READ=1223354
+NAME_MATCH_RECORDS=196320
+CONTROL_FIELD_RECORDS=256255
+CANDIDATE_BUNDLES=769
+BUNDLES_WITH_RENDERER_GRAPHS=66
+TARGET_RENDERER_MATERIAL_LINK_ROWS_WRITTEN=0
+TARGET_RENDERER_MATERIAL_LINK_ROW_LIMIT=100000
+STRONG_OBJECT_ROWS_WRITTEN=50000
+
+TOP CONTROL FIELDS:
+m_Name [STRING] = 196355
+m_Path [STRING] = 25950
+m_isCullingEnabled [FIELD] = 15986
+m_Renderers [FIELD] = 12920
+m_MeshPath [FIELD] = 11603
+m_MaterialList [FIELD] = 10375
+m_VolumetricScatteringIntensityScale [FIELD] = 7520
+Key [STRING] = 5717
+Value [STRING] = 5717
+name [STRING] = 5131
+meshPathDic [FIELD] = 5077
+spawnCount [FIELD] = 5018
+spawnRate [FIELD] = 5018
+m_Lods [FIELD] = 4811
+spawnRate [TREE_FIELD] = 4386
+m_Floats[13][0] [STRING] = 4067
+m_Floats[12][0] [STRING] = 4048
+m_UseScrollbarInstance [FIELD] = 4026
+m_HScrollbarInstance [FIELD] = 4026
+m_VScrollbarInstance [FIELD] = 4026
+m_DetailPrototypes [FIELD] = 3536
+WavingGrassTint [FIELD] = 3536
+m_WavingGrassStrength [FIELD] = 3536
+m_WavingGrassAmount [FIELD] = 3536
+m_WavingGrassSpeed [FIELD] = 3536
+m_DetailScatterMode [FIELD] = 3536
+m_TreeInstances [FIELD] = 3536
+m_TreePrototypes [FIELD] = 3536
+m_DetailPrototypes [TREE_FIELD] = 3536
+WavingGrassTint [TREE_FIELD] = 3536
+m_WavingGrassStrength [TREE_FIELD] = 3536
+m_WavingGrassAmount [TREE_FIELD] = 3536
+m_WavingGrassSpeed [TREE_FIELD] = 3536
+m_DetailScatterMode [TREE_FIELD] = 3536
+m_TreeInstances [TREE_FIELD] = 3536
+m_TreePrototypes [TREE_FIELD] = 3536
+m_CullingMask [FIELD] = 3393
+m_CullingMask [TREE_FIELD] = 3393
+m_SpawnParamsList [FIELD] = 3339
+m_Floats[14][0] [STRING] = 3229
+m_Floats[15][0] [STRING] = 3162
+m_UseOcclusionCulling [FIELD] = 2952
+spawnCount [TREE_FIELD] = 2929
+m_SpawnParamsList [TREE_FIELD] = 2852
+m_HeightFogMultipleScatteringTint [FIELD] = 2125
+m_HeightFogMultipleScatteringScale [FIELD] = 2125
+m_FogDensity [FIELD] = 2028
+m_SecondFogDensity [FIELD] = 1479
+m_GIFoliageFillLight [FIELD] = 1475
+m_Floats[7][0] [STRING] = 1444
+m_Floats[8][0] [STRING] = 1416
+m_Floats[10][0] [STRING] = 1382
+m_Floats[6][0] [STRING] = 1330
+m_Floats[11][0] [STRING] = 1307
+m_Floats[9][0] [STRING] = 1281
+m_CullCharacter [FIELD] = 1237
+inSlope [TREE_FIELD] = 1176
+outSlope [TREE_FIELD] = 1168
+defaultUrl [STRING] = 1074
+m_HeightFogMultipleScatteringTint [TREE_FIELD] = 1033
+generatedName [FIELD] = 1016
+m_GIFoliageFillLightCurve [FIELD] = 1000
+m_UseFogDensityTodCurve [FIELD] = 1000
+m_FogDensityTodCurve [FIELD] = 1000
+m_UseSecondFogDensityTodCurve [FIELD] = 1000
+m_SecondFogDensityTodCurve [FIELD] = 1000
+m_UseGlobalHeightFogScattering [FIELD] = 1000
+m_GIFoliageFillLightCurve [TREE_FIELD] = 1000
+m_FogDensityTodCurve [TREE_FIELD] = 1000
+m_SecondFogDensityTodCurve [TREE_FIELD] = 1000
+m_RayleighScatteringScale [FIELD] = 954
+m_MieScatteringScale [FIELD] = 954
+resourcePath [STRING] = 948
+m_GlobalFogDensityMajor [FIELD] = 576
+m_HeightFogRayleighScatteringTint [FIELD] = 576
+m_HeightFogRayleighScatteringScale [FIELD] = 576
+m_HeightFogMieScatteringTint [FIELD] = 576
+m_HeightFogMieScatteringScale [FIELD] = 576
+m_AtmosphereFogDensityScale [FIELD] = 576
+m_InvalidKeywords[1] [STRING] = 528
+m_Floats[5][0] [STRING] = 510
+m_VolumetricFogScatteringDistribution [FIELD] = 479
+m_FogMapDensityTexture [FIELD] = 479
+m_FogMapDensityTexture [TREE_FIELD] = 479
+m_MultiScattering [FIELD] = 479
+m_RayleighScattering [FIELD] = 479
+m_MieScattering [FIELD] = 479
+m_AreaStarsDensityMinMax [FIELD] = 479
+m_RayleighScattering [TREE_FIELD] = 479
+m_MieScattering [TREE_FIELD] = 479
+m_AreaStarsDensityMinMax [TREE_FIELD] = 479
+m_SceneRepresentVoxelOriginUpdateDistance [FIELD] = 479
+m_SceneRepresentVoxelMaxSampleCount [FIELD] = 479
+m_SceneRepresentVoxelDebugExpandViewDistance [FIELD] = 479
+voxelOctree_ClipmapCount [FIELD] = 479
+voxelOctree_MaterialBudget [FIELD] = 479
+drawVegetation [FIELD] = 479
+drawGrass [FIELD] = 479
+m_RayleighScatteringCoefficient [FIELD] = 475
+m_MieScatteringCoefficient [FIELD] = 475
+
+TOP BUNDLES BY CONTROL EVIDENCE:
+aexp_roguentlv_fb_roguelike_uni_4_b190375ad72293bc739043f188b40b2a.uab | named=165858 | names=60474 | controls=61468 | renderer_records=0
+aexp_roguentlv_fb_bossrush_uni_0_4a9ad9304037e7c31fe43ef41141eb2e.uab | named=165621 | names=60477 | controls=61411 | renderer_records=0
+xpt26_ar_leve_17b99625__xchunk_4e80f7ec_pre_0_208bf64454c8b67ab48864b5940ba964.uab | named=8254 | names=8254 | controls=8254 | renderer_records=86240
+ar_leve_randomleve_level__10d262df_uni_4_717e736fe36e9392d030c440c8ab202a.uab | named=64693 | names=5337 | controls=6823 | renderer_records=0
+mres_prefab_uiscene_exprefab_0_dbe0261f4c8381387b61f4a0d038b29d.uab | named=14571 | names=1701 | controls=4552 | renderer_records=0
+ar_leve_xrenderdat_xchunk_ff7fe66c_pre_0_c9ca57c2901ba4873707a2dc8d99c489.uab | named=3986 | names=3986 | controls=3986 | renderer_records=79354
+aexp_roguentlv_fb_photostudio_uni_0_61e994eba4274fb361b7883b2965cb3a.uab | named=10042 | names=3868 | controls=3979 | renderer_records=0
+mexp_environment_prefab_exprefab_0_951d6b59b5756abbbfe629ca3abfb19e.uab | named=17778 | names=2828 | controls=3476 | renderer_records=0
+mres_level_levelstream_exprefab_0_797353bc26ae472efdd8fb38c798cef8.uab | named=3908 | names=166 | controls=3380 | renderer_records=0
+aexp_roguentlv_fb_roguelike_pve_tutorial_grass_uni_0_a1bfe36cfa23bd1e8e86bd8005c97caf.uab | named=8707 | names=3029 | controls=3166 | renderer_records=7486
+mexp_environment_material_exmat_0_bcb373d5ded73586a672d3d7e05a4c9b.uab | named=3669 | names=863 | controls=3093 | renderer_records=0
+mexp_environment_prefab_exprefab_1_abdbdb7d1bf4bfbc8bce46441185454b.uab | named=15323 | names=2401 | controls=2990 | renderer_records=0
+mres_prefab_item_exprefab_1_3f197a752825b1aec4eded2c98321bbe.uab | named=13350 | names=2136 | controls=2770 | renderer_records=0
+aexp_roguentlv_fb_roguelike_uni_8_017b974de660ea145e5e77402f84579a.uab | named=6300 | names=1745 | controls=2486 | renderer_records=0
+aexp_roguentlv_fb_bossrush_uni_3_b56265c3f50cfe805931350150b3513f.uab | named=6240 | names=1748 | controls=2432 | renderer_records=0
+ar_pref_setdressin_camp_6b9cce92_pre_0_79bc1697d53b9c2f41ea357d0587e31c.uab | named=3481 | names=2079 | controls=2092 | renderer_records=0
+mres_prefab_item_exprefab_0_2ba8e27f07656efecaeb4b979f0131a7.uab | named=9995 | names=1380 | controls=1955 | renderer_records=0
+xpt25_mres_exprefab_1_c79b5689d5addf6eb02ae27531c28743.uab | named=8059 | names=1322 | controls=1851 | renderer_records=0
+mexp_environment_collidermeshprefab_exprefab_0_d30212b7e25a5508aebda8240c2e1fef.uab | named=1448 | names=1448 | controls=1448 | renderer_records=0
+mres_level_runtime_exunity_1_7ff6d58527998c83fe23364356b4c25d.uab | named=2081 | names=46 | controls=1429 | renderer_records=0
+mres_common_level_exprefab_0_67a4ecff337dc84b913e7730a87a2d67.uab | named=1796 | names=1 | controls=1284 | renderer_records=0
+ar_adap_camera_timeli_ffa3c4b9_pre_0_d73ffaf59fbda662382d767a702470b2.uab | named=9051 | names=104 | controls=1138 | renderer_records=0
+ar_xgui_panel_map_60c26569_pre_0_ebd7778ee8178a4e73b74dd5c5a18fea.uab | named=6899 | names=60 | controls=1135 | renderer_records=0
+ar_xgui_panel_event_d65c0317_pre_0_cfb1278f47253617284f79cabef51d03.uab | named=15079 | names=9 | controls=1099 | renderer_records=0
+mres_prefab_timeline_exprefab_0_08454caa568df51be08f029fffa3ffa9.uab | named=3797 | names=497 | controls=1092 | renderer_records=0
+mres_level_runtime_exprefab_0_c1b5e172ddef370891233d2f4954b9f1.uab | named=997 | names=997 | controls=997 | renderer_records=0
+mres_xgui_panel_exprefab_3_d29c768633d5278e4e61083e5cd3b50c.uab | named=14040 | names=2 | controls=982 | renderer_records=0
+mres_level_runtime_exunity_2_212e0445ad7e989eb20fedd9b4665b1d.uab | named=1449 | names=32 | controls=977 | renderer_records=0
+mexp_environment_skinmesh_exprefab_0_a6d772f62235a9e929fc0039baa9d452.uab | named=1120 | names=956 | controls=956 | renderer_records=0
+mres_level_runtime_exunity_0_54c5154a00b6982b76c090349c097a67.uab | named=1284 | names=26 | controls=864 | renderer_records=0
+ar_xgui_panel_home_9b462176_pre_0_2dc8bfbb8c3ad27c144ca993a01e164d.uab | named=10734 | names=2 | controls=856 | renderer_records=0
+ar_item_tendril_ani_c29e01a7_fbx_4_788a54412d2b5af6775cd2fc3a063b1b.uab | named=821 | names=821 | controls=821 | renderer_records=0
+ar_eff_mat_environment_mat_0_5de8c539e541922113df27f0c1df7468.uab | named=4752 | names=787 | controls=804 | renderer_records=0
+mres_xgui_panel_exprefab_1_99ab8a832e141d7327dbc95c123578bf.uab | named=11342 | names=0 | controls=784 | renderer_records=0
+ar_eff_mat_parmon_mat_0_8ea32399ca40373ed6950078ef04edc9.uab | named=21617 | names=706 | controls=747 | renderer_records=0
+xpt25_mexp_exmat_0_888d4ca535dc20ed71322df160a1fe52.uab | named=1637 | names=89 | controls=719 | renderer_records=0
+ar_xgui_panel_petman_475e659d_pre_0_e601ca6a07e061b0546cc74ee373962b.uab | named=9435 | names=0 | controls=691 | renderer_records=0
+mres_xgui_panel_exprefab_0_65b36b0c5fc90019b5c3343264ab7040.uab | named=12253 | names=1 | controls=688 | renderer_records=0
+ar_xgui_panel_gamemo_0099f813_pre_0_da677bb3b39aa02414d3b23a0d668d28.uab | named=9239 | names=7 | controls=677 | renderer_records=0
+mexp_level_roguelikelevel_exmat_0_c303d8c86154b606278fc8f3db3763a2.uab | named=902 | names=0 | controls=674 | renderer_records=0
+ar_xgui_rpanel_popup_0bd4fcbb_pre_0_043783b1664e44aeed57bd4d32abde83.uab | named=11351 | names=0 | controls=655 | renderer_records=0
+xpt22_mres_exprefab_0_659d361c1b1aa48e3c28c87b83a11640.uab | named=8269 | names=1 | controls=654 | renderer_records=0
+mres_prefab_character_exprefab_0_6f7b4a2b3876094787a1958054004477.uab | named=6752 | names=604 | controls=637 | renderer_records=0
+mexp_environment_platformdata_exasset_1_3a2e4e1ebbcab7cc97fd561d8ac58354.uab | named=3660 | names=571 | controls=621 | renderer_records=0
+mexp_environment_platformdata_exasset_0_279d9464e1bac430a81af19270f95af5.uab | named=3618 | names=566 | controls=613 | renderer_records=0
+xpt24_ar_leve_b702043f__xchunk_48543f02_pre_0_71d1e0908479bf954e2e0459c8453f29.uab | named=598 | names=598 | controls=598 | renderer_records=7688
+mres_xgui_panel_exprefab_2_5db48ce76caa8745f305b7c55c092a79.uab | named=8957 | names=9 | controls=582 | renderer_records=0
+xpt26_mexp_exmat_0_6b0905a144156a6991ba10966e9fbbf3.uab | named=613 | names=172 | controls=566 | renderer_records=0
+ar_pref_item_sandbo_940d35f6_pre_0_253d0d07c6f50875d4b0c664c0e8dc40.uab | named=8704 | names=241 | controls=546 | renderer_records=0
+ar_pref_setdressin_rv_2481dbe3_pre_0_07986ed224a48c2231d5fd6a851b3d79.uab | named=1351 | names=42 | controls=539 | renderer_records=0
+mres_common_vegetation_exasset_0_0133aa7a3214085303cee5b122200d37.uab | named=509 | names=508 | controls=508 | renderer_records=168
+mexp_environment_prefab_exprefab_3_1c57c4e755e1787f2075c9087916b9e9.uab | named=2046 | names=410 | controls=493 | renderer_records=0
+xpt24_mres_exprefab_1_27e8e8de47ee42255bc0ff5964205342.uab | named=5585 | names=107 | controls=486 | renderer_records=0
+xpt24_ar_pref_cc5ce280__tl_nov_90a3f23a_pre_0_02e0f801003e72a0804401080eb347e7.uab | named=1034 | names=6 | controls=476 | renderer_records=0
+mres_prefab_item_exprefab_2_60ea7784cccf43cc2bd98085e2cde7ca.uab | named=1800 | names=380 | controls=469 | renderer_records=0
+ar_xgui_panel_event__01a5dc9a_pre_0_6ec2eee31ed9f9502bfbd46cf2f55c43.uab | named=5706 | names=0 | controls=463 | renderer_records=0
+ar_xgui_panel_gamemo_2374942e_pre_0_2ef7f31aa938bef35e1a1f728ff388b6.uab | named=5283 | names=5 | controls=459 | renderer_records=0
+ar_pref_item_sceneo_78bd730e_pre_2_1fb13c8722753116ed3d3e49e6456f36.uab | named=1020 | names=354 | controls=452 | renderer_records=0
+mres_xgui_common_exprefab_0_c1e6c9a9e2e3699cc7aa9be0ace1a2eb.uab | named=8117 | names=1 | controls=438 | renderer_records=0
+mexp_environment_material_exmat_1_2bdeb9b2db9681c388f21647d7c40b95.uab | named=723 | names=85 | controls=432 | renderer_records=0
+ar_xgui_panel_cashsh_f6cc30f6_pre_0_74c6f26f00bd6864f3a34b4d09786d3b.uab | named=5743 | names=0 | controls=431 | renderer_records=0
+ar_xgui_home_node_2254f3eb_pre_0_c6a02485cc054d327bea371f47858305.uab | named=4969 | names=2 | controls=421 | renderer_records=0
+ar_xgui_panel_petfer_fe082190_pre_0_711166e6cdba38ee6d1539c5fb8a4702.uab | named=6723 | names=2 | controls=421 | renderer_records=0
+ar_xgui_panel_chat_b92fb053_pre_0_3f0c2a54f4f293c37c2b30f5d8a51e99.uab | named=5642 | names=1 | controls=414 | renderer_records=0
+ar_pref_item_sandbo_940d35f6_pre_3_5879b7e61c314e7cddccb819286a1222.uab | named=7498 | names=88 | controls=408 | renderer_records=0
+xpt24_mres_exprefab_2_ae9133464a7b693c8c165f58b4ac177c.uab | named=5608 | names=6 | controls=403 | renderer_records=0
+xpt24_mexp_exmat_0_c189e843a87708e873de7469baaed97c.uab | named=603 | names=223 | controls=396 | renderer_records=0
+ar_item_tendril_ani_c29e01a7_fbx_0_95284c6ec77af520704c201a5da8f84f.uab | named=379 | names=379 | controls=379 | renderer_records=0
+ar_item_tendril_ani_c29e01a7_fbx_2_0a191aa96ebf9d0300dd57b44c3b3637.uab | named=379 | names=379 | controls=379 | renderer_records=0
+ar_item_tendril_ani_c29e01a7_fbx_3_f120fb8ab5406982da3bc8d43c7b314e.uab | named=379 | names=379 | controls=379 | renderer_records=0
+ar_xgui_panel_photog_d91e5e29_pre_0_f7c5260bb72d10aedcbb04d90b42708f.uab | named=4592 | names=0 | controls=379 | renderer_records=0
+xpt24_mres_exprefab_3_55446392b862fdf7aeddca810aa0aee5.uab | named=5251 | names=8 | controls=376 | renderer_records=0
+mexp_level_roguelikelevel_exprefab_0_ec295bf00a002a4866735d843552b098.uab | named=1855 | names=264 | controls=373 | renderer_records=0
+mexp_character_platformdata_exasset_0_1e425953a1ab374ad05bc1448f74b550.uab | named=2891 | names=125 | controls=373 | renderer_records=0
+mres_prefab_item_exprefab_3_16a74755e76eddc402b91b34dec7864b.uab | named=1557 | names=255 | controls=350 | renderer_records=0
+xpt25_mres_exprefab_0_5a67513c9bca39bd82de0cb7fa574f22.uab | named=3939 | names=22 | controls=349 | renderer_records=0
+ar_xgui_gamemod_gr_node_71feff63_pre_0_ac9fc62d78020b52dd5fd8671b6fdce7.uab | named=4958 | names=9 | controls=342 | renderer_records=0
+xpt23_mres_exprefab_0_6d17af8228febab8e87cbeda519a409e.uab | named=3445 | names=1 | controls=340 | renderer_records=0
+ar_xgui_panel_petman_4fd91fe8_pre_0_8dc050fcac2ef7762be41129a9cf791d.uab | named=4799 | names=2 | controls=339 | renderer_records=0
+ar_xgui_petmanagem_node_96fbf382_pre_0_4c112ab7ccb0e6be8455e8d805354c73.uab | named=5452 | names=0 | controls=338 | renderer_records=0
+mres_level_runtime_exunity_4_3938a42949a704ecb9fb358ac1e89a0a.uab | named=483 | names=10 | controls=336 | renderer_records=0
+ar_xgui_map_node_07aa2cce_pre_0_dead5dc38b4173539d6aef445b7da10c.uab | named=3880 | names=30 | controls=326 | renderer_records=0
+ar_xgui_petmanual_node_952fbe8d_pre_0_1a6ee2219fe172c7a4e6f5d24a3475b7.uab | named=4562 | names=0 | controls=326 | renderer_records=0
+ar_xgui_panel_avatar_2a27c0fc_pre_0_d5d511a48878aa518dcfcda54f3e7aee.uab | named=3896 | names=0 | controls=319 | renderer_records=0
+ar_pref_item_sandbo_940d35f6_pre_2_8c6e4fe9ffdc927daec4895531347483.uab | named=4447 | names=165 | controls=313 | renderer_records=0
+ar_xgui_panel_homeco_651db38e_pre_0_132bab4a22817eecf597dcb03107eb05.uab | named=3584 | names=22 | controls=311 | renderer_records=0
+mres_effect_material_exmat_0_4d6610c0033486303067145959b65301.uab | named=5224 | names=284 | controls=307 | renderer_records=0
+ar_leve_levellayou_level__77ca6a57_uni_0_9fe6b54bf2b82427d14bbe632da5e73b.uab | named=1714 | names=8 | controls=307 | renderer_records=0
+ar_xgui_gamemod_du_node_485fb15a_pre_0_c2344d806988c01537cbe0416cdb2f49.uab | named=4228 | names=0 | controls=288 | renderer_records=0
+mexp_level_roguelikelevel_exasset_0_104b5dbd329388e6211032e03d14e96e.uab | named=846 | names=0 | controls=283 | renderer_records=0
+ar_xgui_panel_gamemo_3b1484f7_pre_0_87bcfeff4faa320ee75d93d161c1be37.uab | named=3292 | names=0 | controls=278 | renderer_records=0
+ar_xgui_cashshop_node_243f426b_pre_0_904899da0e5bcb595a0d87ad17d21ee9.uab | named=3435 | names=0 | controls=277 | renderer_records=0
+xpt24_mres_exprefab_0_99f3e2a7f0e19f72935b52544b6b0d11.uab | named=3617 | names=4 | controls=275 | renderer_records=0
+xpt24_ar_pref_a543a76d__tl_nov_c910585c_pre_0_6d781f878e998b40b9aba7ffb152392e.uab | named=564 | names=6 | controls=270 | renderer_records=0
+ar_eff_mat_performance_mat_0_282fd46e97cdec899a8aa805d71fb924.uab | named=2068 | names=257 | controls=261 | renderer_records=0
+mres_common_vegetation_extga_0_eec3d44fe66b7b2b6273d07c3940192f.uab | named=258 | names=258 | controls=258 | renderer_records=0
+ar_leve_xrenderdat_xchunk_617b9778_pre_0_ea6e1f8aa60b00ecdba9cec06dcc7d0e.uab | named=249 | names=249 | controls=249 | renderer_records=32082
+ar_xgui_gamemod_to_node_3c73cd90_pre_0_e96ebb630eeb20727ef7e5650c28b739.uab | named=3193 | names=9 | controls=247 | renderer_records=0
+mexp_environment_vegetation_extga_0_fee0122bb0bf3674709eaad6c96caddf.uab | named=245 | names=245 | controls=245 | renderer_records=0
+ar_pref_item_sandbo_940d35f6_pre_4_ceead729d314f4ddd42546305e402a35.uab | named=6076 | names=37 | controls=237 | renderer_records=0
+
+TOP RENDERER / MATERIAL LINKS:

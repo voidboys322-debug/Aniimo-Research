@@ -239,80 +239,107 @@ def main():
     graph_candidates = {b for b in candidate_bundles if TARGET_BUNDLE_RE.search(b)}
     graph_bundle_count = 0
     links = []
+    material_rows = []
+
+    def property_pairs(value, found=None, depth=0):
+        if found is None:
+            found = []
+        if depth > 20:
+            return found
+        if isinstance(value, dict):
+            if "first" in value and "second" in value:
+                prop_name = str(value.get("first", ""))
+                if re.search(r"density|grass|foliage|vegetation|blade|alpha|clip|wind|cull|spawn|growth|plant|tree|flower", prop_name, re.I):
+                    found.append((prop_name, json.dumps(value.get("second"), ensure_ascii=False)[:700]))
+            for v in value.values():
+                property_pairs(v, found, depth + 1)
+        elif isinstance(value, list):
+            for v in value[:2000]:
+                property_pairs(v, found, depth + 1)
+        return found
 
     def process_bundle_graph(bundle, objects):
         nonlocal graph_bundle_count
         if not objects:
             return
         graph_bundle_count += 1
-        for go_id, go in objects.items():
-            if go["type"] != "GameObject":
+
+        for mat_id, material in objects.items():
+            if material["type"] != "Material":
                 continue
-            go_name = go["name"]
-            go_refs = collect_refs(find_key(go["tree"], "m_Component"))
-            for comp_ref in go_refs:
-                comp = objects.get(comp_ref["path_id"])
-                if not comp:
-                    continue
-                if comp["type"] not in {
-                    "MeshRenderer", "ParticleSystemRenderer", "MeshFilter",
-                    "Terrain", "TerrainCollider", "LODGroup"
-                }:
-                    continue
-                comp_tree = comp["tree"]
-                mats = collect_refs(find_key(comp_tree, "m_Materials"))
-                mesh = ref_from(find_key(comp_tree, "m_Mesh"))
-                terrain_data = ref_from(find_key(comp_tree, "m_TerrainData"))
-                detail_prototypes = find_key(comp_tree, "m_DetailPrototypes")
-                tree_prototypes = find_key(comp_tree, "m_TreePrototypes")
-                detail_count = len(detail_prototypes) if isinstance(detail_prototypes, list) else ""
-                tree_count = len(tree_prototypes) if isinstance(tree_prototypes, list) else ""
-                terrain_data_detail_count = ""
-                terrain_data_tree_count = ""
-                if terrain_data and terrain_data["file_id"] == 0:
-                    terrain_data_obj = objects.get(terrain_data["path_id"])
-                    if terrain_data_obj and terrain_data_obj["type"] == "TerrainData":
-                        td_detail = find_key(terrain_data_obj["tree"], "m_DetailPrototypes")
-                        td_tree = find_key(terrain_data_obj["tree"], "m_TreePrototypes")
-                        terrain_data_detail_count = len(td_detail) if isinstance(td_detail, list) else ""
-                        terrain_data_tree_count = len(td_tree) if isinstance(td_tree, list) else ""
-                mat_names = []
-                shader_refs = []
-                for mr in mats:
-                    material = objects.get(mr["path_id"])
-                    if material and material["type"] == "Material":
-                        mat_names.append(material["name"])
-                        shader = ref_from(find_key(material["tree"], "m_Shader"))
-                        if shader:
-                            shader_refs.append(str(shader["path_id"]))
-                try:
-                    comp_has_control = bool(EXACT_CONTROL_RE.search(json.dumps(comp_tree, ensure_ascii=False)))
-                except Exception:
-                    comp_has_control = False
-                signal = bool(NAME_RE.search(go_name) or NAME_RE.search(comp["name"]))
-                signal = signal or any(NAME_RE.search(x) for x in mat_names)
-                signal = signal or comp_has_control
-                if signal and len(links) < MAX_LINK_ROWS:
-                    links.append({
-                        "bundle": bundle,
-                        "gameobject_path_id": go_id,
-                        "gameobject_name": go_name,
-                        "component_path_id": comp_ref["path_id"],
-                        "component_type": comp["type"],
-                        "component_name": comp["name"],
-                        "material_names": " | ".join(mat_names[:20]),
-                        "material_path_ids": " | ".join(str(x["path_id"]) for x in mats[:30]),
-                        "shader_path_ids": " | ".join(shader_refs[:30]),
-                        "mesh_path_id": (mesh or {}).get("path_id", ""),
-                        "terrain_data_path_id": (terrain_data or {}).get("path_id", ""),
-                        "detail_prototype_count": detail_count,
-                        "tree_prototype_count": tree_count,
-                        "terrain_data_detail_prototype_count": terrain_data_detail_count,
-                        "terrain_data_tree_prototype_count": terrain_data_tree_count,
-                        "evidence": "GO/component/material name or vegetation control field"
-                    })
-        # Record whether GameObject component pointers can be resolved in the
-        # current bundle. This diagnoses custom/externally indexed reference layouts.
+            material_tree = material["tree"]
+            shader = ref_from(find_key(material_tree, "m_Shader"))
+            saved = find_key(material_tree, "m_SavedProperties") or material_tree
+            pair_hits = property_pairs(saved)
+            field_hits = []
+            for key, value in walk(saved):
+                if re.search(r"density|grass|foliage|vegetation|blade|alpha|clip|wind|cull|spawn|growth|plant|tree|flower", key, re.I):
+                    field_hits.append(key + "=" + json.dumps(value, ensure_ascii=False)[:500])
+            material_rows.append({
+                "bundle": bundle,
+                "material_path_id": mat_id,
+                "material_name": material["name"],
+                "shader_path_id": (shader or {}).get("path_id", ""),
+                "shader_file_id": (shader or {}).get("file_id", ""),
+                "named_property_pairs": " || ".join(k + "=" + v for k, v in pair_hits[:60]),
+                "named_tree_fields": " || ".join(field_hits[:60])
+            })
+
+        for comp_id, comp in objects.items():
+            if comp["type"] not in {
+                "MeshRenderer", "ParticleSystemRenderer", "MeshFilter",
+                "Terrain", "TerrainCollider", "LODGroup"
+            }:
+                continue
+            comp_tree = comp["tree"]
+            go_ref = ref_from(find_key(comp_tree, "m_GameObject"))
+            go = objects.get((go_ref or {}).get("path_id", 0), {})
+            go_name = go.get("name", "")
+            mats = collect_refs(find_key(comp_tree, "m_Materials"))
+            mesh = ref_from(find_key(comp_tree, "m_Mesh"))
+            terrain_data = ref_from(find_key(comp_tree, "m_TerrainData"))
+            detail_prototypes = find_key(comp_tree, "m_DetailPrototypes")
+            tree_prototypes = find_key(comp_tree, "m_TreePrototypes")
+            detail_count = len(detail_prototypes) if isinstance(detail_prototypes, list) else ""
+            tree_count = len(tree_prototypes) if isinstance(tree_prototypes, list) else ""
+            terrain_data_detail_count = ""
+            terrain_data_tree_count = ""
+            if terrain_data:
+                terrain_data_obj = objects.get(terrain_data["path_id"])
+                if terrain_data_obj and terrain_data_obj["type"] == "TerrainData":
+                    td_detail = find_key(terrain_data_obj["tree"], "m_DetailPrototypes")
+                    td_tree = find_key(terrain_data_obj["tree"], "m_TreePrototypes")
+                    terrain_data_detail_count = len(td_detail) if isinstance(td_detail, list) else ""
+                    terrain_data_tree_count = len(td_tree) if isinstance(td_tree, list) else ""
+            mat_names = []
+            shader_refs = []
+            for mr in mats:
+                material = objects.get(mr["path_id"])
+                if material and material["type"] == "Material":
+                    mat_names.append(material["name"])
+                    shader = ref_from(find_key(material["tree"], "m_Shader"))
+                    if shader:
+                        shader_refs.append(str(shader["path_id"]))
+            if len(links) < MAX_LINK_ROWS:
+                links.append({
+                    "bundle": bundle,
+                    "gameobject_path_id": (go_ref or {}).get("path_id", ""),
+                    "gameobject_name": go_name,
+                    "component_path_id": comp_id,
+                    "component_type": comp["type"],
+                    "component_name": comp["name"],
+                    "material_names": " | ".join(mat_names[:20]),
+                    "material_path_ids": " | ".join("{}:{}".format(x["file_id"],x["path_id"]) for x in mats[:30]),
+                    "shader_path_ids": " | ".join(shader_refs[:30]),
+                    "mesh_path_id": (mesh or {}).get("path_id", ""),
+                    "terrain_data_path_id": (terrain_data or {}).get("path_id", ""),
+                    "detail_prototype_count": detail_count,
+                    "tree_prototype_count": tree_count,
+                    "terrain_data_detail_prototype_count": terrain_data_detail_count,
+                    "terrain_data_tree_prototype_count": terrain_data_tree_count,
+                    "evidence": "component in target vegetation/terrain bundle"
+                })
+
         type_counter = Counter(x["type"] for x in objects.values())
         file_id_counts = Counter()
         ref_total = 0
@@ -337,9 +364,9 @@ def main():
                     "found_refs": json.dumps(refs[:30], ensure_ascii=False)
                 })
         reference_diag_rows.extend(go_samples)
-        print("GRAPH_BUNDLE={} OBJECTS={} TYPES={} COMPONENT_REFS={} RESOLVED_BY_PATHID={} FILE_IDS={} TOTAL_LINKS={}".format(
+        print("GRAPH_BUNDLE={} OBJECTS={} TYPES={} COMPONENT_REFS={} RESOLVED_BY_PATHID={} FILE_IDS={} TOTAL_LINKS={} MATERIALS={}".format(
             bundle, len(objects), dict(type_counter), ref_total, ref_resolved,
-            dict(file_id_counts), len(links)
+            dict(file_id_counts), len(links), len(material_rows)
         ), flush=True)
 
     current_bundle = None
@@ -409,6 +436,12 @@ def main():
         reference_diag_rows
     )
     write_csv(
+        OUT / "07_VEGETATION_MATERIAL_PROPERTIES.csv",
+        ["bundle", "material_path_id", "material_name", "shader_path_id",
+         "shader_file_id", "named_property_pairs", "named_tree_fields"],
+        material_rows
+    )
+    write_csv(
         OUT / "04_RENDERER_MATERIAL_LINKS.csv",
         ["bundle", "gameobject_path_id", "gameobject_name", "component_path_id",
          "component_type", "component_name", "material_names", "material_path_ids",
@@ -433,6 +466,7 @@ def main():
         "STRONG_OBJECT_ROWS_WRITTEN={}".format(len(control_rows)),
         "STRONG_DENSITY_FIELD_ROWS={}".format(len(strong_control_rows)),
         "REFERENCE_DIAGNOSTIC_ROWS={}".format(len(reference_diag_rows)),
+        "VEGETATION_MATERIAL_ROWS={}".format(len(material_rows)),
         "",
         "TOP CONTROL FIELDS:"
     ]

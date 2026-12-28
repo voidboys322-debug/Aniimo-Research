@@ -243,6 +243,15 @@ def main():
                 tree_prototypes = find_key(comp_tree, "m_TreePrototypes")
                 detail_count = len(detail_prototypes) if isinstance(detail_prototypes, list) else ""
                 tree_count = len(tree_prototypes) if isinstance(tree_prototypes, list) else ""
+                terrain_data_detail_count = ""
+                terrain_data_tree_count = ""
+                if terrain_data and terrain_data["file_id"] == 0:
+                    terrain_data_obj = objects.get(terrain_data["path_id"])
+                    if terrain_data_obj and terrain_data_obj["type"] == "TerrainData":
+                        td_detail = find_key(terrain_data_obj["tree"], "m_DetailPrototypes")
+                        td_tree = find_key(terrain_data_obj["tree"], "m_TreePrototypes")
+                        terrain_data_detail_count = len(td_detail) if isinstance(td_detail, list) else ""
+                        terrain_data_tree_count = len(td_tree) if isinstance(td_tree, list) else ""
                 mat_names = []
                 shader_refs = []
                 for mr in mats:
@@ -276,6 +285,8 @@ def main():
                         "terrain_data_path_id": (terrain_data or {}).get("path_id", ""),
                         "detail_prototype_count": detail_count,
                         "tree_prototype_count": tree_count,
+                        "terrain_data_detail_prototype_count": terrain_data_detail_count,
+                        "terrain_data_tree_prototype_count": terrain_data_tree_count,
                         "evidence": "GO/component/material name or vegetation control field"
                     })
         print("GRAPH_BUNDLE={} OBJECTS={} TOTAL_LINKS={}".format(
@@ -343,7 +354,9 @@ def main():
         ["bundle", "gameobject_path_id", "gameobject_name", "component_path_id",
          "component_type", "component_name", "material_names", "material_path_ids",
          "shader_path_ids", "mesh_path_id", "terrain_data_path_id",
-         "detail_prototype_count", "tree_prototype_count", "evidence"],
+         "detail_prototype_count", "tree_prototype_count",
+         "terrain_data_detail_prototype_count", "terrain_data_tree_prototype_count",
+         "evidence"],
         links
     )
 

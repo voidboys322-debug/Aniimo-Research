@@ -71,6 +71,13 @@ if ($gitStatus) { throw 'ISOLATED_GIT_CLONE_NOT_CLEAN' }
 $baseCommit = (& git -C $GitWork rev-parse HEAD).Trim()
 Write-Result ('ISOLATED_BASE_COMMIT=' + $baseCommit)
 
+# Set commit identity only in this disposable temporary clone.
+Invoke-Git @('-C',$GitWork,'config','user.name','voidboys322-debug') 'GIT_LOCAL_USER_NAME_CONFIG_FAILED'
+Invoke-Git @('-C',$GitWork,'config','user.email','voidboys322@gmail.com') 'GIT_LOCAL_USER_EMAIL_CONFIG_FAILED'
+Write-Result 'GIT_COMMIT_IDENTITY_SCOPE=TEMPORARY_CLONE_ONLY'
+Write-Result 'GIT_COMMIT_USER_NAME=voidboys322-debug'
+Write-Result 'GIT_COMMIT_USER_EMAIL=voidboys322@gmail.com'
+
 New-Item -ItemType Directory -Force -Path $RepoOut | Out-Null
 Copy-Item -Path (Join-Path $Out '*') -Destination $RepoOut -Recurse -Force
 $publishFiles = Get-ChildItem -LiteralPath $RepoOut -File -Recurse

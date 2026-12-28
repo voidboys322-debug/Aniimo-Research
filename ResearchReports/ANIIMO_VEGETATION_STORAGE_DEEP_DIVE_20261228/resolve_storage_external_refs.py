@@ -117,7 +117,7 @@ def read_targets(path):
                     "external_guid": row.get("external_guid", ""),
                     "reason": "EXTERNAL_PATH_NOT_CAB_KEY",
                 })
-            elif row.get("external_guid"):
+            else:
                 unresolved.append({
                     "bundle": row.get("bundle", ""),
                     "owner_path_id": row.get("owner_path_id", ""),
@@ -126,7 +126,7 @@ def read_targets(path):
                     "path_id": path_id,
                     "external_path": "",
                     "external_guid": row.get("external_guid", ""),
-                    "reason": "GUID_ONLY_EXTERNAL_REFERENCE",
+                    "reason": "EXTERNAL_PATH_UNAVAILABLE",
                 })
     return refs, unresolved
 
@@ -286,7 +286,6 @@ def main():
                     ), flush=True)
 
     field_rows = []
-    next_refs = []
     candidate_field_counts = Counter()
     for row in objects_out:
         tree = row.get("tree")
@@ -310,12 +309,6 @@ def main():
                         "field_path": field_path,
                         "value": brief,
                     })
-
-    # Record the second-hop external references even though this pass resolves one hop only.
-    for row in objects_out:
-        # The object PPtrs have already been captured by the first-level report only for storage owners;
-        # this section records script/type names and candidate fields from referenced objects.
-        pass
 
     write_csv(out / "08_EXTERNAL_CAB_OWNER_MATCHES.csv", [
         "bundle", "cab_key", "normalized_cab_key", "cab_path", "cab_object_count",

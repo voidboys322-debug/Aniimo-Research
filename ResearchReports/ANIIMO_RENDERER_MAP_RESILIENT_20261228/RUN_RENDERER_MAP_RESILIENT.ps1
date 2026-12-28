@@ -6,13 +6,13 @@ $Branch = 'aniimo-renderer-map-resilient-20261228'
 $RawBase = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $Branch
 $ScriptRel = 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/aniimo_renderer_map_resilient.py'
 $PyUrl = $RawBase + '/' + $ScriptRel
-$ReportRel = 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/00_REPORT.txt'
+$ReportRel = 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RESULTS_' + $RunTag + '/00_REPORT.txt'
 $Py311 = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $Work = Join-Path $env:TEMP 'ANIIMO_RENDERER_MAP_RESILIENT_20261228'
 $RunTag = Get-Date -Format 'yyyyMMdd_HHmmss_fff'
 $Out = Join-Path $Work ('OUTPUT_' + $RunTag)
 $GitWork = Join-Path $env:TEMP ('ANIIMO_RENDERER_MAP_RESILIENT_REPO_' + $RunTag)
-$RepoOut = Join-Path $GitWork 'ResearchReports\ANIIMO_RENDERER_MAP_RESILIENT_20261228'
+$RepoOut = Join-Path $GitWork ('ResearchReports\ANIIMO_RENDERER_MAP_RESILIENT_20261228\RESULTS_' + $RunTag)
 $Report = Join-Path $Work ('RUN_RESULT_' + $RunTag + '.txt')
 $BatchSize = 100
 

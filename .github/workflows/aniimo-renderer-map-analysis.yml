@@ -49,7 +49,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B aniimo-renderer-map-analysis-20261228
+          SHORT_SHA="${GITHUB_SHA:0:8}"
+          OUT_BRANCH="aniimo-renderer-map-analysis-${SHORT_SHA}"
+          git checkout -B "$OUT_BRANCH"
           git add ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228
           git commit -m "Publish secondary vegetation renderer analysis"
-          git push origin HEAD:refs/heads/aniimo-renderer-map-analysis-20261228
+          git push origin "HEAD:refs/heads/$OUT_BRANCH"

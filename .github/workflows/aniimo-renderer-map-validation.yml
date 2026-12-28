@@ -1,0 +1,16 @@
+name: Aniimo renderer map validation
+on:
+  push:
+    branches: [aniimo-renderer-map-20261228]
+  workflow_dispatch:
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'UnityPy==1.25.4'
+      - run: python -m py_compile ResearchReports/ANIIMO_RENDERER_MAP_20261228/aniimo_renderer_map.py
+      - run: python ResearchReports/ANIIMO_RENDERER_MAP_20261228/aniimo_renderer_map.py --help

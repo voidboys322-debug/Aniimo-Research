@@ -5,7 +5,7 @@ $RemoteRepo = 'https://github.com/voidboys322-debug/Aniimo-Research.git'
 $Branch = 'aniimo-renderer-map-20261228'
 $RawBase = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $Branch
 $PyUrl = $RawBase + '/ResearchReports/ANIIMO_RENDERER_MAP_20261228/aniimo_renderer_map.py'
-$ReportUrl = $RawBase + '/ResearchReports/ANIIMO_RENDERER_MAP_20261228/00_REPORT.txt'
+$ReportPath = 'ResearchReports/ANIIMO_RENDERER_MAP_20261228/00_REPORT.txt'
 $Py311 = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $Work = Join-Path $env:TEMP 'ANIIMO_RENDERER_MAP_20261228'
 $Out = Join-Path $Work 'OUTPUT'
@@ -101,7 +101,8 @@ if ($local -ne $remote) { throw 'REMOTE_HASH_MISMATCH' }
 
 # Read the published report back from GitHub and compare it byte-for-byte.
 $publishedReport = Join-Path $Work 'PUBLISHED_REPORT.txt'
-Invoke-WebRequest -UseBasicParsing -Uri ($ReportUrl + '?commit=' + $local) -OutFile $publishedReport
+$publishedReportUrl = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $local + '/' + $ReportPath
+Invoke-WebRequest -UseBasicParsing -Uri $publishedReportUrl -OutFile $publishedReport
 $localReportPath = Join-Path $RepoOut '00_REPORT.txt'
 if (!(Test-Path -LiteralPath $localReportPath)) { throw 'LOCAL_REPORT_MISSING' }
 $localReportHash = (Get-FileHash -LiteralPath $localReportPath -Algorithm SHA256).Hash
@@ -114,5 +115,5 @@ if ($localReportHash -ne $publishedReportHash) { throw 'PUBLISHED_REPORT_READBAC
 $summary = Get-Content -LiteralPath $localReportPath -Raw
 Write-Result '--- SCAN SUMMARY ---'
 Write-Result $summary
-Get-Content -LiteralPath $Report | & clip.exe
 Write-Result 'RESULT_COPIED_TO_CLIPBOARD=True'
+Get-Content -LiteralPath $Report | & clip.exe

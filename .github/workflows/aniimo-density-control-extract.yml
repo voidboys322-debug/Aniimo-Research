@@ -6,6 +6,7 @@ on:
       - 'ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/**'
       - 'ResearchReports/ANIIMO_DENSITY_CONTROL_EXTRACT_20261228/**'
       - '.github/workflows/aniimo-density-control-extract.yml'
+      - '.github/workflows/aniimo-density-control-extract.yml'
   workflow_dispatch:
 permissions:
   contents: write

@@ -168,7 +168,7 @@ def scan_chunk(paths, wanted):
     owners = []
     objects_out = []
     errors = []
-    for bundle_path in paths:
+    for bundle_index, bundle_path in enumerate(paths):
         env = None
         try:
             env = UnityPy.load(str(bundle_path))
@@ -206,7 +206,9 @@ def scan_chunk(paths, wanted):
                 del env
             except Exception:
                 pass
-            gc.collect()
+            if (bundle_index + 1) % 25 == 0:
+                gc.collect()
+    gc.collect()
     return owners, objects_out, errors
 
 

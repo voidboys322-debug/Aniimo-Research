@@ -255,7 +255,7 @@ def parent_scan(args):
                 })
             completed = sum(r["processed"] for r in range_rows) + sum(1 for f in failures)
             print("OVERALL_PROGRESS={}/{} MATCHES={} ERRORS={}".format(
-                min(offset + len(wave), len(tasks)) * CHUNK_SIZE,
+                min(min(offset + len(wave), len(tasks)) * CHUNK_SIZE, len(bundles)),
                 len(bundles),
                 sum(r["cab_matches"] for r in range_rows),
                 sum(r["bundle_errors"] for r in range_rows) + len(failures)
@@ -282,13 +282,17 @@ def parent_scan(args):
               sorted(range_rows, key=lambda r: r["start"]))
 
     error_count = len(all_errors)
+    processed_count = sum(r["processed"] for r in range_rows)
+    scan_complete = processed_count == len(bundles) and error_count == 0
     report = [
         "ANIIMO TARGET CAB OWNER DISCOVERY",
         "UNITYPY_EXPECTED=1.25.4",
         "TARGET_CAB=" + TARGET_CAB,
         "TARGET_SCRIPT_IDS=" + ";".join(str(x) for x in TARGET_SCRIPT_IDS),
         "BUNDLES_FOUND=" + str(len(bundles)),
-        "BUNDLES_ATTEMPTED=" + str(sum(r["processed"] for r in range_rows)),
+        "BUNDLES_ATTEMPTED=" + str(processed_count),
+        "BUNDLES_SUCCESSFUL=" + str(max(0, processed_count - error_count)),
+        "CAB_SEARCH_COMPLETE=" + str(scan_complete),
         "RANGES_COMPLETED=" + str(len(range_rows)),
         "CAB_OWNER_MATCHES=" + str(len(all_matches)),
         "SCRIPT_OBJECT_ROWS=" + str(len(all_scripts)),
@@ -313,7 +317,8 @@ def parent_scan(args):
 
     print("CAB_OWNER_DISCOVERY_DONE=TRUE", flush=True)
     print("BUNDLES_FOUND=" + str(len(bundles)), flush=True)
-    print("BUNDLES_ATTEMPTED=" + str(sum(r["processed"] for r in range_rows)), flush=True)
+    print("BUNDLES_ATTEMPTED=" + str(processed_count), flush=True)
+    print("CAB_SEARCH_COMPLETE=" + str(scan_complete), flush=True)
     print("CAB_OWNER_MATCHES=" + str(len(all_matches)), flush=True)
     print("SCRIPT_OBJECT_ROWS=" + str(len(all_scripts)), flush=True)
     print("SCRIPT_OBJECTS_FOUND=" + str(sum(1 for r in all_scripts if r["object_found"])), flush=True)

@@ -86,6 +86,10 @@ def main():
     root=Path(args.root)
     out=Path(args.out)
     out.mkdir(parents=True,exist_ok=True)
+    unitypy_version=str(getattr(UnityPy,"__version__","unknown"))
+    if unitypy_version != "1.25.4":
+        raise SystemExit("UNITYPY_VERSION_MISMATCH=" + unitypy_version)
+    print("UNITYPY=" + unitypy_version,flush=True)
 
     matches=[]
     parse_errors=[]

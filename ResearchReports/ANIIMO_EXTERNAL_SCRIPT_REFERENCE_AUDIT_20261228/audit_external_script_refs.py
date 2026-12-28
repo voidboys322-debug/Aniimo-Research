@@ -51,10 +51,11 @@ def script_ref(tree):
     for key, _path, value in walk(tree):
         if key == "m_Script" and isinstance(value, dict):
             try:
-                return {
+                ref = {
                     "file_id": int(value.get("m_FileID", value.get("file_id", 0))),
                     "path_id": int(value.get("m_PathID", value.get("path_id", 0))),
                 }
+                return None if ref["file_id"] == 0 and ref["path_id"] == 0 else ref
             except (TypeError, ValueError):
                 pass
     return None

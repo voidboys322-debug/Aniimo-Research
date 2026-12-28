@@ -90,7 +90,10 @@ Write-Result ('SCAN_REPORT=' + $localReportPath)
 
 # Use a disposable clone under TEMP. Never inspect, switch, reset, clean, or write
 # to E:\Aniimo_Lab\GitHubUpload, which may contain unrelated user changes.
-Invoke-Git @('clone','--single-branch','--branch',$Branch,$RemoteRepo,$GitWork) 'ISOLATED_GIT_CLONE_FAILED'
+# Sparse checkout avoids materializing legacy overlong paths from other research folders.
+Invoke-Git @('clone','--sparse','--single-branch','--branch',$Branch,$RemoteRepo,$GitWork) 'ISOLATED_GIT_CLONE_FAILED'
+Invoke-Git @('-C',$GitWork,'config','core.longpaths','true') 'GIT_LONGPATHS_CONFIG_FAILED'
+Invoke-Git @('-C',$GitWork,'sparse-checkout','set','--cone','ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228') 'GIT_SPARSE_CHECKOUT_FAILED'
 $gitStatus = & git -C $GitWork status --porcelain
 if ($LASTEXITCODE -ne 0) { throw 'ISOLATED_GIT_STATUS_FAILED' }
 if ($gitStatus) { throw 'ISOLATED_GIT_CLONE_NOT_CLEAN' }

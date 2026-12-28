@@ -1,0 +1,348 @@
+import csv
+import gzip
+import json
+import re
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path("ResearchReports/ANIIMO_RENDERER_MAP_RESILIENT_20261228/RESULTS_20261228_170016_806")
+OUT = Path("ResearchReports/ANIIMO_RENDERER_MAP_ANALYSIS_20261228")
+NAME_RE = re.compile(r"grass|foliage|vegetation|tree|bush|plant|reed|shrub|flower|blade|turf|lawn", re.I)
+CONTROL_RE = re.compile(
+    r"density|grass|foliage|vegetation|cull|scatter|spawn|generate|instance|"
+    r"prototype|terrain|detail|tree|blade|wind|voxel|plant|shrub|reed|flower|"
+    r"lawn|turf|slope|shoulder|toe|blackclip|whiteclip",
+    re.I
+)
+EXACT_CONTROL_RE = re.compile(
+    r"density|grass|foliage|vegetation|cull|scatter|spawn|generate|instance|"
+    r"treeprototypes?|detailprototypes?|blade|voxel|slope|shoulder|toe|blackclip|whiteclip",
+    re.I
+)
+RENDER_TYPES = {
+    "GameObject", "Transform", "MeshRenderer", "MeshFilter", "Material",
+    "Terrain", "TerrainData", "ParticleSystemRenderer", "LODGroup",
+    "PrefabInstance", "TerrainCollider"
+}
+TARGET_BUNDLE_RE = re.compile(
+    r"grass|foliage|vegetation|tree|bush|plant|reed|shrub|flower|blade|"
+    r"terrain|xrenderdat|xchunk|static_replac",
+    re.I
+)
+MAX_DETAIL_ROWS = 250000
+
+def iter_jsonl_gzip(path):
+    with gzip.open(path, "rt", encoding="utf-8", errors="replace") as f:
+        for line_no, line in enumerate(f, 1):
+            if line.strip():
+                try:
+                    yield json.loads(line)
+                except Exception as exc:
+                    yield {"_json_error": repr(exc), "_line": line_no, "_file": path.name}
+
+def all_records(prefix):
+    for path in sorted(ROOT.glob(prefix + "*.jsonl.gz")):
+        yield from iter_jsonl_gzip(path)
+
+def walk(obj, depth=0):
+    if depth > 20:
+        return
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            yield str(key), value
+            yield from walk(value, depth + 1)
+    elif isinstance(obj, list):
+        for value in obj[:3000]:
+            yield from walk(value, depth + 1)
+
+def name_from_record(rec):
+    if rec.get("name"):
+        return str(rec["name"])
+    tree = rec.get("selected_tree") or rec.get("tree") or {}
+    if isinstance(tree, dict):
+        return str(tree.get("m_Name", ""))
+    return ""
+
+def control_hits(rec):
+    found = []
+    for hit in rec.get("hits", []) or []:
+        path = str(hit.get("path", ""))
+        value = str(hit.get("value", ""))
+        key = path.rsplit(".", 1)[-1]
+        if EXACT_CONTROL_RE.search(key) or NAME_RE.search(value):
+            found.append((key, path, value[:350], str(hit.get("kind", ""))))
+    tree = rec.get("selected_tree") or rec.get("tree") or {}
+    for key, value in walk(tree):
+        if EXACT_CONTROL_RE.search(key):
+            try:
+                sample = json.dumps(value, ensure_ascii=False, separators=(",", ":"))[:350]
+            except Exception:
+                sample = str(value)[:350]
+            found.append((key, "$." + key, sample, "TREE_FIELD"))
+    # De-duplicate identical evidence while keeping order.
+    seen = set()
+    unique = []
+    for item in found:
+        marker = (item[0], item[1], item[2])
+        if marker not in seen:
+            seen.add(marker)
+            unique.append(item)
+    return unique
+
+def ref_from(value):
+    if isinstance(value, dict) and "path_id" in value:
+        try:
+            return {
+                "path_id": int(value.get("path_id", 0)),
+                "file_id": int(value.get("file_id", 0)),
+                "type": str(value.get("type", ""))
+            }
+        except Exception:
+            return None
+    return None
+
+def find_key(tree, key):
+    if isinstance(tree, dict):
+        if key in tree:
+            return tree[key]
+        for value in tree.values():
+            got = find_key(value, key)
+            if got is not None:
+                return got
+    elif isinstance(tree, list):
+        for value in tree:
+            got = find_key(value, key)
+            if got is not None:
+                return got
+    return None
+
+def collect_refs(value):
+    refs = []
+    if isinstance(value, dict):
+        r = ref_from(value)
+        if r is not None:
+            refs.append(r)
+        else:
+            for v in value.values():
+                refs.extend(collect_refs(v))
+    elif isinstance(value, list):
+        for v in value:
+            refs.extend(collect_refs(v))
+    return refs
+
+def write_csv(path, fields, rows):
+    with path.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
+        w.writeheader()
+        for row in rows:
+            w.writerow(row)
+
+def main():
+    if not ROOT.is_dir():
+        raise SystemExit("PUBLISHED_RESULT_DIRECTORY_NOT_FOUND=" + str(ROOT))
+    OUT.mkdir(parents=True, exist_ok=True)
+
+    type_counts = Counter()
+    bundle_stats = defaultdict(lambda: {
+        "named_records": 0, "named_hits": 0, "control_records": 0,
+        "control_fields": 0, "renderer_records": 0, "gameobjects": 0,
+        "materials": 0, "scripts": 0
+    })
+    field_counts = Counter()
+    control_rows = []
+    candidate_bundles = set()
+    named_count = 0
+    name_count = 0
+    control_count = 0
+    renderer_type_candidate_bundles = set()
+
+    print("PASS_1=NAMED_MATCHES", flush=True)
+    for rec in all_records("02_NAMED_MATCHES_"):
+        if "_json_error" in rec:
+            continue
+        named_count += 1
+        typ = str(rec.get("type", ""))
+        bundle = str(rec.get("bundle", ""))
+        name = name_from_record(rec)
+        is_name = bool(NAME_RE.search(name))
+        hits = control_hits(rec)
+        if not bundle:
+            continue
+        stats = bundle_stats[bundle]
+        stats["named_records"] += 1
+        type_counts[typ] += 1
+        if is_name:
+            name_count += 1
+            stats["named_hits"] += 1
+        if hits:
+            control_count += 1
+            stats["control_records"] += 1
+            stats["control_fields"] += len(hits)
+            for key, hit_path, value, kind in hits:
+                field_counts[(key, kind)] += 1
+        high_signal = is_name or bool(hits)
+        if high_signal and typ in {
+            "MonoBehaviour", "ScriptableObject", "GameObject", "Material",
+            "Terrain", "TerrainData", "ParticleSystemRenderer", "MeshRenderer",
+            "MeshFilter", "Transform", "ComputeShader"
+        }:
+            candidate_bundles.add(bundle)
+        if (is_name or any(EXACT_CONTROL_RE.search(x[0]) for x in hits)) and len(control_rows) < MAX_DETAIL_ROWS:
+            control_rows.append({
+                "bundle": bundle,
+                "path_id": rec.get("path_id", ""),
+                "type": typ,
+                "name": name,
+                "name_match": is_name,
+                "hit_count": len(hits),
+                "hit_keys": " | ".join(x[0] for x in hits[:30]),
+                "hit_evidence": " || ".join((x[1] + "=" + x[2]) for x in hits[:8])
+            })
+
+    print("NAMED_RECORDS_READ={}".format(named_count), flush=True)
+    print("NAME_MATCH_RECORDS={}".format(name_count), flush=True)
+    print("CONTROL_FIELD_RECORDS={}".format(control_count), flush=True)
+    print("CANDIDATE_BUNDLES={}".format(len(candidate_bundles)), flush=True)
+
+    # Pass 2: only build local object/reference graphs for candidate bundles.
+    print("PASS_2=RENDERER_REFERENCE_LINKS", flush=True)
+    links = []
+    graph_bundle_count = 0
+    for bundle in sorted(candidate_bundles):
+        if not TARGET_BUNDLE_RE.search(bundle):
+            continue
+        objects = {}
+        # Re-scan all renderer shards, retaining only this bundle's reference records.
+        for rec in all_records("01_RENDERER_MAP_"):
+            if rec.get("bundle") != bundle:
+                continue
+            typ = str(rec.get("type", ""))
+            path_id = int(rec.get("path_id", 0) or 0)
+            tree = rec.get("tree") or {}
+            objects[path_id] = {
+                "type": typ,
+                "name": str(rec.get("name") or (tree.get("m_Name", "") if isinstance(tree, dict) else "")),
+                "tree": tree
+            }
+            bundle_stats[bundle]["renderer_records"] += 1
+            if typ == "GameObject":
+                bundle_stats[bundle]["gameobjects"] += 1
+            elif typ == "Material":
+                bundle_stats[bundle]["materials"] += 1
+
+        if not objects:
+            continue
+        graph_bundle_count += 1
+
+        for go_id, go in objects.items():
+            if go["type"] != "GameObject":
+                continue
+            go_name = go["name"]
+            go_refs = collect_refs(find_key(go["tree"], "m_Component"))
+            for comp_ref in go_refs:
+                if comp_ref["file_id"] not in (0,):
+                    continue
+                comp = objects.get(comp_ref["path_id"])
+                if not comp:
+                    continue
+                if comp["type"] not in {
+                    "MeshRenderer", "ParticleSystemRenderer", "MeshFilter",
+                    "Terrain", "TerrainCollider", "LODGroup", "MonoBehaviour"
+                }:
+                    continue
+                comp_tree = comp["tree"]
+                mats = collect_refs(find_key(comp_tree, "m_Materials"))
+                mesh = ref_from(find_key(comp_tree, "m_Mesh"))
+                mat_names = []
+                shader_refs = []
+                for mr in mats:
+                    if mr["file_id"] != 0:
+                        continue
+                    material = objects.get(mr["path_id"])
+                    if material and material["type"] == "Material":
+                        mat_names.append(material["name"])
+                        shader = ref_from(find_key(material["tree"], "m_Shader"))
+                        if shader:
+                            shader_refs.append(str(shader["path_id"]))
+                signal = bool(NAME_RE.search(go_name) or NAME_RE.search(comp["name"]))
+                signal = signal or any(NAME_RE.search(x) for x in mat_names)
+                signal = signal or bool(EXACT_CONTROL_RE.search(json.dumps(comp_tree, ensure_ascii=False)))
+                if signal:
+                    links.append({
+                        "bundle": bundle,
+                        "gameobject_path_id": go_id,
+                        "gameobject_name": go_name,
+                        "component_path_id": comp_ref["path_id"],
+                        "component_type": comp["type"],
+                        "component_name": comp["name"],
+                        "material_names": " | ".join(mat_names[:20]),
+                        "material_path_ids": " | ".join(str(x["path_id"]) for x in mats[:30]),
+                        "shader_path_ids": " | ".join(shader_refs[:30]),
+                        "mesh_path_id": (mesh or {}).get("path_id", ""),
+                        "evidence": "GO/component/material name or vegetation control field"
+                    })
+
+        print("GRAPH_BUNDLE={} OBJECTS={} LINKS={}".format(bundle, len(objects), len(links)), flush=True)
+
+    write_csv(
+        OUT / "01_STRONG_NAMED_OBJECTS.csv",
+        ["bundle", "path_id", "type", "name", "name_match", "hit_count", "hit_keys", "hit_evidence"],
+        control_rows
+    )
+    write_csv(
+        OUT / "02_CONTROL_FIELD_FREQUENCY.csv",
+        ["field", "evidence_kind", "count"],
+        [{"field": k[0], "evidence_kind": k[1], "count": v} for k, v in field_counts.most_common()]
+    )
+    write_csv(
+        OUT / "03_BUNDLE_RELEVANCE.csv",
+        ["bundle", "named_records", "named_hits", "control_records", "control_fields",
+         "renderer_records", "gameobjects", "materials", "scripts"],
+        [{"bundle": b, **v} for b, v in sorted(
+            bundle_stats.items(),
+            key=lambda x: (x[1]["control_records"], x[1]["named_hits"], x[1]["renderer_records"]),
+            reverse=True
+        ) if v["named_hits"] or v["control_records"] or v["renderer_records"]]
+    )
+    write_csv(
+        OUT / "04_RENDERER_MATERIAL_LINKS.csv",
+        ["bundle", "gameobject_path_id", "gameobject_name", "component_path_id",
+         "component_type", "component_name", "material_names", "material_path_ids",
+         "shader_path_ids", "mesh_path_id", "evidence"],
+        links
+    )
+
+    report = [
+        "ANIIMO VEGETATION RENDERER MAP - SECONDARY ANALYSIS",
+        "SOURCE_COMMIT=1c075c0e924800be710343343a423872536ca067",
+        "SOURCE_BUNDLES=14336",
+        "NAMED_MATCH_RECORDS_READ={}".format(named_count),
+        "NAME_MATCH_RECORDS={}".format(name_count),
+        "CONTROL_FIELD_RECORDS={}".format(control_count),
+        "CANDIDATE_BUNDLES={}".format(len(candidate_bundles)),
+        "BUNDLES_WITH_RENDERER_GRAPHS={}".format(graph_bundle_count),
+        "TARGET_RENDERER_MATERIAL_LINKS={}".format(len(links)),
+        "STRONG_OBJECT_ROWS_WRITTEN={}".format(len(control_rows)),
+        "",
+        "TOP CONTROL FIELDS:"
+    ]
+    report.extend("{} [{}] = {}".format(k[0], k[1], v) for k, v in field_counts.most_common(100))
+    report += ["", "TOP BUNDLES BY CONTROL EVIDENCE:"]
+    for b, v in sorted(bundle_stats.items(), key=lambda x: (x[1]["control_records"], x[1]["named_hits"]), reverse=True)[:100]:
+        report.append("{} | named={} | names={} | controls={} | renderer_records={}".format(
+            b, v["named_records"], v["named_hits"], v["control_records"], v["renderer_records"]
+        ))
+    report += ["", "TOP RENDERER / MATERIAL LINKS:"]
+    for row in links[:500]:
+        report.append("{} | GO={} ({}) | {}={} | materials={} | shaders={}".format(
+            row["bundle"], row["gameobject_path_id"], row["gameobject_name"],
+            row["component_type"], row["component_path_id"],
+            row["material_names"], row["shader_path_ids"]
+        ))
+    (OUT / "00_ANALYSIS_REPORT.txt").write_text("\n".join(report) + "\n", encoding="utf-8")
+    print("ANALYSIS_DONE=TRUE", flush=True)
+    print("REPORT=" + str(OUT / "00_ANALYSIS_REPORT.txt"), flush=True)
+    print("LINKS=" + str(len(links)), flush=True)
+
+if __name__ == "__main__":
+    main()

@@ -72,7 +72,7 @@ $requiredLines = @(
     'NAMED_OR_FIELD_MATCH_RECORDS=1223354'
 )
 $lf = [string][char]10
-$reportLines = $localText.Split([char]10)
+$reportLines = $localText -split ([string][char]10)
 foreach ($line in $requiredLines) {
     if ($reportLines -cnotcontains $line) { throw ('REPORT_REQUIRED_LINE_MISSING=' + $line) }
 }
@@ -91,12 +91,13 @@ foreach ($name in $Expected) {
     Write-Host ('REMOTE_FILE=' + $name + ' SIZE=' + $entry.size + ' BLOB=' + $entry.sha)
 }
 
-$remoteLine = & git ls-remote 'https://github.com/voidboys322-debug/Aniimo-Research.git' ('refs/heads/' + $Branch)
-if ($LASTEXITCODE -ne 0) { throw 'GIT_LS_REMOTE_FAILED' }
-$branchHead = ($remoteLine -split '\s+')[0]
-Write-Host ('REMOTE_BRANCH_HEAD=' + $branchHead)
-Write-Host ('PUBLISHED_COMMIT_IS_BRANCH_HEAD=' + ($branchHead -eq $Commit))
-if ($branchHead -ne $Commit) { throw 'REMOTE_BRANCH_HEAD_CHANGED' }
+$compareUrl = 'https://api.github.com/repos/voidboys322-debug/Aniimo-Research/compare/' + $Commit + '...' + $Branch
+$compare = Invoke-RestMethod -UseBasicParsing -Uri $compareUrl
+Write-Host ('REMOTE_BRANCH_HEAD=' + $compare.commit.sha)
+Write-Host ('COMMIT_RELATION_TO_BRANCH=' + $compare.status)
+$commitInBranch = ($compare.status -eq 'ahead' -or $compare.status -eq 'identical')
+Write-Host ('PUBLISHED_COMMIT_REMAINS_IN_BRANCH_HISTORY=' + $commitInBranch)
+if (!$commitInBranch) { throw 'PUBLISHED_COMMIT_NOT_IN_BRANCH_HISTORY' }
 
 Write-Host 'PUBLISH_VERIFICATION=PASS'
 Write-Host 'SCAN_RERUN=FALSE'

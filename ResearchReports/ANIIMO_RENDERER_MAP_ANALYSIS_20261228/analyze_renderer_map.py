@@ -31,6 +31,16 @@ TARGET_BUNDLE_RE = re.compile(
 )
 MAX_DETAIL_ROWS = 50000
 MAX_LINK_ROWS = 100000
+STRONG_CONTROL_RE = re.compile(
+    r"drawGrass|drawVegetation|m_GrassCullDistance|m_TreeCullDistance|"
+    r"m_ImpostorCullDistance|m_EnableGrassProxyShadow|m_BladeCount|"
+    r"m_GrowDensity|m_MeshSpawnDensity|m_PlantDensity|densityCurve|"
+    r"segmentsDensity|m_CullDst|m_DefaultGroupVegetationIndices|"
+    r"m_DetailPrototypes|m_TreePrototypes|m_WavingGrassStrength|"
+    r"m_WavingGrassAmount|m_DetailScatterMode|m_SpawnParamsList|"
+    r"spawnCount|spawnRate",
+    re.I
+)
 
 def iter_jsonl_gzip(path):
     with gzip.open(path, "rt", encoding="utf-8", errors="replace") as f:
@@ -91,15 +101,18 @@ def control_hits(rec):
     return unique
 
 def ref_from(value):
-    if isinstance(value, dict) and "path_id" in value:
-        try:
-            return {
-                "path_id": int(value.get("path_id", 0)),
-                "file_id": int(value.get("file_id", 0)),
-                "type": str(value.get("type", ""))
-            }
-        except Exception:
-            return None
+    if isinstance(value, dict):
+        path_key = next((k for k in ("path_id", "m_PathID", "pathID", "pathId") if k in value), None)
+        file_key = next((k for k in ("file_id", "m_FileID", "fileID", "fileId") if k in value), None)
+        if path_key is not None:
+            try:
+                return {
+                    "path_id": int(value.get(path_key, 0)),
+                    "file_id": int(value.get(file_key, 0)) if file_key is not None else 0,
+                    "type": str(value.get("type", "PPtr"))
+                }
+            except Exception:
+                return None
     return None
 
 def find_key(tree, key):
@@ -151,6 +164,8 @@ def main():
     })
     field_counts = Counter()
     control_rows = []
+    strong_control_rows = []
+    reference_diag_rows = []
     candidate_bundles = set()
     named_count = 0
     name_count = 0
@@ -183,6 +198,17 @@ def main():
             stats["control_fields"] += len(hits)
             for key, hit_path, value, kind in hits:
                 field_counts[(key, kind)] += 1
+                if STRONG_CONTROL_RE.search(key):
+                    strong_control_rows.append({
+                        "bundle": bundle,
+                        "path_id": rec.get("path_id", ""),
+                        "type": typ,
+                        "name": name,
+                        "field": key,
+                        "field_path": hit_path,
+                        "kind": kind,
+                        "value": value[:1200]
+                    })
         high_signal = is_name or bool(hits)
         if high_signal and typ in {
             "MonoBehaviour", "ScriptableObject", "GameObject", "Material",
@@ -225,8 +251,6 @@ def main():
             go_name = go["name"]
             go_refs = collect_refs(find_key(go["tree"], "m_Component"))
             for comp_ref in go_refs:
-                if comp_ref["file_id"] != 0:
-                    continue
                 comp = objects.get(comp_ref["path_id"])
                 if not comp:
                     continue
@@ -255,8 +279,6 @@ def main():
                 mat_names = []
                 shader_refs = []
                 for mr in mats:
-                    if mr["file_id"] != 0:
-                        continue
                     material = objects.get(mr["path_id"])
                     if material and material["type"] == "Material":
                         mat_names.append(material["name"])
@@ -289,8 +311,35 @@ def main():
                         "terrain_data_tree_prototype_count": terrain_data_tree_count,
                         "evidence": "GO/component/material name or vegetation control field"
                     })
-        print("GRAPH_BUNDLE={} OBJECTS={} TOTAL_LINKS={}".format(
-            bundle, len(objects), len(links)
+        # Record whether GameObject component pointers can be resolved in the
+        # current bundle. This diagnoses custom/externally indexed reference layouts.
+        type_counter = Counter(x["type"] for x in objects.values())
+        file_id_counts = Counter()
+        ref_total = 0
+        ref_resolved = 0
+        go_samples = []
+        for pid, obj in objects.items():
+            if obj["type"] != "GameObject":
+                continue
+            raw_components = find_key(obj["tree"], "m_Component")
+            refs = collect_refs(raw_components)
+            for ref in refs:
+                ref_total += 1
+                file_id_counts[str(ref["file_id"])] += 1
+                if ref["path_id"] in objects:
+                    ref_resolved += 1
+            if raw_components and len(go_samples) < 3:
+                go_samples.append({
+                    "bundle": bundle,
+                    "gameobject_path_id": pid,
+                    "gameobject_name": obj["name"],
+                    "m_Component_preview": json.dumps(raw_components, ensure_ascii=False)[:2500],
+                    "found_refs": json.dumps(refs[:30], ensure_ascii=False)
+                })
+        reference_diag_rows.extend(go_samples)
+        print("GRAPH_BUNDLE={} OBJECTS={} TYPES={} COMPONENT_REFS={} RESOLVED_BY_PATHID={} FILE_IDS={} TOTAL_LINKS={}".format(
+            bundle, len(objects), dict(type_counter), ref_total, ref_resolved,
+            dict(file_id_counts), len(links)
         ), flush=True)
 
     current_bundle = None
@@ -350,6 +399,16 @@ def main():
         ) if v["named_hits"] or v["control_records"] or v["renderer_records"]]
     )
     write_csv(
+        OUT / "05_STRONG_DENSITY_FIELDS.csv",
+        ["bundle", "path_id", "type", "name", "field", "field_path", "kind", "value"],
+        strong_control_rows
+    )
+    write_csv(
+        OUT / "06_COMPONENT_REFERENCE_DIAGNOSTICS.csv",
+        ["bundle", "gameobject_path_id", "gameobject_name", "m_Component_preview", "found_refs"],
+        reference_diag_rows
+    )
+    write_csv(
         OUT / "04_RENDERER_MATERIAL_LINKS.csv",
         ["bundle", "gameobject_path_id", "gameobject_name", "component_path_id",
          "component_type", "component_name", "material_names", "material_path_ids",
@@ -372,6 +431,8 @@ def main():
         "TARGET_RENDERER_MATERIAL_LINK_ROWS_WRITTEN={}".format(len(links)),
         "TARGET_RENDERER_MATERIAL_LINK_ROW_LIMIT={}".format(MAX_LINK_ROWS),
         "STRONG_OBJECT_ROWS_WRITTEN={}".format(len(control_rows)),
+        "STRONG_DENSITY_FIELD_ROWS={}".format(len(strong_control_rows)),
+        "REFERENCE_DIAGNOSTIC_ROWS={}".format(len(reference_diag_rows)),
         "",
         "TOP CONTROL FIELDS:"
     ]

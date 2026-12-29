@@ -326,6 +326,16 @@ def main():
                 target_interesting_fields_json="[]",target_selected_values_json="[]",target_binary_payloads_json="[]",
                 target_payload_bytes=0,resolution_status=("NO_TARGET_CAB" if not r["target_cab"] else ("NO_HEADER_MATCH" if not hit_by_cab.get(r["target_cab"]) else "PATH_ID_NOT_FOUND")),
                 candidate_file="",assets_file=""))
+    resolution_map={}
+    for r in object_rows:
+        k=(r["target_cab"],r["path_id"],r["file_id"],r["external_path"],r["source_bundle"])
+        resolution_map[k]=r
+    for r in refs:
+        k=(r["target_cab"],r["path_id"],r["file_id"],r["external_path"],r["source_bundle"])
+        hit=resolution_map.get(k,{})
+        r["target_object_class"]=hit.get("target_class","")
+        r["target_object_name"]=hit.get("target_object_name","")
+        r["resolution_status"]=hit.get("resolution_status","NOT_RESOLVED")
     csvwrite(out/"01_MATERIAL_REFERENCES.csv",
              ["material_name","material_path_id","source_bundle","source_bundle_path","source_assets_file","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","target_object_class","target_object_name","resolution_status"],refs)
     csvwrite(out/"02_REFERENCE_POINTERS.csv",

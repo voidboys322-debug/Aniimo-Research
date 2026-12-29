@@ -6,6 +6,7 @@ $SourceBranch = 'aniimo-odin-vegetation-proto-decode-20261228'
 $RawBase = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $SourceBranch
 $FolderRel = 'ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228'
 $DecoderRel = $FolderRel + '/decode_vegetation_prototypes.py'
+$PrefabScriptRel = $FolderRel + '/extract_referenced_prefab_components.py'
 $ReferenceCommit = '7be13b395f0b2bb23b5842cc03d1255ee1234058'
 $ReferenceFolder = 'ResearchReports/ANIIMO_VEGETATION_STORAGE_DEEP_DIVE_20261228/RESULTS_20261228_224547_407'
 $ReferenceRawBase = 'https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/' + $ReferenceCommit + '/' + $ReferenceFolder + '/'
@@ -77,7 +78,7 @@ Write-Result ('DECODER_BYTES=' + (Get-Item -LiteralPath $Decoder).Length)
 Write-Result ('REFERENCE_CSV_BYTES=' + (Get-Item -LiteralPath $ReferenceCsv).Length)
 Write-Result ('EXTERNAL_OBJECTS_BYTES=' + (Get-Item -LiteralPath $ExternalObjects).Length)
 Write-Result 'ODIN_FORMAT=Sirenix.Serialization.DataFormat.Binary'
-Write-Result 'SCOPE=19 known bundles; no new CAB owner scan; use prior verified external object map'
+Write-Result 'SCOPE=19 storage bundles + prior CAB owner map; read only referenced prefab component hierarchies'
 
 if ($Python -eq 'py') {
     & py -3.11 $Decoder --root $BundleRoot --out $Out --reference-csv $ReferenceCsv --external-objects-jsonl $ExternalObjects
@@ -87,6 +88,23 @@ if ($Python -eq 'py') {
 $scanExit = $LASTEXITCODE
 Write-Result ('DECODER_EXIT_CODE=' + $scanExit)
 if ($scanExit -ne 0) { throw ('ODIN_VEGETATION_PROTO_DECODE_FAILED_EXIT=' + $scanExit) }
+
+$ProtoRows = @(Import-Csv -LiteralPath (Join-Path $Out '02_VEGETATION_PROTO_TYPES.csv')).Count
+Write-Result ('PROTO_TYPE_ROWS=' + $ProtoRows)
+if ($ProtoRows -eq 0) { throw 'NO_VEGETATION_PROTO_TYPES_DECODED' }
+
+$PrefabScript = Join-Path $Work 'extract_referenced_prefab_components.py'
+Invoke-WebRequest -UseBasicParsing -Uri ($RawBase + '/' + $PrefabScriptRel) -OutFile $PrefabScript
+if (!(Test-Path -LiteralPath $PrefabScript -PathType Leaf)) { throw 'PREFAB_COMPONENT_SCRIPT_DOWNLOAD_FAILED' }
+Write-Result 'THIRD_PASS=TARGETED_REFERENCED_PREFAB_COMPONENT_EXPANSION'
+if ($Python -eq 'py') {
+    & py -3.11 $PrefabScript --root $BundleRoot --out $Out --external-objects-jsonl $ExternalObjects
+} else {
+    & $Python $PrefabScript --root $BundleRoot --out $Out --external-objects-jsonl $ExternalObjects
+}
+$prefabExit = $LASTEXITCODE
+Write-Result ('PREFAB_COMPONENT_EXIT_CODE=' + $prefabExit)
+if ($prefabExit -ne 0) { throw ('REFERENCED_PREFAB_COMPONENT_EXPANSION_FAILED_EXIT=' + $prefabExit) }
 
 $Files = Get-ChildItem -LiteralPath $Out -File -Recurse
 $TooLarge = $Files | Where-Object { $_.Length -gt 100000000 }

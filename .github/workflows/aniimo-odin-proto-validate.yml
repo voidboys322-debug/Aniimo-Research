@@ -1,0 +1,31 @@
+name: Aniimo Odin vegetation decoder validation
+
+on:
+  push:
+    branches:
+      - aniimo-odin-vegetation-proto-decode-20261228
+    paths:
+      - ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/*.py
+      - .github/workflows/aniimo-odin-proto-validate.yml
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Compile decoder scripts
+        run: |
+          python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/decode_vegetation_prototypes.py
+          python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/extract_referenced_prefab_components.py
+          python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/test_odin_decoder.py
+
+      - name: Run Odin parser self-test
+        run: |
+          python ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/test_odin_decoder.py

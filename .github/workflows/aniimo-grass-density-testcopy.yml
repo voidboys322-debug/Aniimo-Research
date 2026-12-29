@@ -23,11 +23,13 @@ jobs:
       - name: Compile relevant scripts
         run: |
           python -m py_compile ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228/patch_odin_grass_density_copy.py
+          python -m py_compile ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228/inspect_density_curve_semantics.py
           python -m py_compile ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228/trace_odin_density_offsets.py
           python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/decode_vegetation_prototypes.py
       - name: Run parser and patcher self-tests
         run: |
           cd ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228
           python patch_odin_grass_density_copy.py --self-test
+          python inspect_density_curve_semantics.py --self-test
           python ../ANIIMO_ODIN_DENSITY_OFFSETS_20261228/trace_odin_density_offsets.py --self-test
           python ../ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/test_odin_decoder.py

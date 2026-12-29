@@ -162,11 +162,15 @@ def main():
     at_cell=read_ascii(m,off,cell)
     qtxt=""
     if BASE<=q<BASE+0x80000000:qtxt=read_ascii(m,off,q-BASE)
-    ltxt=live_string(reader,q) if typ==5 and reader else ""
+    live_q=0
+    if typ==5 and reader:
+     raw_live=reader[0](live_base+cell,8)
+     if raw_live:live_q=u64(raw_live)
+    ltxt=live_string(reader,live_q) if typ==5 and reader and live_q else ""
     row={"function":hex(rva),"label":label,"site":hex(ins.address-BASE),"mnemonic":ins.mnemonic,
       "op":ins.op_str,"cell_rva":hex(cell),"section":s["name"] if s else "UNMAPPED",
       "qword":hex(q),"token_type":typ,"token_index_v27":idx,
-      "text_at_cell":at_cell,"text_at_qword":qtxt,"live_string":ltxt}
+      "text_at_cell":at_cell,"text_at_qword":qtxt,"live_qword":hex(live_q),"live_string":ltxt}
     refs.append(row);count+=1
     note="RIP="+hex(cell)+" QWORD="+hex(q)
     if typ==5:note+=" TYPE5_INDEX="+str(idx)
@@ -183,7 +187,7 @@ def main():
  for x in refs:
   if x["token_type"]==5 and x["live_string"]:
    decoded.append(x)
- fields=["function","label","site","mnemonic","op","cell_rva","section","qword","token_type","token_index_v27","text_at_cell","text_at_qword","live_string"]
+ fields=["function","label","site","mnemonic","op","cell_rva","section","qword","token_type","token_index_v27","text_at_cell","text_at_qword","live_qword","live_string"]
  csvout(out/"01_refs.csv",fields,refs)
  csvout(out/"02_strings.csv",fields,decoded)
  csvout(out/"03_functions.csv",["function","label","status","size","rip_refs"],frows)

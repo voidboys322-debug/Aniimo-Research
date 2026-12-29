@@ -261,7 +261,7 @@ def main():
  "UNIQUE_XREF_OWNER_FUNCTIONS="+str(len(owners)),"SELECTED_FUNCTIONS="+str(len(frows)),
  "PID="+str(a.pid),"LIVE_STATUS="+live_status,"LIVE_GAMEASSEMBLY_BASE=0x%X"%live_base,
  "PROCESS_MEMORY_ACCESSED=True","PROCESS_MEMORY_WRITTEN=FALSE",
- "GAME_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=6"]
+ "GAME_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=7"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"06_interpretation.txt").write_text(
   "This scan decodes live IL2CPP StringLiteral entries from the current .data section, then searches all .pdata functions for RIP-relative references to semantic vegetation/foliage strings.\n"

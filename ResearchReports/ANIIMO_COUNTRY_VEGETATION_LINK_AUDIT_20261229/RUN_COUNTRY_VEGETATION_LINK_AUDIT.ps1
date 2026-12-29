@@ -61,7 +61,8 @@ Git @('-C',$GitWork,'config','user.name','voidboys322-debug') 'GIT_NAME_FAILED'
 Git @('-C',$GitWork,'config','user.email','voidboys322@gmail.com') 'GIT_EMAIL_FAILED'
 New-Item -ItemType Directory -Force -Path $RepoOut | Out-Null
 foreach($f in $Files){Copy-Item -LiteralPath $f.FullName -Destination $RepoOut -Force}
-if(@(Get-ChildItem -LiteralPath $RepoOut -File).Count -ne $Files.Count){throw 'COPIED_FILE_COUNT_MISMATCH'}
+$RepoFiles=@(Get-ChildItem -LiteralPath $RepoOut -File)
+if($RepoFiles.Count -ne $Files.Count){throw 'COPIED_FILE_COUNT_MISMATCH'}
 Git @('-C',$GitWork,'add',$FolderRel) 'GIT_ADD_FAILED'
 & git -C $GitWork commit -m 'Publish focused Country of Time vegetation link audit'
 if($LASTEXITCODE -ne 0){throw 'GIT_COMMIT_FAILED'}

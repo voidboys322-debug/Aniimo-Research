@@ -64,6 +64,10 @@ try {
 }
 finally {
     if (Test-Path -LiteralPath $Backup -PathType Leaf) {
+        while (@(Get-Process -Name 'Aniimo' -ErrorAction SilentlyContinue).Count -gt 0) {
+            Write-Host 'AGUARDANDO_ANIIMO_FECHAR_PARA_RESTAURAR=TRUE'
+            Start-Sleep -Seconds 3
+        }
         Restore-Original
     }
 }

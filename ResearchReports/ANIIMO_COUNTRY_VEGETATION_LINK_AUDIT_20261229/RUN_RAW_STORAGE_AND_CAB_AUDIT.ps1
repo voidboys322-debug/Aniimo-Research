@@ -26,7 +26,7 @@ if(Get-Process -Name Aniimo -ErrorAction SilentlyContinue){throw 'CLOSE_ANIIMO_B
 if(!(Test-Path -LiteralPath $Python)){throw 'PYTHON311_NOT_FOUND'}
 & $Python -c "import UnityPy; print(UnityPy.__version__)"
 if($LASTEXITCODE -ne 0){throw 'UNITYPY_IMPORT_FAILED'}
-$SourceCommit='1ea335de5e3e3eabb893461f8f060e76bc0cdc28'
+$SourceCommit='4045dd2130123cef764387446cb491cb234ea3ab'
 $ScannerUrl=$RawBase+'/'+$SourceCommit+'/'+$FolderRel+'/extract_raw_storage_and_reference_list.py'
 $Downloaded=$false
 for($i=1;$i -le 5;$i++){

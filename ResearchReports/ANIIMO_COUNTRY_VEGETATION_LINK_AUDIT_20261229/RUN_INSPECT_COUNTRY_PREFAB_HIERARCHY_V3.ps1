@@ -16,6 +16,7 @@ $GitWork=Join-Path $env:TEMP ('ANIIMO_PREFAB_HIERARCHY_REPO_'+$Tag)
 $RepoOut=Join-Path $GitWork ($Folder.Replace('/','\')+'\RESULTS_PREFAB_HIERARCHY_V3_'+$Tag)
 $Git=(Get-Command git.exe -ErrorAction Stop).Source
 $Python=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
+New-Item -ItemType Directory -Force -Path $Work | Out-Null
 if(!(Test-Path $BundleRoot -PathType Container)){throw 'DEFAULT_PACKAGE_ROOT_NOT_FOUND'}
 if(Get-Process -Name Aniimo -ErrorAction SilentlyContinue){throw 'CLOSE_ANIIMO_BEFORE_AUDIT'}
 if(!(Test-Path $Python)){throw 'PYTHON311_NOT_FOUND'}

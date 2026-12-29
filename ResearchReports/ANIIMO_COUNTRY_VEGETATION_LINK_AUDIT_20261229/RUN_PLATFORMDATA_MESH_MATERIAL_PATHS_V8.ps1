@@ -73,7 +73,7 @@ $Verified=0
 foreach($f in $Files){
  $dst=Join-Path $Readback $f.Name
  Invoke-WebRequest -UseBasicParsing -Uri ($Raw+'/'+$Local+'/'+$Folder+'/RESULTS_PLATFORMDATA_PATH_INDEX_V8_'+$Tag+'/'+$f.Name) -OutFile $dst
- $a=[IO.File]::ReadAllText($f.FullName).Replace(([string][char]13+[char]10),[char]10).Replace([char]13,[char]10)
+ $a=[IO.File]::ReadAllText($f.FullName).Replace(([string][char]13+[char]10),[string][char]10).Replace([char]13,[char]10)
  $b=[IO.File]::ReadAllText($dst).Replace(([string][char]13+[char]10),[char]10).Replace([char]13,[char]10)
  if($a -cne $b){throw ('READBACK_TEXT_MISMATCH='+$f.Name)}
  $Verified++

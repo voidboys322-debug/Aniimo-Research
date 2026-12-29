@@ -1,0 +1,2 @@
+﻿api,api_rva,fn,end,site,mnemonic,operands
+CS_SLOT_56,0x70112C8,0x840670,0x840B71,0x840B1F,mov,"rdx, qword ptr [rip + 0x67d07a2]"

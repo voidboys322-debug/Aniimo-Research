@@ -198,7 +198,11 @@ def main():
             for key, cab in cabs.items():
                 normalized = normalize_cab(key)
                 if normalized:
-                    cabs_by_key[normalized] = cab
+                    current = cabs_by_key.get(normalized)
+                    current_count = len(getattr(current, "objects", {})) if current is not None else -1
+                    candidate_count = len(getattr(cab, "objects", {}))
+                    if current is None or candidate_count > current_count:
+                        cabs_by_key[normalized] = cab
 
             for cab_key, root_ids in cab_targets:
                 cab = cabs_by_key.get(cab_key)

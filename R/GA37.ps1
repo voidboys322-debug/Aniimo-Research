@@ -5,7 +5,7 @@ $dll=Join-Path $root 'GameAssembly.dll'
 $meta=Join-Path $root 'Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat'
 $sha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $metaSha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
-$code='ce6bb6cd87518c68104386e29aff2bf5a1531d4b'
+$code='d10c24a5d86cd5ead1663e343b4234e48761eabc'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $raw='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
@@ -34,7 +34,7 @@ if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 Write-Host ('ANIIMO_PID='+$proc.Id)
 & $py $scan --dll $dll --meta $meta --pid $proc.Id --out $out --workers 7
 if($LASTEXITCODE -ne 0){throw 'SCAN_FAILED'}
-$names=@('00.txt','01_live_cells.csv','02_calls.csv','03_type5_refs.csv','04_focus.txt','05_name_hits.csv','06_funcptr_refs.csv')
+$names=@('00.txt','01_live_cells.csv','02_calls.csv','03_type5_refs.csv','04_focus.txt','05_name_hits.csv','06_funcptr_refs.csv','07_field_access.csv')
 $files=@(Get-ChildItem -LiteralPath $out -File | Sort-Object Name)
 if($files.Count -ne 5){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}

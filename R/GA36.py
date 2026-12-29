@@ -45,7 +45,7 @@ CELL_NAMES={
  0x6fd50a8:"SetFloat key 4",
  0x6fd50b8:"SetFloat key 5",
 }
-API_RE=re.compile(r"UnityEngine\\.(?:ComputeShader|Shader|GraphicsBuffer)::")
+API_RE=re.compile(r"UnityEngine\.(?:ComputeShader|Shader|GraphicsBuffer)::")
 _G={}
 def sha(path):
  h=hashlib.sha256()
@@ -61,13 +61,13 @@ def parse_pe(path):
  f=open(path,"rb");m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
  if m[:2]!=b"MZ":raise RuntimeError("BAD_MZ")
  pe=u32(m,0x3c)
- if m[pe:pe+4]!=b"PE\\0\\0" or u16(m,pe+4)!=0x8664:raise RuntimeError("BAD_PE_X64")
+ if m[pe:pe+4]!=b"PE\0\0" or u16(m,pe+4)!=0x8664:raise RuntimeError("BAD_PE_X64")
  opt=pe+24
  if u16(m,opt)!=0x20b:raise RuntimeError("NOT_PE32_PLUS")
  base=u64(m,opt+24);n=u16(m,pe+6);osz=u16(m,pe+20);secs=[]
  for i in range(n):
   o=opt+osz+i*40
-  secs.append({"name":bytes(m[o:o+8]).split(b"\\0",1)[0].decode("ascii","replace"),
+  secs.append({"name":bytes(m[o:o+8]).split(b"\0",1)[0].decode("ascii","replace"),
    "va":u32(m,o+12),"vs":u32(m,o+8),"rs":u32(m,o+16),"raw":u32(m,o+20),"flags":u32(m,o+36)})
  def off(r):
   for s in secs:
@@ -82,11 +82,11 @@ def section_for(r,secs):
 def raw_text(m,off,rva,limit=180):
  p=off(rva)
  if p is None:return ""
- b=bytes(m[p:p+limit]).split(b"\\0",1)[0]
+ b=bytes(m[p:p+limit]).split(b"\0",1)[0]
  if len(b)<5:return ""
  try:s=b.decode("utf-8")
  except UnicodeDecodeError:return ""
- if sum(ch.isprintable() or ch in "\\t\\r\\n" for ch in s)/max(1,len(s))<0.92:return ""
+ if sum(ch.isprintable() or ch in "\t\r\n" for ch in s)/max(1,len(s))<0.92:return ""
  return s[:160]
 def read_live(pid,slot_rvas):
  if os.name!="nt" or ctypes.sizeof(ctypes.c_void_p)!=8:return {},"WINDOWS_X64_REQUIRED"
@@ -131,7 +131,7 @@ def read_live(pid,slot_rvas):
        if chars is not None:
         try:
          st=chars.decode("utf-16le")
-         if sum(ch.isprintable() or ch in "\\t\\r\\n" for ch in st)/max(1,len(st))>=0.9:decoded=st
+         if sum(ch.isprintable() or ch in "\t\r\n" for ch in st)/max(1,len(st))>=0.9:decoded=st
         except UnicodeDecodeError:pass
      cache[ptr]=decoded
    out[rva]={"ptr":ptr,"string":decoded,"raw_qword":struct.unpack("<Q",raw)[0] if raw else None}

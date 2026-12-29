@@ -56,12 +56,14 @@ Log 'FULL_14336_BUNDLE_SCAN=FALSE'
 Log ('GAME_ROOT='+$GameRoot)
 Log ('BUNDLE_ROOT='+$BundleRoot)
 Log ('OUTPUT='+$Out)
-if(!(Test-Path -LiteralPath $BundleRoot -PathType Container)){throw 'BUNDLE_ROOT_NOT_FOUND'}
-if(Get-Process -Name Aniimo -ErrorAction SilentlyContinue){throw 'CLOSE_ANIIMO_BEFORE_AUDIT'}
-$Python=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
-if(!(Test-Path -LiteralPath $Python)){throw 'PYTHON311_NOT_FOUND'}
-& $Python -c "import UnityPy; print(UnityPy.__version__)"
-if($LASTEXITCODE -ne 0){throw 'UNITYPY_IMPORT_FAILED'}
+if(!$ReuseScan){
+    if(!(Test-Path -LiteralPath $BundleRoot -PathType Container)){throw 'BUNDLE_ROOT_NOT_FOUND'}
+    if(Get-Process -Name Aniimo -ErrorAction SilentlyContinue){throw 'CLOSE_ANIIMO_BEFORE_AUDIT'}
+    $Python=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
+    if(!(Test-Path -LiteralPath $Python)){throw 'PYTHON311_NOT_FOUND'}
+    & $Python -c "import UnityPy; print(UnityPy.__version__)"
+    if($LASTEXITCODE -ne 0){throw 'UNITYPY_IMPORT_FAILED'}
+}
 if($ReuseScan){
     Log 'REUSING_EXISTING_SCAN_OUTPUT=TRUE'
     Log ('REUSED_OUTPUT='+$Out)

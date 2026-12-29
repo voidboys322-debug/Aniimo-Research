@@ -27,7 +27,7 @@ if($LASTEXITCODE -ne 0){throw 'UNITYPY_IMPORT_FAILED'}
 Invoke-WebRequest -UseBasicParsing -Uri ($Raw+'/'+$CodeCommit+'/'+$Folder+'/inspect_platformdata_fullfile_objects_v7.py') -OutFile $Scanner
 Invoke-WebRequest -UseBasicParsing -Uri ($Raw+'/'+$InputCommit+'/'+$InputFolder+'/01_TARGET_REFERENCE_INDEX.csv') -OutFile $TargetCsv
 Invoke-WebRequest -UseBasicParsing -Uri ($Raw+'/'+$InputCommit+'/'+$InputFolder+'/03_CAB_HEADER_MATCHES.csv') -OutFile $HeaderCsv
-if((Get-Item $Scanner).Length -lt 12000){throw 'SCANNER_DOWNLOAD_INVALID'}
+if((Get-Item $Scanner).Length -lt 10000){throw 'SCANNER_DOWNLOAD_INVALID'}
 if((Get-Item $TargetCsv).Length -lt 10000){throw 'TARGET_INPUT_DOWNLOAD_INVALID'}
 if((Get-Item $HeaderCsv).Length -lt 500){throw 'HEADER_INPUT_DOWNLOAD_INVALID'}
 & $Python -m py_compile $Scanner

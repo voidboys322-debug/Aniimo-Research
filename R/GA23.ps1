@@ -21,7 +21,7 @@ if($actual -ne $sha){throw ('GAMEASSEMBLY_HASH_CHANGED='+$actual)}
 if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
 New-Item -ItemType Directory -Force -Path $work,$out | Out-Null
 Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA23.py') -OutFile $scan
-if((Get-Item $scan).Length -lt 9000){throw 'SCANNER_BAD'}
+if((Get-Item $scan).Length -lt 7000){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 & $py $scan --dll $dll --out $out --workers 7

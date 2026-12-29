@@ -30,7 +30,7 @@ Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA41.py') -OutFile $
 if((Get-Item $scan).Length -lt 9000){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
-$runArgs=@('--dll',$dll,'--meta',$meta,'--out',$out,'--workers','1')
+$runArgs=@('--dll',$dll,'--meta',$meta,'--out',$out)
 $gp=@(Get-Process -Name Aniimo -ErrorAction SilentlyContinue)
 if($gp.Count -eq 1){
  $runArgs+=@('--pid',[string]$gp[0].Id)

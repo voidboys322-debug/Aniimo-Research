@@ -137,19 +137,20 @@ def main():
     env=UnityPy.load(str(storage_path))
     try:
         storage_tree=None
+        storage_ob=None
         for ob in objects(env):
             if typ(ob)!="MonoBehaviour": continue
             try: tree=ob.read_typetree()
             except Exception as e: errors.append({"stage":"STORAGE_READ","detail":repr(e)});continue
             script=pptr(tree.get("m_Script")) if isinstance(tree,dict) else None
             if script and script[1]==STORAGE_SCRIPT_ID and "serializationData" in tree:
-                storage_tree=tree;break
+                storage_tree=tree;storage_ob=ob;break
         if storage_tree is None: raise SystemExit("VEGETATION_STORAGE_MONOBEHAVIOUR_MISSING")
         refs=storage_tree["serializationData"].get("ReferencedUnityObjects",[]) or []
         em={}
-        # The StorageAsset's serialized Unity PPtr file IDs map to the three referenced CAB names.
-        for i,sf in enumerate(asset_files(env),1):
-            em[i]=str(getattr(sf,"name",""))
+        # PPtr file IDs are indices into the owning AssetFile's externals table.
+        for i,ext in enumerate(getattr(getattr(storage_ob,"assets_file",None),"externals",[]) or [],1):
+            em[i]=str(getattr(ext,"path",getattr(ext,"m_PathName",getattr(ext,"name",""))))
         for i,v in enumerate(refs):
             pr=pptr(v);fid,pid=pr if pr else (None,None)
             external=em.get(fid,"")
@@ -158,9 +159,12 @@ def main():
         # The Odin proto metadata supplies names; correlate by index to the referenced PPtr table.
         # read_typetree does not expose the Odin payload, so derive names from the storage tree's fields when possible.
         # Names are also recovered from the source asset's serialized binary using its UTF-16 name stream.
-        for name in re.findall(rb"EPrefab_[A-Za-z0-9_+-]{4,120}", bytes(storage_tree["serializationData"].get("SerializedBytes",[]))):
-            try: prefab_names.append(name.decode("ascii"))
-            except Exception: pass
+        encoded=storage_tree["serializationData"].get("SerializedBytes",[])
+        if isinstance(encoded,(bytes,bytearray,memoryview)): payload=bytes(encoded)
+        else: payload=bytes(encoded)
+        # The Odin Binary payload stores its strings as UTF-16LE; decode at the native character width.
+        decoded=payload.decode("utf-16le",errors="ignore")
+        prefab_names=re.findall(r"EPrefab_[A-Za-z0-9_+-]{4,120}",decoded)
     finally:
         del env
 
@@ -186,8 +190,11 @@ def main():
             for sf in afs:
                 ext=[str(getattr(x,"path",getattr(x,"m_PathName",getattr(x,"name","")))) for x in (getattr(sf,"externals",[]) or [])]
                 sf_rows.append({"assets_file":str(getattr(sf,"name","")),"object_count":len(getattr(sf,"objects",{}) or {}),"externals_count":len(ext),"external_paths":" | ".join(ext)})
+            digest=hashlib.sha256()
+            with path.open("rb") as hash_file:
+                for block in iter(lambda:hash_file.read(8*1024*1024),b""): digest.update(block)
             candidate_rows.append({
-                "bundle":filename,"bytes":path.stat().st_size,"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
+                "bundle":filename,"bytes":path.stat().st_size,"sha256":digest.hexdigest(),
                 "assets_file_count":len(afs),"object_count":len(obs),"object_types_json":json.dumps(dict(by_type),sort_keys=True),
                 "assets_files_json":json.dumps(sf_rows,ensure_ascii=False,separators=(",",":"))[:30000]
             })

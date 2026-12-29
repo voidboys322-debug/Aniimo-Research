@@ -1,0 +1,9 @@
+﻿bundle,path_id,type,name,container_paths,data_length,data_sha256,preview
+mexp_level_chunklevel_exyaml_0_f44011671e53db1a9ac23082064d5570.uab,-8048449935665445909,TextAsset,ReferenceList,Assets/Res_Export/Level/ChunkLevel/EntityLevel_BW_CountryOfTime/ReferenceList.yaml,158989,fc294dded390435735b17b8713a24af4d7ce26e5be13b5b8848397b7ead524e4,"LevelInfo:
+  SchemaVersion: 2
+  RawLevelName: Level_BW_CountryOfTime
+  EntityLevelPath: Assets/Res_Export/Level/ChunkLevel/EntityLevel_BW_CountryOfTime/Entit"
+mexp_level_chunklevel_exyaml_0_f44011671e53db1a9ac23082064d5570.uab,591658713502815445,TextAsset,ReferenceList,Assets/Res_Export/Level/ChunkLevel/EntityLevel_BW_GrabEggs/ReferenceList.yaml,40991,503f8cfd528c4e0302024f3b245f29e6c8f29ce793d4d4e18f80afb0443b8309,"LevelInfo:
+  SchemaVersion: 2
+  RawLevelName: Level_BW_GrabEggs
+  EntityLevelPath: Assets/Res_Export/Level/ChunkLevel/EntityLevel_BW_GrabEggs/EntityLevel_BW_"

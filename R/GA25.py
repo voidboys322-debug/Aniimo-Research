@@ -112,7 +112,7 @@ def main():
  groups={}
  for i,h in enumerate(sorted(hits,key=lambda x:(x["section"],x["slot_rva"]))):
   prev=groups.get(h["section"],[])
-  if prev and h["slot_rva"]-prev[-1]["slot_rva"]<=0x100:prev[-1]["members"].append(h)
+  if prev and h["slot_rva"]-prev[-1]["members"][-1]["slot_rva"]<=0x100:prev[-1]["members"].append(h)
   else:prev.append({"members":[h]})
   groups[h["section"]]=prev
  group_rows=[];context_rows=[];group_id=0

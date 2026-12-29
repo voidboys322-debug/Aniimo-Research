@@ -1,0 +1,1004 @@
+﻿cell,token,index,ptr,text,categories_text,xref_count,owner_count
+0x700efb0,0xa0014eab,42837,0x2b1ac57e1e0,foliageVoxelManager not found,manager;voxel_foliage,1,1
+0x700efb8,0xa000e7f3,29689,0x2b1ac4756e0,VoxelFoliageInfo is null,manager;voxel_foliage,1,1
+0x6ff25d8,0xa0005e65,12082,0x2b1ac2dee60,FoliageVoxelManager: missing component or empty voxel data.,manager;voxel_foliage,1,1
+0x6ff2588,0xa00111c1,35040,0x2b1ac4fb310,_FoliageVoxel_GrassParticlesPerVoxel,voxel_foliage;grass_params;grass,1,1
+0x6ff2590,0xa00111bf,35039,0x2b1ac4fb380,_FoliageVoxel_FlowerParticlesPerVoxel,voxel_foliage;grass_params,1,1
+0x6ff2610,0xa00111c5,35042,0x2b1ac4fe230,_FoliageVoxel_VoxelCount,voxel_foliage;grass_params,1,1
+0x700efd8,0xa00007f3,1017,0x2b1aa243d80,$Eff_Parmon_10045_VoxelFoliage.prefab not found,voxel_foliage,1,1
+0x7069f30,0xa00029fd,5374,0x2b1ac2415b0,Assets/Res/XParticle/FoliageVoxel/Output_Grass_0_0_FoliageVoxelParticles_0_0.shader,voxel_foliage;grass,0,0
+0x706a9a0,0xa00029ff,5375,0x2b1ac2414e0,Assets/Res/XParticle/FoliageVoxel/Output_Grass_0_0_FoliageVoxelParticles_0_0_MB.shader,voxel_foliage;grass,0,0
+0x700f5c0,0xa000e687,29507,0x2b1ac473ea0,VegetationNew Render Error: Argument Buffer is Null,vegetation_compute;vegetation,1,1
+0x700f928,0xa000b7ab,23509,0x2b1ac3c0000,Shaders/Modules/Vegetation/New/VegetationUtil.compute is null,vegetation_compute;vegetation,1,1
+0x6ff2618,0xa00111c3,35041,0x2b1ac4fe280,_FoliageVoxel_VoxelBuffer,voxel_foliage,1,1
+0x700ef68,0xa00007f1,1016,0x2b1aa244f50,$Eff_Parmon_10045_VoxelFoliage.prefab,voxel_foliage,1,1
+0x7016760,0xa0019341,51616,0x2b1ac656d70,voxelFoliageInterval,voxel_foliage,2,1
+0x7069800,0xa00029fb,5373,0x2b1ac241680,Assets/Res/XParticle/FoliageVoxel/Output_Flower_0_1_FoliageVoxelParticles_1_0.shader,voxel_foliage,0,0
+0x6ff2068,0xa0012f35,38810,0x2b1ac548e10,_VoxelBurst_VoxelCount,grass_params,1,1
+0x6ff2520,0xa00105b9,33500,0x2b1ac4e4e00,_Blossom_GrowRange,grow_params,2,1
+0x6ff2558,0xa00105b7,33499,0x2b1ac4e36e0,_Blossom_GrowGroupCount,grow_params,6,3
+0x6ff2570,0xa0011537,35483,0x2b1ac50abc0,_GrowGroupCount,grow_params,6,3
+0x6ff2578,0xa0011535,35482,0x2b1ac50ac00,_GrowDensity,grow_params,2,1
+0x6ff2580,0xa0011543,35489,0x2b1ac4f72a0,_GrowRange,grow_params,2,1
+0x70150f8,0xa000e663,29489,0x2b1ac46f780,VegetationData,vegetation_data;vegetation,1,1
+0x703e280,0xa0019a83,52545,0x2b1ac6797d0,{0}_VegetationDatas.asset,vegetation_data;vegetation,1,1
+0x703e290,0xa0007b71,15800,0x2b1ac3283c0,Level/{0}/VegetationData/,vegetation_data;vegetation,2,2
+0x70697a8,0xa000137f,2495,0x2b1ac1f7e60,/VegetationData_Mobile/,vegetation_data;vegetation,1,1
+0x70697b8,0xa000137d,2494,0x2b1ac1f6ac0,/VegetationData/,vegetation_data;vegetation,2,2
+0x6ff1c30,0xa000e661,29488,0x2b1ac46f7c0,VegetationCullCB,vegetation_compute;vegetation,0,0
+0x700f538,0xa000e66f,29495,0x2b1ac4716c0,VegetationNew ArgOffsetBuffer,vegetation_compute;vegetation,0,0
+0x700f540,0xa000e66d,29494,0x2b1ac471720,VegetationNew ArgCountBuffer,vegetation_compute;vegetation,0,0
+0x700f550,0xa000e66b,29493,0x2b1ac470370,VegetationNew ArgBuffer,vegetation_compute;vegetation,0,0
+0x700f5a8,0xa000e675,29498,0x2b1ac46f6c0,VegetationNew Draw,vegetation_compute;vegetation,1,1
+0x700f5c8,0xa000e685,29506,0x2b1ac473f30,VegetationNew Render Error: Argument Buffer is InValid,vegetation_compute;vegetation,1,1
+0x700f608,0xa000e67f,29503,0x2b1ac471420,VegetationNew PerCameraCull,vegetation_compute;vegetation,1,1
+0x700f6b0,0xa000e689,29508,0x2b1ac4713c0,VegetationNew.TypeMaskBuffer,vegetation_compute;vegetation,0,0
+0x700f710,0xa000e677,29499,0x2b1ac4715a0,VegetationNew DynamicBuffer,vegetation_compute;vegetation,0,0
+0x700f728,0xa000e67d,29502,0x2b1ac471480,VegetationNew InstanceBuffer All,vegetation_compute;vegetation,0,0
+0x700f730,0xa000e669,29492,0x2b1ac4703c0,VegetationNew AABB All,vegetation_compute;vegetation,0,0
+0x700f7a0,0xa000e673,29497,0x2b1ac471600,VegetationNew ChunkVisibility,vegetation_compute;vegetation,0,0
+0x700f7a8,0xa000e671,29496,0x2b1ac471660,VegetationNew ChunkTreeIndexGPU,vegetation_compute;vegetation,0,0
+0x7011e90,0xa000e67b,29501,0x2b1ac4714e0,VegetationNew InstanceBuffer,vegetation_compute;vegetation,0,0
+0x7012910,0xa000e683,29505,0x2b1ac439220,"VegetationNew PrepareCullPlaneVsm: sliceCount {0} > k_MaxCullSliceCount {1} (dynamic={2}, static={3}); clamping dynamic.",vegetation_compute;vegetation,1,1
+0x7012940,0xa000e681,29504,0x2b1ac43e900,"VegetationNew PrepareCullPlane: sliceCount {0} > k_MaxCullSliceCount {1} (dynamic={2}, static={3}); clamping dynamic/static.",vegetation_compute;vegetation,1,1
+0x7012c18,0xa000e679,29500,0x2b1ac471540,VegetationNew IndirectArgsTemplate,vegetation_compute;vegetation,0,0
+0x6fcded8,0xa000596f,11447,0x2b1ac2d4ab0,"FM context rebuildfail, reason: source parmonCtx is null",,1,1
+0x6fffdc8,0xa000265f,4911,0x2b1ac2266e0,Assets/Res/Common/Vegetation/GrassDecalProxy/M_EV_GrassVTDecal.mat,grass;vegetation,2,2
+0x70155c8,0xa000e655,29482,0x2b1ac4672a0,Vegetation: Grass Cull Distance - {0},grass;vegetation,2,2
+0x6fcd950,0xa0017baf,48599,0x2b1ac627c80,playHighGrassSoundEvent,grass,3,3
+0x6fcd960,0xa0018943,50337,0x2b1ac63f1e0,stopHighGrassSoundEvent,grass,2,2
+0x6ffa978,0xa0006c49,13860,0x2b1ac305e40,HeightCapture.RestoreHomeGrass,grass,1,1
+0x6ffa9e0,0xa0006c47,13859,0x2b1ac305ea0,HeightCapture.ExcludeHomeGrass,grass,1,1
+0x700eee0,0xa00007fd,1022,0x2b1aa244e00,$Eff_Voxel_Fire_HighGrass_Merge.prefab,grass,1,1
+0x700ef00,0xa00007fb,1021,0x2b1aa23b2a0,$Eff_Voxel_Fire_HighGrass.prefab,grass,1,1
+0x700f048,0xa00007f9,1020,0x2b1aa244e70,$Eff_Voxel_Fire_CommonGrass_Merge.prefab,grass,1,1
+0x700f058,0xa00007f7,1019,0x2b1aa23b300,$Eff_Voxel_Fire_CommonGrass.prefab,grass,1,1
+0x70111d8,0xa001523f,43295,0x2b1ac5a1400,grassGround,grass,1,1
+0x70111f0,0xa0014421,41488,0x2b1ac579fc0,customGrass,grass,1,1
+0x7011268,0xa00069fb,13565,0x2b1ac300ed0,Grass,grass,3,3
+0x70112c0,0xa0015237,43291,0x2b1ac5921e0,grass,grass,2,2
+0x7011358,0xa0005ea5,12114,0x2b1ac2e23c0,FootStep_Grass,grass,1,1
+0x70113b0,0xa0017b7d,48574,0x2b1ac628d00,plant_grass,grass,1,1
+0x70113c0,0xa0015241,43296,0x2b1ac5a13c0,grassGrowFlower,grass,1,1
+0x7016670,0xa0015d71,44728,0x2b1ac5cf410,invalid arguments to FunPlus.WorldX.Voxel.GrassGrowFlowerEffectManager constructor!,grass,1,1
+0x70166b8,0xa0015d6f,44727,0x2b1ac5c9420,invalid arguments to FunPlus.WorldX.Voxel.GrassEffectManager constructor!,grass,1,1
+0x7016700,0xa001523b,43293,0x2b1ac5a1480,grassDuration,grass,2,1
+0x7016e08,0xa0011653,35625,0x2b1ac508410,_HomeGrassHeightCapture,grass,1,1
+0x7016e20,0xa0011655,35626,0x2b1ac5083c0,_HomeGrassHeightCullParams,grass,1,1
+0x7017d48,0xa000add3,22249,0x2b1ac3c4a00,SegmentGrass,grass,1,1
+0x7043ec8,0xa0011659,35628,0x2b1ac50ca80,_HomeGrass_Mask,grass,0,0
+0x7043ed0,0xa0011657,35627,0x2b1ac50cac0,_HomeGrass_Enable,grass,0,0
+0x7043fb8,0xa001162f,35607,0x2b1ac50cdc0,_HitGrassMap,grass,1,1
+0x7045948,0xa0010cbd,34398,0x2b1ac4e8930,_ECSBurntGrassPluginModel_BurntRoughness,grass,1,1
+0x7045950,0xa0010cbb,34397,0x2b1ac4e89a0,_ECSBurntGrassPluginModel_BurntColor,grass,1,1
+0x70459a8,0xa0010cc5,34402,0x2b1ac4e8850,_ECSBurntGrassPluginModel_PivotSample,grass,1,1
+0x70459b0,0xa0010cc3,34401,0x2b1ac4f4f60,_ECSBurntGrassPluginModel_Mask,grass,0,0
+0x70459b8,0xa0010cc1,34400,0x2b1ac4e88c0,_ECSBurntGrassPluginModel_GradientRange,grass,1,1
+0x70459c0,0xa0010cbf,34399,0x2b1ac4e6000,_ECSBurntGrassPluginModel_Enable,grass,0,0
+0x704cac0,0xa000ddd7,28395,0x2b1ac455ba0,USE_PM_ECSBURNTGRASSPLUGINMODEL,grass,0,0
+0x704cc50,0xa000ddf5,28410,0x2b1ac4566c0,USE_PM_HOMEGRASS,grass,0,0
+0x7057980,0xa0008291,16712,0x2b1ac341cc0,MM_MB_EV_HomeGrass,grass,1,1
+0x7057998,0xa000828b,16709,0x2b1ac340280,MM_MB_EV_Grass_Billboard,grass,1,1
+0x70579a0,0xa0008289,16708,0x2b1ac341d40,MM_MB_EV_Grass,grass,1,1
+0x7057d60,0xa00081b5,16602,0x2b1ac33f7c0,MM_Grass_Billboard,grass,1,1
+0x7057d68,0xa00081b3,16601,0x2b1ac337090,MM_Grass,grass,1,1
+0x7058178,0xa0008055,16426,0x2b1ac33c040,MB_ROGUE_Grass,grass,0,0
+0x7058370,0xa0007fd7,16363,0x2b1ac33ca00,MB_EV_Grass,grass,0,0
+0x70583d0,0xa0007fdf,16367,0x2b1ac33c980,MB_EV_HomeGrass,grass,0,0
+0x70583e8,0xa0007fd9,16364,0x2b1ac33b320,MB_EV_Grass_Billboard,grass,0,0
+0x705aa80,0xa0006dbf,14047,0x2b1ac306960,HomeGrass,grass,1,1
+0x705b188,0xa00069fd,13566,0x2b1ac2fd640,Grass_Billboard,grass,0,0
+0x705ea28,0xa000501d,10254,0x2b1ac2aaaa0,ECSBurntGrassPluginModel,grass,1,1
+0x70671c8,0xa00028a1,5200,0x2b1ac22f1b0,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Grass.shader,grass,0,0
+0x7068400,0xa00027e5,5106,0x2b1ac236be0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_Grass.shader,grass,0,0
+0x7068458,0xa0002919,5260,0x2b1ac23ee60,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_Grass.shader,grass,0,0
+0x7068aa0,0xa00028a3,5201,0x2b1ac23bbb0,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Grass_Billboard.shader,grass,0,0
+0x7069ef0,0xa0002771,5048,0x2b1ac233280,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Grass.shader,grass,0,0
+0x706a290,0xa0002773,5049,0x2b1ac234b00,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Grass_Billboard.shader,grass,0,0
+0x706a800,0xa00028a9,5204,0x2b1ac23a780,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_HomeGrass.shader,grass,0,0
+0x706aa70,0xa00029f9,5372,0x2b1ac238540,Assets/Res/XParticle/FlowerDanceTrail/Output_Grass_FlowerDanceTrails_01_0_0.shader,grass,0,0
+0x706ac20,0xa0002777,5051,0x2b1ac233140,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_HomeGrass.shader,grass,0,0
+0x708b4e8,0xa0015239,43292,0x2b1ac591a20,grassCullDistanceScale={0:F3},grass,1,1
+0x708b4f8,0xa000f2b3,31065,0x2b1ac4980a0,XRenderGrassCullDistance,grass,1,1
+0x70b72b0,0xa0015aa5,44370,0x2b1ac5bfa80,invalid arguments to FunPlus.WorldX.Home.HomelandManager.AcquireCullMapGrass!,grass,1,1
+0x70b76e0,0xa00020a9,4180,0x2b1ac21a7d0,AcquireCullMapGrass,grass,1,1
+0x70b7a00,0xa000da11,27912,0x2b1ac4430c0,TryCompleteHomeGrassInitialization,grass,1,1
+0x70c35d8,0xa0003b61,7600,0x2b1ac26b2d0,ChangeGrassCullDistance,grass,1,1
+0x70e8958,0xa0015243,43297,0x2b1ac5919c0,grassGrowFlowerEffectManager,grass,2,1
+0x70e8a18,0xa001523d,43294,0x2b1ac5a1440,grassEffectManager,grass,2,1
+0x70e8b98,0xa00153a5,43474,0x2b1ac5a0500,highGrassFireEffectManager,grass,2,1
+0x6fafe90,0xa000e643,29473,0x2b1ac470640,Vegetation Impostor Mesh,vegetation,1,1
+0x6fb0108,0xa0002a39,5404,0x2b1ac229a80,Assets/Res_Export/Environment/Vegetation/VirtualImpostorDatabase/VirtualImpostorDatabasePC.asset,vegetation,1,1
+0x6fb0110,0xa0002a37,5403,0x2b1ac21e870,Assets/Res_Export/Environment/Vegetation/VirtualImpostorDatabase/VirtualImpostorDatabaseMobile.asset,vegetation,1,1
+0x6fd0e88,0xa000b661,23344,0x2b1ac3d0e00,SetVegetationStorageLodDistance Exception: ,vegetation,1,1
+0x6ff1c18,0xa000e65f,29487,0x2b1ac470410,VegetationCopyBufferCB,vegetation,0,0
+0x6ff8630,0xa0016d49,46756,0x2b1ac605d40,m_EnableVegetation,vegetation,1,1
+0x6ffa960,0xa000e65b,29485,0x2b1ac46f800,VegetationBake,vegetation,0,0
+0x7009728,0xa000b65d,23342,0x2b1ac3d9140,SetVegetationShow,vegetation,1,1
+0x700c350,0xa000b65f,23343,0x2b1ac3dbe40,SetVegetationStorageLodDistance,vegetation,1,1
+0x700c3f0,0xa000684f,13351,0x2b1ac2f7240,GetVegetationStorageLodDistance,vegetation,1,1
+0x700e210,0xa00185ff,49919,0x2b1ac63ba40,showVegetationMode,vegetation,2,1
+0x700f0d8,0xa000e65d,29486,0x2b1ac470460,VegetationCollisionRoot,vegetation,1,1
+0x700f5e8,0xa000e645,29474,0x2b1ac465000,Vegetation Instance Data Grow: {0:F2}K -> {1:F2}K,vegetation,1,1
+0x700f850,0xa0012e95,38730,0x2b1ac5435a0,_VegetationVisibility,vegetation,1,1
+0x700f8d0,0xa000e665,29490,0x2b1ac46f740,VegetationIndex,vegetation,1,1
+0x700f960,0xa000e2f7,29051,0x2b1ac468de0,UpdateDyeingForCertainVegetation,vegetation,1,1
+0x70129a0,0xa0008a51,17704,0x2b1ac3548a0,NewVegetation: FinishUpdateCPU,vegetation,0,0
+0x70129b0,0xa0008a55,17706,0x2b1ac3547e0,NewVegetation: WaitCullJobs,vegetation,0,0
+0x7012b68,0xa000e647,29475,0x2b1ac4705f0,Vegetation LodClusterInfo,vegetation,0,0
+0x7012b88,0xa000e649,29476,0x2b1ac46f840,Vegetation LodInfo,vegetation,0,0
+0x7012b90,0xa000e651,29480,0x2b1ac470500,Vegetation TypeInfo,vegetation,0,0
+0x7012bc8,0xa000e641,29472,0x2b1ac470690,Vegetation ClusterList,vegetation,0,0
+0x7012d28,0xa000e64d,29478,0x2b1ac472f80,Vegetation SubmeshCount mismatch: {0} {1}!={2},vegetation,1,1
+0x7015138,0xa000e63f,29471,0x2b1ac46c930,Vegetation,vegetation,3,3
+0x7015458,0xa0004f37,10139,0x2b1ac2a4370,DrawVegetationShadow,vegetation,0,0
+0x70154d8,0xa0012e89,38724,0x2b1ac5436e0,_VegetationBoundsMax,vegetation,2,2
+0x70154f0,0xa0012e8b,38725,0x2b1ac543690,_VegetationBoundsMin,vegetation,2,2
+0x7015508,0xa0008a53,17705,0x2b1ac354840,NewVegetation: ScheduleCullJobs,vegetation,0,0
+0x7015510,0xa000e64b,29477,0x2b1ac4705a0,Vegetation SetRenderTarget,vegetation,1,1
+0x7015528,0xa0004f35,10138,0x2b1ac2a8a00,DrawVegetation,vegetation,0,0
+0x7015538,0xa000a52b,21141,0x2b1ac3a5000,RenderPassModuleVegetation.BeginAssemble,vegetation,0,0
+0x7015548,0xa000e653,29481,0x2b1ac4704b0,Vegetation.Color.RT,vegetation,1,1
+0x70155b0,0xa000e667,29491,0x2b1ac46f700,VegetationManager,vegetation,0,0
+0x70155b8,0xa000e659,29484,0x2b1ac4671c0,Vegetation: Tree  Cull Distance - {0},vegetation,2,2
+0x70155c0,0xa000e657,29483,0x2b1ac467230,Vegetation: Impostor  Cull Distance - {0},vegetation,2,2
+0x7017888,0xa000e68f,29511,0x2b1ac46dd20,"VegetationSystemComponent Recreated, please use existed one on: ",vegetation,1,1
+0x703ec70,0xa0012e8f,38727,0x2b1ac5435f0,_VegetationScale_Mask,vegetation,0,0
+0x703ec78,0xa0012e8d,38726,0x2b1ac543640,_VegetationScale_Enable,vegetation,0,0
+0x703ede0,0xa0012e93,38729,0x2b1ac547a20,_VegetationScale_MaximumScale,vegetation,1,1
+0x703ede8,0xa0012e91,38728,0x2b1ac5460e0,_VegetationScale_MaximumEffectiveDistance,vegetation,1,1
+0x704b110,0xa000e68d,29510,0x2b1ac46f640,VegetationStorage,vegetation,0,0
+0x704b120,0xa000e68b,29509,0x2b1ac46f680,VegetationScale,vegetation,1,1
+0x704c948,0xa000de37,28443,0x2b1ac4576e0,USE_PM_VEGETATIONSCALE,vegetation,0,0
+0x7063d70,0xa000265d,4910,0x2b1ac22dc60,Assets/Res/Common/Vegetation/,vegetation,1,1
+0x7068970,0xa00093df,18927,0x2b1ac31d200,Packages/com.funplus.xrender/Editor/Modules/Vegetation/Brush/InstanceBrush/DensityMapBrush/BrushPreview.shader,vegetation,0,0
+0x7069fd0,0xa00094a7,19027,0x2b1ac3792a0,Packages/com.funplus.xrender/Shaders/Modules/Vegetation/Debug/VegetationChunkTreeVisibility.shader,vegetation,0,0
+0x706a0f0,0xa00094a9,19028,0x2b1ac37ab60,Packages/com.funplus.xrender/Shaders/Modules/Vegetation/New/DebugCustomCullMapBlend.shader,vegetation,0,0
+0x708b2b8,0xa0019263,51505,0x2b1ac64c780,vegetationDensityScale={0:F3},vegetation,1,1
+0x708b2c8,0xa000f2cf,31079,0x2b1ac49edc0,XRenderVegetationDensity,vegetation,1,1
+0x708b6d8,0xa000f2c1,31072,0x2b1ac484b40,XRenderRuntime.Vegetation.SetVegetationShow failed: VegetationSystem is not ready.,vegetation,2,2
+0x708b6e8,0xa000f2c3,31073,0x2b1ac463680,XRenderRuntime.Vegetation.SetVegetationShow failed: dynamic resources are not ready.,vegetation,2,2
+0x70eb408,0xa000b663,23345,0x2b1ac3daa00,SetVegetationVisible,vegetation,1,1
+0x71012e8,0xa000e64f,29479,0x2b1ac470550,Vegetation Triangle Count,vegetation,6,3
+0x6fa8808,0xa00050c9,10340,0x2b1ac2a6240,E_P_Parmon,,1,1
+0x6fa9500,0xa000d00d,26630,0x2b1ac420d80,Texture2DArray grow copy failed: ,,1,1
+0x6fa9528,0xa000fefd,32638,0x2b1ac4ce320,[XParticles] Failed to grow batch slot capacity {0}->{1}: {2},,1,1
+0x6fa9b10,0xa0005d0f,11911,0x2b1ac2e0d70,FireFlower_Disslove,,2,2
+0x6fb3290,0xa0011ea9,36692,0x2b1ac5174e0,_Parmon_,,2,2
+0x6fb3650,0xa0014061,41008,0x2b1ac56f0c0,clientUtils.onVoxelSceneChanged,,1,1
+0x6fb3728,0xa000e7f1,29688,0x2b1ac477c00,VoxelEffectRoot,,1,1
+0x6fb5aa8,0xa000aee3,22385,0x2b1ac3c8790,Set Before DeferredLighting/Punctual/BinShadow: {LIGHT_PASS_Foliage},,1,1
+0x6fb5b50,0xa000aec7,22371,0x2b1ac3c0780,Set Before DeferredLighting/Punctual/Bin3_8: {LIGHT_PASS_Foliage},,1,1
+0x6fb5b58,0xa000aeb9,22364,0x2b1ac3c0a00,Set Before DeferredLighting/Punctual/Bin1_2: {LIGHT_PASS_Foliage},,1,1
+0x6fb5b88,0xa000aed5,22378,0x2b1ac3c8b00,Set Before DeferredLighting/Punctual/Bin9plus: {LIGHT_PASS_Foliage},,1,1
+0x6fb5be8,0xa0004acd,9574,0x2b1ac29ed80,DeferredLighting/Punctual/Bin9plus: {LIGHT_PASS_Foliage},,1,1
+0x6fb5c20,0xa0004adb,9581,0x2b1ac29eb40,DeferredLighting/Punctual/BinShadow: {LIGHT_PASS_Foliage},,1,1
+0x6fb5c38,0xa0004ab1,9560,0x2b1ac2972d0,DeferredLighting/Punctual/Bin1_2: {LIGHT_PASS_Foliage},,1,1
+0x6fb5cb0,0xa0004abf,9567,0x2b1ac297000,DeferredLighting/Punctual/Bin3_8: {LIGHT_PASS_Foliage},,1,1
+0x6fb5cc8,0xa0004a83,9537,0x2b1ac297750,DeferredLighting/Area/FullScreen: {LIGHT_PASS_Foliage},,1,1
+0x6fb5d00,0xa0004a91,9544,0x2b1ac28e380,DeferredLighting/Area/Tile: {LIGHT_PASS_Foliage},,1,1
+0x6fb5d90,0xa0004ae9,9588,0x2b1ac29e900,DeferredLighting/Punctual/FullScreen: {LIGHT_PASS_Foliage},,1,1
+0x6fb5d98,0xa0004a9f,9551,0x2b1ac28e200,DeferredLighting/Main: {LIGHT_PASS_Foliage},,1,1
+0x6fb8370,0xa0012069,36916,0x2b1ac51e780,_RW_SceneRepresentLightingVoxelThreadCountX,,2,1
+0x6fb83a0,0xa00124cf,37479,0x2b1ac51f070,_SceneRepresentVoxelDebugShowMipmapID,,1,1
+0x6fb83a8,0xa0012067,36915,0x2b1ac51e800,_RW_SceneRepresentLightingVoxelIndirectArgs,,1,1
+0x6fb84b0,0xa0012065,36914,0x2b1ac51e880,_RW_MarkUsedRadianceProbesByVoxelPassThreadCountX,,1,1
+0x6fb85d8,0xa000d931,27800,0x2b1ac444140,TraceFromProbesVoxelOctree,,1,1
+0x6fb86a0,0xa000ecb3,30297,0x2b1ac487980,XGI.RadianceCache.HashGrid.TraceVoxel.IndirectArgs,,1,1
+0x6fb86a8,0xa000ecb5,30298,0x2b1ac487900,XGI.RadianceCache.HashGrid.TraceVoxel.ThreadCountX,,1,1
+0x6fb8788,0xa000ed41,30368,0x2b1ac488870,XGI.ScreenProbe.Trace.Voxel.CompactTraceTexel.DataBuffer,,1,1
+0x6fb8c70,0xa000ed1b,30349,0x2b1ac4899a0,XGI.SceneRepresent.VoxelOccupy.Build,,1,1
+0x6fb8c98,0xa000ecdf,30319,0x2b1ac4852a0,XGI.SceneRepresent.GenMip.Voxel.Pass,,1,1
+0x6fb8ce8,0xa000ed13,30345,0x2b1ac487600,XGI.SceneRepresent.VoxelBuffer.Lighting.Debug,,2,2
+0x6fb8cf0,0xa000ece9,30324,0x2b1ac486a80,XGI.SceneRepresent.Update.Voxel,,0,0
+0x6fb8cf8,0xa000ed1f,30351,0x2b1ac4868a0,XGI.SceneRepresent.Voxelize,,1,1
+0x6fb8d00,0xa000ecf5,30330,0x2b1ac489f50,XGI.SceneRepresent.Voxel.FrustumPlanes,,1,1
+0x6fb8d08,0xa000ed03,30337,0x2b1ac489d20,XGI.SceneRepresent.VoxelBuffer.Data,,2,2
+0x6fb8d10,0xa000ed11,30344,0x2b1ac489a80,XGI.SceneRepresent.VoxelBuffer.Lighting,,2,2
+0x6fb8d20,0xa000ed05,30338,0x2b1ac489cb0,XGI.SceneRepresent.VoxelBuffer.Data.Debug,,2,2
+0x6fb8d48,0xa000ed0f,30343,0x2b1ac489af0,XGI.SceneRepresent.VoxelBuffer.ForMip,,2,2
+0x6fb8d50,0xa000eceb,30325,0x2b1ac485150,XGI.SceneRepresent.Update.Voxel.Pass,,1,1
+0x6fb8d80,0xa000ece3,30321,0x2b1ac487700,XGI.SceneRepresent.Lighting.Voxel.IndirectArgs,,1,1
+0x6fb8d88,0xa000ece5,30322,0x2b1ac488ab0,XGI.SceneRepresent.Lighting.Voxel.IndirectArgs.GroupCountX,,1,1
+0x6fb8d90,0xa000ece1,30320,0x2b1ac485230,XGI.SceneRepresent.Lighting.Voxel.GenArgs,,1,1
+0x6fb8da0,0xa000ecfd,30334,0x2b1ac486960,XGI.SceneRepresent.VoxelBuffer,,4,4
+0x6fb8da8,0xa000ecff,30335,0x2b1ac489e00,XGI.SceneRepresent.VoxelBuffer.Count,,2,2
+0x6fb8db0,0xa000ece7,30323,0x2b1ac4851c0,XGI.SceneRepresent.Lighting.Voxel.Pass,,1,1
+0x6fb8de0,0xa000ed0d,30342,0x2b1ac489b60,XGI.SceneRepresent.VoxelBuffer.DebugArgs,,1,1
+0x6fb8e00,0xa000ecdd,30318,0x2b1ac485310,XGI.SceneRepresent.Debug.Voxel.Pass,,1,1
+0x6fb8e28,0xa000ecdb,30317,0x2b1ac486ae0,XGI.SceneRepresent.Debug.Voxel,,0,0
+0x6fb8e38,0xa000ecf3,30329,0x2b1ac486a20,XGI.SceneRepresent.Voxel.Debug,,1,1
+0x6fb91c0,0xa00084cf,16999,0x2b1ac346be0,MarkRadianceProbes.Voxel,,1,1
+0x6fb9580,0xa000acfd,22142,0x2b1ac3c2ba0,ScreenProbe.Trace.Voxel.Pass,,1,1
+0x6fb9598,0xa000eda7,30419,0x2b1ac486360,XGI.TranslucencyVolume.Trace.Voxel,,1,1
+0x6fb95d0,0xa000eda9,30420,0x2b1ac489230,XGI.TranslucencyVolume.Trace.VoxelOctree,,1,1
+0x6fb96b0,0xa000acff,22143,0x2b1ac3c2b40,ScreenProbe.Trace.VoxelOctree.Pass,,1,1
+0x6fbb3d8,0xa000971b,19341,0x2b1ac36f270,ParmonAfk,,1,1
+0x6fbd220,0xa00130e3,39025,0x2b1ac54cbd0,_XGIRadianceCacheClipMapTraceVoxelPass_ProbeTraceData,,1,1
+0x6fbd228,0xa00130e7,39027,0x2b1ac54cb40,_XGIRadianceCacheClipMapTraceVoxelPass_ProbeTraceTileData,,1,1
+0x6fbd230,0xa00130e5,39026,0x2b1ac525500,_XGIRadianceCacheClipMapTraceVoxelPass_ProbeTraceTileAllocator,,1,1
+0x6fbd238,0xa00120d5,36970,0x2b1ac523d10,_RW_XGIRadianceCacheClipMapTraceVoxelPass_RadianceProbeAtlasTexture,,1,1
+0x6fbd290,0xa00120d3,36969,0x2b1ac4d6000,_RW_XGIRadianceCacheClipMapTraceVoxelPass_DepthProbeAtlasTexture,,1,1
+0x6fbd520,0xa000ed1d,30350,0x2b1ac486900,XGI.SceneRepresent.VoxelOctree,,1,1
+0x6fbd528,0xa000ecfb,30333,0x2b1ac489e70,XGI.SceneRepresent.Voxel.lightBuffer.Debug,,1,1
+0x6fbd530,0xa000ed19,30348,0x2b1ac489a10,XGI.SceneRepresent.VoxelBuffer.clear,,1,1
+0x6fbd538,0xa000ed01,30336,0x2b1ac489d90,XGI.SceneRepresent.VoxelBuffer.Count.clear,,1,1
+0x6fbd540,0xa000ed09,30340,0x2b1ac489c40,XGI.SceneRepresent.VoxelBuffer.Data.clear,,1,1
+0x6fbd548,0xa000ecef,30327,0x2b1ac485070,XGI.SceneRepresent.Voxel.DataBuffer,,1,1
+0x6fbd550,0xa000ecf9,30332,0x2b1ac489ee0,XGI.SceneRepresent.Voxel.lightBuffer,,1,1
+0x6fbd558,0xa000ed0b,30341,0x2b1ac489bd0,XGI.SceneRepresent.VoxelBuffer.Debug,,2,2
+0x6fbd560,0xa000ecf1,30328,0x2b1ac485000,XGI.SceneRepresent.Voxel.DataBuffer.Debug,,1,1
+0x6fbd568,0xa000ecf7,30331,0x2b1ac4869c0,XGI.SceneRepresent.Voxel.Occupy,,8,6
+0x6fbd588,0xa000ed17,30347,0x2b1ac487580,XGI.SceneRepresent.VoxelBuffer.Lighting.clear,,1,1
+0x6fbd590,0xa000ec5d,30254,0x2b1ac485930,XGI SceneRepresent VoxelBuffer Debug clear,,1,1
+0x6fbd598,0xa000ed07,30339,0x2b1ac487680,XGI.SceneRepresent.VoxelBuffer.Data.Debug.clear,,1,1
+0x6fbd5a0,0xa000ed15,30346,0x2b1ac488a20,XGI.SceneRepresent.VoxelBuffer.Lighting.Debug.clear,,1,1
+0x6fbd608,0xa000eced,30326,0x2b1ac4850e0,XGI.SceneRepresent.Voxel.CountBuffer,,1,1
+0x6fbf770,0xa000a407,20995,0x2b1ac3a8bd0,Reinitialized Parmon state machine failed to enter Idle.,,1,1
+0x6fbfbc8,0xa001311d,39054,0x2b1ac54eae0,_XGISceneRepresentUpdateVoxelCB,,2,2
+0x6fbfbd8,0xa0013117,39051,0x2b1ac54c510,_XGISceneRepresentUpdateVoxelBuffer_VoxelBufferCount,,1,1
+0x6fbfbe0,0xa0013119,39052,0x2b1ac54c480,_XGISceneRepresentUpdateVoxelBuffer_VoxelBufferData,,1,1
+0x6fbfbe8,0xa0013115,39050,0x2b1ac54db80,_XGISceneRepresentUpdateVoxelBuffer_VoxelBuffer,,1,1
+0x6fbfbf0,0xa001311f,39055,0x2b1ac54a8c0,_XGISceneRepresentVoxelGenMipPassCB,,2,2
+0x6fbfc28,0xa00120e7,36979,0x2b1ac51e000,_RW_XGISceneRepresentVoxelGenMipPass_VoxelBuffer,,2,2
+0x6fbfc48,0xa0013111,39048,0x2b1ac54c5a0,_XGISceneRepresentTraceVoxelBuffer_VoxelBufferLighting,,1,1
+0x6fbfc58,0xa00024a9,4692,0x2b1ac1e47e0,"Apply ParamTable field o_XGISceneRepresentLightingVoxelBuffer_VoxelBufferLighting exception!, it's invalid and should not skip.",,2,2
+0x6fbfc68,0xa00024ab,4693,0x2b1aa23f720,"Apply ParamTable field o_XGISceneRepresentLightingVoxelBuffer_VoxelBufferLightingDebug exception!, it's invalid and should not skip.",,2,2
+0x6fbfc78,0xa0013113,39049,0x2b1ac525320,_XGISceneRepresentUpdateVoxelBufferDebug_VoxelBufferDataDebug,,2,2
+0x6fbfc90,0xa001310f,39047,0x2b1ac54dc00,_XGISceneRepresentTraceVoxelBuffer_VoxelBuffer,,1,1
+0x6fbfc98,0xa001311b,39053,0x2b1ac54c3f0,_XGISceneRepresentUpdateVoxelBuffer_VoxelBufferOccupy,,2,2
+0x6fbfcf0,0xa001310b,39045,0x2b1ac5253c0,_XGISceneRepresentLightingVoxelBuffer_VoxelBufferLightingDebug,,1,1
+0x6fbfcf8,0xa0013103,39041,0x2b1ac54dc80,_XGISceneRepresentLightingVoxelBuffer_VoxelBuffer,,1,1
+0x6fbfd00,0xa001310d,39046,0x2b1ac54c630,_XGISceneRepresentLightingVoxelBuffer_VoxelBufferOccupy,,1,1
+0x6fbfd18,0xa0013105,39042,0x2b1ac54c7e0,_XGISceneRepresentLightingVoxelBuffer_VoxelBufferCount,,1,1
+0x6fbfd20,0xa0013107,39043,0x2b1ac54c750,_XGISceneRepresentLightingVoxelBuffer_VoxelBufferData,,1,1
+0x6fbfd28,0xa0013109,39044,0x2b1ac54c6c0,_XGISceneRepresentLightingVoxelBuffer_VoxelBufferLighting,,1,1
+0x6fc1040,0xa0011305,35202,0x2b1ac5025a0,_GIVoxelLightInstanceData1,,1,1
+0x6fc1048,0xa0011307,35203,0x2b1ac502550,_GIVoxelLightInstanceData2,,1,1
+0x6fc10d0,0xa000f27d,31038,0x2b1ac49dc60,XRender/Environment/EV_VoxelGI,,1,1
+0x6fc10d8,0xa001321f,39183,0x2b1ac54f6c0,_XGITranslucencyVolumeTraceVoxelPass_GBufferProperty,,1,1
+0x6fc10e0,0xa0013221,39184,0x2b1ac54f630,_XGITranslucencyVolumeTraceVoxelPass_GBufferStencil,,1,1
+0x6fc10e8,0xa001321b,39181,0x2b1ac54f750,_XGITranslucencyVolumeTraceVoxelPass_GBufferDepthPrev,,1,1
+0x6fc10f0,0xa001216d,37046,0x2b1ac524360,_RW_XGITranslucencyVolumeTraceVoxelPass_HitDistance,,1,1
+0x6fc1118,0xa000613b,12445,0x2b1ac2e5000,GIVoxelLightRenderPass,,1,1
+0x6fc1198,0xa0013219,39180,0x2b1ac550b80,_XGITranslucencyVolumeTraceVoxelPass_GBufferDepth,,1,1
+0x6fc11a0,0xa001321d,39182,0x2b1ac550b00,_XGITranslucencyVolumeTraceVoxelPass_GBufferNormal,,1,1
+0x6fc1200,0xa001216f,37047,0x2b1ac526700,_RW_XGITranslucencyVolumeTraceVoxelPass_Radiance,,2,2
+0x6fc31e8,0xa0017963,48305,0x2b1ac61b870,parmon,,5,1
+0x6fc3260,0xa0018e79,51004,0x2b1ac60eb40,"type,parmonName,parmonIndex,abilityId,abilityName,bpDamage,critCnt,totalCnt,elementFactor,startTime",,1,1
+0x6fc3270,0xa0018e81,51008,0x2b1ac4d9d80,"type,petName,parmonName,parmonIndex,templateId,abilityId,abilityName,totalTakenDamage,critCnt,totalCnt,elementFactor,startTime",,1,1
+0x6fc3280,0xa001796b,48309,0x2b1ac622e00,"parmon,{0},{1},{2},,,,{3},{4},{5},{6:F2},",,1,1
+0x6fc3298,0xa0018e7d,51006,0x2b1ac61f6e0,"type,parmonName,parmonIndex,abilityId,abilityName,totalEp,startTime",,1,1
+0x6fc32a8,0xa0017965,48306,0x2b1ac61cd70,"parmon,{0},{1},,,{2},",,1,1
+0x6fc32b0,0xa0017969,48308,0x2b1ac622e70,"parmon,{0},{1},,,{2},{3},{4},{5:F2},",,2,1
+0x6fc32c8,0xa0018e7f,51007,0x2b1ac621b40,"type,parmonName,parmonIndex,abilityId,abilityName,totalHeal,totalCnt,startTime",,1,1
+0x6fc32d8,0xa0017967,48307,0x2b1ac61cd20,"parmon,{0},{1},,,{2},{3},",,1,1
+0x6fc3318,0xa0018e7b,51005,0x2b1ac60ea50,"type,parmonName,parmonIndex,abilityId,abilityName,totalDamage,critCnt,totalCnt,elementFactor,startTime",,1,1
+0x6fc3b20,0xa001796f,48311,0x2b1ac61b840,parmonName,,5,5
+0x6fc46f8,0xa00089a3,17617,0x2b1ac354c00,NativeGrowSpanAllocator overflow,,1,1
+0x6fc4db8,0xa001a231,53528,0x2b1ac688a00,非重要感知Debug(parmon) ({0}),,1,1
+0x6fc5a10,0xa0015143,43169,0x2b1ac593340,getPlanType,,1,1
+0x6fc5a38,0xa001796d,48310,0x2b1ac61a200,parmonCurPlan,,1,1
+0x6fcc190,0xa001732d,47510,0x2b1ac611d20,non-Parmon recording,,1,1
+0x6fcc770,0xa0009727,19347,0x2b1ac36f180,Parmon名称,,1,1
+0x6fcc8e8,0xa0002a3b,5405,0x2b1ac228400,Assets/Res_Export/Prefab/Character/Parmon/Common/,,2,1
+0x6fcc900,0xa00050cb,10341,0x2b1ac2ac940,E_P_Parmon_,,1,1
+0x6fcc910,0xa000fa21,32016,0x2b1ac45a4c0,[GmPerfSampler] Parmon GPU benchmark requires a Development Build; Release builds do not expose the required render/GPU counters reliably.,,1,1
+0x6fcc920,0xa000fa19,32012,0x2b1ac4b7420,[GmPerfSampler] Cannot start Parmon benchmark: world camera is missing.,,1,1
+0x6fcc930,0xa000fca5,32338,0x2b1ac4c6f00,[ParmonGpuBenchmarkCamera],,1,1
+0x6fcc958,0xa000fa23,32017,0x2b1ac4b5460,[GmPerfSampler] Parmon benchmark camera has not been started.,,1,1
+0x6fcc9b8,0xa000fa1f,32015,0x2b1ac4b22d0,[GmPerfSampler] Parmon Common runtime prefabs: {0} ,,1,1
+0x6fd0d88,0xa0007f1b,16269,0x2b1ac336c40,MATERIAL_USE_DECAL_ENABLE_BAKE_TO_TERRAIN,,3,3
+0x6fd2760,0xa00198af,52311,0x2b1ac671a00,{0}/AssetsExtra/Voxel,,6,6
+0x6fd3f10,0xa001933f,51615,0x2b1ac655630,voxel,,10,8
+0x6fd7d38,0xa0017421,47632,0x2b1ac613960,obj/voxel,,1,1
+0x6fd7f80,0xa0017341,47520,0x2b1ac5ed140,none | [ <'flex-grow'> <'flex-shrink'>? || <'flex-basis'> ],,1,1
+0x6fda2e8,0xa0009725,19346,0x2b1ac36f1b0,Parmon_,,1,1
+0x6fdb3c8,0xa0015283,43329,0x2b1ac5a2de0,growFactor,,1,1
+0x6fdbc30,0xa0014e3f,42783,0x2b1ac58eed0,flex-grow,,3,2
+0x6fdd290,0xa001429f,41295,0x2b1ac575e80,cornflowerblue,,1,1
+0x6fdf538,0xa0019f1f,53135,0x2b1ac680ee0,控制Sandbox内SandboxTerrainSwitch关卡元件的实例ID,,1,1
+0x6fdf548,0xa000c48f,25159,0x2b1ac3fdbe0,StartDynamicVoxelDrainNode,,0,0
+0x6fe3fb8,0xa0013fb3,40921,0x2b1ac564240,clientEcsUtils.getEcsFireVoxelInfo,,1,1
+0x6fe4010,0xa0013fbb,40925,0x2b1ac550380,clientEcsUtils.getWaterVoxelTemperatureConfigs,,1,1
+0x6fe4db0,0xa001556b,43701,0x2b1ac5a6c80,iceGrowthRate,,1,1
+0x6fe4dc8,0xa0015569,43700,0x2b1ac5a6cc0,iceGrowRate,,1,1
+0x6fe4de0,0xa001556d,43702,0x2b1ac5a6c40,iceGrowthThreshold,,1,1
+0x6fe4df0,0xa0014de5,42738,0x2b1ac5890c0,fireGrowthRate,,1,1
+0x6fe4e08,0xa0014de3,42737,0x2b1ac589100,fireGrowRate,,1,1
+0x6fe4e28,0xa0014de7,42739,0x2b1ac588640,fireGrowthThreshold,,1,1
+0x6fe6370,0xa000513f,10399,0x2b1ac2a2000,Eff_Parmon_Common_ExploreSkill_Fly_Dash,,1,1
+0x6fe63b0,0xa0007a33,15641,0x2b1ac32db00,LIGHT_PASS_Foliage,,1,1
+0x6fe7608,0xa0013fb9,40924,0x2b1ac564180,clientEcsUtils.getVoxelShape,,1,1
+0x6fe7620,0xa0013fbd,40926,0x2b1ac564120,clientEcsUtils.modifyVoxels,,1,1
+0x6fe9ee0,0xa000d983,27841,0x2b1ac443360,TranslucencyVolumeTraceVoxelsCS,,1,1
+0x6fe9ef8,0xa000d981,27840,0x2b1ac441230,TranslucencyVolumeTraceVoxelOctreeCS,,1,1
+0x6fe9f28,0xa000ef89,30660,0x2b1ac48c180,XGI_VOXEL_LIGHTING_TYPE_INDIRECT,,1,1
+0x6fe9f30,0xa000ef85,30658,0x2b1ac48c1e0,XGI_VOXEL_LIGHTING_TYPE_DIRECT,,1,1
+0x6fe9f38,0xa000ef81,30656,0x2b1ac491d20,XGI_VOXEL_LIGHTING_DIRECTIONAL_SHADOW,,1,1
+0x6fe9f40,0xa000ef7f,30655,0x2b1ac482000,XGI_VOXEL_LIGHTING_DEBUG,,1,1
+0x6fe9f58,0xa000ef87,30659,0x2b1ac491cb0,XGI_VOXEL_LIGHTING_TYPE_DIRECTIONAL,,1,1
+0x6fe9f68,0xa000e4b9,29276,0x2b1ac46eaf0,VOXEL_HAVE_SKY_CUBE_MAP,,1,1
+0x6fe9f90,0xa000ef83,30657,0x2b1ac48c240,XGI_VOXEL_LIGHTING_PUNCTUAL_SHADOW,,1,1
+0x6fea008,0xa000ad41,22176,0x2b1ac3c2420,ScreenProbeTraceVoxelOctreeCS,,1,1
+0x6fea010,0xa000ad3f,22175,0x2b1ac3c1410,ScreenProbeTraceVoxelCS,,1,1
+0x6fea128,0xa000ac61,22064,0x2b1ac3be600,SceneRepresentLightingVoxelCS,,1,1
+0x6fea140,0xa000ef7d,30654,0x2b1ac490180,XGI_SCENEREPRESENT_LIGHTING_VOXEL_WITH_DEBUG,,1,1
+0x6fea188,0xa000ac65,22066,0x2b1ac3be5a0,SceneRepresentVoxelGenMipCS,,1,1
+0x6fea190,0xa000ac63,22065,0x2b1ac3b4380,SceneRepresentLightingVoxelGenArgsCS,,1,1
+0x6fea1a0,0xa000ac67,22067,0x2b1ac3be540,SceneRepresentVoxelOccupyBuild,,1,1
+0x6fea218,0xa00084d5,17002,0x2b1ac336460,MarkUsedRadianceProbesByVoxelPassCS,,1,1
+0x6fefc00,0xa000513d,10398,0x2b1ac2a9300,Eff_Parmon_10222_Skill_Ghost,,0,0
+0x6ff19d8,0xa000e33b,29085,0x2b1ac46a820,UpdateTerrainLODMapCB,,0,0
+0x6ff1b38,0xa000ee6b,30517,0x2b1ac48b230,XGISceneRepresentUpdateVoxelConstantBuffer,,0,0
+0x6ff1b50,0xa000ee6f,30519,0x2b1ac48a380,XGISceneRepresentVoxelGenMipPassConstantBuffer,,0,0
+0x6ff1f18,0xa000ee71,30520,0x2b1ac48db40,XGISceneRepresentVoxelOccupyBuildPassConstantBuffer,,0,0
+0x6ff1f20,0xa000ee6d,30518,0x2b1ac48dbd0,XGISceneRepresentVoxelDebugOccupyPassConstantBuffer,,0,0
+0x6ff1f38,0xa000ef77,30651,0x2b1ac48c2a0,XGIVoxelSkyApplyConstantBuffer,,0,0
+0x6ff1f40,0xa000ef75,30650,0x2b1ac48c300,XGIVoxelProbeApplyConstantBuffer,,0,0
+0x6ff1f58,0xa000ef61,30640,0x2b1ac48c420,XGIVoxelApplyConstantBuffer,,0,0
+0x6ff1f68,0xa000ef65,30642,0x2b1ac491e70,XGIVoxelGenDebugTracePassConstantBuffer,,0,0
+0x6ff1f70,0xa000ef63,30641,0x2b1ac48c3c0,XGIVoxelGenDebugPassConstantBuffer,,0,0
+0x6ff1f88,0xa000edd3,30441,0x2b1ac48ab00,XGIGenerateVoxelOccupyChunkPassConstantBuffer,,0,0
+0x6ff1f90,0xa000edd1,30440,0x2b1ac4881b0,XGIGenerateVoxelOccupyChunkClearDataPassConstantBuffer,,0,0
+0x6ff1fb8,0xa000edd7,30443,0x2b1ac4830a0,XGIGenerateVoxelOccupyMaterialFillPreparePassConstantBuffer,,0,0
+0x6ff1fc0,0xa000edd5,30442,0x2b1ac488120,XGIGenerateVoxelOccupyMaterialFillPassConstantBuffer,,0,0
+0x6ff1fc8,0xa000eddb,30445,0x2b1ac48aa80,XGIGenerateVoxelOccupyMipPassConstantBuffer,,0,0
+0x6ff1fd0,0xa000edd9,30444,0x2b1ac488090,XGIGenerateVoxelOccupyMaterialPopulatePassConstantBuffer,,0,0
+0x6ff20d8,0xa0012f33,38809,0x2b1ac548e60,_VoxelBurst_VoxelBuffer,,1,1
+0x6ff23f0,0xa0009995,19658,0x2b1ac3874b0,PlantSpawn,,2,2
+0x6ff23f8,0xa000e741,29600,0x2b1ac46f000,VineGrowPoints,,2,2
+0x6ff2540,0xa001153f,35487,0x2b1ac50aac0,_GrowPointsData,,1,1
+0x6ff3d18,0xa000e81b,29709,0x2b1ac476c40,VoxelMaterialPopulateArgsBufferPendingList,,1,1
+0x6ff3d28,0xa000a043,20513,0x2b1ac3985b0,RWVoxelMaterialPopulateArgsBufferParams,,1,1
+0x6ff3d38,0xa000e817,29707,0x2b1ac472a80,VoxelMaterialPopulateArgsBufferMaxPendingListCount,,1,1
+0x6ff3d80,0xa000e815,29706,0x2b1ac478780,VoxelMaterialFillVoxelTextureSize,,1,1
+0x6ff3d88,0xa000e80d,29702,0x2b1ac4788a0,VoxelMaterialFillOccupyTexture,,1,1
+0x6ff3d90,0xa000e821,29712,0x2b1ac4786c0,VoxelMaterialPopulatePendingList,,1,1
+0x6ff3d98,0xa000e80b,29701,0x2b1ac478900,VoxelMaterialFillClipmapIndex,,1,1
+0x6ff3da0,0xa000e807,29699,0x2b1ac478960,VoxelMaterialFillArgsPendingList,,1,1
+0x6ff3da8,0xa000a039,20508,0x2b1ac398690,RWVoxelMaterialFillArgsBufferParams,,1,1
+0x6ff3db0,0xa000a03b,20509,0x2b1ac398620,RWVoxelMaterialFillFinalPendingList,,1,1
+0x6ff3db8,0xa000a03d,20510,0x2b1ac39b8a0,RWVoxelMaterialFillPageTable,,1,1
+0x6ff3dc0,0xa000e81f,29711,0x2b1ac476bd0,VoxelMaterialPopulateIndexOffsetForClipmap,,1,1
+0x6ff3dc8,0xa000e81d,29710,0x2b1ac478720,VoxelMaterialPopulateClipmapIndex,,1,1
+0x6ff3dd0,0xa000a041,20512,0x2b1ac39b7e0,RWVoxelMaterialPopulateArgsBuffer,,1,1
+0x6ff3dd8,0xa000e823,29713,0x2b1ac476b60,VoxelMaterialPopulatePhysicalPoolSize,,1,1
+0x6ff3de0,0xa000a045,20514,0x2b1ac39b780,RWVoxelMaterialPopulateAtlasAlbedo,,1,1
+0x6ff3de8,0xa000e819,29708,0x2b1ac476cb0,VoxelMaterialPopulateArgsBufferParams,,1,1
+0x6ff3df0,0xa000a047,20515,0x2b1ac398540,RWVoxelMaterialPopulateAtlasEmissive,,1,1
+0x6ff3df8,0xa000a049,20516,0x2b1ac39b720,RWVoxelMaterialPopulateAtlasNormal,,1,1
+0x6ff3e00,0xa000e831,29720,0x2b1ac475460,VoxelProbeIndexBuffer,,1,1
+0x6ff3e08,0xa000e835,29722,0x2b1ac475410,VoxelProbePageTable,,1,1
+0x6ff3e10,0xa000e82f,29719,0x2b1ac4754b0,VoxelProbeClipmapValidMask,,1,1
+0x6ff3e18,0xa000e833,29721,0x2b1ac478600,VoxelProbeIndexOffsetClipmap,,1,1
+0x6ff3e20,0xa000e829,29716,0x2b1ac475550,VoxelProbeArgsClipmapCount,,1,1
+0x6ff3e28,0xa000e82b,29717,0x2b1ac478660,VoxelProbeArgsMaxProbeCount,,1,1
+0x6ff3e30,0xa000a053,20521,0x2b1ac3984d0,RWVoxelProbeIrradianceSHDirectional,,1,1
+0x6ff3e38,0xa000a051,20520,0x2b1ac39b660,RWVoxelProbeIrradianceSHAmbient,,1,1
+0x6ff3e40,0xa000e809,29700,0x2b1ac475690,VoxelMaterialFillClipmapID,,1,1
+0x6ff3e48,0xa000e80f,29703,0x2b1ac475640,VoxelMaterialFillPageTable,,1,1
+0x6ff3e58,0xa000a037,20507,0x2b1ac39b900,RWVoxelMaterialFillArgsBuffer,,1,1
+0x6ff3e60,0xa000e813,29705,0x2b1ac4787e0,VoxelMaterialFillTextureSize,,1,1
+0x6ff3e68,0xa000a03f,20511,0x2b1ac39b840,RWVoxelMaterialFillPendingList,,1,1
+0x6ff3e78,0xa000e827,29715,0x2b1ac4755a0,VoxelProbeArgsBufferParams,,1,1
+0x6ff3e88,0xa000e805,29698,0x2b1ac4789c0,VoxelMaterialFillArgsBufferParams,,1,1
+0x6ff3e90,0xa000e811,29704,0x2b1ac478840,VoxelMaterialFillPendingList,,1,1
+0x6ff3e98,0xa000ef71,30648,0x2b1ac491d90,XGIVoxelLightingDebugAtlasRadianceBackface,,1,1
+0x6ff3ea0,0xa000ef6f,30647,0x2b1ac48c360,XGIVoxelLightingDebugAtlasRadiance,,1,1
+0x6ff3ea8,0xa000a02b,20501,0x2b1ac39edc0,RWVoxelLightingArgsBuffer,,1,1
+0x6ff3eb0,0xa000ef73,30649,0x2b1ac4820a0,XGIVoxelLightingDebugLayer,,1,1
+0x6ff3eb8,0xa000a031,20504,0x2b1ac398770,RWVoxelLightingAtlasRadianceBackface,,1,1
+0x6ff3ec0,0xa000a02f,20503,0x2b1ac39b9c0,RWVoxelLightingAtlasRadiance,,1,1
+0x6ff3ec8,0xa000a035,20506,0x2b1ac398700,RWVoxelLightingDebugAtlasRadianceBackface,,1,1
+0x6ff3ed0,0xa000a033,20505,0x2b1ac39b960,RWVoxelLightingDebugAtlasRadiance,,1,1
+0x6ff3ed8,0xa000a04d,20518,0x2b1ac39ed20,RWVoxelProbeArgsBuffer,,1,1
+0x6ff3ee0,0xa000e7ff,29695,0x2b1ac478a80,VoxelLightingArgsClipmapValidMask,,1,1
+0x6ff3ee8,0xa000e82d,29718,0x2b1ac475500,VoxelProbeArgsProbeIndex,,1,1
+0x6ff3ef0,0xa000a04f,20519,0x2b1ac39b6c0,RWVoxelProbeArgsBufferParams,,1,1
+0x6ff3ef8,0xa000e801,29696,0x2b1ac478a20,VoxelLightingArgsGenBufferData,,1,1
+0x6ff3f00,0xa000a02d,20502,0x2b1ac39ba20,RWVoxelLightingArgsBufferParams,,1,1
+0x6ff3f08,0xa000e7fd,29694,0x2b1ac478ae0,VoxelLightingArgsClipmapCount,,1,1
+0x6ff3f10,0xa000e7f9,29692,0x2b1ac476d20,VoxelLightingArgsBufferMaxDataCount,,1,1
+0x6ff3f18,0xa000625f,12591,0x2b1ac2e6000,GenArgsDataVoxelTextureSize,,1,1
+0x6ff3f68,0xa000e7f7,29691,0x2b1ac478ba0,VoxelLightingArgsBufferData,,1,1
+0x6ff3f70,0xa000e7fb,29693,0x2b1ac478b40,VoxelLightingArgsBufferParams,,1,1
+0x6ff3fc8,0xa000a04b,20517,0x2b1ac39ed70,RWVoxelNodeDataCulled,,1,1
+0x6ff4000,0xa000e825,29714,0x2b1ac4755f0,VoxelNodeDataCulled,,1,1
+0x6ff4198,0xa001309f,38991,0x2b1ac54aa10,_XGIGenerateVoxelOccupyPass_VolumeSizeWS,,1,1
+0x6ff41a0,0xa001309d,38990,0x2b1ac54aa80,_XGIGenerateVoxelOccupyPass_VolumeOffsetWS,,1,1
+0x6ff41b0,0xa001308d,38982,0x2b1ac536100,_XGIGenerateVoxelOccupyPass_ClipmapIndexAndCount,,1,1
+0x6ff41b8,0xa0013091,38984,0x2b1ac536000,_XGIGenerateVoxelOccupyPass_InvViewProjMatY,,1,1
+0x6ff41c0,0xa001308f,38983,0x2b1ac536080,_XGIGenerateVoxelOccupyPass_InvViewProjMatX,,1,1
+0x6ff41c8,0xa0013095,38986,0x2b1ac54ac40,_XGIGenerateVoxelOccupyPass_TextureSize,,1,1
+0x6ff41d0,0xa0013093,38985,0x2b1ac54df80,_XGIGenerateVoxelOccupyPass_InvViewProjMatZ,,1,1
+0x6ff41e0,0xa00024a5,4690,0x2b1ac22bf00,"Apply ParamTable field _RW_XGIGenerateVoxelOccupyPass_PageTable exception!, it's invalid and should not skip.",,1,1
+0x6ff41e8,0xa00024a3,4689,0x2b1ac227bb0,"Apply ParamTable field _RW_XGIGenerateVoxelOccupyPass_MaterialPendingList exception!, it's invalid and should not skip.",,1,1
+0x6ff4208,0xa00024a7,4691,0x2b1ac22be00,"Apply ParamTable field _XGIGenerateVoxelOccupyPass_VoxelOccupy exception!, it's invalid and should not skip.",,1,1
+0x6ff4210,0xa001308b,38981,0x2b1ac547060,_XGIGenerateVoxelOccupyMipPassCB,,2,2
+0x6ff4218,0xa00120b1,36952,0x2b1ac4fd090,_RW_XGIGenerateVoxelOccupyMipPass_VoxelBufferOccupy,,2,2
+0x6ff4238,0xa0013247,39203,0x2b1ac54b1e0,_XGIVoxelSkyApplyCB,,2,2
+0x6ff4250,0xa0013097,38987,0x2b1ac54abd0,_XGIGenerateVoxelOccupyPass_ViewProjMatX,,1,1
+0x6ff4258,0xa00120b5,36954,0x2b1ac51f930,_RW_XGIGenerateVoxelOccupyPass_PageTable,,1,1
+0x6ff4260,0xa001309b,38989,0x2b1ac54aaf0,_XGIGenerateVoxelOccupyPass_ViewProjMatZ,,1,1
+0x6ff4268,0xa0013099,38988,0x2b1ac54ab60,_XGIGenerateVoxelOccupyPass_ViewProjMatY,,1,1
+0x6ff4278,0xa00120b7,36955,0x2b1ac51f8c0,_RW_XGIGenerateVoxelOccupyPass_VoxelOccupy,,1,1
+0x6ff4280,0xa00120b3,36953,0x2b1ac51e280,_RW_XGIGenerateVoxelOccupyPass_MaterialPendingList,,1,1
+0x6ff4298,0xa001323f,39199,0x2b1ac551b40,_XGIVoxelProbeApply_IndexBuffer,,1,1
+0x6ff42a8,0xa0013231,39192,0x2b1ac550a00,_XGIVoxelApply_LightingAtlasRadianceBackface,,1,1
+0x6ff42b0,0xa001322f,39191,0x2b1ac552e70,_XGIVoxelApply_LightingAtlasRadiance,,1,1
+0x6ff42c0,0xa001322d,39190,0x2b1ac549040,_XGIVoxelApplyCB,,1,1
+0x6ff42d8,0xa0013249,39204,0x2b1ac54b190,_XGIVoxelSkyApply_CubeMap,,2,2
+0x6ff42e8,0xa0013241,39200,0x2b1ac552d90,_XGIVoxelProbeApply_IrradianceSHAmbient,,1,1
+0x6ff42f0,0xa0013245,39202,0x2b1ac551ae0,_XGIVoxelProbeApply_PageTable,,1,1
+0x6ff42f8,0xa001323d,39198,0x2b1ac54b230,_XGIVoxelProbeApplyCB,,1,1
+0x6ff4300,0xa0013243,39201,0x2b1ac550980,_XGIVoxelProbeApply_IrradianceSHDirectional,,1,1
+0x6ff4348,0xa0013233,39193,0x2b1ac551cc0,_XGIVoxelApply_MaterialAtlasAlbedo,,1,1
+0x6ff4350,0xa001323b,39197,0x2b1ac551ba0,_XGIVoxelApply_VoxelPageTable,,1,1
+0x6ff4358,0xa0013235,39194,0x2b1ac552e00,_XGIVoxelApply_MaterialAtlasEmissive,,1,1
+0x6ff4360,0xa0013237,39195,0x2b1ac551c60,_XGIVoxelApply_MaterialAtlasNormal,,1,1
+0x6ff4378,0xa0013239,39196,0x2b1ac551c00,_XGIVoxelApply_VoxelOccupyTexture,,1,1
+0x6ff4440,0xa000ec61,30256,0x2b1ac486c00,XGI.ClearVoxelLightingRTOnCreate,,1,1
+0x6ff5e40,0xa000a565,21170,0x2b1ac3a8870,RenderPipeline.ExecuteRequest (XGI Tools Voxel Gen),,1,1
+0x6ff5ee0,0xa000e83b,29725,0x2b1ac46c390,Voxelize,,1,1
+0x6ff6018,0xa00049fb,9469,0x2b1ac296440,DecalTerrain,,1,1
+0x6ff6110,0xa000cf13,26505,0x2b1ac41a8c0,TerrainPostReadback,,1,1
+0x6ff8028,0xa000cef9,26492,0x2b1ac41aaf0,TerrainInTrailField,,1,1
+0x6ff82a8,0xa0018297,49483,0x2b1ac620280,s_ShouldUseTerrainAstcGeminiCompatibility: {0},,1,1
+0x6ff8330,0xa0018295,49482,0x2b1ac622310,s_ShouldUseTerrainAstcGeminiCompatibility,,1,1
+0x6ff8610,0xa0016d37,46747,0x2b1ac605e00,m_EnableTerrain,,1,1
+0x6ff88b8,0xa000cecd,26470,0x2b1ac419cf0,Terrain,,1,1
+0x6ffa9b8,0xa000ef51,30632,0x2b1ac47e1c0,XGIToolsVoxelGen,,0,0
+0x6ffd640,0xa000cf01,26496,0x2b1ac41aa50,TerrainLayerPhysical,,1,1
+0x6ffd758,0xa0012cfb,38525,0x2b1ac53f480,_UpdateTerrainVTMapUniforms,,1,1
+0x6ffd760,0xa00129f3,38137,0x2b1ac53b7c0,_TerrainVTBuffer,,1,1
+0x6ffd800,0xa0012cf7,38523,0x2b1ac53f540,_UpdateTerrainNodeListUniforms,,1,1
+0x6ffd850,0xa0012cf9,38524,0x2b1ac53f4e0,_UpdateTerrainQuadTreeUniforms,,1,1
+0x6ffd8d8,0xa00129d1,38120,0x2b1ac53cd20,_TerrainNodeCountBuffer,,2,2
+0x6ffd8f0,0xa0012cf5,38522,0x2b1ac540000,_UpdateTerrainLODMapCB,,1,1
+0x6ffd918,0xa00116c3,35681,0x2b1ac509ae0,_InitTerrainNodeListUniforms,,1,1
+0x6ffd940,0xa00129c5,38114,0x2b1ac53ceb0,_TerrainConeMapArray,,1,1
+0x6ffd950,0xa00129ab,38101,0x2b1ac53a190,_TerrainApexMapArray,,1,1
+0x6ffdaf0,0xa00129d3,38121,0x2b1ac53b900,_TerrainNodeList,,4,4
+0x6ffdd00,0xa00129db,38125,0x2b1ac53b880,_TerrainQuadTree,,9,9
+0x6fff7e0,0xa00129ef,38135,0x2b1ac538780,_TerrainRTVertexCountPerAxis,,1,1
+0x6fff7e8,0xa00129ed,38134,0x2b1ac539af0,_TerrainRTVertexBufferBaseByteOffset,,1,1
+0x6fff7f0,0xa00129dd,38126,0x2b1ac53cc30,_TerrainRTGridSizeScale,,1,1
+0x6fff7f8,0xa00129e9,38132,0x2b1ac53b840,_TerrainRTSlice,,1,1
+0x6fff810,0xa00129eb,38133,0x2b1ac53ca50,_TerrainRTVertexBuffer,,1,1
+0x6fff818,0xa00129df,38127,0x2b1ac53cbe0,_TerrainRTHeightMap,,1,1
+0x6fff840,0xa00129e3,38129,0x2b1ac53cb40,_TerrainRTNodeOffsetX,,1,1
+0x6fff848,0xa00129e7,38131,0x2b1ac53caa0,_TerrainRTNodeScale,,1,1
+0x6fff850,0xa00129e1,38128,0x2b1ac53cb90,_TerrainRTHeightScale,,1,1
+0x6fff858,0xa00129e5,38130,0x2b1ac53caf0,_TerrainRTNodeOffsetZ,,1,1
+0x6fff860,0xa0008719,17292,0x2b1ac34a540,Missing terrain RT geometry shader/kernel.,,1,1
+0x6fff868,0xa000871b,17293,0x2b1ac34ba20,Missing terrain RT height map.,,1,1
+0x6fff8e8,0xa0009fc7,20451,0x2b1ac39bd80,RTScene.XTerrain.PrepareGeometry,,1,1
+0x6fff908,0xa0003347,6563,0x2b1ac25acd0,BuildTerrainRTGeometry,,1,1
+0x6fffa40,0xa0009fc9,20452,0x2b1ac39bd20,RTScene.XTerrain.RequiredHeightMap,,1,1
+0x6fffa50,0xa000f351,31144,0x2b1ac49b680,"XTerrain RTScene requires {0} height-map slices, ",,1,1
+0x6fffaf0,0xa000f369,31156,0x2b1ac49b500,XTerrain.ProcessAllRenderRequestsBeforeCulling,,0,0
+0x6fffb70,0xa000f36f,31159,0x2b1ac49ea00,XTerrain.RenderUpdate,,0,0
+0x6fffb88,0xa000f36b,31157,0x2b1ac49ff30,XTerrain.ProcessAllRenderRequestsBeforeCullingAsync,,0,0
+0x6fffb90,0xa000f377,31163,0x2b1ac49c7e0,XTerrain.WaitProcessAllRenderRequestsJob,,0,0
+0x6fffd88,0xa000cee9,26484,0x2b1ac41ac30,TerrainDirtyVersion.bin,,0,0
+0x6fffd90,0xa000cf1d,26510,0x2b1ac41a870,TerrainRootAsset.bin,,0,0
+0x6fffd98,0xa000ced7,26475,0x2b1ac413380,TerrainBinaryPack_{0}_{1}_{2}.bytes,,0,0
+0x6fffda0,0xa000ced5,26474,0x2b1ac41bd80,TerrainBinaryPack,,0,0
+0x6fffdb8,0xa000cf1b,26509,0x2b1ac41b940,TerrainRootAsset,,0,0
+0x6fffdd8,0xa000cee7,26483,0x2b1ac41bc40,TerrainDecal,,1,1
+0x6fffdf0,0xa000cf15,26506,0x2b1ac41ba00,TerrainProxyData,,0,0
+0x6fffe18,0xa000f34f,31143,0x2b1ac494d50,XTerrain,,0,0
+0x6fffe48,0xa000cee3,26481,0x2b1ac41bc80,TerrainConeMap,,0,0
+0x6fffe50,0xa000ced1,26472,0x2b1ac41bdc0,TerrainApexMap,,0,0
+0x6fffe60,0xa000cef5,26490,0x2b1ac41bb80,TerrainHoleMap,,0,0
+0x6fffe68,0xa000cf29,26516,0x2b1ac41b880,TerrainWeightMap,,0,0
+0x6fffe70,0xa000cefb,26493,0x2b1ac41bb40,TerrainIndexMap,,0,0
+0x70000c8,0xa000f379,31164,0x2b1ac49e9b0,XTerrainDeDuplicatedBuffer,,0,0
+0x70000d0,0xa000f37f,31167,0x2b1ac4a0ea0,XTerrainReadbackBucketBuffer,,0,0
+0x70000f8,0xa000f381,31168,0x2b1ac49e910,XTerrainReadbackBuffer,,0,0
+0x7000168,0xa000f37b,31165,0x2b1ac4998c0,XTerrainDecal,,1,1
+0x70015f8,0xa00083bf,16863,0x2b1ac344cc0,M_Parmon_,,3,3
+0x7001e20,0xa000cf25,26514,0x2b1ac41b900,TerrainVTBuffer,,1,1
+0x7001e28,0xa000cf27,26515,0x2b1ac41b8c0,TerrainVTMap,,1,1
+0x7001e50,0xa000cf07,26499,0x2b1ac41ba80,TerrainNodeList,,1,1
+0x7001e58,0xa000cf05,26498,0x2b1ac41bac0,TerrainNodeCount,,1,1
+0x7001e70,0xa000cf17,26507,0x2b1ac41b9c0,TerrainQuadTree,,1,1
+0x7001ec8,0xa000ceff,26495,0x2b1ac41bb00,TerrainLODMap,,1,1
+0x7001ee8,0xa000f365,31154,0x2b1ac49d0c0,XTerrain.Decal.FrustumCullBatch,,0,0
+0x7001f00,0xa000f35b,31149,0x2b1ac49c8c0,XTerrain.Decal.BakeAndBlendTerrainDecal,,0,0
+0x7001f80,0xa000f367,31155,0x2b1ac49d060,XTerrain.Decal.PrepareCameraData,,0,0
+0x7001fa8,0xa000f35d,31150,0x2b1ac49d180,XTerrain.Decal.BakeTerrainDecal,,1,1
+0x7001fc0,0xa000f35f,31151,0x2b1ac49d120,XTerrain.Decal.BlendTerrainDecal,,1,1
+0x7002020,0xa000e337,29083,0x2b1ac469ac0,UpdateTerrain,,0,0
+0x7002030,0xa000f363,31153,0x2b1ac49b580,XTerrain.Decal.ClearPhysicalPageDBuffer.Depth,,1,1
+0x7002040,0xa000cf19,26508,0x2b1ac41b980,TerrainReadBack,,1,1
+0x70020b0,0xa000f361,31152,0x2b1ac49b600,XTerrain.Decal.ClearPhysicalPageDBuffer.Color,,1,1
+0x70020e0,0xa000610f,12423,0x2b1ac2e5140,GBufferRenderXTerrainPatch,,0,0
+0x70020e8,0xa0006111,12424,0x2b1ac2e50f0,GBufferXTerrainCulling,,0,0
+0x7002100,0xa0005f6d,12214,0x2b1ac2ddb60,ForwardRenderXTerrainPatchLod0DepthNormal,,0,0
+0x7002108,0xa0005f6b,12213,0x2b1ac2ddbd0,ForwardRenderXTerrainPatchDepthNormal,,0,0
+0x7002110,0xa000cf11,26504,0x2b1ac41a910,TerrainPatchWireframe,,1,1
+0x7002118,0xa000cf03,26497,0x2b1ac41aa00,TerrainLod0DepthPre,,1,1
+0x7002130,0xa000ceeb,26485,0x2b1ac41bc00,TerrainDrawPatch,,4,4
+0x7002140,0xa000cedb,26477,0x2b1ac41acd0,TerrainClearReadback,,1,1
+0x7002190,0xa000f353,31145,0x2b1ac49d240,XTerrain.ApplyVirtualTexture,,0,0
+0x70021f8,0xa000f355,31146,0x2b1ac49eaa0,XTerrain.BakePhysicalPage,,0,0
+0x7002240,0xa000f359,31148,0x2b1ac49ea50,XTerrain.CopyPhysicalPage,,0,0
+0x7002248,0xa000f357,31147,0x2b1ac49d1e0,XTerrain.CompressPhysicalPage,,0,0
+0x70022c0,0xa000cecf,26471,0x2b1ac415300,Terrain compression kernel ',,1,1
+0x7002318,0xa000e341,29088,0x2b1ac469a80,UpdateTerrainVTMap,,1,1
+0x7002370,0xa000f375,31162,0x2b1ac4a0f00,XTerrain.UpgradeIndirectPageTable,,0,0
+0x7002388,0xa000f371,31160,0x2b1ac4a0f60,XTerrain.UpdateTerrainVTMap,,0,0
+0x70023f0,0xa0003dd9,7916,0x2b1ac277240,ClearTerrainVTMap,,1,1
+0x7002440,0xa000f36d,31158,0x2b1ac49d000,XTerrain.RemapVirtualImages,,0,0
+0x7002480,0xa000f373,31161,0x2b1ac49c850,XTerrain.UpdateXTerrainGPUDataStructures,,0,0
+0x70024a0,0xa000f37d,31166,0x2b1ac49e960,XTerrainGPUFrustumCulling,,1,1
+0x7002500,0xa000e339,29084,0x2b1ac46a870,UpdateTerrainLODMap,,1,1
+0x7002648,0xa000e33d,29086,0x2b1ac46a7d0,UpdateTerrainNodeList,,1,1
+0x7002658,0xa000721d,14606,0x2b1ac311910,InitTerrainNodeList,,1,1
+0x70026b8,0xa000a539,21148,0x2b1ac3acee0,RenderPassModuleXTerrain.BeginAssemble,,0,0
+0x70026c0,0xa0003dd7,7915,0x2b1ac278500,ClearTerrainQuadTree,,1,1
+0x7002718,0xa000e33f,29087,0x2b1ac46a780,UpdateTerrainQuadTree,,1,1
+0x70027c0,0xa000c3f5,25082,0x2b1ac3f81e0,StagingTerrainApexMap,,1,1
+0x70027d0,0xa000c3f7,25083,0x2b1ac3f8190,StagingTerrainConeMap,,1,1
+0x70027d8,0xa000c405,25090,0x2b1ac3fdf50,StagingTerrainWetnessMap,,1,1
+0x70027e0,0xa000c401,25088,0x2b1ac3f8000,StagingTerrainTintColorMap,,1,1
+0x70027f0,0xa000c3fb,25085,0x2b1ac3f80f0,StagingTerrainHoleMap,,1,1
+0x7002840,0xa000cf2d,26518,0x2b1ac41a730,TerrainWetnessMapArray,,2,2
+0x7002848,0xa000cf23,26513,0x2b1ac41a7d0,TerrainTintColorMapArray,,2,2
+0x7002858,0xa000cef7,26491,0x2b1ac41ab40,TerrainHoleMapArray,,2,2
+0x7002860,0xa000cf0f,26503,0x2b1ac41a960,TerrainNormalMapArray,,2,2
+0x7002868,0xa000cef3,26489,0x2b1ac41ab90,TerrainHeightMapArray,,2,2
+0x7002870,0xa000cf2b,26517,0x2b1ac41a780,TerrainWeightMapArray,,2,2
+0x7002878,0xa000cefd,26494,0x2b1ac41aaa0,TerrainIndexMapArray,,2,2
+0x7002880,0xa000c3ff,25087,0x2b1ac3f8050,StagingTerrainNormalMap,,1,1
+0x7002888,0xa000c3f9,25084,0x2b1ac3f8140,StagingTerrainHeightMap,,1,1
+0x7002890,0xa000c403,25089,0x2b1ac3fdfa0,StagingTerrainWeightMap,,1,1
+0x7002898,0xa000c3fd,25086,0x2b1ac3f80a0,StagingTerrainIndexMap,,1,1
+0x70028a0,0xa000ced3,26473,0x2b1ac41ad20,TerrainApexMapArray,,2,2
+0x70028c0,0xa000cee5,26482,0x2b1ac41ac80,TerrainConeMapArray,,2,2
+0x7002928,0xa0016dd3,46825,0x2b1ac606e10,m_UpdateTerrainVTBuffer,,0,0
+0x70029a0,0xa0016dc5,46818,0x2b1ac606f50,m_TerrainTempListBBuffer,,0,0
+0x70029d0,0xa0016dc3,46817,0x2b1ac606fa0,m_TerrainTempListABuffer,,0,0
+0x70029d8,0xa0016dc1,46816,0x2b1ac604000,m_TerrainNodeListBuffer,,0,0
+0x7004208,0xa0019343,51617,0x2b1ac658e80,voxelManager,,1,1
+0x70063b0,0xa000ff25,32658,0x2b1ac4d0bb0,[XTerrain] Failed to resolve terrain resources root from root asset path.,,1,1
+0x70063c0,0xa000ff27,32659,0x2b1ac4cc4d0,[XTerrain] Root asset path is empty.,,1,1
+0x7006548,0xa000cf21,26512,0x2b1ac413310,TerrainTextureArray Resize: {0} -> {1},,1,1
+0x70098f0,0xa000e587,29379,0x2b1ac471ba0,ValidateParmonBenchmarkTarget,,1,1
+0x7009900,0xa000b409,23044,0x2b1ac3d1c40,SetParmonBenchmarkTargetVerticalOffset,,1,1
+0x7009910,0xa00053a3,10705,0x2b1ac2b36e0,EndParmonBenchmarkCamera,,1,1
+0x7009920,0xa0003d8b,7877,0x2b1ac278a00,ClearParmonBenchmarkTarget,,1,1
+0x7009930,0xa0002eb3,5977,0x2b1ac248050,BeginParmonBenchmarkCamera,,1,1
+0x7009940,0xa000660b,13061,0x2b1ac2ef060,GetParmonCommonPrefabResourceIds,,1,1
+0x7009950,0xa000b407,23043,0x2b1ac3d1cb0,SetParmonBenchmarkTargetStableRootAnchor,,1,1
+0x7009960,0xa000b405,23042,0x2b1ac3d6b90,SetParmonBenchmarkTarget,,1,1
+0x700b740,0xa00007c5,994,0x2b1aa221280,$Character_Playable/PlayableControllerAsset/ParmonController.bytes,,1,1
+0x700c958,0xa001136f,35255,0x2b1ac504d20,_GeomCapture_VoxelParams,,1,1
+0x700f030,0xa000513b,10397,0x2b1ac2a9360,Eff_Foliage_NaturalDissolve,,1,1
+0x700f040,0xa0005139,10396,0x2b1ac2aa2d0,Eff_Foliage_BurnDissolve,,1,1
+0x700f3d0,0xa000e7ef,29687,0x2b1ac46c3f0,Voxel,,1,1
+0x7011118,0xa000e839,29724,0x2b1ac472a00,VoxelSceneTable failed to load voxel info.json: ,,1,1
+0x7011318,0xa0005eab,12117,0x2b1ac2e2300,FootStep_Plant,,1,1
+0x7011418,0xa000e837,29723,0x2b1ac476af0,VoxelScanEffectComponent.CheckInState,,1,1
+0x7011f68,0xa000cef1,26488,0x2b1ac41bbc0,TerrainHeightMap,,1,1
+0x7011f78,0xa000cf0d,26502,0x2b1ac41ba40,TerrainNormalMap,,1,1
+0x7014b38,0xa000ceef,26487,0x2b1ac41abe0,TerrainHeightCache-FromVT,,1,1
+0x7014b40,0xa000cf0b,26501,0x2b1ac41a9b0,TerrainNormalCache-FromVT,,1,1
+0x7014b70,0xa0008b37,17819,0x2b1ac349120,No supported filterable terrain height format for {0}.,,1,1
+0x7014ba8,0xa000fdfb,32509,0x2b1ac4ca980,[TextureFormatFallback] Terrain height: {0} -> {1},,1,1
+0x7014bd0,0xa0005063,10289,0x2b1ac29e090,ERROR: Terrain Chunk Has Different Height: {0} != {1}({2}),,1,1
+0x7014bd8,0xa0005069,10292,0x2b1ac2a5aa0,ERROR: Terrain Height Map Has Different Size: {0} != {1}({2}),,1,1
+0x7014be0,0xa0005065,10290,0x2b1ac29e000,ERROR: Terrain Chunk Has Different Size: {0} != {1}({2}),,1,1
+0x7014bf0,0xa000cf31,26520,0x2b1ac41b840,Terrain_0_0_,,1,1
+0x7014c00,0xa000ceed,26486,0x2b1ac415240,TerrainHeightCache-FromTerrain,,1,1
+0x7014c08,0xa000cf09,26500,0x2b1ac4151e0,TerrainNormalCache-FromTerrain,,1,1
+0x7014c30,0xa0005067,10291,0x2b1ac2a5b40,ERROR: Terrain Height Map Has Different Format: {0} != {1}({2}),,1,1
+0x7015ad8,0xa0009719,19340,0x2b1ac36f2a0,Parmon,,1,1
+0x7018eb0,0xa000f60f,31495,0x2b1ac49f090,[BeeFlowerSB] _applyMaterialForState lm.id={0} state={1},,2,2
+0x7018ed8,0xa000f60d,31494,0x2b1ac49f120,[BeeFlowerSB] _applyAnimationForState lm.id={0} state={1},,2,2
+0x701ae68,0xa0000599,716,0x2b1aa22c7e0, requires a DynamicVoxelSB source and visual Transform.,,1,1
+0x701ae70,0xa0004fe3,10225,0x2b1ac2a95a0,DynamicVoxelVisualFollowSB on ,,1,1
+0x701c988,0xa0019345,51618,0x2b1ac655600,voxelParam,,2,2
+0x701d420,0xa00189b1,50392,0x2b1ac6446f0,subFlowers,,1,1
+0x7029ef0,0xa00173a9,47572,0x2b1ac612680,npcParmon3StaticId,,1,1
+0x7029f18,0xa00173a5,47570,0x2b1ac612700,npcParmon1StaticId,,1,1
+0x7029f30,0xa00173a7,47571,0x2b1ac6126c0,npcParmon2StaticId,,1,1
+0x702a1e0,0xa000cf1f,26511,0x2b1ac41a820,TerrainSwitchException:,,1,1
+0x702a2d0,0xa000abad,21974,0x2b1ac3b85a0,SandboxTerrainSwitch request={0} element={1} error={2},,1,1
+0x702a310,0xa000cee1,26480,0x2b1ac4152a0,TerrainComponentUnavailable,,1,1
+0x702a3e0,0xa000c145,24738,0x2b1ac3f57d0,SkippedByTerrainOwner,,1,1
+0x703a100,0xa001324b,39205,0x2b1ac549000,_XGIVoxelizeStage,,1,1
+0x703a110,0xa000eef3,30585,0x2b1ac4820f0,XGITools.Voxel.Clipmap,,1,1
+0x703a140,0xa000ef0b,30597,0x2b1ac48f310,XGITools.VoxelGen.Apply.VoxelOccupyTexture,,1,1
+0x703a158,0xa000e7f5,29690,0x2b1ac477bc0,VoxelGenMip,,2,2
+0x703a180,0xa000ef6b,30645,0x2b1ac490280,XGIVoxelGenTools.GenerateVoxelOccupy.Pass.End,,1,1
+0x703a1b8,0xa000ef6d,30646,0x2b1ac490200,XGIVoxelGenTools.GenerateVoxelOccupy.Pass.Mip,,1,1
+0x703a1e0,0xa000ef33,30617,0x2b1ac48c600,XGITools.VoxelGen.Occupy.Frustum,,0,0
+0x703a208,0xa000ef35,30618,0x2b1ac48c5a0,XGITools.VoxelGen.OccupyDummyRT,,1,1
+0x703a218,0xa000ef67,30643,0x2b1ac491e00,XGIVoxelGenTools.GenerateVoxelOccupy.Pass,,1,1
+0x703a240,0xa000ef69,30644,0x2b1ac490300,XGIVoxelGenTools.GenerateVoxelOccupy.Pass.Begin,,1,1
+0x703a250,0xa000eeff,30591,0x2b1ac48c6c0,XGITools.VoxelGen.Apply.PageTable,,3,2
+0x703a258,0xa000eef9,30588,0x2b1ac48f540,XGITools.VoxelGen.Apply.Material.Albedo,,1,1
+0x703a280,0xa000ef4f,30631,0x2b1ac490600,XGITools.VoxelGen.Voxel.Material.PopulateGenArgs,,1,1
+0x703a288,0xa000ef39,30620,0x2b1ac48c4e0,XGITools.VoxelGen.PendingList,,2,2
+0x703a298,0xa000ef37,30619,0x2b1ac48c540,XGITools.VoxelGen.PageTable,,2,2
+0x703a2a8,0xa000eefb,30589,0x2b1ac48f4d0,XGITools.VoxelGen.Apply.Material.Emissive,,1,1
+0x703a2b8,0xa000eefd,30590,0x2b1ac48f460,XGITools.VoxelGen.Apply.Material.Normal,,1,1
+0x703a2c0,0xa000ef3b,30621,0x2b1ac48f000,XGITools.VoxelGen.Populate.Material.Albedo,,2,2
+0x703a2c8,0xa000ef3f,30623,0x2b1ac491f50,XGITools.VoxelGen.Populate.Material.Normal,,2,2
+0x703a2d8,0xa000ef31,30616,0x2b1ac48d870,XGITools.VoxelGen.Material.Populate.IndirectArgsParams,,2,2
+0x703a2f0,0xa000ef2f,30615,0x2b1ac490900,XGITools.VoxelGen.Material.Populate.IndirectArgs,,2,2
+0x703a310,0xa000ef3d,30622,0x2b1ac490880,XGITools.VoxelGen.Populate.Material.Emissive,,2,2
+0x703a318,0xa000ef4d,30630,0x2b1ac491ee0,XGITools.VoxelGen.Voxel.Material.Populate,,1,1
+0x703a320,0xa000ef03,30593,0x2b1ac490e80,XGITools.VoxelGen.Apply.Probe.IrradianceSHAmbient,,1,1
+0x703a328,0xa000ef05,30594,0x2b1ac48d990,XGITools.VoxelGen.Apply.Probe.IrradianceSHDirectional,,1,1
+0x703a330,0xa000ef07,30595,0x2b1ac48f380,XGITools.VoxelGen.Apply.Probe.PageTable,,3,1
+0x703a340,0xa000eef5,30586,0x2b1ac48f5b0,XGITools.VoxelGen.Apply.Lighting.Radiance,,1,1
+0x703a348,0xa000eef7,30587,0x2b1ac490f00,XGITools.VoxelGen.Apply.Lighting.Radiance.Backface,,1,1
+0x703a360,0xa000ef01,30592,0x2b1ac48f3f0,XGITools.VoxelGen.Apply.Probe.IndexBuffer,,2,1
+0x703a368,0xa000ef4b,30629,0x2b1ac490680,XGITools.VoxelGen.Voxel.Lighting.Run.Probe.Trace,,1,1
+0x703a380,0xa000ef1d,30606,0x2b1ac490c00,XGITools.VoxelGen.Lighting.Probe.Trace.PageTable,,2,2
+0x703a388,0xa000ef1b,30605,0x2b1ac490c80,XGITools.VoxelGen.Lighting.Probe.Trace.IndexBuffer,,2,2
+0x703a390,0xa000ef1f,30607,0x2b1ac490b80,XGITools.VoxelGen.Lighting.Probe.Trace.SHAmbient,,2,2
+0x703a398,0xa000ef21,30608,0x2b1ac48d900,XGITools.VoxelGen.Lighting.Probe.Trace.SHDirectional,,2,2
+0x703a3c8,0xa000ef09,30596,0x2b1ac48c660,XGITools.VoxelGen.Apply.Sky,,1,1
+0x703a3e0,0xa000ef47,30627,0x2b1ac490780,XGITools.VoxelGen.Voxel.Lighting.Run.Direct.Args,,1,1
+0x703a3f8,0xa000ef25,30610,0x2b1ac48f070,XGITools.VoxelGen.Lighting.Run.ArgsParams,,2,2
+0x703a400,0xa000ef23,30609,0x2b1ac48f0e0,XGITools.VoxelGen.Lighting.Run.ArgsData,,2,2
+0x703a418,0xa000ef27,30611,0x2b1ac490b00,XGITools.VoxelGen.Lighting.Run.IndirectArgs,,2,2
+0x703a430,0xa000ef49,30628,0x2b1ac490700,XGITools.VoxelGen.Voxel.Lighting.Run.Probe.Args,,1,1
+0x703a448,0xa000ef29,30612,0x2b1ac490a80,XGITools.VoxelGen.Lighting.Run.Probe.ArgsData,,2,2
+0x703a450,0xa000ef2d,30614,0x2b1ac490980,XGITools.VoxelGen.Lighting.Run.Probe.IndirectArgs,,2,2
+0x703a458,0xa000ef2b,30613,0x2b1ac490a00,XGITools.VoxelGen.Lighting.Run.Probe.ArgsParams,,2,2
+0x703a488,0xa000ef45,30626,0x2b1ac490800,XGITools.VoxelGen.Voxel.Lighting.Run.Direct,,1,1
+0x703a4a0,0xa000ef0f,30599,0x2b1ac48f230,XGITools.VoxelGen.Lighting.Debug.Radiance,,1,1
+0x703a4a8,0xa000ef11,30600,0x2b1ac490e00,XGITools.VoxelGen.Lighting.Debug.RadianceBackface,,1,1
+0x703a4b0,0xa000ef13,30601,0x2b1ac48f1c0,XGITools.VoxelGen.Lighting.Direct.Radiance,,1,1
+0x703a4b8,0xa000ef15,30602,0x2b1ac490d80,XGITools.VoxelGen.Lighting.Direct.RadianceBackface,,1,1
+0x703a4d8,0xa000ef41,30624,0x2b1ac48d7e0,XGITools.VoxelGen.Voxel.Lighting.Gen.Direct.ArgsData,,1,1
+0x703a520,0xa000ef43,30625,0x2b1ac48d750,XGITools.VoxelGen.Voxel.Lighting.Gen.Indirect.ProbePlace,,1,1
+0x703a528,0xa000ef17,30603,0x2b1ac490d00,XGITools.VoxelGen.Lighting.Probe.IndexBuffer,,2,2
+0x703a538,0xa000ef19,30604,0x2b1ac48f150,XGITools.VoxelGen.Lighting.Probe.PageTable,,2,2
+0x703a598,0xa000ef0d,30598,0x2b1ac48f2a0,XGITools.VoxelGen.Lighting.ArgsData,,2,2
+0x703a688,0xa000eef1,30584,0x2b1ac48c720,XGITools.SdfGen.VoxelOccupy,,1,1
+0x703a6f8,0xa00120e9,36980,0x2b1ac525f00,_RW_XGISceneRepresentVoxelOccupyBuildPass_VoxelBufferOccupy,,2,2
+0x703a700,0xa0013121,39056,0x2b1ac54a850,_XGISceneRepresentVoxelOccupyBuildPassCB,,2,2
+0x703a720,0xa00131c5,39138,0x2b1ac54e2a0,_XGISdfGenFillUVPass_VoxelOccupy,,1,1
+0x703cd30,0xa00198d5,52330,0x2b1ac671910,{0}/Terrain_{1}_{2}.asset,,2,2
+0x703cd50,0xa0008e05,18178,0x2b1ac364f00,OfflineTerrainRoot,,1,1
+0x703cd60,0xa001999b,52429,0x2b1ac675a80,{0}/{1}/{1}_Data/{1}_Terrain_Data,,2,2
+0x703cd70,0xa0019999,52428,0x2b1ac674c00,{0}/{1}/{1}_Data/Level_CountryOfTimeTerrain_Date,,2,2
+0x703e2a0,0xa0002693,4937,0x2b1ac22fcf0,Assets/Res/Level/{0}/TerrainPrefab/Terrain_{1}_{2}.prefab,,1,1
+0x703ea50,0xa0012f37,38811,0x2b1ac548dc0,_VoxelDecreaseRatio,,10,10
+0x703fd68,0xa00129b9,38108,0x2b1ac53b980,_TerrainBlend_Mask,,0,0
+0x703fd78,0xa00129b7,38107,0x2b1ac53a000,_TerrainBlend_HeightOffset,,1,1
+0x703fd88,0xa00129b5,38106,0x2b1ac53a050,_TerrainBlend_Enable,,0,0
+0x703fd98,0xa00129b3,38105,0x2b1ac53a0a0,_TerrainBlend_BlendRadius,,1,1
+0x703fda8,0xa00129b1,38104,0x2b1ac53a0f0,_TerrainBlend_BlendHeight,,8,8
+0x703fdb8,0xa00129af,38103,0x2b1ac53b9c0,_TerrainBlendTog,,1,1
+0x703fdc8,0xa00129ad,38102,0x2b1ac53a140,_TerrainBlendDistance,,1,1
+0x703fe18,0xa00129c3,38113,0x2b1ac53cf00,_TerrainColorBlend_Mask,,0,0
+0x703fe28,0xa00129c1,38112,0x2b1ac53cf50,_TerrainColorBlend_Enable,,0,0
+0x703fe38,0xa00129bf,38111,0x2b1ac5387e0,_TerrainColorBlend_BlendHeight,,1,1
+0x703fe48,0xa00129bd,38110,0x2b1ac538840,_TerrainBlend_UseHeightLerp,,1,1
+0x703fe58,0xa00129bb,38109,0x2b1ac53cfa0,_TerrainBlend_TerrainTog,,4,4
+0x703fee0,0xa0017693,47945,0x2b1ac619fc0,onVoxelChanged,,1,1
+0x7040978,0xa000cedd,26478,0x2b1ac41bd00,TerrainCollider,,4,3
+0x70409f8,0xa000f2f9,31100,0x2b1ac49d6c0,XSRTerrainManager: agent == null,,1,1
+0x7040b28,0xa000f385,31170,0x2b1ac4a0e40,"XTerrain_{0}[x{1}, z{2}, d{3}]",,1,1
+0x7042850,0xa0011ea7,36691,0x2b1ac51d4b0,_ParmonEyeDirectionR,,1,1
+0x7042858,0xa0011ea5,36690,0x2b1ac51d500,_ParmonEyeDirectionL,,1,1
+0x7042860,0xa0011ea3,36689,0x2b1ac51ee00,_ParmonDyePluginModel_StreamLightStyleParams,,1,1
+0x7042868,0xa0011ea1,36688,0x2b1ac513000,_ParmonDyePluginModel_StreamLightParams,,1,1
+0x7042870,0xa0011e9f,36687,0x2b1ac51d550,_ParmonDyePluginModel_Mask,,0,0
+0x7042878,0xa0011e9d,36686,0x2b1ac51a7e0,_ParmonDyePluginModel_Enable,,0,0
+0x7042880,0xa0011e9b,36685,0x2b1ac51ee80,_ParmonDyePluginModel_DyeGradientFlowParams,,1,1
+0x70428f0,0xa0011f3f,36767,0x2b1ac520e00,_PlantHardness,,1,1
+0x7042b08,0xa0011e99,36684,0x2b1ac513070,_ParmonDyePluginModel_DyeEmissionParams2,,1,1
+0x7042b10,0xa0011e97,36683,0x2b1ac5130e0,_ParmonDyePluginModel_DyeEmissionParams1,,1,1
+0x7042b18,0xa0011e95,36682,0x2b1ac51ef00,_ParmonDyePluginModel_DyeEmissionColorStart2,,1,1
+0x7042b20,0xa0011e93,36681,0x2b1ac51ef80,_ParmonDyePluginModel_DyeEmissionColorStart1,,1,1
+0x7042b28,0xa0011e91,36680,0x2b1ac513150,_ParmonDyePluginModel_DyeEmissionColorMid2,,1,1
+0x7042b30,0xa0011e8f,36679,0x2b1ac5131c0,_ParmonDyePluginModel_DyeEmissionColorEnd2,,1,1
+0x7042b38,0xa0011e8d,36678,0x2b1ac513230,_ParmonDyePluginModel_DyeEmissionColorEnd1,,1,1
+0x70436c8,0xa00119cf,36071,0x2b1ac511320,_MT_CH_ParmonHair_Enable,,0,0
+0x7043740,0xa00119d1,36072,0x2b1ac5112d0,_MT_CH_ParmonHair_Mask,,0,0
+0x7044008,0xa0011539,35484,0x2b1ac50ab80,_GrowMetallic,,2,2
+0x7044010,0xa0011533,35481,0x2b1ac50ac40,_GrowBaseMap,,2,2
+0x7044018,0xa0011531,35480,0x2b1ac50ac80,_GrowBaseColor,,2,2
+0x7044148,0xa001154d,35494,0x2b1ac509f00,_GrowthAnimationPluginModel_Enable,,1,1
+0x7044150,0xa001154b,35493,0x2b1ac505a80,_GrowthAnimationPluginModel_Direction,,1,1
+0x7044158,0xa0011549,35492,0x2b1ac4fc300,_GrowthAnimationPluginModel_AnimationParams,,1,1
+0x7044160,0xa0011547,35491,0x2b1ac4f7270,_GrowSRMap,,2,2
+0x7044168,0xa0011545,35490,0x2b1ac50aa40,_GrowRoughness,,2,2
+0x7044170,0xa0011541,35488,0x2b1ac50aa80,_GrowProgress,,2,2
+0x7044178,0xa001153d,35486,0x2b1ac50ab00,_GrowNormalScale,,2,2
+0x7044180,0xa001153b,35485,0x2b1ac50ab40,_GrowNormalMap,,2,2
+0x7044190,0xa001155b,35501,0x2b1ac505850,_GrowthAnimationPluginModel_WaveParams,,1,1
+0x7044198,0xa0011559,35500,0x2b1ac5058c0,_GrowthAnimationPluginModel_SizeParams,,1,1
+0x70441a0,0xa0011557,35499,0x2b1ac505930,_GrowthAnimationPluginModel_RotationParams,,1,1
+0x70441a8,0xa0011555,35498,0x2b1ac5059a0,_GrowthAnimationPluginModel_RandomParams,,1,1
+0x70441b0,0xa0011553,35497,0x2b1ac509e40,_GrowthAnimationPluginModel_Mask,,0,0
+0x70441b8,0xa0011551,35496,0x2b1ac509ea0,_GrowthAnimationPluginModel_Invert,,1,1
+0x70441c0,0xa001154f,35495,0x2b1ac505a10,_GrowthAnimationPluginModel_GrowthCurve,,1,1
+0x7044458,0xa0011373,35257,0x2b1ac504cd0,_GeomCapture_VoxelScale,,1,1
+0x7044460,0xa0011371,35256,0x2b1ac500720,_GeomCapture_VoxelRotationRounds,,1,1
+0x7044468,0xa001136d,35254,0x2b1ac504d70,_GeomCapture_VoxelEmStage,,1,1
+0x70454d8,0xa0010e21,34576,0x2b1ac4f4a80,_EvWeather_FoliageTangentOffset,,1,1
+0x70454e0,0xa0010e1f,34575,0x2b1ac4f6d20,_EvWeather_FoliageMask,,1,1
+0x70454e8,0xa0010e1d,34574,0x2b1ac4f4ae0,_EvWeather_FoliageHeightOffset,,1,1
+0x7045540,0xa0010e27,34579,0x2b1ac4e8230,_EvWeather_UseFoliageHeightFieldShadow,,1,1
+0x70489d8,0xa0002a27,5395,0x2b1ac240460,Assets/Res/XTerrain/Resources/GlobalHeightMap/HeightmapInfo.asset,,0,0
+0x7049e20,0xa000f3f7,31227,0x2b1ac49ab00,Y out of bounds - trying to set {0}-{1} but the terrain ranges from 0-{2},,3,3
+0x704a760,0xa000ea81,30016,0x2b1ac474a50,X out of bounds - trying to set {0}-{1} but the terrain ranges from 0-{2},,3,3
+0x704ad58,0xa000e803,29697,0x2b1ac46c3c0,VoxelLit,,0,0
+0x704b9a0,0xa000e22f,28951,0x2b1ac45e0e0,"Unrecognized terrain texture name: """,,7,3
+0x704c8f0,0xa000de2d,28438,0x2b1ac4577d0,USE_PM_TERRAINCOLORBLEND,,0,0
+0x704c8f8,0xa000de2b,28437,0x2b1ac457820,USE_PM_TERRAINBLEND,,0,0
+0x704cb80,0xa000de09,28420,0x2b1ac455780,USE_PM_PARMONDYEPLUGINMODEL,,0,0
+0x704cbe0,0xa000ddf1,28408,0x2b1ac455960,USE_PM_GROWTHANIMATIONPLUGINMODEL,,0,0
+0x704d3f0,0xa000dacf,28007,0x2b1ac43c240,Trying to access out-of-bounds terrain holes information.,,2,2
+0x704d3f8,0xa000dacd,28006,0x2b1ac43c2d0,Trying to access out-of-bounds terrain height information.,,1,1
+0x704f2e0,0xa000cedf,26479,0x2b1ac41bcc0,TerrainColorBlend,,1,1
+0x704f2e8,0xa000ced9,26476,0x2b1ac41bd40,TerrainBlend,,1,1
+0x704f358,0xa000cf2f,26519,0x2b1ac419cc0,Terrain_,,0,0
+0x7052b90,0xa0009f37,20379,0x2b1ac397a80,Queue grow factor must be between {0} and {1}.,,1,1
+0x70542d8,0xa000971f,19343,0x2b1ac36f240,ParmonEye,,0,0
+0x70542e8,0xa000971d,19342,0x2b1ac385640,ParmonDyePluginModel,,1,1
+0x7054458,0xa0009723,19345,0x2b1ac36f1e0,ParmonSkin,,0,0
+0x7054480,0xa0009721,19344,0x2b1ac36f210,ParmonHair,,0,0
+0x7057210,0xa0008377,16827,0x2b1ac345b80,MM_VoxelLit,,1,1
+0x70574f0,0xa00083a9,16852,0x2b1ac345880,MT_CH_ParmonHair,,0,0
+0x7057600,0xa00082eb,16757,0x2b1ac341740,MM_MB_INTER_Flower,,1,1
+0x70576e8,0xa00082d7,16747,0x2b1ac341880,MM_MB_EV_VoxelGI,,1,1
+0x7057790,0xa000830d,16774,0x2b1ac341480,MM_ParmonSkin,,1,1
+0x7057798,0xa000830b,16773,0x2b1ac3414c0,MM_ParmonHair,,1,1
+0x70577a0,0xa0008309,16772,0x2b1ac341500,MM_ParmonEye,,1,1
+0x7057800,0xa0008271,16696,0x2b1ac340410,MM_MB_EV_Flower_Billboard,,1,1
+0x7057808,0xa000826f,16695,0x2b1ac340460,MM_MB_EV_FlowerBatch,,1,1
+0x7057810,0xa000826d,16694,0x2b1ac341e00,MM_MB_EV_Flower,,1,1
+0x7057840,0xa0008281,16704,0x2b1ac342e40,MM_MB_EV_Foliage_VirtualImpostor,,1,1
+0x7057848,0xa000827f,16703,0x2b1ac342ea0,MM_MB_EV_Foliage_VirtualBillboard,,1,1
+0x7057850,0xa000827d,16702,0x2b1ac340320,MM_MB_EV_Foliage_Impostor,,1,1
+0x7057858,0xa000827b,16701,0x2b1ac342f00,MM_MB_EV_Foliage_DissolveDither,,1,1
+0x7057860,0xa0008279,16700,0x2b1ac340370,MM_MB_EV_Foliage_Billboard,,1,1
+0x7057868,0xa0008277,16699,0x2b1ac341dc0,MM_MB_EV_Foliage,,1,1
+0x70579c8,0xa000829f,16719,0x2b1ac342d20,MM_MB_EV_LayeredMeshTerrain,,1,1
+0x7057b60,0xa0008239,16668,0x2b1ac33f180,MM_MB_CH_VoxelLit,,1,1
+0x7057bc8,0xa000821f,16655,0x2b1ac340af0,MM_MB_CH_ParmonSkin,,1,1
+0x7057bd0,0xa000821d,16654,0x2b1ac340b40,MM_MB_CH_ParmonHair,,1,1
+0x7057bd8,0xa000821b,16653,0x2b1ac33f280,MM_MB_CH_ParmonEye,,1,1
+0x7057c28,0xa0008153,16553,0x2b1ac33d550,MM_EV_LayeredMeshTerrain,,1,1
+0x7057ce0,0xa0008145,16546,0x2b1ac33e000,MM_EV_Foliage,,1,1
+0x7057da8,0xa0008173,16569,0x2b1ac33fb40,MM_EV_VoxelGI,,1,1
+0x7057db8,0xa0008195,16586,0x2b1ac33d4b0,MM_Flower_Billboard,,1,1
+0x7057dc0,0xa0008193,16585,0x2b1ac33f900,MM_FlowerBatch,,1,1
+0x7057dc8,0xa0008191,16584,0x2b1ac337150,MM_Flower,,1,1
+0x7058060,0xa000803b,16413,0x2b1ac33c1c0,MB_INTER_Flower,,0,0
+0x70580b8,0xa0008025,16402,0x2b1ac33c380,MB_EV_VoxelGI,,0,0
+0x7058188,0xa0008051,16424,0x2b1ac33dd20,MB_ROGUE_FoliageImpostor,,0,0
+0x7058190,0xa000804f,16423,0x2b1ac33dd70,MB_ROGUE_FoliageBillboard,,0,0
+0x7058198,0xa000804d,16422,0x2b1ac33c0c0,MB_ROGUE_Foliage,,0,0
+0x70581a8,0xa0008049,16420,0x2b1ac33c100,MB_ROGUE_Flower,,0,0
+0x70581e0,0xa000805b,16429,0x2b1ac333300,MB_ROGUE_LayeredMeshTerrain,,0,0
+0x7058230,0xa0007fc7,16355,0x2b1ac33b3c0,MB_EV_Foliage_Billboard,,0,0
+0x7058238,0xa0007fc5,16354,0x2b1ac33cac0,MB_EV_Foliage,,0,0
+0x7058250,0xa0007fbf,16351,0x2b1ac33b460,MB_EV_Flower_Billboard,,0,0
+0x7058258,0xa0007fbd,16350,0x2b1ac33cb00,MB_EV_FlowerBatch,,0,0
+0x7058260,0xa0007fbb,16349,0x2b1ac33cb40,MB_EV_Flower,,0,0
+0x7058318,0xa0007fed,16374,0x2b1ac33b1e0,MB_EV_LayeredMeshTerrain,,0,0
+0x7058390,0xa0007fcf,16359,0x2b1ac333480,MB_EV_Foliage_VirtualImpostor,,0,0
+0x7058398,0xa0007fcd,16358,0x2b1ac3334e0,MB_EV_Foliage_VirtualBillboard,,0,0
+0x70583a0,0xa0007fcb,16357,0x2b1ac33b370,MB_EV_Foliage_Impostor,,0,0
+0x70583a8,0xa0007fc9,16356,0x2b1ac333540,MB_EV_Foliage_DissolveDither,,0,0
+0x7058518,0xa0007f6d,16310,0x2b1ac338280,MB_CH_ParmonSkin,,0,0
+0x7058520,0xa0007f6b,16309,0x2b1ac3382c0,MB_CH_ParmonHair,,0,0
+0x7058528,0xa0007f69,16308,0x2b1ac338300,MB_CH_ParmonEye,,0,0
+0x7058530,0xa0007f87,16323,0x2b1ac338040,MB_CH_VoxelLit,,0,0
+0x705ab28,0xa0006db1,14040,0x2b1ac2e7b80,Holes texture is compressed. Compressed holes texture can not be read back from GPU. Use TerrainData.enableHolesTextureCompression to disable holes texture compression.,,1,1
+0x705b490,0xa0006a49,13604,0x2b1ac2fc1e0,GrowthAnimationPluginModel,,1,1
+0x705c618,0xa0005d9d,11982,0x2b1ac2dc0c0,Flower_Billboard,,0,0
+0x705c620,0xa0005d9b,11981,0x2b1ac2dc100,FlowerBatch,,0,0
+0x705c628,0xa0005d99,11980,0x2b1ac2db7b0,Flower,,0,0
+0x705e820,0xa00050c3,10337,0x2b1ac2a62d0,EV_VoxelGI,,0,0
+0x705e8a0,0xa00050a3,10321,0x2b1ac2aa6e0,EV_LayeredMeshTerrain,,0,0
+0x705e8d8,0xa0005095,10314,0x2b1ac2a6480,EV_Foliage,,0,0
+0x7060440,0xa000435f,8623,0x2b1ac289d00,CornflowerBlue,,1,1
+0x70611b0,0xa0004087,8259,0x2b1ac281f30,CommandBuffer2 failed to grow packed reference storage.,,1,1
+0x70611c8,0xa0004085,8258,0x2b1ac26d080,CommandBuffer2 failed to grow command storage.,,1,1
+0x7063ab0,0xa0002a65,5426,0x2b1ac22c140,AssetsExtra/Voxel2,,1,1
+0x7063ab8,0xa0002a63,5425,0x2b1ac22c180,AssetsExtra/Voxel,,2,2
+0x7063c28,0xa0002a67,5427,0x2b1ac22e780,AssetsExtra/autobak_Voxel,,1,1
+0x70672c0,0xa00095c7,19171,0x2b1ac380780,Packages/com.unity.terrain-tools/Shaders/SetExactHeight.shader,,0,0
+0x70672d0,0xa00094ff,19071,0x2b1ac37cc40,Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_VirtualBillboard.shader,,0,0
+0x7067350,0xa00095d7,19179,0x2b1ac380320,Packages/com.unity.terrain-tools/Shaders/TexelValidity.shader,,0,0
+0x7067388,0xa0009599,19148,0x2b1ac37fd00,Packages/com.unity.terrain-tools/Editor/TerrainTools/FilterStack/Shaders/Filters.shader,,0,0
+0x70673d0,0xa0002765,5042,0x2b1ac234c60,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_Impostor.shader,,0,0
+0x70673e8,0xa00095cd,19174,0x2b1ac3805a0,Packages/com.unity.terrain-tools/Shaders/SlopeFlatten.shader,,0,0
+0x7067480,0xa00095c9,19172,0x2b1ac3806e0,Packages/com.unity.terrain-tools/Shaders/SharpenPeaks.shader,,0,0
+0x70676a0,0xa00094db,19053,0x2b1ac375480,Packages/com.funplus.xrender/Shaders/Modules/XTerrain/Editor/BlitMaterial.shader,,0,0
+0x70676e8,0xa000959b,19149,0x2b1ac380f00,Packages/com.unity.terrain-tools/Shaders/BrushPreview.shader,,0,0
+0x7067b68,0xa00095a5,19154,0x2b1ac37e2c0,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseBlitNone.shader,,0,0
+0x7067c78,0xa0002915,5258,0x2b1ac23b2c0,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_FoliageImpostor.shader,,0,0
+0x7067d78,0xa00029dd,5358,0x2b1ac2405a0,Assets/Res/XParticle/CommonGrowth/Output_CommonGrowth_0_0.shader,,0,0
+0x7067d90,0xa00027dd,5102,0x2b1ac236d20,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_Foliage.shader,,0,0
+0x7067de0,0xa00095bf,19167,0x2b1ac381e70,Packages/com.unity.terrain-tools/Shaders/PaintMaterialBrushPreview.shader,,0,0
+0x7068130,0xa00095c3,19169,0x2b1ac3808c0,Packages/com.unity.terrain-tools/Shaders/PinchHeight.shader,,0,0
+0x7068228,0xa000285b,5165,0x2b1ac239460,Assets/Res/Shader/SurfaceShaderLibrary/PC/CH_VoxelLit.shader,,0,0
+0x7068290,0xa00095b7,19163,0x2b1ac380be0,Packages/com.unity.terrain-tools/Shaders/NoiseLib/Preview.shader,,0,0
+0x7068308,0xa0002a1f,5391,0x2b1ac2411a0,Assets/Res/XParticle/VoxelBurst/Output_Smoke_0_0_Burn_VoxelBurstParticles_2_0.shader,,0,0
+0x70683d8,0xa00094df,19055,0x2b1ac3778f0,Packages/com.funplus.xrender/Shaders/Modules/XTerrain/XTerrainVT.shader,,0,0
+0x7068680,0xa0002843,5153,0x2b1ac239a00,Assets/Res/Shader/SurfaceShaderLibrary/PC/CH_ParmonSkin.shader,,0,0
+0x70686d0,0xa0002a1d,5390,0x2b1ac241270,Assets/Res/XParticle/VoxelBurst/Output_Burn_0_0_Burn_VoxelBurstParticles_0_0.shader,,0,0
+0x70687b0,0xa00029f5,5370,0x2b1ac241820,Assets/Res/XParticle/FlowerDanceTrail/Output_Firefly_FlowerDanceTrails_01_1_0.shader,,0,0
+0x7068890,0xa00095bb,19165,0x2b1ac380aa0,Packages/com.unity.terrain-tools/Shaders/PaintConcavity.shader,,0,0
+0x7068940,0xa00095d3,19177,0x2b1ac3803c0,Packages/com.unity.terrain-tools/Shaders/TerraceErosion.shader,,0,0
+0x70689d0,0xa000275f,5039,0x2b1ac2333c0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage.shader,,0,0
+0x7068a00,0xa000291f,5263,0x2b1ac23b160,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_LayeredMeshTerrain.shader,,0,0
+0x7068a40,0xa00095ab,19157,0x2b1ac37e0b0,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseFillNone.shader,,0,0
+0x7068a70,0xa0009509,19076,0x2b1ac377420,Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/Foliage.shader,,0,0
+0x7068ae0,0xa00095d5,19178,0x2b1ac381dc0,Packages/com.unity.terrain-tools/Shaders/TerrainToolHeightBlit.shader,,0,0
+0x7068be0,0xa0002725,5010,0x2b1ac233e60,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_CH_VoxelLit.shader,,0,0
+0x7068d00,0xa00095a9,19156,0x2b1ac37e160,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseFillFbm.shader,,0,0
+0x7068d20,0xa000288f,5191,0x2b1ac22f2d0,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Flower.shader,,0,0
+0x7068d60,0xa00095ad,19158,0x2b1ac37e000,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseFillStrata.shader,,0,0
+0x7068e70,0xa0002913,5257,0x2b1ac23b370,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_FoliageBillboard.shader,,0,0
+0x7068e80,0xa00095af,19159,0x2b1ac380d20,Packages/com.unity.terrain-tools/Shaders/MeshUtility.shader,,0,0
+0x7068ee0,0xa0009501,19072,0x2b1ac37cb60,Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_VirtualImpostor.shader,,0,0
+0x7068f10,0xa000290d,5254,0x2b1ac23c0a0,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_Flower.shader,,0,0
+0x7068f40,0xa00027cb,5093,0x2b1ac236f00,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_INTER_Flower.shader,,0,0
+0x7068f50,0xa00028eb,5237,0x2b1ac23c8c0,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_VoxelGI.shader,,0,0
+0x7068f70,0xa0002757,5035,0x2b1ac233460,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Flower.shader,,0,0
+0x7068f90,0xa00094bb,19037,0x2b1ac37bd20,Packages/com.funplus.xrender/Shaders/Modules/XGI/XGISceneRepresentVoxel/XGISceneRepresentVoxelDebug.shader,,0,0
+0x7069000,0xa00095cb,19173,0x2b1ac380640,Packages/com.unity.terrain-tools/Shaders/SimpleHeightBlend.shader,,0,0
+0x7069020,0xa00095a7,19155,0x2b1ac37e210,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseBlitStrata.shader,,0,0
+0x7069040,0xa0002891,5192,0x2b1ac23be70,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Flower_Billboard.shader,,0,0
+0x7069050,0xa0002911,5256,0x2b1ac23c000,Assets/Res/Shader/SurfaceShaderLibrary/PC/ROGUE_Foliage.shader,,0,0
+0x7069170,0xa00027fb,5117,0x2b1ac236820,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_VFX_Foliage.shader,,0,0
+0x70691b0,0xa000270d,4998,0x2b1ac2311e0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_CH_ParmonSkin.shader,,0,0
+0x7069230,0xa00095c5,19170,0x2b1ac380820,Packages/com.unity.terrain-tools/Shaders/SedimentSplat.shader,,0,0
+0x7069290,0xa0002a21,5392,0x2b1ac2410d0,Assets/Res/XParticle/VoxelBurst/Output_Spark_0_0_Burn_VoxelBurstParticles_1_0.shader,,0,0
+0x70692e0,0xa00095db,19181,0x2b1ac37c540,Packages/com.unity.terrain-tools/Shaders/Visualization/Builtin/BLT_TerrainVisualization.shader,,0,0
+0x7069330,0xa0009597,19147,0x2b1ac37fdd0,Packages/com.unity.terrain-tools/Editor/TerrainTools/FilterStack/Shaders/Blur.shader,,0,0
+0x7069350,0xa0002897,5195,0x2b1ac23a960,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_Foliage.shader,,0,0
+0x7069380,0xa00095b5,19162,0x2b1ac381f20,Packages/com.unity.terrain-tools/Shaders/NoiseLib/NoisePreview.shader,,0,0
+0x7069430,0xa00026c5,4962,0x2b1ac226000,Assets/Res/Shader/SurfaceShaderLibrary/Foliage_Roguelike.shader,,0,0
+0x70694b0,0xa00095d9,19180,0x2b1ac380280,Packages/com.unity.terrain-tools/Shaders/TwistHeight.shader,,0,0
+0x70695b8,0xa00012fb,2429,0x2b1ac1ec7e0,/AssetsExtra/autogen_voxel/voxel.xdf,,1,1
+0x70695c8,0xa00012f9,2428,0x2b1ac1ef140,/AssetsExtra/autogen_voxel,,1,1
+0x70695d8,0xa00012f7,2427,0x2b1ac1ef190,/AssetsExtra/Voxel/,,1,1
+0x7069610,0xa00029f3,5369,0x2b1ac2418f0,Assets/Res/XParticle/FlowerDanceTrail/Output_ButterFly_FlowerDanceTrails_01_0_2.shader,,0,0
+0x7069680,0xa00095b3,19161,0x2b1ac380c80,Packages/com.unity.terrain-tools/Shaders/NoiseHeightTool.shader,,0,0
+0x7069688,0xa0001383,2497,0x2b1ac1f5720,/Voxel,,2,2
+0x70696a0,0xa00095bd,19166,0x2b1ac380a00,Packages/com.unity.terrain-tools/Shaders/PaintHeight.shader,,0,0
+0x70696d0,0xa000270b,4997,0x2b1ac231280,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_CH_ParmonHair.shader,,0,0
+0x7069730,0xa00095d1,19176,0x2b1ac380460,Packages/com.unity.terrain-tools/Shaders/SmudgeHeight.shader,,0,0
+0x7069740,0xa00094fb,19069,0x2b1ac37a5b0,Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_Billboard.shader,,0,0
+0x7069750,0xa0002785,5058,0x2b1ac234840,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_LayeredMeshTerrain.shader,,0,0
+0x7069940,0xa0002a09,5380,0x2b1ac241340,Assets/Res/XParticle/ParmonSuitParticles_10213/Output_ParmonSuitParticles_0_0.shader,,0,0
+0x7069970,0xa00095c1,19168,0x2b1ac380960,Packages/com.unity.terrain-tools/Shaders/PaintTexture.shader,,0,0
+0x7069a10,0xa0002841,5152,0x2b1ac239aa0,Assets/Res/Shader/SurfaceShaderLibrary/PC/CH_ParmonHair.shader,,0,0
+0x7069a30,0xa0002931,5272,0x2b1ac23e8c0,Assets/Res/Shader/SurfaceShaderLibrary/PC/VFX_Foliage.shader,,0,0
+0x7069af0,0xa0009537,19099,0x2b1ac377000,Packages/com.funplus.xrender/Shaders/VoxelSdfGen/VisualizeSdf.shader,,0,0
+0x7069b10,0xa00095cf,19175,0x2b1ac380500,Packages/com.unity.terrain-tools/Shaders/SmoothHeight.shader,,0,0
+0x7069b70,0xa00095a1,19152,0x2b1ac380dc0,Packages/com.unity.terrain-tools/Shaders/DetailScatter.shader,,0,0
+0x7069bb8,0xa00012a1,2384,0x2b1ac1f22c0,.terrainlayer,,1,1
+0x7069bf0,0xa0002759,5036,0x2b1ac234e70,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Flower_Billboard.shader,,0,0
+0x7069c10,0xa00027e1,5104,0x2b1ac237c60,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_FoliageImpostor.shader,,0,0
+0x7069c20,0xa00028b7,5211,0x2b1ac23b8f0,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_LayeredMeshTerrain.shader,,0,0
+0x7069cd0,0xa00095a3,19153,0x2b1ac37e370,Packages/com.unity.terrain-tools/Shaders/Generated/NoiseBlitFbm.shader,,0,0
+0x7069d80,0xa0002769,5044,0x2b1ac225240,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_VirtualImpostor.shader,,0,0
+0x7069de0,0xa0009595,19146,0x2b1ac37fea0,Packages/com.unity.terrain-tools/Editor/TerrainTools/FilterStack/Shaders/BlendModes.shader,,0,0
+0x7069f00,0xa000938d,18886,0x2b1ac36ebb0,Packages/com.funplus.worldx.pcg/Shader/EDI_TerrainMaskChecker.shader,,0,0
+0x7069f50,0xa00094fd,19070,0x2b1ac37a4e0,Packages/com.funplus.xrender/Shaders/SurfaceShaderLibrary/EV_Foliage_Impostor.shader,,0,0
+0x706a060,0xa00094dd,19054,0x2b1ac3779a0,Packages/com.funplus.xrender/Shaders/Modules/XTerrain/UTerrainSplat.shader,,0,0
+0x706a150,0xa00027b7,5083,0x2b1ac2353c0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_VoxelGI.shader,,0,0
+0x706a350,0xa00095b1,19160,0x2b1ac35f090,Packages/com.unity.terrain-tools/Shaders/NoiseFill.shader,,0,0
+0x706a3b0,0xa00094bf,19039,0x2b1ac37bc30,Packages/com.funplus.xrender/Shaders/Modules/XGI/XGITools/Voxel/Debug/XGITools.VoxelGen.Debug.Probe.shader,,0,0
+0x706a410,0xa0002899,5196,0x2b1ac23bc60,Assets/Res/Shader/SurfaceShaderLibrary/PC/EV_FoliageDissolveDither.shader,,0,0
+0x706a4f0,0xa00028ff,5247,0x2b1ac23c3c0,Assets/Res/Shader/SurfaceShaderLibrary/PC/INTER_Flower.shader,,0,0
+0x706a550,0xa0002709,4996,0x2b1ac231320,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_CH_ParmonEye.shader,,0,0
+0x706a6c0,0xa00027eb,5109,0x2b1ac238f00,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_LayeredMeshTerrain.shader,,0,0
+0x706a700,0xa00029f7,5371,0x2b1ac241750,Assets/Res/XParticle/FlowerDanceTrail/Output_Flower_FlowerDanceTrails_01_0_1.shader,,0,0
+0x706a730,0xa00027df,5103,0x2b1ac237d10,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_FoliageBillboard.shader,,0,0
+0x706a790,0xa000959f,19151,0x2b1ac380e60,Packages/com.unity.terrain-tools/Shaders/ContrastHeight.shader,,0,0
+0x706a820,0xa00094c1,19040,0x2b1ac37bb40,Packages/com.funplus.xrender/Shaders/Modules/XGI/XGITools/Voxel/Debug/XGITools.VoxelGen.Debug.shader,,0,0
+0x706a940,0xa000959d,19150,0x2b1ac35f120,Packages/com.unity.terrain-tools/Shaders/CloneBrush.shader,,0,0
+0x706a980,0xa0002761,5040,0x2b1ac234d10,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_Billboard.shader,,0,0
+0x706aa30,0xa000283f,5151,0x2b1ac239b40,Assets/Res/Shader/SurfaceShaderLibrary/PC/CH_ParmonEye.shader,,0,0
+0x706aae0,0xa00027d9,5100,0x2b1ac236dc0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_ROGUE_Flower.shader,,0,0
+0x706aaf0,0xa00095b9,19164,0x2b1ac380b40,Packages/com.unity.terrain-tools/Shaders/PaintAspect.shader,,0,0
+0x706ab00,0xa0002767,5043,0x2b1ac225300,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_VirtualBillboard.shader,,0,0
+0x706abe0,0xa0002763,5041,0x2b1ac2253c0,Assets/Res/Shader/SurfaceShaderLibrary/MB/MB_EV_Foliage_DissolveDither.shader,,0,0
+0x7073530,0xa000819d,16590,0x2b1ac337120,MM_Foliage,,1,1
+0x7073670,0xa0005e63,12081,0x2b1ac2db1e0,Foliage,,0,0
+0x70736f8,0xa00081a1,16592,0x2b1ac33d370,MM_Foliage_Impostor,,1,1
+0x7073730,0xa0005e69,12084,0x2b1ac2e2600,Foliage_Impostor,,0,0
+0x7073770,0xa00081a5,16594,0x2b1ac33d320,MM_Foliage_VirtualImpostor,,1,1
+0x70737a8,0xa0005e6d,12086,0x2b1ac2e04b0,Foliage_VirtualImpostor,,0,0
+0x70737b8,0xa00081a3,16593,0x2b1ac3332a0,MM_Foliage_VirtualBillboard,,1,1
+0x70737f0,0xa0005e6b,12085,0x2b1ac2e0500,Foliage_VirtualBillboard,,0,0
+0x7073818,0xa0005e67,12083,0x2b1ac2e2640,Foliage_Billboard,,0,0
+0x70738e8,0xa000819f,16591,0x2b1ac33d3c0,MM_Foliage_Billboard,,1,1
+0x7076260,0xa0002a29,5396,0x2b1ac228480,Assets/Res/XTerrain/Resources/HeightmapAO.exr,,1,1
+0x7076fb8,0xa001595f,44207,0x2b1ac5b8d00,invalid arguments to FunPlus.WorldX.Entities.Components.VoxelComponent constructor!,,1,1
+0x7084f98,0xa00113cd,35302,0x2b1ac506c00,_GeometryShaderDefault_VoxelParams,,1,1
+0x7085010,0xa0008387,16835,0x2b1ac345a00,MM_XTerrainVT,,1,1
+0x7085160,0xa00129d9,38124,0x2b1ac53b8c0,_TerrainParams,,2,2
+0x7085170,0xa000f383,31169,0x2b1ac494d20,XTerrainVT,,0,0
+0x7085200,0xa00129d7,38123,0x2b1ac53cc80,_TerrainNormalmapTexture,,1,1
+0x7085210,0xa00129c9,38116,0x2b1ac53ce10,_TerrainHeightmapTexture,,1,1
+0x7085220,0xa0008361,16816,0x2b1ac345d80,MM_UTerrainSplat,,1,1
+0x7085258,0xa000de71,28472,0x2b1ac456580,UTerrainSplat,,0,0
+0x7085350,0xa00129cd,38118,0x2b1ac53cd70,_TerrainHolesTexture,,1,1
+0x708b280,0xa0018beb,50677,0x2b1ac6469b0,terrainQualitySetting={0},,1,1
+0x708b488,0xa000f2cb,31077,0x2b1ac49ee60,XRenderTerrainQuality,,1,1
+0x7096938,0xa001610d,45190,0x2b1ac5e06c0,invalid component index for FunPlus.WorldX.Entities.Entity.FindVoxelRandomPos!,,1,1
+0x7096be8,0xa0016287,45379,0x2b1ac5e8240,invalid component index for FunPlus.WorldX.Entities.Entity.SetEnableVoxelUpdate!,,1,1
+0x7098108,0xa001939f,51663,0x2b1ac658880,waterVoxelDepth,,1,1
+0x7098128,0xa0013f23,40849,0x2b1ac567050,checkVoxelDownRange,,2,1
+0x7098148,0xa0013f25,40850,0x2b1ac56c140,checkVoxelUpRange,,2,1
+0x709b038,0xa0005ccf,11879,0x2b1ac2dc980,FindVoxelRandomPos,,1,1
+0x709b5f8,0xa000b13d,22686,0x2b1ac3cfdc0,SetEnableVoxelUpdate,,1,1
+0x70a1c70,0xa000b69f,23375,0x2b1ac3da550,SetWaterVoxelTemperature,,1,1
+0x70a2370,0xa001599b,44237,0x2b1ac5b7300,invalid arguments to FunPlus.WorldX.FSM.Parmon.JumpState.HighJumpInfo constructor!,,1,1
+0x70a2420,0xa0015999,44236,0x2b1ac5b9b00,invalid arguments to FunPlus.WorldX.FSM.Parmon.AppearDashData constructor!,,1,1
+0x70b29f8,0xa0003777,7099,0x2b1ac261780,CancelTerrainSwitch,,1,1
+0x70b2a70,0xa0015a83,44353,0x2b1ac5bec30,invalid arguments to FunPlus.WorldX.GameApp.Sandbox.SandboxTerrainSwitchSB constructor!,,1,1
+0x70b2ad8,0xa0002ebf,5983,0x2b1ac24d600,BeginTerrainSwitch,,1,1
+0x70b2b08,0xa00084f9,17020,0x2b1ac346b40,MatchesTerrainConfig,,1,1
+0x70b9cb8,0xa0012c77,38459,0x2b1ac540500,_USE_DEBUG_MODE_VOXEL,,1,1
+0x70c3458,0xa000f115,30858,0x2b1ac493340,XPartOnLoadVoxel,,1,1
+0x70c4150,0xa0015abb,44381,0x2b1ac5bf600,invalid arguments to FunPlus.WorldX.Level.CustomTypes.ParmonInfo constructor!,,1,1
+0x70d78f0,0xa000ec0f,30215,0x2b1ac482af0,XDynamicBatchVoxelize,,2,2
+0x70de0a0,0xa000ce6b,26421,0x2b1ac4153c0,TeleportFlower_ActivatedLoop,,1,1
+0x70de0b8,0xa000ce69,26420,0x2b1ac418050,TeleportFlower_Activate,,1,1
+0x70e1848,0xa000c0d3,24681,0x2b1ac3f5e10,Skill_WindBlade_Start,,1,1
+0x70e1a40,0xa000c0c9,24676,0x2b1ac3f5fa0,Skill_WindBladeLoop,,1,1
+0x70e1a58,0xa000c0c7,24675,0x2b1ac3f4700,Skill_WindBladeEnd,,1,1
+0x70e1a70,0xa000c0c5,24674,0x2b1ac3f4740,Skill_WindBlade,,1,1
+0x70e1aa0,0xa000c0d1,24680,0x2b1ac3f5e60,Skill_WindBlade_Loop,,1,1
+0x70e1ab8,0xa000c0cf,24679,0x2b1ac3f5eb0,Skill_WindBlade_Attack02,,1,1
+0x70e1ad0,0xa000c0cd,24678,0x2b1ac3f5f00,Skill_WindBlade_Attack01,,1,1
+0x70e1ae8,0xa000c0cb,24677,0x2b1ac3f5f50,Skill_WindBladeStart,,1,1
+0x70e22f8,0xa000bfff,24575,0x2b1ac3f12c0,Skill_SummonPlants,,1,1
+0x70e3f00,0xa000bd99,24268,0x2b1ac3eca50,Skill_MagicFlower_Loop,,1,1
+0x70e3f18,0xa000bd97,24267,0x2b1ac3e53c0,Skill_MagicFlower_Boss_Start,,1,1
+0x70e3f30,0xa000bd95,24266,0x2b1ac3e5420,Skill_MagicFlower_Boss_Loop,,1,1
+0x70e3f48,0xa000bd93,24265,0x2b1ac3ecaa0,Skill_MagicFlower_Boss_End,,1,1
+0x70e41a0,0xa000bd91,24264,0x2b1ac3edc40,Skill_MagicFlower2,,1,1
+0x70e41b8,0xa000bd8f,24263,0x2b1ac3edc80,Skill_MagicFlower,,1,1
+0x70e4fe0,0xa000bc41,24096,0x2b1ac3eac80,Skill_FlyBlade_AimLoop,,1,1
+0x70e5028,0xa000bc3b,24093,0x2b1ac3e9540,Skill_FlowerCircle,,1,1
+0x70e5070,0xa000bc45,24098,0x2b1ac3eabe0,Skill_FlyBlade_Start,,1,1
+0x70e5088,0xa000bc43,24097,0x2b1ac3eac30,Skill_FlyBlade_Fire,,1,1
+0x70e5fb0,0xa000bb03,23937,0x2b1ac3e7ac0,Skill_ChargeBlade,,1,1
+0x70e6688,0xa000ba61,23856,0x2b1ac3e23c0,Skill_BladeDance_Start,,1,1
+0x70e66a0,0xa000ba5f,23855,0x2b1ac3e2410,Skill_BladeDance_Loop,,1,1
+0x70e66b8,0xa000ba5d,23854,0x2b1ac3e2460,Skill_BladeDance_End,,1,1
+0x70e66e8,0xa000ba69,23860,0x2b1ac3e22d0,Skill_BladeReturn_Pursuit,,1,1
+0x70e6700,0xa000ba67,23859,0x2b1ac3e2320,Skill_BladeReturn02,,1,1
+0x70e6718,0xa000ba65,23858,0x2b1ac3e2370,Skill_BladeReturn01,,1,1
+0x70e6730,0xa000ba63,23857,0x2b1ac3e65c0,Skill_BladeRealm,,1,1
+0x70e6790,0xa000ba6b,23861,0x2b1ac3e6580,Skill_BladeSweep,,1,1
+0x70e8838,0xa0015b8b,44485,0x2b1ac5c5a50,invalid arguments to FunPlus.WorldX.Manager.VoxelManager constructor!,,1,1
+0x70ed900,0xa00047d3,9193,0x2b1ac295c40,Daily_Plant_Start,,1,1
+0x70ed918,0xa00047d1,9192,0x2b1ac295c80,Daily_Plant_Loop,,1,1
+0x70ed928,0xa00047cf,9191,0x2b1ac295cc0,Daily_Plant_End,,1,1
+0x70ed9b8,0xa00047e3,9201,0x2b1ac294aa0,Daily_Scatter_Flowers,,1,1
+0x70ee028,0xa0004763,9137,0x2b1ac293730,Daily_CareFlower_Loop,,1,1
+0x70ef680,0xa0003219,6412,0x2b1ac257c30,Boss_Skill_FlowerCircle,,1,1
+0x70ef848,0xa00031eb,6389,0x2b1ac2550f0,Boss_Skill_BladeSweep,,1,1
+0x70f1400,0xa00023f7,4603,0x2b1ac221700,Ani_Parmon10574sit,,1,1
+0x70fbfc0,0xa0010575,33466,0x2b1ac4e39b0,_BlendTerrainDecalParams,,1,1
+0x70fc020,0xa00129f1,38136,0x2b1ac53b800,_TerrainSize,,1,1
+0x70fc158,0xa0004457,8747,0x2b1ac28a540,CountTerrainIndexMap.compute,,1,1
+0x70fc160,0xa0003113,6281,0x2b1ac255d70,BlitTerrainDecal.compute,,1,1
+0x70fc1c8,0xa00094d9,19052,0x2b1ac374820,Packages/com.funplus.xrender/Shaders/Modules/XTerrain/Editor/,,1,1
+0x70fc3a0,0xa00129f5,38138,0x2b1ac53b780,_TerrainVTMap,,6,6
+0x70fc3b0,0xa00129d5,38122,0x2b1ac53ccd0,_TerrainNormalMapArray,,5,5
+0x70fc3c0,0xa00129cf,38119,0x2b1ac53b940,_TerrainLODMap,,4,4
+0x70fc3d0,0xa00129cb,38117,0x2b1ac53cdc0,_TerrainHoleMapArray,,2,2
+0x70fc3e0,0xa00129c7,38115,0x2b1ac53ce60,_TerrainHeightMapArray,,5,5

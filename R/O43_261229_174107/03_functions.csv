@@ -1,0 +1,272 @@
+﻿function,label,size,xref_count,categories,strings,score
+0x7f6020,Global caller of vegetation/foliage StringLiteral,4101,1,vegetation,Vegetation Triangle Count,10
+0x7fc630,Global caller of vegetation/foliage StringLiteral,1766,2,vegetation,Vegetation Triangle Count,10
+0x7fd170,Global caller of vegetation/foliage StringLiteral,4616,3,vegetation,Vegetation Triangle Count,10
+0x80be90,Global caller of vegetation/foliage StringLiteral,6723,1,,_GeomCapture_VoxelParams,0
+0x819db0,Global caller of vegetation/foliage StringLiteral,4425,1,,$Character_Playable/PlayableControllerAsset/ParmonController.bytes,0
+0x8264f0,Global caller of vegetation/foliage StringLiteral,1008,1,,Voxel,0
+0x82ca30,Global caller of vegetation/foliage StringLiteral,1478,1,vegetation,VegetationCollisionRoot,10
+0x82e4a0,Global caller of vegetation/foliage StringLiteral,167,2,grass,$Eff_Voxel_Fire_CommonGrass.prefab || $Eff_Voxel_Fire_CommonGrass_Merge.prefab,30
+0x82e8c0,Global caller of vegetation/foliage StringLiteral,335,2,,Eff_Foliage_BurnDissolve || Eff_Foliage_NaturalDissolve,0
+0x82f740,Global caller of vegetation/foliage StringLiteral,900,3,manager;voxel_foliage,$Eff_Parmon_10045_VoxelFoliage.prefab not found || VoxelFoliageInfo is null || foliageVoxelManager not found,500
+0x82ff00,Global caller of vegetation/foliage StringLiteral,693,1,voxel_foliage,$Eff_Parmon_10045_VoxelFoliage.prefab,70
+0x830c80,Global caller of vegetation/foliage StringLiteral,160,2,grass,$Eff_Voxel_Fire_HighGrass.prefab || $Eff_Voxel_Fire_HighGrass_Merge.prefab,30
+0x83f460,Global caller of vegetation/foliage StringLiteral,108,1,,VoxelScanEffectComponent.CheckInState,0
+0x83fa20,Global caller of vegetation/foliage StringLiteral,772,2,grass,grassGrowFlower || plant_grass,30
+0x840670,Global caller of vegetation/foliage StringLiteral,1281,2,grass,FootStep_Grass || FootStep_Plant,15
+0x840ce0,Global caller of vegetation/foliage StringLiteral,479,1,grass,grass,15
+0x840edd,Global caller of vegetation/foliage StringLiteral,859,1,grass,Grass,15
+0x841620,Global caller of vegetation/foliage StringLiteral,1924,3,grass,customGrass || grass || grassGround,45
+0x843280,Global caller of vegetation/foliage StringLiteral,1090,1,,{0}/AssetsExtra/Voxel,0
+0x8437f0,Global caller of vegetation/foliage StringLiteral,1267,1,,VoxelSceneTable failed to load voxel info.json: ,0
+0x88dfb0,Global caller of vegetation/foliage StringLiteral,839,1,,Parmon,0
+0x894e35,Global caller of vegetation/foliage StringLiteral,160,1,,[BeeFlowerSB] _applyAnimationForState lm.id={0} state={1},0
+0x894ed5,Global caller of vegetation/foliage StringLiteral,396,1,,[BeeFlowerSB] _applyMaterialForState lm.id={0} state={1},0
+0x8950d8,Global caller of vegetation/foliage StringLiteral,191,1,,[BeeFlowerSB] _applyAnimationForState lm.id={0} state={1},0
+0x895248,Global caller of vegetation/foliage StringLiteral,191,1,,[BeeFlowerSB] _applyMaterialForState lm.id={0} state={1},0
+0x8ba7ea,Global caller of vegetation/foliage StringLiteral,48,2,, requires a DynamicVoxelSB source and visual Transform. || DynamicVoxelVisualFollowSB on ,0
+0x8c2ab0,Global caller of vegetation/foliage StringLiteral,2589,1,,subFlowers,0
+0x945de0,Global caller of vegetation/foliage StringLiteral,4009,1,,SkippedByTerrainOwner,0
+0x94788c,Global caller of vegetation/foliage StringLiteral,362,1,,TerrainComponentUnavailable,0
+0x947e40,Global caller of vegetation/foliage StringLiteral,692,1,,SandboxTerrainSwitch request={0} element={1} error={2},0
+0x948950,Global caller of vegetation/foliage StringLiteral,2445,1,,TerrainSwitchException:,0
+0x94b9a0,Global caller of vegetation/foliage StringLiteral,710,3,,npcParmon1StaticId || npcParmon2StaticId || npcParmon3StaticId,0
+0xa97d10,Global caller of vegetation/foliage StringLiteral,1609,6,,fireGrowRate || fireGrowthRate || fireGrowthThreshold || iceGrowRate || iceGrowthRate || iceGrowthThreshold,0
+0xaab790,Global caller of vegetation/foliage StringLiteral,612,2,,clientEcsUtils.getEcsFireVoxelInfo || clientEcsUtils.getWaterVoxelTemperatureConfigs,0
+0xab3e45,Global caller of vegetation/foliage StringLiteral,646,2,,clientEcsUtils.getVoxelShape || clientEcsUtils.modifyVoxels,0
+0xc30ed0,Global caller of vegetation/foliage StringLiteral,826,1,,M_Parmon_,0
+0xc31210,Global caller of vegetation/foliage StringLiteral,1687,1,,M_Parmon_,0
+0xc7aa9e,Global caller of vegetation/foliage StringLiteral,4651,1,,voxelManager,0
+0xcd07c0,Global caller of vegetation/foliage StringLiteral,275,1,,FireFlower_Disslove,0
+0xcd228a,Global caller of vegetation/foliage StringLiteral,145,1,,FireFlower_Disslove,0
+0xd6be30,Global caller of vegetation/foliage StringLiteral,387,1,grass,playHighGrassSoundEvent,15
+0xd6bfc0,Global caller of vegetation/foliage StringLiteral,310,1,grass,stopHighGrassSoundEvent,15
+0xdd8320,Global caller of vegetation/foliage StringLiteral,637,1,,ParmonAfk,0
+0xddcc60,Global caller of vegetation/foliage StringLiteral,482,1,grass,playHighGrassSoundEvent,15
+0xddce50,Global caller of vegetation/foliage StringLiteral,361,1,grass,stopHighGrassSoundEvent,15
+0xdf8ff0,Global caller of vegetation/foliage StringLiteral,1265,1,,Reinitialized Parmon state machine failed to enter Idle.,0
+0xe3bc10,Global caller of vegetation/foliage StringLiteral,517,2,,getPlanType || parmonCurPlan,0
+0xe4bbb0,Global caller of vegetation/foliage StringLiteral,10699,1,,非重要感知Debug(parmon) ({0}),0
+0xee923a,Global caller of vegetation/foliage StringLiteral,425,1,,"FM context rebuildfail, reason: source parmonCtx is null",30
+0xeec0e0,Global caller of vegetation/foliage StringLiteral,2743,1,,_Parmon_,0
+0xef4050,Global caller of vegetation/foliage StringLiteral,77,1,grass,playHighGrassSoundEvent,15
+0xf3fc50,Global caller of vegetation/foliage StringLiteral,550,1,,Parmon_,0
+0xf6ce9b,Global caller of vegetation/foliage StringLiteral,168,1,,onVoxelChanged,0
+0x10f18a0,Global caller of vegetation/foliage StringLiteral,370,1,,invalid arguments to FunPlus.WorldX.Entities.Components.VoxelComponent constructor!,0
+0x1116550,Global caller of vegetation/foliage StringLiteral,45655,7,,FindVoxelRandomPos || SetEnableVoxelUpdate || checkVoxelDownRange || checkVoxelUpRange || waterVoxelDepth,0
+0x1128b00,Global caller of vegetation/foliage StringLiteral,243,1,,invalid component index for FunPlus.WorldX.Entities.Entity.SetEnableVoxelUpdate!,0
+0x112b500,Global caller of vegetation/foliage StringLiteral,244,1,,invalid component index for FunPlus.WorldX.Entities.Entity.FindVoxelRandomPos!,0
+0x11878f0,Global caller of vegetation/foliage StringLiteral,300,1,,invalid arguments to FunPlus.WorldX.FSM.Parmon.AppearDashData constructor!,0
+0x11886b0,Global caller of vegetation/foliage StringLiteral,300,1,,invalid arguments to FunPlus.WorldX.FSM.Parmon.JumpState.HighJumpInfo constructor!,0
+0x118f62e,Global caller of vegetation/foliage StringLiteral,1897,1,,SetWaterVoxelTemperature,0
+0x11de35e,Global caller of vegetation/foliage StringLiteral,610,3,,BeginTerrainSwitch || CancelTerrainSwitch || MatchesTerrainConfig,0
+0x11de5d0,Global caller of vegetation/foliage StringLiteral,497,1,,invalid arguments to FunPlus.WorldX.GameApp.Sandbox.SandboxTerrainSwitchSB constructor!,0
+0x120eb9e,Global caller of vegetation/foliage StringLiteral,3585,2,grass,AcquireCullMapGrass || TryCompleteHomeGrassInitialization,30
+0x1212950,Global caller of vegetation/foliage StringLiteral,1226,1,grass,invalid arguments to FunPlus.WorldX.Home.HomelandManager.AcquireCullMapGrass!,15
+0x121e910,Global caller of vegetation/foliage StringLiteral,300,1,,invalid arguments to FunPlus.WorldX.Level.CustomTypes.ParmonInfo constructor!,0
+0x122175e,Global caller of vegetation/foliage StringLiteral,7243,2,grass,ChangeGrassCullDistance || XPartOnLoadVoxel,15
+0x1281b7e,Global caller of vegetation/foliage StringLiteral,1402,1,vegetation,SetVegetationVisible,10
+0x12971fe,Global caller of vegetation/foliage StringLiteral,1995,6,grass,grassEffectManager || grassGrowFlowerEffectManager || highGrassFireEffectManager,45
+0x12979d0,Global caller of vegetation/foliage StringLiteral,307,1,,invalid arguments to FunPlus.WorldX.Manager.VoxelManager constructor!,0
+0x1348ca1,Global caller of vegetation/foliage StringLiteral,3244,8,,BeginParmonBenchmarkCamera || ClearParmonBenchmarkTarget || EndParmonBenchmarkCamera || GetParmonCommonPrefabResourceIds || SetParmonBenchmarkTarget || SetParmonBenchmarkTargetStableRootAnchor || SetParmonBenchmarkTargetVerticalOffset || ValidateParmonBenchmarkTarget,0
+0x134bba1,Global caller of vegetation/foliage StringLiteral,5422,1,vegetation,SetVegetationShow,10
+0x135eac1,Global caller of vegetation/foliage StringLiteral,3442,2,vegetation,GetVegetationStorageLodDistance || SetVegetationStorageLodDistance,20
+0x1376f3e,Global caller of vegetation/foliage StringLiteral,6355,2,vegetation,showVegetationMode,10
+0x13ffbae,Global caller of vegetation/foliage StringLiteral,1084,4,grass;voxel_foliage,grassDuration || voxelFoliageInterval,85
+0x13ffff0,Global caller of vegetation/foliage StringLiteral,307,1,grass,invalid arguments to FunPlus.WorldX.Voxel.GrassEffectManager constructor!,15
+0x1400c10,Global caller of vegetation/foliage StringLiteral,354,1,grass,invalid arguments to FunPlus.WorldX.Voxel.GrassGrowFlowerEffectManager constructor!,15
+0x1474ac0,Global caller of vegetation/foliage StringLiteral,787,1,,voxelParam,0
+0x1474de0,Global caller of vegetation/foliage StringLiteral,708,1,,voxelParam,0
+0x1681980,Global caller of vegetation/foliage StringLiteral,648,1,,控制Sandbox内SandboxTerrainSwitch关卡元件的实例ID,0
+0x16d61b0,Global caller of vegetation/foliage StringLiteral,2144,1,,Eff_Parmon_Common_ExploreSkill_Fly_Dash,0
+0x17a6460,FoliageVoxel vector-property converter,172,0,,,0
+0x17a6860,FoliageVoxel particle-property application,1415,0,,,0
+0x17a7020,Global caller of vegetation/foliage StringLiteral,253,1,manager;voxel_foliage,FoliageVoxelManager: missing component or empty voxel data.,170
+0x17a7a00,FoliageVoxel object initializer candidate,153,0,,,0
+0x17a7aa0,Global caller of vegetation/foliage StringLiteral,53,1,voxel_foliage,_FoliageVoxel_VoxelBuffer,70
+0x17a7ad5,FoliageVoxel property-ID setup,494,3,grass;grass_params;voxel_foliage,_FoliageVoxel_FlowerParticlesPerVoxel || _FoliageVoxel_GrassParticlesPerVoxel || _FoliageVoxel_VoxelCount,405
+0x17a7da0,FoliageVoxel list/count helper,23,0,,,0
+0x17a80b0,FoliageVoxel generation coordinator,248,0,,,0
+0x17a82e0,FoliageVoxel voxel-data builder,1127,0,,,0
+0x17a8750,FoliageVoxel voxel sampler,1082,0,,,0
+0x17a8c10,FoliageVoxel grow dispatcher,343,4,grow_params,_Blossom_GrowGroupCount || _GrowGroupCount,110
+0x17a8d70,Global caller of vegetation/foliage StringLiteral,241,4,grow_params,_Blossom_GrowGroupCount || _GrowGroupCount,110
+0x17a8e70,FoliageVoxel growth preparation,143,0,,,0
+0x17a9050,FoliageVoxel zero-count preparation,193,0,,,0
+0x17a9120,FoliageVoxel GrowDensity,627,6,grow_params,_GrowDensity || _GrowGroupCount || _GrowRange,165
+0x17a93a0,FoliageVoxel GrowDensity alternate,448,4,grow_params,_Blossom_GrowGroupCount || _Blossom_GrowRange,110
+0x17a97a0,Global caller of vegetation/foliage StringLiteral,112,1,,_GrowPointsData,0
+0x17ad6b0,Global caller of vegetation/foliage StringLiteral,1212,2,,PlantSpawn || VineGrowPoints,0
+0x17b6710,Global caller of vegetation/foliage StringLiteral,187,2,,PlantSpawn || VineGrowPoints,0
+0x17b6d7e,Foliage property configuration,236,0,,,0
+0x17b7470,Foliage vector-property setter,171,0,,,0
+0x17b76c0,Global caller of vegetation/foliage StringLiteral,182,2,grass_params,_VoxelBurst_VoxelBuffer || _VoxelBurst_VoxelCount,60
+0x196b690,Global caller of vegetation/foliage StringLiteral,5273,2,,E_P_Parmon || M_Parmon_,0
+0x1a44152,Global caller of vegetation/foliage StringLiteral,686,1,,VoxelEffectRoot,0
+0x1a45bb0,Global caller of vegetation/foliage StringLiteral,464,1,,clientUtils.onVoxelSceneChanged,0
+0x1a4e040,Global caller of vegetation/foliage StringLiteral,426,1,,_Parmon_,0
+0x1af5790,Global caller of vegetation/foliage StringLiteral,483,2,vegetation,XRenderRuntime.Vegetation.SetVegetationShow failed: VegetationSystem is not ready. || XRenderRuntime.Vegetation.SetVegetationShow failed: dynamic resources are not ready.,20
+0x1b3deb0,Global caller of vegetation/foliage StringLiteral,2104,1,,parmonName,0
+0x1b3e6f0,Global caller of vegetation/foliage StringLiteral,1764,1,,parmonName,0
+0x1b3ede0,Global caller of vegetation/foliage StringLiteral,2045,1,,parmonName,0
+0x1b3f5e0,Global caller of vegetation/foliage StringLiteral,1795,1,,parmonName,0
+0x1b3fcf0,Global caller of vegetation/foliage StringLiteral,2104,1,,parmonName,0
+0x1b4a5d0,Global caller of vegetation/foliage StringLiteral,16049,10,,"parmon,{0},{1},,,{2}, || parmon,{0},{1},,,{2},{3}, || parmon,{0},{1},,,{2},{3},{4},{5:F2}, || parmon,{0},{1},{2},,,,{3},{4},{5},{6:F2}, || type,parmonName,parmonIndex,abilityId,abilityName,bpDamage,critCnt,totalCnt,elementFactor,startTime || type,parmonName,parmonIndex,abilityId,abilityName,totalDamage,critCnt,totalCnt,elementFactor,startTime || type,parmonName,parmonIndex,abilityId,abilityName,totalEp,startTime || type,parmonName,parmonIndex,abilityId,abilityName,totalHeal,totalCnt,startTime || type,petName,parmonName,parmonIndex,templateId,abilityId,abilityName,totalTakenDamage,critCnt,totalCnt,elementFactor,startTime",0
+0x1b4e490,Global caller of vegetation/foliage StringLiteral,8285,5,,parmon,0
+0x1bd0470,Global caller of vegetation/foliage StringLiteral,2076,1,,[GmPerfSampler] Parmon Common runtime prefabs: {0} ,0
+0x1bd0c90,Global caller of vegetation/foliage StringLiteral,927,3,,Assets/Res_Export/Prefab/Character/Parmon/Common/ || E_P_Parmon_,0
+0x1bd1030,Global caller of vegetation/foliage StringLiteral,330,1,,[ParmonGpuBenchmarkCamera],0
+0x1bd1233,Global caller of vegetation/foliage StringLiteral,422,2,,[GmPerfSampler] Cannot start Parmon benchmark: world camera is missing. || [GmPerfSampler] Parmon GPU benchmark requires a Development Build; Release builds do not expose the required render/GPU counters reliably.,0
+0x1bd1500,Global caller of vegetation/foliage StringLiteral,960,1,,[GmPerfSampler] Parmon benchmark camera has not been started.,0
+0x1bd3dc0,Global caller of vegetation/foliage StringLiteral,1841,1,,Parmon名称,0
+0x1bd9fa0,Global caller of vegetation/foliage StringLiteral,1291,1,,non-Parmon recording,0
+0x1c3d150,Global caller of vegetation/foliage StringLiteral,556,1,vegetation,SetVegetationStorageLodDistance Exception: ,10
+0x1c717e0,Global caller of vegetation/foliage StringLiteral,178,1,,Assets/Res/Level/{0}/TerrainPrefab/Terrain_{1}_{2}.prefab,0
+0x1c718a0,Global caller of vegetation/foliage StringLiteral,114,1,vegetation;vegetation_data,Level/{0}/VegetationData/,55
+0x1c71920,Global caller of vegetation/foliage StringLiteral,165,2,vegetation;vegetation_data,Level/{0}/VegetationData/ || {0}_VegetationDatas.asset,110
+0x1c840a2,Global caller of vegetation/foliage StringLiteral,151,2,,{0}/{1}/{1}_Data/Level_CountryOfTimeTerrain_Date || {0}/{1}/{1}_Data/{1}_Terrain_Data,0
+0x1c84273,Global caller of vegetation/foliage StringLiteral,35,1,,{0}/{1}/{1}_Data/Level_CountryOfTimeTerrain_Date,0
+0x1c84296,Global caller of vegetation/foliage StringLiteral,107,1,,{0}/{1}/{1}_Data/{1}_Terrain_Data,0
+0x1c84310,Global caller of vegetation/foliage StringLiteral,416,1,,OfflineTerrainRoot,0
+0x1c84b30,Global caller of vegetation/foliage StringLiteral,121,1,,{0}/Terrain_{1}_{2}.asset,0
+0x1c84bb0,Global caller of vegetation/foliage StringLiteral,1076,1,,{0}/Terrain_{1}_{2}.asset,0
+0x1c8980b,Global caller of vegetation/foliage StringLiteral,460,1,,"XTerrain_{0}[x{1}, z{2}, d{3}]",0
+0x1c89da7,Global caller of vegetation/foliage StringLiteral,864,2,,TerrainCollider,0
+0x1c8a7e0,Global caller of vegetation/foliage StringLiteral,447,1,,TerrainCollider,0
+0x1c8aa20,Global caller of vegetation/foliage StringLiteral,283,1,,TerrainCollider,0
+0x1c8abb0,Global caller of vegetation/foliage StringLiteral,923,1,,XSRTerrainManager: agent == null,0
+0x1d49fb2,Global caller of vegetation/foliage StringLiteral,34,1,,MM_Foliage_Billboard,0
+0x1d4cc82,Global caller of vegetation/foliage StringLiteral,34,1,,MM_Foliage_Impostor,0
+0x1d4d472,Global caller of vegetation/foliage StringLiteral,34,1,,MM_Foliage_VirtualBillboard,0
+0x1d4d642,Global caller of vegetation/foliage StringLiteral,34,1,,MM_Foliage_VirtualImpostor,0
+0x1d561c2,Global caller of vegetation/foliage StringLiteral,34,1,,MM_Foliage,0
+0x1d69992,Global caller of vegetation/foliage StringLiteral,34,1,,MM_UTerrainSplat,0
+0x1d699c0,Global caller of vegetation/foliage StringLiteral,1111,4,,_TerrainHeightmapTexture || _TerrainHolesTexture || _TerrainNormalmapTexture || _TerrainParams,0
+0x1d6a8b2,Global caller of vegetation/foliage StringLiteral,34,1,,MM_XTerrainVT,0
+0x1d6ec40,Global caller of vegetation/foliage StringLiteral,1573,1,,_GeometryShaderDefault_VoxelParams,0
+0x1e1cf00,Global caller of vegetation/foliage StringLiteral,250,1,,_USE_DEBUG_MODE_VOXEL,0
+0x1e47af0,Global caller of vegetation/foliage StringLiteral,277,1,,XDynamicBatchVoxelize,0
+0x1e4c60b,Global caller of vegetation/foliage StringLiteral,519,1,,XDynamicBatchVoxelize,0
+0x1e68e20,Global caller of vegetation/foliage StringLiteral,13720,5,,_TerrainHeightMapArray || _TerrainHoleMapArray || _TerrainLODMap || _TerrainNormalMapArray || _TerrainVTMap,0
+0x1e6cbb0,Global caller of vegetation/foliage StringLiteral,9401,7,,BlitTerrainDecal.compute || CountTerrainIndexMap.compute || Packages/com.funplus.xrender/Shaders/Modules/XTerrain/Editor/ || _BlendTerrainDecalParams || _TerrainHeightMapArray || _TerrainNormalMapArray || _TerrainSize,0
+0x1eca410,Global caller of vegetation/foliage StringLiteral,2831,2,vegetation;vegetation_compute,Shaders/Modules/Vegetation/New/VegetationUtil.compute is null || UpdateDyeingForCertainVegetation,85
+0x1ece420,Global caller of vegetation/foliage StringLiteral,4766,2,vegetation,VegetationIndex || _VegetationVisibility,20
+0x1ed32f0,Global caller of vegetation/foliage StringLiteral,534,1,vegetation,Vegetation Instance Data Grow: {0:F2}K -> {1:F2}K,10
+0x1ed46d0,Global caller of vegetation/foliage StringLiteral,2034,1,vegetation;vegetation_compute,VegetationNew PerCameraCull,45
+0x1ed54a0,Global caller of vegetation/foliage StringLiteral,2094,3,vegetation;vegetation_compute,VegetationNew Draw || VegetationNew Render Error: Argument Buffer is InValid || VegetationNew Render Error: Argument Buffer is Null,165
+0x1edac00,Global caller of vegetation/foliage StringLiteral,15763,1,vegetation,Vegetation SubmeshCount mismatch: {0} {1}!={2},10
+0x1ee2870,Global caller of vegetation/foliage StringLiteral,3785,1,vegetation;vegetation_compute,"VegetationNew PrepareCullPlane: sliceCount {0} > k_MaxCullSliceCount {1} (dynamic={2}, static={3}); clamping dynamic/static.",45
+0x1ee3f30,Global caller of vegetation/foliage StringLiteral,1629,1,vegetation;vegetation_compute,"VegetationNew PrepareCullPlaneVsm: sliceCount {0} > k_MaxCullSliceCount {1} (dynamic={2}, static={3}); clamping dynamic.",45
+0x1eef880,Global caller of vegetation/foliage StringLiteral,1629,2,,TerrainHeightMap || TerrainNormalMap,0
+0x1efb7a2,Global caller of vegetation/foliage StringLiteral,269,3,grass;vegetation,Vegetation: Grass Cull Distance - {0} || Vegetation: Impostor  Cull Distance - {0} || Vegetation: Tree  Cull Distance - {0},45
+0x1efb9b8,Global caller of vegetation/foliage StringLiteral,264,3,grass;vegetation,Vegetation: Grass Cull Distance - {0} || Vegetation: Impostor  Cull Distance - {0} || Vegetation: Tree  Cull Distance - {0},45
+0x1efe070,Global caller of vegetation/foliage StringLiteral,993,2,vegetation,_VegetationBoundsMax || _VegetationBoundsMin,20
+0x1efe460,Global caller of vegetation/foliage StringLiteral,385,1,vegetation,Vegetation.Color.RT,10
+0x1efeca0,Global caller of vegetation/foliage StringLiteral,579,1,vegetation,Vegetation SetRenderTarget,10
+0x1f056f0,Global caller of vegetation/foliage StringLiteral,363,2,vegetation,_VegetationBoundsMax || _VegetationBoundsMin,20
+0x1f081f9,Global caller of vegetation/foliage StringLiteral,314,1,grass,Grass,15
+0x1f08426,Global caller of vegetation/foliage StringLiteral,739,2,grass;vegetation;vegetation_data,Grass || VegetationData,70
+0x1f09144,Global caller of vegetation/foliage StringLiteral,362,1,vegetation,Vegetation,10
+0x1f092d0,Global caller of vegetation/foliage StringLiteral,335,1,vegetation,Vegetation,10
+0x1f0d0aa,Global caller of vegetation/foliage StringLiteral,2206,1,,Terrain_0_0_,0
+0x1f0d96f,Global caller of vegetation/foliage StringLiteral,1100,4,,ERROR: Terrain Chunk Has Different Height: {0} != {1}({2}) || ERROR: Terrain Chunk Has Different Size: {0} != {1}({2}) || ERROR: Terrain Height Map Has Different Format: {0} != {1}({2}) || ERROR: Terrain Height Map Has Different Size: {0} != {1}({2}),0
+0x1f0ddc0,Global caller of vegetation/foliage StringLiteral,1900,2,,TerrainHeightCache-FromTerrain || TerrainNormalCache-FromTerrain,0
+0x1f0edb0,Global caller of vegetation/foliage StringLiteral,491,1,,No supported filterable terrain height format for {0}.,0
+0x1f0f4d0,Global caller of vegetation/foliage StringLiteral,1234,1,,[TextureFormatFallback] Terrain height: {0} -> {1},0
+0x1f0fa50,Global caller of vegetation/foliage StringLiteral,6254,2,,TerrainHeightCache-FromVT || TerrainNormalCache-FromVT,0
+0x1f13ac0,Global caller of vegetation/foliage StringLiteral,1524,1,grass,SegmentGrass,15
+0x1f17c80,Global caller of vegetation/foliage StringLiteral,452,1,vegetation,"VegetationSystemComponent Recreated, please use existed one on: ",10
+0x1f2b560,Global caller of vegetation/foliage StringLiteral,560,2,grass,_HomeGrassHeightCapture || _HomeGrassHeightCullParams,30
+0x2099b20,Global caller of vegetation/foliage StringLiteral,181,2,,_RW_XGISceneRepresentVoxelOccupyBuildPass_VoxelBufferOccupy || _XGISceneRepresentVoxelOccupyBuildPassCB,0
+0x2099be0,Global caller of vegetation/foliage StringLiteral,171,2,,_RW_XGISceneRepresentVoxelOccupyBuildPass_VoxelBufferOccupy || _XGISceneRepresentVoxelOccupyBuildPassCB,0
+0x209a5b0,Global caller of vegetation/foliage StringLiteral,245,1,,_XGISdfGenFillUVPass_VoxelOccupy,0
+0x209b970,Global caller of vegetation/foliage StringLiteral,1036,1,,XGITools.SdfGen.VoxelOccupy,0
+0x209f8f0,Global caller of vegetation/foliage StringLiteral,292,1,,XGITools.VoxelGen.Lighting.ArgsData,0
+0x209fd70,Global caller of vegetation/foliage StringLiteral,1790,2,,XGITools.VoxelGen.Lighting.ArgsData || XGITools.VoxelGen.Voxel.Lighting.Gen.Direct.ArgsData,0
+0x20a0470,Global caller of vegetation/foliage StringLiteral,338,2,,XGITools.VoxelGen.Lighting.Probe.IndexBuffer || XGITools.VoxelGen.Lighting.Probe.PageTable,0
+0x20a0a60,Global caller of vegetation/foliage StringLiteral,2165,3,,XGITools.VoxelGen.Lighting.Probe.IndexBuffer || XGITools.VoxelGen.Lighting.Probe.PageTable || XGITools.VoxelGen.Voxel.Lighting.Gen.Indirect.ProbePlace,0
+0x20a1940,Global caller of vegetation/foliage StringLiteral,2650,4,,XGITools.VoxelGen.Lighting.Debug.Radiance || XGITools.VoxelGen.Lighting.Debug.RadianceBackface || XGITools.VoxelGen.Lighting.Direct.Radiance || XGITools.VoxelGen.Lighting.Direct.RadianceBackface,0
+0x20a24c0,Global caller of vegetation/foliage StringLiteral,724,1,,XGITools.VoxelGen.Voxel.Lighting.Run.Direct,0
+0x20a2c40,Global caller of vegetation/foliage StringLiteral,235,3,,XGITools.VoxelGen.Lighting.Run.ArgsData || XGITools.VoxelGen.Lighting.Run.ArgsParams || XGITools.VoxelGen.Lighting.Run.IndirectArgs,0
+0x20a2f90,Global caller of vegetation/foliage StringLiteral,1557,4,,XGITools.VoxelGen.Lighting.Run.ArgsData || XGITools.VoxelGen.Lighting.Run.ArgsParams || XGITools.VoxelGen.Lighting.Run.IndirectArgs || XGITools.VoxelGen.Voxel.Lighting.Run.Direct.Args,0
+0x20a35b0,Global caller of vegetation/foliage StringLiteral,235,3,,XGITools.VoxelGen.Lighting.Run.Probe.ArgsData || XGITools.VoxelGen.Lighting.Run.Probe.ArgsParams || XGITools.VoxelGen.Lighting.Run.Probe.IndirectArgs,0
+0x20a3920,Global caller of vegetation/foliage StringLiteral,1565,4,,XGITools.VoxelGen.Lighting.Run.Probe.ArgsData || XGITools.VoxelGen.Lighting.Run.Probe.ArgsParams || XGITools.VoxelGen.Lighting.Run.Probe.IndirectArgs || XGITools.VoxelGen.Voxel.Lighting.Run.Probe.Args,0
+0x20a3f40,Global caller of vegetation/foliage StringLiteral,317,4,,XGITools.VoxelGen.Lighting.Probe.Trace.IndexBuffer || XGITools.VoxelGen.Lighting.Probe.Trace.PageTable || XGITools.VoxelGen.Lighting.Probe.Trace.SHAmbient || XGITools.VoxelGen.Lighting.Probe.Trace.SHDirectional,0
+0x20a4600,Global caller of vegetation/foliage StringLiteral,2226,5,,XGITools.VoxelGen.Lighting.Probe.Trace.IndexBuffer || XGITools.VoxelGen.Lighting.Probe.Trace.PageTable || XGITools.VoxelGen.Lighting.Probe.Trace.SHAmbient || XGITools.VoxelGen.Lighting.Probe.Trace.SHDirectional || XGITools.VoxelGen.Voxel.Lighting.Run.Probe.Trace,0
+0x20a4ee4,Global caller of vegetation/foliage StringLiteral,812,1,,XGITools.VoxelGen.Apply.Sky,0
+0x20a5350,Global caller of vegetation/foliage StringLiteral,1061,2,,XGITools.VoxelGen.Apply.Lighting.Radiance || XGITools.VoxelGen.Apply.Lighting.Radiance.Backface,0
+0x20a5923,Global caller of vegetation/foliage StringLiteral,1967,7,,XGITools.VoxelGen.Apply.Probe.IndexBuffer || XGITools.VoxelGen.Apply.Probe.IrradianceSHAmbient || XGITools.VoxelGen.Apply.Probe.IrradianceSHDirectional || XGITools.VoxelGen.Apply.Probe.PageTable,0
+0x20a6840,Global caller of vegetation/foliage StringLiteral,859,3,,XGITools.VoxelGen.Populate.Material.Albedo || XGITools.VoxelGen.Populate.Material.Emissive || XGITools.VoxelGen.Populate.Material.Normal,0
+0x20a6ba0,Global caller of vegetation/foliage StringLiteral,1610,4,,XGITools.VoxelGen.Populate.Material.Albedo || XGITools.VoxelGen.Populate.Material.Emissive || XGITools.VoxelGen.Populate.Material.Normal || XGITools.VoxelGen.Voxel.Material.Populate,0
+0x20a71f0,Global caller of vegetation/foliage StringLiteral,180,2,,XGITools.VoxelGen.Material.Populate.IndirectArgs || XGITools.VoxelGen.Material.Populate.IndirectArgsParams,0
+0x20a7580,Global caller of vegetation/foliage StringLiteral,1536,3,,XGITools.VoxelGen.Material.Populate.IndirectArgs || XGITools.VoxelGen.Material.Populate.IndirectArgsParams || XGITools.VoxelGen.Voxel.Material.PopulateGenArgs,0
+0x20a7b80,Global caller of vegetation/foliage StringLiteral,1708,5,,XGITools.VoxelGen.Apply.Material.Albedo || XGITools.VoxelGen.Apply.Material.Emissive || XGITools.VoxelGen.Apply.Material.Normal || XGITools.VoxelGen.Apply.PageTable,0
+0x20a82a0,Global caller of vegetation/foliage StringLiteral,288,1,,XGITools.VoxelGen.PageTable,0
+0x20a844d,Global caller of vegetation/foliage StringLiteral,291,1,,XGITools.VoxelGen.PendingList,0
+0x20a8598,Global caller of vegetation/foliage StringLiteral,545,2,,XGITools.VoxelGen.PageTable || XGITools.VoxelGen.PendingList,0
+0x20a89a0,Global caller of vegetation/foliage StringLiteral,1249,1,,XGITools.VoxelGen.OccupyDummyRT,0
+0x20a9e20,Global caller of vegetation/foliage StringLiteral,646,1,,XGIVoxelGenTools.GenerateVoxelOccupy.Pass.Begin,0
+0x20aa0b0,Global caller of vegetation/foliage StringLiteral,1001,1,,XGIVoxelGenTools.GenerateVoxelOccupy.Pass,0
+0x20aa4a0,Global caller of vegetation/foliage StringLiteral,603,1,,XGIVoxelGenTools.GenerateVoxelOccupy.Pass.End,0
+0x20aa730,Global caller of vegetation/foliage StringLiteral,1230,1,,VoxelGenMip,0
+0x20aacb0,Global caller of vegetation/foliage StringLiteral,1804,2,,VoxelGenMip || XGIVoxelGenTools.GenerateVoxelOccupy.Pass.Mip,0
+0x20ab982,Global caller of vegetation/foliage StringLiteral,1119,2,,XGITools.VoxelGen.Apply.PageTable || XGITools.VoxelGen.Apply.VoxelOccupyTexture,0
+0x20ac870,Global caller of vegetation/foliage StringLiteral,4564,1,,XGITools.Voxel.Clipmap,0
+0x20ae8a0,Global caller of vegetation/foliage StringLiteral,343,1,,_XGIVoxelizeStage,0
+0x21565c0,Global caller of vegetation/foliage StringLiteral,1535,1,,LIGHT_PASS_Foliage,0
+0x2170570,Global caller of vegetation/foliage StringLiteral,74127,17,,MarkUsedRadianceProbesByVoxelPassCS || SceneRepresentLightingVoxelCS || SceneRepresentLightingVoxelGenArgsCS || SceneRepresentVoxelGenMipCS || SceneRepresentVoxelOccupyBuild || ScreenProbeTraceVoxelCS || ScreenProbeTraceVoxelOctreeCS || TranslucencyVolumeTraceVoxelOctreeCS || TranslucencyVolumeTraceVoxelsCS || VOXEL_HAVE_SKY_CUBE_MAP || XGI_SCENEREPRESENT_LIGHTING_VOXEL_WITH_DEBUG || XGI_VOXEL_LIGHTING_DEBUG || XGI_VOXEL_LIGHTING_DIRECTIONAL_SHADOW || XGI_VOXEL_LIGHTING_PUNCTUAL_SHADOW || XGI_VOXEL_LIGHTING_TYPE_DIRECT || XGI_VOXEL_LIGHTING_TYPE_DIRECTIONAL || XGI_VOXEL_LIGHTING_TYPE_INDIRECT,0
+0x21a17f7,Global caller of vegetation/foliage StringLiteral,1085,1,,XGI.ClearVoxelLightingRTOnCreate,0
+0x21a7690,Global caller of vegetation/foliage StringLiteral,647,8,,_XGIVoxelApplyCB || _XGIVoxelApply_LightingAtlasRadiance || _XGIVoxelApply_LightingAtlasRadianceBackface || _XGIVoxelApply_MaterialAtlasAlbedo || _XGIVoxelApply_MaterialAtlasEmissive || _XGIVoxelApply_MaterialAtlasNormal || _XGIVoxelApply_VoxelOccupyTexture || _XGIVoxelApply_VoxelPageTable,0
+0x21a85f0,Global caller of vegetation/foliage StringLiteral,409,5,,_XGIVoxelProbeApplyCB || _XGIVoxelProbeApply_IndexBuffer || _XGIVoxelProbeApply_IrradianceSHAmbient || _XGIVoxelProbeApply_IrradianceSHDirectional || _XGIVoxelProbeApply_PageTable,0
+0x21a8c90,Global caller of vegetation/foliage StringLiteral,181,2,,_XGIVoxelSkyApplyCB || _XGIVoxelSkyApply_CubeMap,0
+0x21a8d50,Global caller of vegetation/foliage StringLiteral,171,2,,_XGIVoxelSkyApplyCB || _XGIVoxelSkyApply_CubeMap,0
+0x21a9300,Global caller of vegetation/foliage StringLiteral,181,2,,_RW_XGIGenerateVoxelOccupyMipPass_VoxelBufferOccupy || _XGIGenerateVoxelOccupyMipPassCB,0
+0x21a93c0,Global caller of vegetation/foliage StringLiteral,171,2,,_RW_XGIGenerateVoxelOccupyMipPass_VoxelBufferOccupy || _XGIGenerateVoxelOccupyMipPassCB,0
+0x21a9ef0,Global caller of vegetation/foliage StringLiteral,1037,13,,_RW_XGIGenerateVoxelOccupyPass_MaterialPendingList || _RW_XGIGenerateVoxelOccupyPass_PageTable || _RW_XGIGenerateVoxelOccupyPass_VoxelOccupy || _XGIGenerateVoxelOccupyPass_ClipmapIndexAndCount || _XGIGenerateVoxelOccupyPass_InvViewProjMatX || _XGIGenerateVoxelOccupyPass_InvViewProjMatY || _XGIGenerateVoxelOccupyPass_InvViewProjMatZ || _XGIGenerateVoxelOccupyPass_TextureSize || _XGIGenerateVoxelOccupyPass_ViewProjMatX || _XGIGenerateVoxelOccupyPass_ViewProjMatY || _XGIGenerateVoxelOccupyPass_ViewProjMatZ || _XGIGenerateVoxelOccupyPass_VolumeOffsetWS || _XGIGenerateVoxelOccupyPass_VolumeSizeWS,0
+0x21aa300,Global caller of vegetation/foliage StringLiteral,914,3,,"Apply ParamTable field _RW_XGIGenerateVoxelOccupyPass_MaterialPendingList exception!, it's invalid and should not skip. || Apply ParamTable field _RW_XGIGenerateVoxelOccupyPass_PageTable exception!, it's invalid and should not skip. || Apply ParamTable field _XGIGenerateVoxelOccupyPass_VoxelOccupy exception!, it's invalid and should not skip.",0
+0x21ad4e0,Global caller of vegetation/foliage StringLiteral,12979,56,,GenArgsDataVoxelTextureSize || RWVoxelLightingArgsBuffer || RWVoxelLightingArgsBufferParams || RWVoxelLightingAtlasRadiance || RWVoxelLightingAtlasRadianceBackface || RWVoxelLightingDebugAtlasRadiance || RWVoxelLightingDebugAtlasRadianceBackface || RWVoxelMaterialFillArgsBuffer || RWVoxelMaterialFillArgsBufferParams || RWVoxelMaterialFillFinalPendingList || RWVoxelMaterialFillPageTable || RWVoxelMaterialFillPendingList || RWVoxelMaterialPopulateArgsBuffer || RWVoxelMaterialPopulateArgsBufferParams || RWVoxelMaterialPopulateAtlasAlbedo || RWVoxelMaterialPopulateAtlasEmissive || RWVoxelMaterialPopulateAtlasNormal || RWVoxelNodeDataCulled || RWVoxelProbeArgsBuffer || RWVoxelProbeArgsBufferParams || RWVoxelProbeIrradianceSHAmbient || RWVoxelProbeIrradianceSHDirectional || VoxelLightingArgsBufferData || VoxelLightingArgsBufferMaxDataCount || VoxelLightingArgsBufferParams || VoxelLightingArgsClipmapCount || VoxelLightingArgsClipmapValidMask || VoxelLightingArgsGenBufferData || VoxelMaterialFillArgsBufferParams || VoxelMaterialFillArgsPendingList || VoxelMaterialFillClipmapID || VoxelMaterialFillClipmapIndex || VoxelMaterialFillOccupyTexture || VoxelMaterialFillPageTable || VoxelMaterialFillPendingList || VoxelMaterialFillTextureSize || VoxelMaterialFillVoxelTextureSize || VoxelMaterialPopulateArgsBufferMaxPendingListCount || VoxelMaterialPopulateArgsBufferParams || VoxelMaterialPopulateArgsBufferPendingList || VoxelMaterialPopulateClipmapIndex || VoxelMaterialPopulateIndexOffsetForClipmap || VoxelMaterialPopulatePendingList || VoxelMaterialPopulatePhysicalPoolSize || VoxelNodeDataCulled || VoxelProbeArgsBufferParams || VoxelProbeArgsClipmapCount || VoxelProbeArgsMaxProbeCount || VoxelProbeArgsProbeIndex || VoxelProbeClipmapValidMask || VoxelProbeIndexBuffer || VoxelProbeIndex,0
+0x21d2d70,Global caller of vegetation/foliage StringLiteral,5604,3,,DecalTerrain || TerrainPostReadback || Voxelize,0
+0x21d53c0,Global caller of vegetation/foliage StringLiteral,5209,1,,RenderPipeline.ExecuteRequest (XGI Tools Voxel Gen),0
+0x21dc340,Global caller of vegetation/foliage StringLiteral,8195,4,vegetation,Terrain || Vegetation || m_EnableTerrain || m_EnableVegetation,20
+0x21de619,Global caller of vegetation/foliage StringLiteral,799,1,,s_ShouldUseTerrainAstcGeminiCompatibility,0
+0x21dec42,Global caller of vegetation/foliage StringLiteral,682,1,,s_ShouldUseTerrainAstcGeminiCompatibility: {0},0
+0x21e3ef0,Global caller of vegetation/foliage StringLiteral,2062,1,,TerrainInTrailField,0
+0x22027c0,Global caller of vegetation/foliage StringLiteral,4135,2,grass,HeightCapture.ExcludeHomeGrass || HeightCapture.RestoreHomeGrass,30
+0x2231d10,Global caller of vegetation/foliage StringLiteral,881,5,,_TerrainHeightMapArray || _TerrainHoleMapArray || _TerrainLODMap || _TerrainNormalMapArray || _TerrainVTMap,0
+0x2235bf0,Global caller of vegetation/foliage StringLiteral,803,3,,_TerrainHeightMapArray || _TerrainNormalMapArray || _TerrainQuadTree,0
+0x22377f0,Global caller of vegetation/foliage StringLiteral,1037,2,,_TerrainHeightMapArray || _TerrainNormalMapArray,0
+0x2238620,Global caller of vegetation/foliage StringLiteral,96,1,,_TerrainQuadTree,0
+0x2238680,Global caller of vegetation/foliage StringLiteral,97,1,,_TerrainQuadTree,0
+0x2238900,Global caller of vegetation/foliage StringLiteral,96,1,,_TerrainVTMap,0
+0x2238960,Global caller of vegetation/foliage StringLiteral,97,1,,_TerrainVTMap,0
+0x223c580,Global caller of vegetation/foliage StringLiteral,1115,5,,_TerrainApexMapArray || _TerrainConeMapArray || _TerrainLODMap || _TerrainNodeList || _TerrainVTMap,0
+0x223d2e0,Global caller of vegetation/foliage StringLiteral,327,3,,_InitTerrainNodeListUniforms || _TerrainNodeList || _TerrainQuadTree,0
+0x223eea0,Global caller of vegetation/foliage StringLiteral,409,4,,_TerrainLODMap || _TerrainNodeCountBuffer || _TerrainNodeList || _UpdateTerrainLODMapCB,0
+0x223fcc0,Global caller of vegetation/foliage StringLiteral,725,4,,_TerrainNodeCountBuffer || _TerrainNodeList || _TerrainQuadTree || _UpdateTerrainNodeListUniforms,0
+0x22407c0,Global caller of vegetation/foliage StringLiteral,245,2,,_TerrainQuadTree || _UpdateTerrainQuadTreeUniforms,0
+0x2240f80,Global caller of vegetation/foliage StringLiteral,245,3,,_TerrainVTBuffer || _TerrainVTMap || _UpdateTerrainVTMapUniforms,0
+0x2243d60,Global caller of vegetation/foliage StringLiteral,868,1,,TerrainLayerPhysical,0
+0x2249bb0,Global caller of vegetation/foliage StringLiteral,259,1,,XTerrainDecal,0
+0x2252e10,Global caller of vegetation/foliage StringLiteral,173,1,grass;vegetation,Assets/Res/Common/Vegetation/GrassDecalProxy/M_EV_GrassVTDecal.mat,25
+0x2252ec0,Global caller of vegetation/foliage StringLiteral,2090,2,grass;vegetation,Assets/Res/Common/Vegetation/GrassDecalProxy/M_EV_GrassVTDecal.mat || TerrainDecal,25
+0x2257da6,Global caller of vegetation/foliage StringLiteral,1107,2,,"RTScene.XTerrain.RequiredHeightMap || XTerrain RTScene requires {0} height-map slices, ",0
+0x2336fb0,Global caller of vegetation/foliage StringLiteral,215,2,vegetation,Assets/Res_Export/Environment/Vegetation/VirtualImpostorDatabase/VirtualImpostorDatabaseMobile.asset || Assets/Res_Export/Environment/Vegetation/VirtualImpostorDatabase/VirtualImpostorDatabasePC.asset,20
+0x233e87d,Global caller of vegetation/foliage StringLiteral,655,1,vegetation,Vegetation Impostor Mesh,10
+0x25e06e7,Global caller of vegetation/foliage StringLiteral,247,2,vegetation,XRenderRuntime.Vegetation.SetVegetationShow failed: VegetationSystem is not ready. || XRenderRuntime.Vegetation.SetVegetationShow failed: dynamic resources are not ready.,20
+0x25e2fd0,Global caller of vegetation/foliage StringLiteral,192,1,grass,XRenderGrassCullDistance,15
+0x25e3282,Global caller of vegetation/foliage StringLiteral,82,1,grass,grassCullDistanceScale={0:F3},15
+0x25e50d0,Global caller of vegetation/foliage StringLiteral,192,1,vegetation,XRenderVegetationDensity,10
+0x25e5382,Global caller of vegetation/foliage StringLiteral,82,1,vegetation,vegetationDensityScale={0:F3},10
+0x4f9dab2,Global caller of vegetation/foliage StringLiteral,34,1,grass,MM_MB_EV_Grass,15
+0x4fa1ab2,Global caller of vegetation/foliage StringLiteral,34,1,grass,MM_MB_EV_Grass_Billboard,15
+0x4faa772,Global caller of vegetation/foliage StringLiteral,34,1,grass,MM_MB_EV_HomeGrass,15
+0x51fa040,Global caller of vegetation/foliage StringLiteral,2512,1,grass,_HitGrassMap,15
+0x52a1042,Global caller of vegetation/foliage StringLiteral,34,1,grass,ECSBurntGrassPluginModel,15
+0x52a1070,Global caller of vegetation/foliage StringLiteral,253,4,grass,_ECSBurntGrassPluginModel_BurntColor || _ECSBurntGrassPluginModel_BurntRoughness || _ECSBurntGrassPluginModel_GradientRange || _ECSBurntGrassPluginModel_PivotSample,60
+0x52a1922,Global caller of vegetation/foliage StringLiteral,34,1,grass,HomeGrass,15
+0x52a3252,Global caller of vegetation/foliage StringLiteral,34,1,vegetation,VegetationScale,10
+0x52a3280,Global caller of vegetation/foliage StringLiteral,121,2,vegetation,_VegetationScale_MaximumEffectiveDistance || _VegetationScale_MaximumScale,20
+0x53ddda2,Global caller of vegetation/foliage StringLiteral,34,1,grass,MM_Grass,15
+0x53e25f2,Global caller of vegetation/foliage StringLiteral,34,1,grass,MM_Grass_Billboard,15
+0x546b011,Global caller of vegetation/foliage StringLiteral,357,1,vegetation;vegetation_data,/VegetationData/,55
+0x5538820,Global caller of vegetation/foliage StringLiteral,2495,4,vegetation;vegetation_data,.terrainlayer || /VegetationData/ || /VegetationData_Mobile/ || Assets/Res/Common/Vegetation/,120

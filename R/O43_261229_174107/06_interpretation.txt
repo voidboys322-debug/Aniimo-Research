@@ -1,0 +1,4 @@
+This scan decodes live IL2CPP StringLiteral entries from the current .data section, then searches all .pdata functions for RIP-relative references to semantic vegetation/foliage strings.
+A string reference identifies a function that uses or reports that literal; it does not by itself prove that the function changes world vegetation density.
+Prioritize FoliageVoxelManager / VoxelFoliageInfo references, then GrassParticlesPerVoxel / VoxelCount and VegetationData asset paths.
+Static GameAssembly.dll and metadata were hashed and read-only. Process access used ReadProcessMemory only; no writes were performed.

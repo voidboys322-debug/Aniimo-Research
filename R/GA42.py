@@ -246,7 +246,7 @@ def main():
  "PROCESS_HANDLE_OPENED="+("True" if live else "False"),
  "PROCESS_MEMORY_ACCESSED="+("True" if live else "False"),
  "PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","READ_ONLY=True",
- "REPORT_FILES=5"]
+ "REPORT_FILES=6"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  csvout(out/"01_xrefs.csv",["function","site","cell","label","mnemonic","op","access"],[
   {"function":hex(x["function"]),"site":hex(x["site"]),"cell":hex(x["cell"]),

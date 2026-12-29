@@ -3,7 +3,7 @@ $ErrorActionPreference='Stop'
 $root='E:\Program Files (x86)\Steam\steamapps\common\Aniimo'
 $dll=Join-Path $root 'GameAssembly.dll'
 $sha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
-$code='5b1bd3df992da5f419718cb1094298505a4637a0'
+$code='6842044f581f32a8c35c1aac41b4a3f41bd7a04d'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $raw='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
@@ -32,6 +32,8 @@ if(@($files | Where-Object {$_.Length -gt 100000000}).Count){throw 'FILE_OVER_10
 $report=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw
 if($report -notmatch [regex]::Escape($sha)){throw 'REPORT_HASH_BAD'}
 if($report -notmatch 'READ_ONLY=True'){throw 'READ_ONLY_FLAG_MISSING'}
+if($report -notmatch 'GAME_FILES_MODIFIED=FALSE'){throw 'GAME_WRITE_FLAG_MISSING'}
+if($report -notmatch 'PROCESS_MEMORY_ACCESSED=FALSE'){throw 'PROCESS_ACCESS_FLAG_MISSING'}
 & $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch 'ga26' $repo $repoDir
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 & $git -C $repoDir config core.longpaths true
@@ -75,6 +77,9 @@ Write-Host ('LOCAL='+$local)
 Write-Host ('REMOTE='+$remote)
 Write-Host 'HASH_MATCH=True'
 Write-Host ('FILES='+$files.Count)
+Write-Host 'GAME_FILES_MODIFIED=FALSE'
+Write-Host 'PROCESS_MEMORY_ACCESSED=FALSE'
+Write-Host 'READ_ONLY=True'
 Write-Host ('READBACK='+$verified)
 Write-Host ('REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O26_'+$tag)
 Write-Host 'GA26_COMPLETE=True'

@@ -1,0 +1,20 @@
+﻿rva,end,size,label
+0x120EB9E,0x120F99F,3585,AcquireCullMapGrass / HomeGrass init
+0x122175E,0x12233A9,7243,Grass/tree/impostor cull distance
+0x134BBA1,0x134D0CF,5422,Vegetation control registration
+0x135EAC1,0x135F833,3442,Vegetation storage LOD controls
+0x17A7AD5,0x17A7CC3,494,FoliageVoxel grass/flower particles per voxel
+0x17A9120,0x17A9393,627,FoliageVoxel GrowDensity
+0x1ECA410,0x1ECAF1F,2831,VegetationUtil.compute kernel setup
+0x1ECE420,0x1ECF6BE,4766,Vegetation LOD/cull buffer setup
+0x1ED46D0,0x1ED4EC2,2034,VegetationNew PerCameraCull
+0x1ED54A0,0x1ED5CCE,2094,VegetationNew Draw
+0x1EDAC00,0x1EDE993,15763,Vegetation submesh/mesh processing
+0x1EEC120,0x1EEC33C,540,DensityChunkTask storage reference check
+0x1EED840,0x1EEDB08,712,DensityChunkTask instance count
+0x1EEDB70,0x1EEF008,5272,GenerateLeafAABBCompress compute setup
+0x1EEF880,0x1EEFEDD,1629,DensityMap
+0x1EF45A0,0x1EF48FA,858,AddDensityStorage
+0x1EFECA0,0x1EFEEE3,579,Vegetation render target
+0x1F13AC0,0x1F140B4,1524,SegmentGrass
+0x25E50D0,0x25E5190,192,XRenderVegetationDensity

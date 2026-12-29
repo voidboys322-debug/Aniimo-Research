@@ -1,0 +1,42 @@
+ANIIMO REFERENCED VEGETATION PREFAB COMPONENT EXPANSION
+UNITYPY=1.25.4
+MODE=READ_ONLY_TARGETED_PREFAB_HIERARCHY_AND_COMPONENT_SCAN
+GAME_FILES_MODIFIED=FALSE
+FULL_PACKAGE_RESCAN=FALSE
+ROOT_PREFAB_CAB_GROUPS=6
+ROOT_PREFAB_GAMEOBJECTS=144
+OWNER_CAB_GROUPS_PROCESSED=6
+HIERARCHY_GAMEOBJECTS_READ=215
+ROOT_PREFABS_READ=144
+UNIQUE_COMPONENT_OBJECTS_READ=517
+MISSING_LOCAL_COMPONENTS=0
+CANDIDATE_FIELD_ROWS=848
+PPTR_ROWS=1034
+MAX_HIERARCHY_DEPTH=1
+ERRORS=0
+
+COMPONENT TYPE FREQUENCIES:
+MonoBehaviour=231
+Transform=215
+CapsuleCollider=38
+MeshCollider=24
+BoxCollider=9
+
+CANDIDATE FIELD FREQUENCIES:
+m_LocalScale=215
+m_LodParent=144
+m_IsEPrefab=144
+meshPathDic=87
+meshPathDicMB=87
+m_Material=71
+m_Radius=38
+m_Height=38
+m_Mesh=24
+
+ERROR SAMPLE:
+
+INTERPRETATION:
+- This phase reopens only the CAB owner bundles already identified by the previous reference scan.
+- It reads GameObjects directly referenced by VegetationStorageAsset and follows local Transform children.
+- Components are read once per CAB/path ID and their serialized fields/references are retained.
+- A component field with a density-like name is a candidate only; runtime semantics are not asserted.

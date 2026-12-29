@@ -1,0 +1,9 @@
+﻿name,rva,section,text
+,0x599ECE0,.rdata,UnityEngine.Shader::PropertyToID(System.String)
+,0x59B0DD8,.rdata,UnityEngine.ComputeShader::FindKernel(System.String)
+,0x59B15B0,.rdata,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)"
+,0x59B1B50,.rdata,"UnityEngine.ComputeShader::Internal_SetBuffer(System.Int32,System.Int32,UnityEngine.ComputeBuffer)"
+,0x59B1C30,.rdata,"UnityEngine.ComputeShader::SetConstantComputeBuffer(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)"
+,0x59B1CB0,.rdata,"UnityEngine.ComputeShader::SetConstantGraphicsBuffer(System.Int32,UnityEngine.GraphicsBuffer,System.Int32,System.Int32)"
+,0x59B1DA0,.rdata,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)"
+,0x59B1E40,.rdata,"UnityEngine.ComputeShader::SetFloat(System.Int32,System.Single)"

@@ -36,7 +36,7 @@ Write-Host ('ANIIMO_PID='+$proc.Id)
 if($LASTEXITCODE -ne 0){throw 'SCAN_FAILED'}
 $names=@('00.txt','01_live_cells.csv','02_calls.csv','03_type5_refs.csv','04_focus.txt','05_name_hits.csv','06_funcptr_refs.csv','07_field_access.csv')
 $files=@(Get-ChildItem -LiteralPath $out -File | Sort-Object Name)
-if($files.Count -ne 5){throw ('REPORT_COUNT='+$files.Count)}
+if($files.Count -ne 8){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
 if(@($files | Where-Object {$_.Length -gt 100000000}).Count){throw 'FILE_OVER_100MB'}
 $report=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw

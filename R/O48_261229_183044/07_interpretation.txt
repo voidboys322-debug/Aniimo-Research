@@ -1,0 +1,7 @@
+GA48 READ-ONLY TRACE
+The scan locates direct callers of the density-grid orchestrator, density-scaled producer, and grass-cull-scaled builder.
+It also maps direct callees and RIP-relative references in the selected code path, plus code xrefs to printable vegetation/graphics/grid-related strings.
+A string reference or direct call establishes a static code/data relationship, not that the path executes in a particular scene.
+GA47 showed the density producer is called by 0x1eec3c0 and uses XRenderVegetationDensity in grid dimension math before GraphicsBuffer-related operations.
+GA48 is intended to identify the orchestrator's callers and whether its related code references vegetation/grass/foliage rendering data.
+No process memory writes or game-file modifications were performed.

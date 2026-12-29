@@ -189,7 +189,7 @@ def main():
  "UNIQUE_POINTER_SLOT_OWNERS="+str(len(owners_fns)),"DIRECT_METHOD_CALLS="+str(len(direct)),
  "TARGETS="+",".join(hex(x) for x in TARGETS),
  "PID="+str(a.pid),"LIVE_STATUS="+status,"LIVE_GAMEASSEMBLY_BASE=0x%X"%live_base,
- "PROCESS_MEMORY_ACCESSED=True","PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=5"]
+ "PROCESS_MEMORY_ACCESSED=True","PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=6"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"05_interpretation.txt").write_text(
   "This read-only scan searches .data/.rdata for exact pointers to density/culling registration, getter, setter and log methods, then scans every .pdata function for RIP-relative loads of those pointer slots and direct calls to the methods.\n"

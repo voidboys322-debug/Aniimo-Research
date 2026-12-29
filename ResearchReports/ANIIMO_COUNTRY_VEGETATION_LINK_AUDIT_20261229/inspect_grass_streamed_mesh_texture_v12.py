@@ -122,7 +122,7 @@ def main():
                         status="RESOURCE_READ_ERROR";errors.append({"stage":"MESH_RESOURCE","bundle":p.name,"detail":"{} {}".format(r.get("object_name"),repr(e))})
                 elif inline_bytes:
                     raw=inline_bytes;status="INLINE_VERTEX_BYTES"
-                ch=[x for x in channel_rows if x.get("path_id")==r.get("path_id")]
+                ch=[x for x in channel_rows if x.get("path_id")==r.get("path_id") and x.get("asset_path")==r.get("asset_path")]
                 layout=mesh_channel_info(ch)
                 streams=collections.defaultdict(list)
                 for x in layout:streams[x["stream"]].append(x)

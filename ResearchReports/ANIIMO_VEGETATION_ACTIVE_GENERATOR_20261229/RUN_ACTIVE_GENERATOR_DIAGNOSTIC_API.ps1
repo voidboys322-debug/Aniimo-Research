@@ -124,6 +124,7 @@ Write-Result ('LOCAL_COMMIT=' + $LocalCommit)
 Write-Result ('REMOTE_COMMIT=' + $RemoteCommit)
 Write-Result ('HASH_MATCH=' + ($LocalCommit -eq $RemoteCommit))
 if ($LocalCommit -ne $RemoteCommit) { throw 'REMOTE_COMMIT_MISMATCH' }
+$SourceRef = $LocalCommit
 
 $ReadbackRoot = Join-Path $Work ('READBACK_' + $RunTag)
 New-Item -ItemType Directory -Force -Path $ReadbackRoot | Out-Null

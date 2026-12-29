@@ -283,11 +283,18 @@ def scan_raw_file(arg):
 
 def get_asset_files(env):
     fs = getattr(env, "files", None)
-    if isinstance(fs, dict): return list(fs.values())
-    if fs is not None:
-        try: return list(fs)
-        except Exception: return []
-    return []
+    values = list(fs.values()) if isinstance(fs, dict) else []
+    if not values and fs is not None:
+        try: values = list(fs)
+        except Exception: values = []
+    if not values:
+        # Compatibility fallback for UnityPy versions that populate AssetsFile only through ObjectReader.
+        seen = set()
+        for ob in getattr(env, "objects", []) or []:
+            sf = getattr(ob, "assets_file", None)
+            if sf is not None and id(sf) not in seen:
+                seen.add(id(sf)); values.append(sf)
+    return values
 
 def bundle_worker(arg):
     path, targets, wanted_path_ids = arg
@@ -501,16 +508,20 @@ def main():
     uabs=sorted([p for p in search_root.rglob("*.uab") if p.is_file()])
     wanted=set([PLACEMENT_PATH_ID])
     wanted.update(int(r["pptr_path_id"]) for r in pptr_rows if r.get("pptr_path_id") is not None)
-    work=[(p,TARGETS,wanted) for p in uabs]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=max(2,args.workers)) as pool:
-        futs=[pool.submit(bundle_worker,x) for x in work]
-        for n,fut in enumerate(concurrent.futures.as_completed(futs),1):
-            r=fut.result()
-            if r["hits"]: cab_hits.extend(r["hits"])
-            if r["objects"]: object_hits.extend(r["objects"])
-            if r["error"]: errors.append({"stage":"BUNDLE_METADATA","detail":r["bundle"]+" :: "+r["error"]})
-            if n%250==0 or n==len(futs):
-                print("BUNDLE_META_PROGRESS={}/{} CAB_HITS={} OBJECT_HITS={} ERRORS={}".format(n,len(futs),len(cab_hits),len(object_hits),len(errors)),flush=True)
+    small=[p for p in uabs if p.stat().st_size <= 100_000_000]
+    large=[p for p in uabs if p.stat().st_size > 100_000_000]
+    done=0
+    # Normal bundles use parallel workers. Bundles over 100 MB are loaded one at a time to limit peak memory.
+    for batch,worker_count,label in [(small,max(2,args.workers),"SMALL"),(large,1,"LARGE")]:
+        with concurrent.futures.ThreadPoolExecutor(max_workers=worker_count) as pool:
+            futs=[pool.submit(bundle_worker,(p,TARGETS,wanted)) for p in batch]
+            for fut in concurrent.futures.as_completed(futs):
+                r=fut.result(); done+=1
+                if r["hits"]: cab_hits.extend(r["hits"])
+                if r["objects"]: object_hits.extend(r["objects"])
+                if r["error"]: errors.append({"stage":"BUNDLE_METADATA","detail":r["bundle"]+" :: "+r["error"]})
+                if done%250==0 or done==len(uabs):
+                    print("BUNDLE_META_PROGRESS={}/{} CAB_HITS={} OBJECT_HITS={} ERRORS={} LAST_BATCH={}".format(done,len(uabs),len(cab_hits),len(object_hits),len(errors),label),flush=True)
 
     writecsv(out/"01_PROTO_TYPE_SUMMARY.csv",list(proto_rows[0].keys()) if proto_rows else ["proto_index"],proto_rows)
     writecsv(out/"02_PREFAB_REFERENCE_MAPPING.csv",list(ref_rows[0].keys()) if ref_rows else ["proto_index"],ref_rows)

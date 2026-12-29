@@ -85,6 +85,18 @@ def decode_storage(tree):
     return payload, reader, root, protos
 
 
+def non_target_bytes_unchanged(before, after, patched_offsets):
+    """Verify every Odin payload byte outside the selected float32 slots."""
+    if len(before) != len(after):
+        return False
+    allowed = set()
+    for offset in patched_offsets:
+        if offset < 0 or offset + 4 > len(before):
+            return False
+        allowed.update(range(offset, offset + 4))
+    return all(before[i] == after[i] for i in range(len(before)) if i not in allowed)
+
+
 def build_variant(source_path, output_path, density_value):
     import UnityPy
 
@@ -128,15 +140,12 @@ def build_variant(source_path, output_path, density_value):
             )
 
         selected_offsets = []
-        expected_root = copy.deepcopy(root)
-        expected_protos = list_items(expected_root.get("m_ProtoType"))
         for pos, proto, prefab_name in selected:
             hit = density_offsets.get(pos)
             if hit is None:
                 raise RuntimeError("MISSING_DENSITY_OFFSET_AT_PROTO={}".format(pos))
             old_value = float(proto.get("m_Density"))
             selected_offsets.append(int(hit["offset"]))
-            expected_protos[pos]["m_Density"] = float(density_value)
             curve = proto.get("m_DensityCurve")
             curve_container = curve.get("$0", {}) if isinstance(curve, dict) else {}
             curve_points = list_items(curve_container)
@@ -190,8 +199,15 @@ def build_variant(source_path, output_path, density_value):
         check_payload, check_reader, check_root, check_protos = decode_storage(check_tree)
         if check_payload != patched_payload:
             raise RuntimeError("SAVED_COPY_ODIN_PAYLOAD_MISMATCH")
-        if check_root != expected_root:
-            raise RuntimeError("SAVED_COPY_CHANGED_NON_TARGET_ODIN_FIELDS")
+        non_target_unchanged = non_target_bytes_unchanged(
+            payload, check_payload, selected_offsets
+        )
+        if not non_target_unchanged:
+            raise RuntimeError("SAVED_COPY_CHANGED_NON_TARGET_ODIN_BYTES")
+        expected_density_bytes = struct.pack("<f", float(density_value))
+        for offset in selected_offsets:
+            if check_payload[offset:offset + 4] != expected_density_bytes:
+                raise RuntimeError("SAVED_COPY_DENSITY_BYTES_MISMATCH_AT_OFFSET={}".format(offset))
         if len(check_protos) != len(protos):
             raise RuntimeError("SAVED_COPY_PROTO_COUNT_MISMATCH")
         check_rows = []
@@ -219,9 +235,10 @@ def build_variant(source_path, output_path, density_value):
             "target_grass_count": len(selected),
             "readback_grass_count": len(check_rows),
             "odin_payload_exact_match": check_payload == patched_payload,
-            "all_non_target_odin_fields_unchanged": check_root == expected_root,
-            "density_curve_values_preserved": True,
-            "override_density_curve_flags_preserved": True,
+            "all_non_target_odin_fields_unchanged": non_target_unchanged,
+            "non_target_odin_bytes_unchanged": non_target_unchanged,
+            "density_curve_values_preserved": non_target_unchanged,
+            "override_density_curve_flags_preserved": non_target_unchanged,
             "game_files_modified": False,
             "success": True,
         }
@@ -270,7 +287,7 @@ def write_outputs(out_dir, results, patch_rows):
         "INTERPRETATION:",
         "- Two independent copies were built from the same original bundle.",
         "- Only m_Density float32 values on EPrefab_Grass_* prototypes were changed.",
-        "- Density curves, curve override flags, prefab references, indexes, scales and all other Odin members were verified unchanged.",
+        "- Every Odin payload byte outside the selected 18 float32 density slots was compared against the source and verified unchanged; this includes curves, override flags, prefab references, indexes, scales and all other members.",
         "- The output .uab files are test copies in the local TEMP folder; they were not uploaded to GitHub.",
         "- This validates file construction and re-reading, not the in-game visual effect.",
     ]
@@ -305,6 +322,10 @@ def self_test():
     assert patched[:4] == bytes(original[:4])
     assert patched[8:16] == bytes(original[8:16])
     assert patched[20:] == bytes(original[20:])
+    assert non_target_bytes_unchanged(bytes(original), patched, [4, 16])
+    altered_neighbor = bytearray(patched)
+    altered_neighbor[9] ^= 1
+    assert not non_target_bytes_unchanged(bytes(original), bytes(altered_neighbor), [4, 16])
     return True
 
 

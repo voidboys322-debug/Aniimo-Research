@@ -55,6 +55,7 @@ CELL_NAMES={
  0x6fd50a8:"SetFloat key 4",
  0x6fd50b8:"SetFloat key 5",
 }
+FIELD_OFFSETS={0x30,0x38,0x3c,0x40,0x48,0x50,0x58,0x5c,0x60,0x68}
 API_RE=re.compile(r"UnityEngine\.(?:ComputeShader|Shader|GraphicsBuffer)::")
 _G={}
 def sha(path):
@@ -270,11 +271,19 @@ def main():
    name_hits.append({"source":"live_cell","file_offset":x["cell"],"rva":x["cell"],
     "encoding":"live_utf16","text":x["decoded"]})
  selected_rows=[x for x in cells if x["caller"] in selected]
- md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;dump=[]
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;dump=[];field_rows=[]
  for st in sorted(selected):
   if st not in fnmap:continue
-  en,fo=fnmap[st];label=FOCUS.get(st,"Caller discovered by GA36")
+  en,fo=fnmap[st];label=FOCUS.get(st,"Caller discovered by GA37")
   for ins in md.disasm(bytes(m[fo:fo+(en-st)]),BASE+st):
+   for oi,op in enumerate(ins.operands):
+    if op.type==X86_OP_MEM and op.mem.base not in (0,X86_REG_RIP) and op.mem.base not in (0):
+     if op.mem.base not in (Cs.reg_name if False else -1,) and op.mem.disp in FIELD_OFFSETS:
+      ac=getattr(op,"access",0);acc=("R" if ac&1 else "")+("W" if ac&2 else "") or "?"
+      field_rows.append({"function":hex(st),"label":label,"site":hex(ins.address-BASE),
+       "mnemonic":ins.mnemonic,"operand_index":oi,"base":ins.reg_name(op.mem.base),
+       "index":ins.reg_name(op.mem.index) if op.mem.index else "",
+       "scale":op.mem.scale,"disp":hex(op.mem.disp),"access":acc,"instruction":ins.mnemonic+" "+ins.op_str})
    ann=[]
    if ins.mnemonic in ("call","jmp") and ins.operands and ins.operands[0].type==X86_OP_IMM:
     t=ins.operands[0].imm-BASE
@@ -300,6 +309,7 @@ def main():
   "INSTRUCTIONS_SCANNED="+str(nins),"DIRECT_CALL_XREFS="+str(len(calls)),
   "TYPE5_XREFS="+str(len(cells)),"UNIQUE_TYPE5_CELLS="+str(len(relevant_cells)),
   "NAME_HITS="+str(len(name_hits)),"FUNC_PTR_REFS="+str(len(funcptr_rows)),
+  "FIELD_ACCESSES="+str(len(field_rows)),
   "SELECTED_FUNCTIONS="+str(len(selected)),"LIVE_STATUS="+status,"PID="+str(a.pid),
   "LIVE_DECODED_CELLS="+str(sum(x["decoded"] not in ("NOT_READ","UNRESOLVED_OR_NOT_A_POINTER") for x in cell_rows)),
   "PROCESS_MEMORY_ACCESSED=True","PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","READ_ONLY=True"]
@@ -312,6 +322,7 @@ def main():
    "decoded":decoded_by_cell.get(x["cell"],"NOT_READ")} for x in selected_rows])
  csvout(out/"05_name_hits.csv",["source","file_offset","rva","encoding","text"],name_hits)
  csvout(out/"06_funcptr_refs.csv",["section","file_offset","cell_rva","target_rva","target_label","raw_value","aligned"],funcptr_rows)
+ csvout(out/"07_field_access.csv",["function","label","site","mnemonic","operand_index","base","index","scale","disp","access","instruction"],field_rows)
  with (out/"04_focus.txt").open("w",encoding="utf-8") as z:
   z.write("\n".join(summary)+"\n");current=None
   for st,label,line in dump:

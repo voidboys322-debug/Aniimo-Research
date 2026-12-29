@@ -199,7 +199,8 @@ def main():
  "RIP_DATA_REFERENCES="+str(len(refs)),"TYPE5_REFERENCES="+str(sum(1 for x in refs if x["token_type"]==5)),
  "LIVE_DECODED_STRINGS="+str(len(decoded)),"PID="+(str(a.pid) if a.pid else "NONE"),
  "LIVE_STATUS="+live_status,"LIVE_GAMEASSEMBLY_BASE=0x%X"%live_base,
- "PROCESS_MEMORY_ACCESSED="+("True" if a.pid and reader else "False"),
+ "PROCESS_HANDLE_OPENED="+("True" if reader else "False"),
+ "PROCESS_MEMORY_ACCESSED="+("True" if reader and any(x["token_type"]==5 for x in refs) else "False"),
  "PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","READ_ONLY=True",
  "REPORT_FILES=4"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")

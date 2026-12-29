@@ -32,6 +32,7 @@ TARGETS={
  0x17af510:"Local field writer 17AF510",0x17b4fb0:"Local field writer 17B4FB0",
  0x17ac5f0:"Local field writer 17AC5F0",0x17ac7a0:"Local field writer 17AC7A0",
 }
+FOCUS=TARGETS
 TABLE={
  0x6ed06b0:0x17a6460,0x6ed06d8:0x17a6860,0x6ed07a8:0x17a7da0,
  0x6ed07e0:0x17a82e0,0x6ed07e8:0x17a8750,0x6ed0808:0x17a8c10,

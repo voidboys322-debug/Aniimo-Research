@@ -159,7 +159,7 @@ def filesystem_survey(game_root,out):
             if len(rows)>=5000:
                 truncated=True;break
     writecsv(out/"07_FILESYSTEM_VEGETATION_PATHS.csv",["kind","path","bytes","name"],rows)
-    return visited,len(rows),truncated
+    return visited,len(rows),truncated,rows
 def main():
     ap=argparse.ArgumentParser()
     ap.add_argument("--root",required=True);ap.add_argument("--game-root",required=True);ap.add_argument("--out",required=True)
@@ -232,7 +232,7 @@ def main():
     writecsv(out/"05_ASSETBUNDLE_CONTAINER_ENTRIES.csv",["bundle","owner_path_id","entry_index","entry_json"],container_rows)
     writecsv(out/"06_SCRIPT_CLASS_COUNTS.csv",["script_class","count"],[{"script_class":k,"count":v} for k,v in counts.most_common()])
     writecsv(out/"08_SCAN_ERRORS.csv",["bundle","path_id","type","error"],errors)
-    dirs,fsrows,fs_truncated=filesystem_survey(game_root,out)
+    dirs,fsrows,fs_truncated,fs_matches=filesystem_survey(game_root,out)
     report=[
 "ANIIMO COUNTRY OF TIME VEGETATION LINK AUDIT",
 "MODE=READ_ONLY_FOCUSED_COMPONENT_AND_REFERENCE_SCAN",
@@ -260,7 +260,7 @@ def main():
         if r["script_class"]=="VegetationSystemComponent":
             report.append("{} | path_id={} | GO={} | parent={} | bundle={}".format(r["script_class"],r["path_id"],r["gameobject_name"],r["parent_chain"],r["bundle"]))
     report += ["","STORAGE POINTER XREFS:"]+[json.dumps(r,ensure_ascii=False) for r in ptr_rows[:200]]
-    report += ["","FILESYSTEM MATCHES:"]+[r["path"] for r in []]
+    report += ["","FILESYSTEM MATCHES:"]+[r["path"] for r in fs_matches[:250]]
     (out/"00_REPORT.txt").write_text("\n".join(report)+"\n",encoding="utf-8")
     print("AUDIT_COMPLETE=TRUE","COMPONENT_TREES="+str(len(comp_rows)),"STORAGE_ASSETS="+str(len(storage_rows)),"POINTER_XREFS="+str(len(ptr_rows)),"STRINGS="+str(len(string_rows)),"CONTAINERS="+str(len(container_rows)),"ERRORS="+str(len(errors)),flush=True)
 if __name__=="__main__":main()

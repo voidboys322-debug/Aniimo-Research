@@ -1,0 +1,9 @@
+GA53 READ-ONLY STATIC BUFFER FLOW TRACE
+Searches all PE exception-directory function ranges for Unity ComputeShader/GraphicsBuffer API name references and direct calls to selected buffer/allocation helpers.
+A RIP-relative API string reference locates a method-resolution site; the surrounding instructions are included to expose nearby indirect calls and argument setup.
+Direct helper calls establish native call relationships, not the semantic meaning of every buffer.
+GA51 identified GenerateQuadTreeLeaf resources InstanceData, BlockInstanceCount, BlockInstanceOffset, GroupInstanceOffset, InstanceBlockID and OutInstanceData.
+GA51 identified GenerateBlockAABB resources InstanceData, AABBResult, BlockInstanceOffset and ChunkAABB.
+GA52 confirmed the three ComputeShader objects coexist as members of one runtime static class.
+The scan does not prove that these buffers contain static grass. That requires tracing their producer/consumer data and rendering call chain.
+No process memory access, process writes, game-file writes, or UAB writes are performed.

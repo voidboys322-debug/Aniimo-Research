@@ -1,0 +1,16 @@
+ANIIMO GA23 GLOBAL DIRECT CALLERS + FOCUSED DISASSEMBLY
+GAMEASSEMBLY_SHA256=2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936
+IMAGE_BASE=0x180000000
+P_DATA_FUNCTIONS=383976
+FOCUS_REQUESTED=17
+FOCUS_FOUND=16
+CALL_TARGETS=13
+GLOBAL_DIRECT_CALL_XREFS=440
+CALLER_FUNCTIONS=29
+DISASSEMBLED_FUNCTIONS=56
+DISASSEMBLED_INSTRUCTIONS=37010
+CALL_COUNTS={"ComputeShader.Dispatch": 3, "ComputeShader.FindKernel": 388, "ComputeShader.Internal_SetGraphicsBuffer": 41, "ComputeShader.SetConstantGraphicsBuffer": 3, "ComputeShader.SetFloat.alt": 5}
+CALLER_OWNER_LABELS={"0x1C523F0": ["ComputeShader.Dispatch", "ComputeShader.SetFloat.alt"], "0x1D7F3F7": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1D7F757": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1ECAF7A": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1ECB745": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1ECBC91": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1ECBF65": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1EECCD0": ["ComputeShader.Dispatch", "ComputeShader.FindKernel", "ComputeShader.Internal_SetGraphicsBuffer", "ComputeShader.SetConstantGraphicsBuffer"], "0x1EEDB70": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1F38160": ["ComputeShader.FindKernel"], "0x1F4A8A4": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1F50C00": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1F50D5F": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1F51090": ["ComputeShader.Internal_SetGraphicsBuffer"], "0x1FF3080": ["ComputeShader.FindKernel"], "0x2170570": ["ComputeShader.FindKernel"], "0x21CCB20": ["ComputeShader.FindKernel"], "0x21CDE90": ["ComputeShader.FindKernel"], "0x225A860": ["ComputeShader.FindKernel"], "0x22A8C20": ["ComputeShader.FindKernel"], "0x22A9050": ["ComputeShader.FindKernel"], "0x22AA739": ["ComputeShader.FindKernel"], "0x22AAA7A": ["ComputeShader.FindKernel"], "0x22AAD02": ["ComputeShader.FindKernel"], "0x22CF9C0": ["ComputeShader.Dispatch", "ComputeShader.FindKernel"], "0x22ECE80": ["ComputeShader.FindKernel"], "0x2489340": ["ComputeShader.FindKernel"], "0x27ECF40": ["ComputeShader.SetConstantGraphicsBuffer"], "0x33AE9E0": ["ComputeShader.SetConstantGraphicsBuffer"]}
+GAME_FILES_MODIFIED=FALSE
+PROCESS_MEMORY_ACCESSED=FALSE
+READ_ONLY=True

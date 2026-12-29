@@ -203,7 +203,7 @@ def main():
  selected.update(x["caller"] for x in calls)
  selected.update(x["caller"] for x in cells if x["cell"] in CELL_NAMES)
  if len(selected)>1200:raise SystemExit("SELECTED_FUNCTION_LIMIT="+str(len(selected)))
- relevant_cells=sorted({x["cell"] for x in cells}|set(CELL_NAMES))
+ relevant_cells=sorted({x["cell"] for x in cells if x["caller"] in selected}|set(CELL_NAMES))
  live,status=read_live(a.pid,relevant_cells)
  cell_rows=[]
  for rva in relevant_cells:

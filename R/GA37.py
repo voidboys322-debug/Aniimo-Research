@@ -3,7 +3,7 @@ import argparse,csv,ctypes,hashlib,mmap,os,struct,re
 from pathlib import Path
 from concurrent.futures import ProcessPoolExecutor
 from capstone import Cs,CS_ARCH_X86,CS_MODE_64
-from capstone.x86 import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP
+from capstone.x86 import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP
 
 EXPECTED_DLL="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
 EXPECTED_META="a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
@@ -277,13 +277,12 @@ def main():
   en,fo=fnmap[st];label=FOCUS.get(st,"Caller discovered by GA37")
   for ins in md.disasm(bytes(m[fo:fo+(en-st)]),BASE+st):
    for oi,op in enumerate(ins.operands):
-    if op.type==X86_OP_MEM and op.mem.base not in (0,X86_REG_RIP) and op.mem.base not in (0):
-     if op.mem.base not in (Cs.reg_name if False else -1,) and op.mem.disp in FIELD_OFFSETS:
-      ac=getattr(op,"access",0);acc=("R" if ac&1 else "")+("W" if ac&2 else "") or "?"
-      field_rows.append({"function":hex(st),"label":label,"site":hex(ins.address-BASE),
-       "mnemonic":ins.mnemonic,"operand_index":oi,"base":ins.reg_name(op.mem.base),
-       "index":ins.reg_name(op.mem.index) if op.mem.index else "",
-       "scale":op.mem.scale,"disp":hex(op.mem.disp),"access":acc,"instruction":ins.mnemonic+" "+ins.op_str})
+    if op.type==X86_OP_MEM and op.mem.base not in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) and op.mem.disp in FIELD_OFFSETS:
+     ac=getattr(op,"access",0);acc=("R" if ac&1 else "")+("W" if ac&2 else "") or "?"
+     field_rows.append({"function":hex(st),"label":label,"site":hex(ins.address-BASE),
+      "mnemonic":ins.mnemonic,"operand_index":oi,"base":ins.reg_name(op.mem.base),
+      "index":ins.reg_name(op.mem.index) if op.mem.index else "",
+      "scale":op.mem.scale,"disp":hex(op.mem.disp),"access":acc,"instruction":ins.mnemonic+" "+ins.op_str})
    ann=[]
    if ins.mnemonic in ("call","jmp") and ins.operands and ins.operands[0].type==X86_OP_IMM:
     t=ins.operands[0].imm-BASE

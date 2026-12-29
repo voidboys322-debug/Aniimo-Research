@@ -1,0 +1,7 @@
+GA55 READ-ONLY NATIVE BUFFER HELPER TRACE (CORRECTED RVAS)
+Corrects seven helper RVAs: each was missing the 0x4 prefix digit. Correct values are VA minus PE image base 0x180000000.
+Scans all .pdata function ranges for direct callers of the selected helper RVAs.
+Disassembles the target helpers and records direct/indirect calls plus RIP-relative data/string references.
+Includes the density orchestrator, producer, and ComputeShader dispatch orchestrator as context.
+A helper name is descriptive only; semantics must be inferred from its actual instructions and callers.
+No process memory access, process writes, game-file writes, or UAB writes are performed.

@@ -6,7 +6,7 @@ $BundleRoot=Join-Path $GameRoot 'Aniimo_Data\StreamingAssets\cvs\res\uab\win\Def
 $SearchRoot=Join-Path $GameRoot 'Aniimo_Data\StreamingAssets\cvs\res\uab\win'
 $FolderRel='ResearchReports/ANIIMO_COUNTRY_VEGETATION_LINK_AUDIT_20261229'
 $SourceBranch='aniimo-country-odin-cab-map-20261229'
-$SourceCommit='4a8b20a4ab2ce9feda6b8ad685e6e49a31736ca3'
+$SourceCommit='0b4283f5daba8f91dac4569bdf6d096fdf59f16e'
 $RawBase='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research'
 $RepoUrl='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $Work=Join-Path $env:TEMP 'ANIIMO_COUNTRY_ODIN_CAB_MAP_20261229'
@@ -44,6 +44,8 @@ for($i=1;$i -le 5;$i++){
     }
 }
 if(!$Downloaded){throw 'ODIN_SCANNER_DOWNLOAD_FAILED'}
+& $Python -m py_compile $Scanner
+if($LASTEXITCODE -ne 0){throw 'ODIN_SCANNER_SYNTAX_CHECK_FAILED'}
 
 New-Item -ItemType Directory -Force -Path $Out | Out-Null
 & $Python $Scanner --bundle-root $BundleRoot --search-root $SearchRoot --out $Out --workers 6

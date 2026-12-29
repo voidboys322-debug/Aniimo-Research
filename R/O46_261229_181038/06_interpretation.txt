@@ -1,0 +1,4 @@
+This focused read-only pass disassembles only functions that call the config registration helper and functions that call the shared config singleton getter.
+Field accesses are reported only when a short register-alias trace connects the +0x190 or +0x1f0 memory operand to the getter return value in RAX.
+The alias trace is a local heuristic, not whole-program proof; call-preserved registers are retained across calls, volatile aliases are discarded.
+No process memory writes or game-file modifications were performed.

@@ -122,7 +122,7 @@ def get_live_strings(pid,slot_rvas):
        if chars is not None:
         try:
          st=chars.decode("utf-16le")
-         if sum(ch.isprintable() or ch in "\\t\\r\\n" for ch in st)/max(1,len(st))>=0.9:decoded=st
+         if sum(ch.isprintable() or ch in "\t\r\n" for ch in st)/max(1,len(st))>=0.9:decoded=st
         except UnicodeDecodeError:pass
      cache[ptr]=decoded
    result[rva]={"ptr":ptr,"string":decoded}
@@ -214,7 +214,7 @@ def main():
       ctx.append("%08X %s %s"%(ii.address-BASE,ii.mnemonic,ii.op_str)+(" ; "+" | ".join(parts) if parts else ""))
      event={"fn":hex(st),"label":label,"wrapper":wrapper,"api_ins":hex(addr),
       "resolver_call":resolver or "","indirect_call":indirect or "",
-      "prior_type5_values":"; ".join(dict.fromkeys(prior)),"context":"\\n".join(ctx)}
+      "prior_type5_values":"; ".join(dict.fromkeys(prior)),"context":"\n".join(ctx)}
      api_events.append(event)
    line=" %08X  %-8s %s"%(addr,ins.mnemonic,ins.op_str)
    if annotations:line+=" ; "+" | ".join(annotations)

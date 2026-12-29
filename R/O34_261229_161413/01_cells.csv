@@ -1,0 +1,53 @@
+﻿fn,label,ins,mnemonic,operand,cell,token,index,decoded,live_ptr
+0x1eec120,DensityChunkTask storage check,0x1eec1d4,mov,"rcx, qword ptr [rip + 0x5125f3d]",0x7012118,0xA0004B4F,9639,"DensityChunkTask: Storage Ref count is 0, ChunkKey: {0}, TypeIndex: {1}",0x2B1AC28B0B0
+0x1eeccd0,Density compute dispatch helper,0x1eecf50,mov,"rdx, qword ptr [rip + 0x51250e1]",0x7012038,0xA0006285,12610,GenerateCompress,0x2B1AC2EA4C0
+0x1eeccd0,Density compute dispatch helper,0x1eed76b,mov,"rdx, qword ptr [rip + 0x510944e]",0x6ff6bc0,0xA0004FC3,10209,Dynamic XRender runtime resources were accessed before they were ready.,0x2B1AC2ABF20
+0x1eed840,DensityChunkTask instance count,0x1eeda45,mov,"rcx, qword ptr [rip + 0x512459c]",0x7011fe8,0xA0004B4D,9638,"DensityChunkTask: Invalid instance count {0}, capacity {1}, ChunkKey: {2}, TypeIndex: {3}",0x2B1AC26E340
+0x1eedb70,GenerateLeafAABBCompress,0x1eedcfb,mov,"rdi, qword ptr [rip + 0x51243ae]",0x70120b0,0xA0006A43,13601,GroupInstanceCompress,0x2B1AC2FC280
+0x1eedb70,GenerateLeafAABBCompress,0x1eedd58,mov,"rdi, qword ptr [rip + 0x5124361]",0x70120c0,0xA00035C5,6882,CalculateBlockOffset,0x2B1AC25A2D0
+0x1eedb70,GenerateLeafAABBCompress,0x1eeddb5,mov,"rdi, qword ptr [rip + 0x51242d4]",0x7012090,0xA00035C7,6883,CalculateBlockOffset1,0x2B1AC25A280
+0x1eedb70,GenerateLeafAABBCompress,0x1eede12,mov,"rdi, qword ptr [rip + 0x5124287]",0x70120a0,0xA00035C9,6884,CalculateBlockOffset2,0x2B1AC25A230
+0x1eedb70,GenerateLeafAABBCompress,0x1eede6f,mov,"rdi, qword ptr [rip + 0x51241fa]",0x7012070,0xA000C257,24875,SortInstanceCompress,0x2B1AC3F8960
+0x1eedb70,GenerateLeafAABBCompress,0x1eedf53,mov,"rdi, qword ptr [rip + 0x5124126]",0x7012080,0xA0006289,12612,GenerateLeafAABBCompress,0x2B1AC2EC050
+0x1eedb70,GenerateLeafAABBCompress,0x1eedfb0,mov,"rdi, qword ptr [rip + 0x5124099]",0x7012050,0xA000A24D,20774,ReduceAABBOnlyReadback,0x2B1AC39E000
+0x1eedb70,GenerateLeafAABBCompress,0x1eee0e9,mov,"rdi, qword ptr [rip + 0x5123f70]",0x7012060,0xA0003D6F,7863,ClearIntBufferAligned,0x2B1AC278B40
+0x1eedb70,GenerateLeafAABBCompress,0x1eeef81,mov,"rdx, qword ptr [rip + 0x5107c38]",0x6ff6bc0,0xA0004FC3,10209,Dynamic XRender runtime resources were accessed before they were ready.,0x2B1AC2ABF20
+0x1eedb70,GenerateLeafAABBCompress,0x1eeefb2,mov,"rdx, qword ptr [rip + 0x5107c07]",0x6ff6bc0,0xA0004FC3,10209,Dynamic XRender runtime resources were accessed before they were ready.,0x2B1AC2ABF20
+0x1eedb70,GenerateLeafAABBCompress,0x1eeefe3,mov,"rdx, qword ptr [rip + 0x5107bd6]",0x6ff6bc0,0xA0004FC3,10209,Dynamic XRender runtime resources were accessed before they were ready.,0x2B1AC2ABF20
+0x1eef880,DensityMap,0x1eef88d,mov,"rbx, qword ptr [rip + 0x512271c]",0x7011fb0,0xA000628F,12615,GenerateParam,0x2B1AC2EA400
+0x1eef880,DensityMap,0x1eef8cf,mov,"rbx, qword ptr [rip + 0x51226b2]",0x7011f88,0xA0009835,19482,PatternTexture,0x2B1AC384100
+0x1eef880,DensityMap,0x1eef911,mov,"rbx, qword ptr [rip + 0x5122680]",0x7011f98,0xA0004B53,9641,DensityMap,0x2B1AC29BAB0
+0x1eef880,DensityMap,0x1eef953,mov,"rbx, qword ptr [rip + 0x512260e]",0x7011f68,0xA000CEF1,26488,TerrainHeightMap,0x2B1AC41BBC0
+0x1eef880,DensityMap,0x1eef995,mov,"rbx, qword ptr [rip + 0x51225dc]",0x7011f78,0xA000CF0D,26502,TerrainNormalMap,0x2B1AC41BA40
+0x1eef880,DensityMap,0x1eef9d7,mov,"rbx, qword ptr [rip + 0x5122482]",0x7011e60,0xA0007323,14737,IntBuffer,0x2B1AC30E2D0
+0x1eef880,DensityMap,0x1eefa19,mov,"rbx, qword ptr [rip + 0x5122450]",0x7011e70,0xA00072DB,14701,InstanceData,0x2B1AC316FC0
+0x1eef880,DensityMap,0x1eefa5b,mov,"rbx, qword ptr [rip + 0x51223de]",0x7011e40,0xA00072D1,14696,InstanceBlockID,0x2B1AC310080
+0x1eef880,DensityMap,0x1eefa9d,mov,"rbx, qword ptr [rip + 0x51223ac]",0x7011e50,0xA0006A45,13602,GroupInstanceOffset,0x2B1AC2FC230
+0x1eef880,DensityMap,0x1eefadf,mov,"rbx, qword ptr [rip + 0x512233a]",0x7011e20,0xA000312B,6293,BlockInstanceCount,0x2B1AC251180
+0x1eef880,DensityMap,0x1eefb21,mov,"rbx, qword ptr [rip + 0x5122308]",0x7011e30,0xA000312D,6294,BlockInstanceOffset,0x2B1AC255BE0
+0x1eef880,DensityMap,0x1eefb63,mov,"rbx, qword ptr [rip + 0x5122296]",0x7011e00,0xA00091C1,18656,OutInstanceData,0x2B1AC370F80
+0x1eef880,DensityMap,0x1eefba5,mov,"rbx, qword ptr [rip + 0x511fce4]",0x700f890,0xA00072D9,14700,InstanceCount,0x2B1AC310000
+0x1eef880,DensityMap,0x1eefbe7,mov,"rbx, qword ptr [rip + 0x5122222]",0x7011e10,0xA0003C75,7738,ChunkStartOffset,0x2B1AC275240
+0x1eef880,DensityMap,0x1eefc2c,mov,"rbx, qword ptr [rip + 0x5122295]",0x7011ec8,0xA0001F2B,3989,AABBResult,0x2B1AC217E70
+0x1eef880,DensityMap,0x1eefc71,mov,"rbx, qword ptr [rip + 0x511fc60]",0x700f8d8,0xA0001F2D,3990,AABB_P1,0x2B1AC217E40
+0x1eef880,DensityMap,0x1eefcb6,mov,"rbx, qword ptr [rip + 0x511fc03]",0x700f8c0,0xA0001F2F,3991,AABB_P2,0x2B1AC217E10
+0x1eef880,DensityMap,0x1eefcfb,mov,"rbx, qword ptr [rip + 0x51221d6]",0x7011ed8,0xA0003C6D,7734,ChunkAABB,0x2B1AC2739F0
+0x1ef45a0,AddDensityStorage,0x1ef48a1,mov,"rcx, qword ptr [rip + 0x511d230]",0x7011ad8,0xA0002177,4283,AddDensityStorage: {0} - {1} Already Exists,0x2B1AC216100
+0x1ef4900,Density storage adjacent A,0x1ef4bc6,mov,"rcx, qword ptr [rip + 0x511ceeb]",0x7011ab8,0xA00021A1,4304,AddInstanceStorage: {0} - {1} Already Exists,0x2B1AC216080
+0x1f13ac0,SegmentGrass,0x1f13acd,mov,"rbx, qword ptr [rip + 0x5104264]",0x7017d38,0xA0006287,12611,GenerateCount,0x2B1AC2EA480
+0x1f13ac0,SegmentGrass,0x1f13b0e,mov,"rbx, qword ptr [rip + 0x51041fb]",0x7017d10,0xA0004635,8986,CustomTransformDataBuffer,0x2B1AC28D2D0
+0x1f13ac0,SegmentGrass,0x1f13b50,mov,"rbx, qword ptr [rip + 0x50fe2a9]",0x7011e00,0xA00091C1,18656,OutInstanceData,0x2B1AC370F80
+0x1f13ac0,SegmentGrass,0x1f13b92,mov,"rbx, qword ptr [rip + 0x510413f]",0x7017cd8,0xA00072E3,14705,InstanceTransformBuffer,0x2B1AC3112D0
+0x1f13ac0,SegmentGrass,0x1f13bd4,mov,"rbx, qword ptr [rip + 0x510410d]",0x7017ce8,0xA00072DD,14702,InstanceDataGlobalBuffer,0x2B1AC311370
+0x1f13ac0,SegmentGrass,0x1f13c16,mov,"rbx, qword ptr [rip + 0x510409b]",0x7017cb8,0xA00091C3,18657,OutInstanceDataPerFrame,0x2B1AC367E10
+0x1f13ac0,SegmentGrass,0x1f13c58,mov,"rbx, qword ptr [rip + 0x5104069]",0x7017cc8,0xA00091F1,18680,OverallColor1,0x2B1AC370E00
+0x1f13ac0,SegmentGrass,0x1f13c9a,mov,"rbx, qword ptr [rip + 0x51040e7]",0x7017d88,0xA00091F3,18681,OverallColor2,0x2B1AC370DC0
+0x1f13ac0,SegmentGrass,0x1f13cdc,mov,"rbx, qword ptr [rip + 0x51040b5]",0x7017d98,0xA000401D,8206,ColorDither,0x2B1AC27EB80
+0x1f13ac0,SegmentGrass,0x1f13d1e,mov,"rbx, qword ptr [rip + 0x510404b]",0x7017d70,0xA000E95D,29870,WidthRange,0x2B1AC47BAE0
+0x1f13ac0,SegmentGrass,0x1f13d60,mov,"rbx, qword ptr [rip + 0x5104011]",0x7017d78,0xA0002F67,6067,BendRange,0x2B1AC24EB10
+0x1f13ac0,SegmentGrass,0x1f13da2,mov,"rbx, qword ptr [rip + 0x5103faf]",0x7017d58,0xA000A85B,21549,RotationRange,0x2B1AC3B3300
+0x1f13ac0,SegmentGrass,0x1f13de4,mov,"rbx, qword ptr [rip + 0x5103f7d]",0x7017d68,0xA000E97F,29887,WindDirection,0x2B1AC477280
+0x1f13ac0,SegmentGrass,0x1f13e26,mov,"rbx, qword ptr [rip + 0x50de5a3]",0x6ff23d0,0xA000E985,29890,WindStrength,0x2B1AC477200
+0x1f13ac0,SegmentGrass,0x1f13e68,mov,"rbx, qword ptr [rip + 0x5103ed9]",0x7017d48,0xA000ADD3,22249,SegmentGrass,0x2B1AC3C4A00
+0x1f13ac0,SegmentGrass,0x1f13eaa,mov,"rbx, qword ptr [rip + 0x5103e9f]",0x7017d50,0xA0013053,38953,_XCurveData,0x2B1AC549100
+0x1f13ac0,SegmentGrass,0x1f13eec,mov,"rbx, qword ptr [rip + 0x5103d15]",0x7017c08,0xA00132A7,39251,_YCurveData,0x2B1AC553D40

@@ -1,0 +1,241 @@
+﻿fn,label,wrapper,api_ins,resolver_call,indirect_call,prior_type5_values,context
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eedd07,0x1eedd0e,0x1eedd29,0x70120b0=GroupInstanceCompress,"01EEDCE7 mov rbx, qword ptr [rcx + 0x10]
+01EEDCEB test rbx, rbx
+01EEDCEE je 0x181eeed91
+01EEDCF4 mov rax, qword ptr [rip + 0x54e898d]
+01EEDCFB mov rdi, qword ptr [rip + 0x51243ae] ; STRING[0x70120b0]=GroupInstanceCompress
+01EEDD02 test rax, rax
+01EEDD05 jne 0x181eedd23
+01EEDD07 lea rcx, [rip + 0x3ac30ca] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDD0E call 0x180586a40
+01EEDD13 test rax, rax
+01EEDD16 je 0x181eeed97
+01EEDD1C mov qword ptr [rip + 0x54e8965], rax
+01EEDD23 mov rdx, rdi
+01EEDD26 mov rcx, rbx
+01EEDD29 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eedd64,0x1eedd6b,0x1eedd86,0x70120c0=CalculateBlockOffset,"01EEDD44 mov rbx, qword ptr [rcx + 0x10]
+01EEDD48 test rbx, rbx
+01EEDD4B je 0x181eeed91
+01EEDD51 mov rax, qword ptr [rip + 0x54e8930]
+01EEDD58 mov rdi, qword ptr [rip + 0x5124361] ; STRING[0x70120c0]=CalculateBlockOffset
+01EEDD5F test rax, rax
+01EEDD62 jne 0x181eedd80
+01EEDD64 lea rcx, [rip + 0x3ac306d] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDD6B call 0x180586a40
+01EEDD70 test rax, rax
+01EEDD73 je 0x181eeedae
+01EEDD79 mov qword ptr [rip + 0x54e8908], rax
+01EEDD80 mov rdx, rdi
+01EEDD83 mov rcx, rbx
+01EEDD86 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeddc1,0x1eeddc8,0x1eedde3,0x7012090=CalculateBlockOffset1,"01EEDDA1 mov rbx, qword ptr [rcx + 0x10]
+01EEDDA5 test rbx, rbx
+01EEDDA8 je 0x181eeed91
+01EEDDAE mov rax, qword ptr [rip + 0x54e88d3]
+01EEDDB5 mov rdi, qword ptr [rip + 0x51242d4] ; STRING[0x7012090]=CalculateBlockOffset1
+01EEDDBC test rax, rax
+01EEDDBF jne 0x181eedddd
+01EEDDC1 lea rcx, [rip + 0x3ac3010] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDDC8 call 0x180586a40
+01EEDDCD test rax, rax
+01EEDDD0 je 0x181eeedc5
+01EEDDD6 mov qword ptr [rip + 0x54e88ab], rax
+01EEDDDD mov rdx, rdi
+01EEDDE0 mov rcx, rbx
+01EEDDE3 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eede1e,0x1eede25,0x1eede40,0x70120a0=CalculateBlockOffset2,"01EEDDFE mov rbx, qword ptr [rcx + 0x10]
+01EEDE02 test rbx, rbx
+01EEDE05 je 0x181eeed91
+01EEDE0B mov rax, qword ptr [rip + 0x54e8876]
+01EEDE12 mov rdi, qword ptr [rip + 0x5124287] ; STRING[0x70120a0]=CalculateBlockOffset2
+01EEDE19 test rax, rax
+01EEDE1C jne 0x181eede3a
+01EEDE1E lea rcx, [rip + 0x3ac2fb3] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDE25 call 0x180586a40
+01EEDE2A test rax, rax
+01EEDE2D je 0x181eeeddc
+01EEDE33 mov qword ptr [rip + 0x54e884e], rax
+01EEDE3A mov rdx, rdi
+01EEDE3D mov rcx, rbx
+01EEDE40 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eede7b,0x1eede82,0x1eede9d,0x7012070=SortInstanceCompress,"01EEDE5B mov rbx, qword ptr [rcx + 0x10]
+01EEDE5F test rbx, rbx
+01EEDE62 je 0x181eeed91
+01EEDE68 mov rax, qword ptr [rip + 0x54e8819]
+01EEDE6F mov rdi, qword ptr [rip + 0x51241fa] ; STRING[0x7012070]=SortInstanceCompress
+01EEDE76 test rax, rax
+01EEDE79 jne 0x181eede97
+01EEDE7B lea rcx, [rip + 0x3ac2f56] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDE82 call 0x180586a40
+01EEDE87 test rax, rax
+01EEDE8A je 0x181eeedf3
+01EEDE90 mov qword ptr [rip + 0x54e87f1], rax
+01EEDE97 mov rdx, rdi
+01EEDE9A mov rcx, rbx
+01EEDE9D call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eedf5f,0x1eedf66,0x1eedf81,0x7012080=GenerateLeafAABBCompress,"01EEDF3F mov rbx, qword ptr [rcx + 0x30]
+01EEDF43 test rbx, rbx
+01EEDF46 je 0x181eeed91
+01EEDF4C mov rax, qword ptr [rip + 0x54e8735]
+01EEDF53 mov rdi, qword ptr [rip + 0x5124126] ; STRING[0x7012080]=GenerateLeafAABBCompress
+01EEDF5A test rax, rax
+01EEDF5D jne 0x181eedf7b
+01EEDF5F lea rcx, [rip + 0x3ac2e72] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDF66 call 0x180586a40
+01EEDF6B test rax, rax
+01EEDF6E je 0x181eeee0a
+01EEDF74 mov qword ptr [rip + 0x54e870d], rax
+01EEDF7B mov rdx, rdi
+01EEDF7E mov rcx, rbx
+01EEDF81 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eedfbc,0x1eedfc3,0x1eedfde,0x7012050=ReduceAABBOnlyReadback,"01EEDF9C mov rbx, qword ptr [rcx + 0x30]
+01EEDFA0 test rbx, rbx
+01EEDFA3 je 0x181eeed91
+01EEDFA9 mov rax, qword ptr [rip + 0x54e86d8]
+01EEDFB0 mov rdi, qword ptr [rip + 0x5124099] ; STRING[0x7012050]=ReduceAABBOnlyReadback
+01EEDFB7 test rax, rax
+01EEDFBA jne 0x181eedfd8
+01EEDFBC lea rcx, [rip + 0x3ac2e15] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEDFC3 call 0x180586a40
+01EEDFC8 test rax, rax
+01EEDFCB je 0x181eeee21
+01EEDFD1 mov qword ptr [rip + 0x54e86b0], rax
+01EEDFD8 mov rdx, rdi
+01EEDFDB mov rcx, rbx
+01EEDFDE call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eee0f5,0x1eee0fc,0x1eee117,0x7012060=ClearIntBufferAligned,"01EEE0D5 mov rbx, qword ptr [rcx + 0x40]
+01EEE0D9 test rbx, rbx
+01EEE0DC je 0x181eeed91
+01EEE0E2 mov rax, qword ptr [rip + 0x54e859f]
+01EEE0E9 mov rdi, qword ptr [rip + 0x5123f70] ; STRING[0x7012060]=ClearIntBufferAligned
+01EEE0F0 test rax, rax
+01EEE0F3 jne 0x181eee111
+01EEE0F5 lea rcx, [rip + 0x3ac2cdc] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEE0FC call 0x180586a40
+01EEE101 test rax, rax
+01EEE104 je 0x181eeee38
+01EEE10A mov qword ptr [rip + 0x54e8577], rax
+01EEE111 mov rdx, rdi
+01EEE114 mov rcx, rbx
+01EEE117 call rax"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeed97,0x1eeed9e,,,"01EEED8A pop r15
+01EEED8C pop r14
+01EEED8E pop rsi
+01EEED8F pop rbx
+01EEED90 ret 
+01EEED91 call 0x1804fa7d0
+01EEED96 int3 
+01EEED97 lea rcx, [rip + 0x3ac203a] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEED9E call 0x180586640
+01EEEDA3 mov rcx, rax
+01EEEDA6 xor edx, edx
+01EEEDA8 call 0x180584680
+01EEEDAD int3 
+01EEEDAE lea rcx, [rip + 0x3ac2023] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDB5 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeedae,0x1eeedb5,,,"01EEED96 int3 
+01EEED97 lea rcx, [rip + 0x3ac203a] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEED9E call 0x180586640
+01EEEDA3 mov rcx, rax
+01EEEDA6 xor edx, edx
+01EEEDA8 call 0x180584680
+01EEEDAD int3 
+01EEEDAE lea rcx, [rip + 0x3ac2023] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDB5 call 0x180586640
+01EEEDBA mov rcx, rax
+01EEEDBD xor edx, edx
+01EEEDBF call 0x180584680
+01EEEDC4 int3 
+01EEEDC5 lea rcx, [rip + 0x3ac200c] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDCC call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeedc5,0x1eeedcc,,,"01EEEDAD int3 
+01EEEDAE lea rcx, [rip + 0x3ac2023] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDB5 call 0x180586640
+01EEEDBA mov rcx, rax
+01EEEDBD xor edx, edx
+01EEEDBF call 0x180584680
+01EEEDC4 int3 
+01EEEDC5 lea rcx, [rip + 0x3ac200c] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDCC call 0x180586640
+01EEEDD1 mov rcx, rax
+01EEEDD4 xor edx, edx
+01EEEDD6 call 0x180584680
+01EEEDDB int3 
+01EEEDDC lea rcx, [rip + 0x3ac1ff5] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDE3 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeeddc,0x1eeede3,,,"01EEEDC4 int3 
+01EEEDC5 lea rcx, [rip + 0x3ac200c] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDCC call 0x180586640
+01EEEDD1 mov rcx, rax
+01EEEDD4 xor edx, edx
+01EEEDD6 call 0x180584680
+01EEEDDB int3 
+01EEEDDC lea rcx, [rip + 0x3ac1ff5] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDE3 call 0x180586640
+01EEEDE8 mov rcx, rax
+01EEEDEB xor edx, edx
+01EEEDED call 0x180584680
+01EEEDF2 int3 
+01EEEDF3 lea rcx, [rip + 0x3ac1fde] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDFA call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeedf3,0x1eeedfa,,,"01EEEDDB int3 
+01EEEDDC lea rcx, [rip + 0x3ac1ff5] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDE3 call 0x180586640
+01EEEDE8 mov rcx, rax
+01EEEDEB xor edx, edx
+01EEEDED call 0x180584680
+01EEEDF2 int3 
+01EEEDF3 lea rcx, [rip + 0x3ac1fde] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDFA call 0x180586640
+01EEEDFF mov rcx, rax
+01EEEE02 xor edx, edx
+01EEEE04 call 0x180584680
+01EEEE09 int3 
+01EEEE0A lea rcx, [rip + 0x3ac1fc7] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE11 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeee0a,0x1eeee11,,,"01EEEDF2 int3 
+01EEEDF3 lea rcx, [rip + 0x3ac1fde] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEDFA call 0x180586640
+01EEEDFF mov rcx, rax
+01EEEE02 xor edx, edx
+01EEEE04 call 0x180584680
+01EEEE09 int3 
+01EEEE0A lea rcx, [rip + 0x3ac1fc7] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE11 call 0x180586640
+01EEEE16 mov rcx, rax
+01EEEE19 xor edx, edx
+01EEEE1B call 0x180584680
+01EEEE20 int3 
+01EEEE21 lea rcx, [rip + 0x3ac1fb0] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE28 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeee21,0x1eeee28,,,"01EEEE09 int3 
+01EEEE0A lea rcx, [rip + 0x3ac1fc7] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE11 call 0x180586640
+01EEEE16 mov rcx, rax
+01EEEE19 xor edx, edx
+01EEEE1B call 0x180584680
+01EEEE20 int3 
+01EEEE21 lea rcx, [rip + 0x3ac1fb0] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE28 call 0x180586640
+01EEEE2D mov rcx, rax
+01EEEE30 xor edx, edx
+01EEEE32 call 0x180584680
+01EEEE37 int3 
+01EEEE38 lea rcx, [rip + 0x3ac1f99] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE3F call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,UnityEngine.ComputeShader::FindKernel(System.String),0x1eeee38,0x1eeee3f,,,"01EEEE20 int3 
+01EEEE21 lea rcx, [rip + 0x3ac1fb0] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE28 call 0x180586640
+01EEEE2D mov rcx, rax
+01EEEE30 xor edx, edx
+01EEEE32 call 0x180584680
+01EEEE37 int3 
+01EEEE38 lea rcx, [rip + 0x3ac1f99] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE3F call 0x180586640
+01EEEE44 mov rcx, rax
+01EEEE47 xor edx, edx
+01EEEE49 call 0x180584680
+01EEEE4E int3 
+01EEEE4F lea rcx, [rip + 0x3ac2f4a] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE56 call 0x180586640"

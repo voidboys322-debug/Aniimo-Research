@@ -1,0 +1,361 @@
+﻿fn,label,wrapper,api_ins,resolver_call,indirect_call,prior_type5_values,context
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee411,0x1eee418,0x1eee43f,,"01EEE3F5 mov rbx, qword ptr [rax + 0x40]
+01EEE3F9 mov edi, dword ptr [rax + 0x48]
+01EEE3FC test rbx, rbx
+01EEE3FF je 0x181eeef6f
+01EEE405 mov rax, qword ptr [rip + 0x54e82fc]
+01EEE40C test rax, rax
+01EEE40F jne 0x181eee42d
+01EEE411 lea rcx, [rip + 0x3ac3988] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE418 call 0x180586a40
+01EEE41D test rax, rax
+01EEE420 je 0x181eeee4f
+01EEE426 mov qword ptr [rip + 0x54e82db], rax
+01EEE42D mov r9d, esi
+01EEE430 mov dword ptr [rsp + 0x20], esi
+01EEE434 mov r8d, 0x111"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)",0x1eee4f0,0x1eee4f7,0x1eee514,,"01EEE4D4 mov rbx, qword ptr [rax + 0x10]
+01EEE4D8 mov edi, dword ptr [rax + 0x7c]
+01EEE4DB test rbx, rbx
+01EEE4DE je 0x181eeef6f
+01EEE4E4 mov rax, qword ptr [rip + 0x54e81b5]
+01EEE4EB test rax, rax
+01EEE4EE jne 0x181eee50c
+01EEE4F0 lea rcx, [rip + 0x3ac3989] ; RDATA=UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)
+01EEE4F7 call 0x180586a40
+01EEE4FC test rax, rax
+01EEE4FF je 0x181eeee66
+01EEE505 mov qword ptr [rip + 0x54e8194], rax
+01EEE50C mov r8d, r15d
+01EEE50F mov edx, edi
+01EEE511 mov rcx, rbx"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eee561,0x1eee568,0x1eee587,,"01EEE53B movss xmm0, dword ptr [rsp + 0x60]
+01EEE541 movss xmm1, dword ptr [rsp + 0x64]
+01EEE547 movss dword ptr [rsp + 0x70], xmm0
+01EEE54D movss dword ptr [rsp + 0x74], xmm1
+01EEE553 mov qword ptr [rsp + 0x78], 0
+01EEE55C test rax, rax
+01EEE55F jne 0x181eee57d
+01EEE561 lea rcx, [rip + 0x3ac3048] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEE568 call 0x180586a40
+01EEE56D test rax, rax
+01EEE570 je 0x181eeee7d
+01EEE576 mov qword ptr [rip + 0x54e81e3], rax
+01EEE57D lea r8, [rsp + 0x70]
+01EEE582 mov edx, edi
+01EEE584 mov rcx, rbx"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee5c3,0x1eee5ca,0x1eee5ee,,"01EEE5A7 mov rbx, qword ptr [rcx + 0x10]
+01EEE5AB mov edi, dword ptr [rcx + 0x18]
+01EEE5AE test rbx, rbx
+01EEE5B1 je 0x181eeef6f
+01EEE5B7 mov rax, qword ptr [rip + 0x54e814a]
+01EEE5BE test rax, rax
+01EEE5C1 jne 0x181eee5df
+01EEE5C3 lea rcx, [rip + 0x3ac37d6] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE5CA call 0x180586a40
+01EEE5CF test rax, rax
+01EEE5D2 je 0x181eeee94
+01EEE5D8 mov qword ptr [rip + 0x54e8129], rax
+01EEE5DF mov r9d, esi
+01EEE5E2 mov dword ptr [rsp + 0x20], esi
+01EEE5E6 mov r8d, r15d"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee671,0x1eee678,0x1eee69f,,"01EEE655 mov rbx, qword ptr [rax + 0x10]
+01EEE659 mov edi, dword ptr [rax + 0x1c]
+01EEE65C test rbx, rbx
+01EEE65F je 0x181eeef6f
+01EEE665 mov rax, qword ptr [rip + 0x54e809c]
+01EEE66C test rax, rax
+01EEE66F jne 0x181eee68d
+01EEE671 lea rcx, [rip + 0x3ac3728] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE678 call 0x180586a40
+01EEE67D test rax, rax
+01EEE680 je 0x181eeeeab
+01EEE686 mov qword ptr [rip + 0x54e807b], rax
+01EEE68D mov r9d, esi
+01EEE690 mov dword ptr [rsp + 0x20], esi
+01EEE694 mov r8d, 0x40"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee724,0x1eee72b,0x1eee74f,,"01EEE708 mov rbx, qword ptr [rax + 0x10]
+01EEE70C mov edi, dword ptr [rax + 0x20]
+01EEE70F test rbx, rbx
+01EEE712 je 0x181eeef6f
+01EEE718 mov rax, qword ptr [rip + 0x54e7fe9]
+01EEE71F test rax, rax
+01EEE722 jne 0x181eee740
+01EEE724 lea rcx, [rip + 0x3ac3675] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE72B call 0x180586a40
+01EEE730 test rax, rax
+01EEE733 je 0x181eeeec2
+01EEE739 mov qword ptr [rip + 0x54e7fc8], rax
+01EEE740 mov r9d, esi
+01EEE743 mov dword ptr [rsp + 0x20], esi
+01EEE747 mov r8d, esi"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee7d4,0x1eee7db,0x1eee802,,"01EEE7B8 mov rbx, qword ptr [rax + 0x10]
+01EEE7BC mov edi, dword ptr [rax + 0x24]
+01EEE7BF test rbx, rbx
+01EEE7C2 je 0x181eeef6f
+01EEE7C8 mov rax, qword ptr [rip + 0x54e7f39]
+01EEE7CF test rax, rax
+01EEE7D2 jne 0x181eee7f0
+01EEE7D4 lea rcx, [rip + 0x3ac35c5] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE7DB call 0x180586a40
+01EEE7E0 test rax, rax
+01EEE7E3 je 0x181eeeed9
+01EEE7E9 mov qword ptr [rip + 0x54e7f18], rax
+01EEE7F0 mov r9d, esi
+01EEE7F3 mov dword ptr [rsp + 0x20], esi
+01EEE7F7 mov r8d, 0x40"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eee910,0x1eee917,0x1eee93b,,"01EEE8F4 mov rbx, qword ptr [rax + 0x10]
+01EEE8F8 mov edi, dword ptr [rax + 0x28]
+01EEE8FB test rbx, rbx
+01EEE8FE je 0x181eeef6f
+01EEE904 mov rax, qword ptr [rip + 0x54e7dfd]
+01EEE90B test rax, rax
+01EEE90E jne 0x181eee92c
+01EEE910 lea rcx, [rip + 0x3ac3489] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEE917 call 0x180586a40
+01EEE91C test rax, rax
+01EEE91F je 0x181eeeef0
+01EEE925 mov qword ptr [rip + 0x54e7ddc], rax
+01EEE92C mov r9d, esi
+01EEE92F mov dword ptr [rsp + 0x20], esi
+01EEE933 mov r8d, r15d"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eeeaa3,0x1eeeaaa,0x1eeeacc,,"01EEEA80 test rbx, rbx
+01EEEA83 je 0x181eeef07
+01EEEA89 movups xmm0, xmmword ptr [rsp + 0x30]
+01EEEA8E mov rax, qword ptr [rip + 0x54e7ccb]
+01EEEA95 movdqa xmmword ptr [rsp + 0x80], xmm0
+01EEEA9E test rax, rax
+01EEEAA1 jne 0x181eeeabf
+01EEEAA3 lea rcx, [rip + 0x3ac2b06] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEAAA call 0x180586a40
+01EEEAAF test rax, rax
+01EEEAB2 je 0x181eeef0d
+01EEEAB8 mov qword ptr [rip + 0x54e7ca1], rax
+01EEEABF lea r8, [rsp + 0x80]
+01EEEAC7 mov edx, edi
+01EEEAC9 mov rcx, rbx"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eeeb5d,0x1eeeb64,0x1eeeb83,,"01EEEB3D test rbx, rbx
+01EEEB40 je 0x181eeef69
+01EEEB46 movups xmm0, xmmword ptr [rsp + 0x30]
+01EEEB4B mov rax, qword ptr [rip + 0x54e7c0e]
+01EEEB52 movdqa xmmword ptr [rsp + 0x40], xmm0
+01EEEB58 test rax, rax
+01EEEB5B jne 0x181eeeb79
+01EEEB5D lea rcx, [rip + 0x3ac2a4c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEB64 call 0x180586a40
+01EEEB69 test rax, rax
+01EEEB6C je 0x181eeef24
+01EEEB72 mov qword ptr [rip + 0x54e7be7], rax
+01EEEB79 lea r8, [rsp + 0x40]
+01EEEB7E mov edx, edi
+01EEEB80 mov rcx, rbx"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeebac,0x1eeebb3,0x1eeebda,,"01EEEB90 mov rbx, qword ptr [rax + 0x30]
+01EEEB94 mov edi, dword ptr [rax + 0x38]
+01EEEB97 test rbx, rbx
+01EEEB9A je 0x181eeef69
+01EEEBA0 mov rax, qword ptr [rip + 0x54e7b61]
+01EEEBA7 test rax, rax
+01EEEBAA jne 0x181eeebc8
+01EEEBAC lea rcx, [rip + 0x3ac31ed] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEBB3 call 0x180586a40
+01EEEBB8 test rax, rax
+01EEEBBB je 0x181eeef3b
+01EEEBC1 mov qword ptr [rip + 0x54e7b40], rax
+01EEEBC8 mov r9d, esi
+01EEEBCB mov dword ptr [rsp + 0x20], esi
+01EEEBCF mov r8d, 0x1000"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeec97,0x1eeec9e,0x1eeecc2,,"01EEEC7B mov rbx, qword ptr [rax + 0x30]
+01EEEC7F mov edi, dword ptr [rax + 0x3c]
+01EEEC82 test rbx, rbx
+01EEEC85 je 0x181eeef69
+01EEEC8B mov rax, qword ptr [rip + 0x54e7a76]
+01EEEC92 test rax, rax
+01EEEC95 jne 0x181eeecb3
+01EEEC97 lea rcx, [rip + 0x3ac3102] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEC9E call 0x180586a40
+01EEECA3 test rax, rax
+01EEECA6 je 0x181eeef52
+01EEECAC mov qword ptr [rip + 0x54e7a55], rax
+01EEECB3 mov r9d, esi
+01EEECB6 mov dword ptr [rsp + 0x20], esi
+01EEECBA mov r8d, esi"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeee4f,0x1eeee56,,,"01EEEE37 int3 
+01EEEE38 lea rcx, [rip + 0x3ac1f99] ; RDATA=UnityEngine.ComputeShader::FindKernel(System.String)
+01EEEE3F call 0x180586640
+01EEEE44 mov rcx, rax
+01EEEE47 xor edx, edx
+01EEEE49 call 0x180584680
+01EEEE4E int3 
+01EEEE4F lea rcx, [rip + 0x3ac2f4a] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE56 call 0x180586640
+01EEEE5B mov rcx, rax
+01EEEE5E xor edx, edx
+01EEEE60 call 0x180584680
+01EEEE65 int3 
+01EEEE66 lea rcx, [rip + 0x3ac3013] ; RDATA=UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)
+01EEEE6D call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)",0x1eeee66,0x1eeee6d,,,"01EEEE4E int3 
+01EEEE4F lea rcx, [rip + 0x3ac2f4a] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE56 call 0x180586640
+01EEEE5B mov rcx, rax
+01EEEE5E xor edx, edx
+01EEEE60 call 0x180584680
+01EEEE65 int3 
+01EEEE66 lea rcx, [rip + 0x3ac3013] ; RDATA=UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)
+01EEEE6D call 0x180586640
+01EEEE72 mov rcx, rax
+01EEEE75 xor edx, edx
+01EEEE77 call 0x180584680
+01EEEE7C int3 
+01EEEE7D lea rcx, [rip + 0x3ac272c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEE84 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eeee7d,0x1eeee84,,,"01EEEE65 int3 
+01EEEE66 lea rcx, [rip + 0x3ac3013] ; RDATA=UnityEngine.ComputeShader::SetInt(System.Int32,System.Int32)
+01EEEE6D call 0x180586640
+01EEEE72 mov rcx, rax
+01EEEE75 xor edx, edx
+01EEEE77 call 0x180584680
+01EEEE7C int3 
+01EEEE7D lea rcx, [rip + 0x3ac272c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEE84 call 0x180586640
+01EEEE89 mov rcx, rax
+01EEEE8C xor edx, edx
+01EEEE8E call 0x180584680
+01EEEE93 int3 
+01EEEE94 lea rcx, [rip + 0x3ac2f05] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE9B call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeee94,0x1eeee9b,,,"01EEEE7C int3 
+01EEEE7D lea rcx, [rip + 0x3ac272c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEE84 call 0x180586640
+01EEEE89 mov rcx, rax
+01EEEE8C xor edx, edx
+01EEEE8E call 0x180584680
+01EEEE93 int3 
+01EEEE94 lea rcx, [rip + 0x3ac2f05] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE9B call 0x180586640
+01EEEEA0 mov rcx, rax
+01EEEEA3 xor edx, edx
+01EEEEA5 call 0x180584680
+01EEEEAA int3 
+01EEEEAB lea rcx, [rip + 0x3ac2eee] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEB2 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeeeab,0x1eeeeb2,,,"01EEEE93 int3 
+01EEEE94 lea rcx, [rip + 0x3ac2f05] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEE9B call 0x180586640
+01EEEEA0 mov rcx, rax
+01EEEEA3 xor edx, edx
+01EEEEA5 call 0x180584680
+01EEEEAA int3 
+01EEEEAB lea rcx, [rip + 0x3ac2eee] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEB2 call 0x180586640
+01EEEEB7 mov rcx, rax
+01EEEEBA xor edx, edx
+01EEEEBC call 0x180584680
+01EEEEC1 int3 
+01EEEEC2 lea rcx, [rip + 0x3ac2ed7] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEC9 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeeec2,0x1eeeec9,,,"01EEEEAA int3 
+01EEEEAB lea rcx, [rip + 0x3ac2eee] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEB2 call 0x180586640
+01EEEEB7 mov rcx, rax
+01EEEEBA xor edx, edx
+01EEEEBC call 0x180584680
+01EEEEC1 int3 
+01EEEEC2 lea rcx, [rip + 0x3ac2ed7] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEC9 call 0x180586640
+01EEEECE mov rcx, rax
+01EEEED1 xor edx, edx
+01EEEED3 call 0x180584680
+01EEEED8 int3 
+01EEEED9 lea rcx, [rip + 0x3ac2ec0] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEE0 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeeed9,0x1eeeee0,,,"01EEEEC1 int3 
+01EEEEC2 lea rcx, [rip + 0x3ac2ed7] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEC9 call 0x180586640
+01EEEECE mov rcx, rax
+01EEEED1 xor edx, edx
+01EEEED3 call 0x180584680
+01EEEED8 int3 
+01EEEED9 lea rcx, [rip + 0x3ac2ec0] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEE0 call 0x180586640
+01EEEEE5 mov rcx, rax
+01EEEEE8 xor edx, edx
+01EEEEEA call 0x180584680
+01EEEEEF int3 
+01EEEEF0 lea rcx, [rip + 0x3ac2ea9] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEF7 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeeef0,0x1eeeef7,,,"01EEEED8 int3 
+01EEEED9 lea rcx, [rip + 0x3ac2ec0] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEE0 call 0x180586640
+01EEEEE5 mov rcx, rax
+01EEEEE8 xor edx, edx
+01EEEEEA call 0x180584680
+01EEEEEF int3 
+01EEEEF0 lea rcx, [rip + 0x3ac2ea9] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEEF7 call 0x180586640
+01EEEEFC mov rcx, rax
+01EEEEFF xor edx, edx
+01EEEF01 call 0x180584680
+01EEEF06 int3 
+01EEEF07 call 0x1804fa7d0
+01EEEF0C int3 "
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eeef0d,0x1eeef14,,,"01EEEEF7 call 0x180586640
+01EEEEFC mov rcx, rax
+01EEEEFF xor edx, edx
+01EEEF01 call 0x180584680
+01EEEF06 int3 
+01EEEF07 call 0x1804fa7d0
+01EEEF0C int3 
+01EEEF0D lea rcx, [rip + 0x3ac269c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEF14 call 0x180586640
+01EEEF19 mov rcx, rax
+01EEEF1C xor edx, edx
+01EEEF1E call 0x180584680
+01EEEF23 int3 
+01EEEF24 lea rcx, [rip + 0x3ac2685] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEF2B call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)",0x1eeef24,0x1eeef2b,,,"01EEEF0C int3 
+01EEEF0D lea rcx, [rip + 0x3ac269c] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEF14 call 0x180586640
+01EEEF19 mov rcx, rax
+01EEEF1C xor edx, edx
+01EEEF1E call 0x180584680
+01EEEF23 int3 
+01EEEF24 lea rcx, [rip + 0x3ac2685] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEF2B call 0x180586640
+01EEEF30 mov rcx, rax
+01EEEF33 xor edx, edx
+01EEEF35 call 0x180584680
+01EEEF3A int3 
+01EEEF3B lea rcx, [rip + 0x3ac2e5e] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEF42 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeef3b,0x1eeef42,,,"01EEEF23 int3 
+01EEEF24 lea rcx, [rip + 0x3ac2685] ; RDATA=UnityEngine.ComputeShader::SetVector_Injected(System.Int32,UnityEngine.Vector4&)
+01EEEF2B call 0x180586640
+01EEEF30 mov rcx, rax
+01EEEF33 xor edx, edx
+01EEEF35 call 0x180584680
+01EEEF3A int3 
+01EEEF3B lea rcx, [rip + 0x3ac2e5e] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEF42 call 0x180586640
+01EEEF47 mov rcx, rax
+01EEEF4A xor edx, edx
+01EEEF4C call 0x180584680
+01EEEF51 int3 
+01EEEF52 lea rcx, [rip + 0x3ac2e47] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEF59 call 0x180586640"
+0x1eedb70,GenerateLeafAABBCompress,"UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)",0x1eeef52,0x1eeef59,,,"01EEEF3A int3 
+01EEEF3B lea rcx, [rip + 0x3ac2e5e] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEF42 call 0x180586640
+01EEEF47 mov rcx, rax
+01EEEF4A xor edx, edx
+01EEEF4C call 0x180584680
+01EEEF51 int3 
+01EEEF52 lea rcx, [rip + 0x3ac2e47] ; RDATA=UnityEngine.ComputeShader::Dispatch(System.Int32,System.Int32,System.Int32,System.Int32)
+01EEEF59 call 0x180586640
+01EEEF5E mov rcx, rax
+01EEEF61 xor edx, edx
+01EEEF63 call 0x180584680
+01EEEF68 int3 
+01EEEF69 call 0x1804fa7d0
+01EEEF6E int3 "

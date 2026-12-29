@@ -1,0 +1,5 @@
+﻿bundle,cab_key,path_id,object_type,object_name,field,field_path,value
+aexp_wildentlv_fb_home_01_tga_0_b95a46131d8d61f4a214f106dda245ee.uab,cab-4d6a6009a18f07c7e90c197592e6f150,-1781679839710370364,Texture2D,Level_FB_Home_01_Export_DyeMap_RGBA-8-NL-NoMip,m_MipmapLimitGroupName,$.m_MipmapLimitGroupName,"""GlobalLimit"""
+ar_rexp_entlv_bw_countryoftime_tga_0_3ed73afbdec2b34501f1dc2578dca039.uab,cab-2e9151d2dfe9885350957c7d6b4f28a8,5961632924729146670,Texture2D,Level_BW_CountryOfTime_Export_DyeMap_RGBA-8-NL-NoMip,m_MipmapLimitGroupName,$.m_MipmapLimitGroupName,"""GlobalLimit"""
+mexp_level_chunklevel_extga_0_c3a4b08a563951d66005a02fc5e0144f.uab,cab-509c7118618ae1f986a916c6d286a95e,4852512000554994256,Texture2D,Level_BW_GrabEggs_Export_DyeMap_RGBA-8-NL-NoMip,m_MipmapLimitGroupName,$.m_MipmapLimitGroupName,"""GlobalLimit"""
+mexp_level_wildlevel_extga_2_489490e71a46e41868d6130cf0cee11c.uab,cab-35a44a4701b0da984864cff987fb8446,-6531009900343005458,Texture2D,Level_FB_BossCatch_General_Export_DyeMap_RGBA-8-NL-NoMip,m_MipmapLimitGroupName,$.m_MipmapLimitGroupName,"""GlobalLimit"""

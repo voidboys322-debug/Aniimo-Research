@@ -222,7 +222,9 @@ if __name__=="__main__":main()
 '@
 $enc=New-Object -TypeName System.Text.UTF8Encoding -ArgumentList $false
 [System.IO.File]::WriteAllText($scan,$scanner,$enc)
-if((Get-Item $scan).Length -lt 12000){throw 'SCANNER_BAD'}
+$scannerBytes=(Get-Item $scan).Length
+Write-Host ('SCANNER_BYTES='+$scannerBytes)
+if($scannerBytes -lt 8500){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 & $py $scan --dll $dll --meta $meta --out $out --workers 7

@@ -5,7 +5,7 @@ $dll=Join-Path $root 'GameAssembly.dll'
 $meta=Join-Path $root 'Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat'
 $sha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $metaSha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
-$code='c0ec288ea5cad04b3223fca0af76a117153be179'
+$code='6a4f44afed73e1732e2216f113e3cc239bd9af4d'
 $branchSrc='ga42-261229_173314'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $raw='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research'
@@ -31,7 +31,7 @@ Write-Host ('LIVE_PID='+$pidGame)
 if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
 New-Item -ItemType Directory -Force -Path $work,$out | Out-Null
 Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA43.py') -OutFile $scan
-if((Get-Item $scan).Length -lt 15000){throw 'SCANNER_BAD'}
+if((Get-Item $scan).Length -lt 14000){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 & $py $scan --dll $dll --meta $meta --out $out --pid $pidGame --workers 7

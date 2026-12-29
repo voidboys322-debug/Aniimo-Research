@@ -20,7 +20,7 @@ if((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant() -n
 & $py -c "import capstone;print('CAPSTONE='+capstone.__version__)"
 if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
 New-Item -ItemType Directory -Force -Path $work,$out | Out-Null
-Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA16.py') -OutFile $scan
+Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA17.py') -OutFile $scan
 if((Get-Item $scan).Length -lt 8000){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
@@ -42,11 +42,11 @@ New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
 & $git -C $repoDir add -- R
 if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
-& $git -C $repoDir commit -m 'Publish global vegetation API crossrefs GA16'
+& $git -C $repoDir commit -m 'Publish global vegetation slot crossrefs GA17'
 if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}
 $local=(& $git -C $repoDir rev-parse HEAD).Trim()
 if(@(& $git -C $repoDir status --porcelain).Count){throw 'WORKTREE_DIRTY'}
-$branch='ga16-'+$tag
+$branch='ga17-'+$tag
 & $git -C $repoDir push origin ('HEAD:refs/heads/'+$branch)
 if($LASTEXITCODE -ne 0){throw 'PUSH_FAILED'}
 $lines=@(& $git -C $repoDir ls-remote origin ('refs/heads/'+$branch))
@@ -58,7 +58,7 @@ New-Item -ItemType Directory -Force -Path $back | Out-Null
 $verified=0
 foreach($f in $files){
  $dst=Join-Path $back $f.Name
- Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$local+'/R/O16_'+$tag+'/'+$f.Name) -OutFile $dst
+ Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$local+'/R/O17_'+$tag+'/'+$f.Name) -OutFile $dst
  $a=[IO.File]::ReadAllText($f.FullName)
  $b=[IO.File]::ReadAllText($dst)
  $a=[regex]::Replace($a,'\r\n?',([string][char]10))
@@ -72,6 +72,6 @@ Write-Host ('REMOTE='+$remote)
 Write-Host 'HASH_MATCH=True'
 Write-Host ('FILES='+$files.Count)
 Write-Host ('READBACK='+$verified)
-Write-Host ('REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O16_'+$tag)
+Write-Host ('REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O17_'+$tag)
 Write-Host 'GA17_COMPLETE=True'
 try{$report|Set-Clipboard}catch{}

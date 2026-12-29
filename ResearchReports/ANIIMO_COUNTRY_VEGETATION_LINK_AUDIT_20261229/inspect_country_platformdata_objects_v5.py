@@ -143,7 +143,7 @@ def main():
  for (cab,pid),sources in script_targets.items():
   target_rows.append({"target_cab":cab,"target_path_id":pid,"target_kind":"MONOSCRIPT","source_count":len(sources),"source_prefabs":"","source_rows_json":json.dumps(sources,ensure_ascii=False,separators=(",",":"))[:20000]})
  cab_ids=sorted(set(c for c,p in list(targets.keys())+list(script_targets.keys()) if not c.startswith("LOCAL:")))
- needles={cab.encode("ascii").lower():cab for cab in cab_ids}
+ needles={cab:cab.encode("ascii").lower() for cab in cab_ids}
  print("MODE=READ_ONLY_PLATFORMDATA_CAB_OBJECT_RESOLUTION_V5",flush=True)
  print("UNITYPY="+version,flush=True)
  print("SOURCE_MONOBEHAVIOURS="+str(len(mono))+" PLATFORMDATA_UNIQUE_TARGETS="+str(len(targets))+" PLATFORMDATA_CABS="+str(len(set(c for c,p in targets if not c.startswith("LOCAL:")))),flush=True)

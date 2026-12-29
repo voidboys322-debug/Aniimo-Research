@@ -67,16 +67,19 @@ def strings(raw):
     return out
 def get_files(env):
     fs=getattr(env,"files",None)
-    if isinstance(fs,dict):return list(fs.values())
-    if fs is not None:
-        try:return list(fs)
-        except Exception:pass
-    # Fallback for UnityPy variants without Environment.files.
-    seen=set();out=[]
-    for o in env.objects:
-        sf=getattr(o,"assets_file",None)
-        if sf is not None and id(sf) not in seen:seen.add(id(sf));out.append(sf)
-    return out
+    values=[]
+    if isinstance(fs,dict):values=list(fs.values())
+    elif fs is not None:
+        try:values=list(fs)
+        except Exception:values=[]
+    # Fallback when this UnityPy build exposes no file collection or an empty one.
+    if not values:
+        seen=set()
+        for o in env.objects:
+            sf=getattr(o,"assets_file",None)
+            if sf is not None and id(sf) not in seen:
+                seen.add(id(sf));values.append(sf)
+    return values
 def cab_worker(arg):
     pstr,targets=arg;p=Path(pstr)
     try:
@@ -165,6 +168,8 @@ def main():
                     ref_rows.append({"line":i+1,"text":line[:2000],"context":" | ".join(lines[max(0,i-1):min(len(lines),i+2)])[:4000]})
             break
     finally:del env;gc.collect()
+    if not storage_rows:raise SystemExit("COUNTRY_VEGETATION_STORAGE_ASSET_NOT_FOUND")
+    if not (out/"COUNTRY_OF_TIME_ReferenceList.yaml").is_file():raise SystemExit("COUNTRY_OF_TIME_REFERENCE_LIST_NOT_EXPORTED")
     # Resolve whether the shared CAB holding PlacementPatternArray exists in any installed .uab.
     targets=[TARGET_CAB]
     uabs=[p for p in root.glob("*.uab") if p.stat().st_size<=100_000_000]

@@ -331,9 +331,14 @@ def self_test():
     nested.extend(struct.pack("<i", 1))
     nested.extend(enc_string("TestProto, TestAsm"))
     nested.extend(struct.pack("<i", 1))  # Proto reference node ID
-    nested.append(23)  # NamedInt: m_Index
+    nested.append(3)  # NamedStartOfStructNode: m_Index
     nested.extend(enc_string("m_Index"))
+    nested.append(47)  # TypeName
+    nested.extend(struct.pack("<i", 2))
+    nested.extend(enc_string("TestIndex, TestAsm"))
+    nested.append(24)  # UnnamedInt inside TestIndex
     nested.extend(struct.pack("<i", 7))
+    nested.append(5)  # EndOfNode: TestIndex
     nested.append(11)  # NamedExternalReferenceByIndex: m_Prefab
     nested.extend(enc_string("m_Prefab"))
     nested.extend(struct.pack("<i", 0))
@@ -344,7 +349,7 @@ def self_test():
     parsed_nested = OdinBinaryReader(nested).parse_members()
     protos = list_items(parsed_nested["m_ProtoType"])
     assert len(protos) == 1
-    assert protos[0]["m_Index"] == 7
+    assert scalar_int(protos[0]["m_Index"]) == 7
     assert protos[0]["m_Prefab"] == {"$ext": 0}
     assert protos[0]["$type"] == "TestProto, TestAsm"
     return True

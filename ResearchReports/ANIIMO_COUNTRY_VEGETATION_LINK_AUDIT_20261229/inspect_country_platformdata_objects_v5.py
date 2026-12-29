@@ -176,12 +176,14 @@ def main():
    for sf in afs:
     for i,e in enumerate(getattr(sf,"externals",[]) or [],1):
      afext.append({"assets_file":str(getattr(sf,"name","")),"external_index":i,"external":str(getattr(e,"path",getattr(e,"m_PathName","")))})
-   bundle_rows.append({"candidate_file":file,"cab_hits":";".join(cabs),"assets_files":";".join(afnames),"object_count":len(obs),"assets_file_count":len(afs),"external_count":len(afext),"assetsfile_external_json":json.dumps(afext,ensure_ascii=False,separators=(",",":"))[:20000]})
-   for cab in cabs:
+   actual_names={n.upper() for n in afnames}
+   owned_cabs=[cab for cab in cabs if any(cab in n for n in actual_names)]
+   if owned_cabs:
+    bundle_rows.append({"candidate_file":file,"cab_hits":";".join(cabs),"owned_target_cabs":";".join(owned_cabs),"assets_files":";".join(afnames),"object_count":len(obs),"assets_file_count":len(afs),"external_count":len(afext),"assetsfile_external_json":json.dumps(afext,ensure_ascii=False,separators=(",",":"))[:20000]})
+   for cab in owned_cabs:
     targetlist=wanted.get(cab,[])
     if not targetlist:continue
-    actual_names={n.upper() for n in afnames}
-    cab_name_match=any(cab in n for n in actual_names)
+    cab_name_match=True
     for pid,kind,sources in targetlist:
      matches=bypid.get(pid,[])
      if not matches:
@@ -210,7 +212,7 @@ def main():
    print("BUNDLE_INSPECT_ERROR="+path.name+" :: "+repr(e),flush=True)
  csvwrite(out/"01_TARGET_REFERENCE_INDEX.csv",["target_cab","target_path_id","target_kind","source_count","source_prefabs","source_rows_json"],target_rows)
  csvwrite(out/"02_CAB_HEADER_MATCHES.csv",["target_cab","candidate_file","header_offset","header_bytes_scanned"],header_rows)
- csvwrite(out/"03_CANDIDATE_BUNDLE_LAYOUT.csv",["candidate_file","cab_hits","assets_files","object_count","assets_file_count","external_count","assetsfile_external_json"],bundle_rows)
+ csvwrite(out/"03_CANDIDATE_BUNDLE_LAYOUT.csv",["candidate_file","cab_hits","owned_target_cabs","assets_files","object_count","assets_file_count","external_count","assetsfile_external_json"],bundle_rows)
  csvwrite(out/"04_PLATFORMDATA_OBJECT_RESOLUTION.csv",["target_cab","candidate_file","assets_file","path_id","target_kind","class","object_name","status","assetsfile_name_match","source_count","top_fields","nested_pptr_count","tree_json","error"],object_rows)
  csvwrite(out/"05_PLATFORMDATA_NESTED_REFERENCES.csv",["target_cab","candidate_file","owner_path_id","owner_class","target_kind","field_path","file_id","path_id"],pointer_rows)
  csvwrite(out/"06_ERRORS.csv",["stage","bundle","detail"],errors)

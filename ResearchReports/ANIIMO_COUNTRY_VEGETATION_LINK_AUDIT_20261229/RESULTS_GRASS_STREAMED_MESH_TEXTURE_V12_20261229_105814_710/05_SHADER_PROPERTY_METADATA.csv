@@ -1,0 +1,210 @@
+﻿shader_name,shader_cab,property_name,description,type,flags,default_values_json,default_texture_json,relevant
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_SurfaceShaderMeta,"{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_TransQueue','idt':0,'ds':'BuiltinEnum','dsp':'云,写深度,前置透明(远景),常规透明,待删,景深后,折射后','dsv':'1,2,3,4,5,6,7','tp':'','hc':'0 == 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'false','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomOption1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'___Document____','url':'https://funplus.feishu.cn/wiki/RX4RwFUiRidzokkXB2FckKcZn9e'} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_BaseMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':1} ",2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_SurfaceShaderHash,-39173076,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ValidationSnapshot,_ValidationSnapshot,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_BaseMap,Base Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_BaseColor,Base Tint,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_AlphaMap,Alpha Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_AlphaIncrease,Alpha随距离增加系数,3,0,"[4.0,0.0,8.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_NormalMap,法线-Thickness-粗糙度贴图,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""bump"",""m_TexDim"":2}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_NormalScale,法线强度,3,0,"[1.0,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_RoughnessRemap,粗糙度映射,1,0,"[0.0,1.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Specular,Specualr,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Reflectance,Reflectance,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ThicknessScale,Thickness Scale,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_HeightAO,模拟AO 强度,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_SSSIntensity,基础SSS强度,3,0,"[0.18000000715255737,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_FresnelIntensity,边缘SSS强度,3,0,"[1.0,0.0,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_FresnelExp,Fresnel Exp,3,0,"[0.3499999940395355,0.0,0.5,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_UseEmissiveFactorMapping,基于视觉亮度,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EmissiveMap,Emissive Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EmissiveColor,Emissive Tint,0,0,"[0.0,0.0,0.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Luminance,物理亮度 EV,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Intensity,视觉亮度,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_TLNormalWeight,基本法线向上强度,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_SSShadowIntensity,接触阴影强度,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_SSShadowRemap,接触阴影高度映射,1,0,"[0.800000011920929,1.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_VariationIntensity01,噪声染色强度,3,0,"[0.0,0.0,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Variation01,R 通道染色叠加,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_NoiseMap,噪声贴图,4,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""black"",""m_TexDim"":2}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Variation01Height,高低,3,0,"[0.5,0.10000000149011612,0.8999999761581421,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Variation01Pow,范围,3,0,"[2.0,0.10000000149011612,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_WindHeightMask,风力作用域草尖对比度,3,0,"[1.0,0.10000000149011612,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_WindStrength,风力强度,3,0,"[0.10000000149011612,0.0,0.4000000059604645,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_WindNormalStrength,风力法线强度,3,0,"[7.0,0.0,20.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ForceIntensity,受力强度,3,0,"[0.20000000298023224,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_WindInteractionIntensity,风场交互强度,3,1,"[0.20000000298023224,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_CustomOption1,Emissive,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_MVState,_MVState,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_Mask,_EvWeather_Mask,5,1,"[1.401298464324817e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_Mask,_ECSBurntGrassPluginModel_Mask,5,1,"[2.802596928649634e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Desaturate_Mask,_Desaturate_Mask,5,1,"[5.605193857299268e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_UseWeather,Use Weather,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_UseWorldSpaceUV,Use WorldSpace UV,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_UseFoliageHeightFieldShadow,Use Height Field Shadow,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_FoliageHeightOffset,Foliage Height Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_FoliageMask,Foliage Mask,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_FoliageTangentOffset,Foliage Tangent Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_EvWeather_StaticWorldPosition,Set Static World Position,1,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_Enable,ECSBurntGrassPluginModel Toggle,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_PivotSample,Sample RT By Pivot,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_GradientRange,Gradient Range,1,0,"[0.0,0.23000000417232513,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_BurntColor,Burnt Color,0,16,"[0.10899999737739563,0.10899999737739563,0.10899999737739563,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ECSBurntGrassPluginModel_BurntRoughness,Burnt Roughness,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Desaturate_DesaturateTint,去色效果后Tint,0,0,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_Surface,Surface Type,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ZTest,ZTest Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ZTestMobile,ZTest Mobile Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ZWrite,ZWrite,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_ZWriteMobile,ZWrite Mobile,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_TransQueue,Transparent Queue,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_AlphaCutoff,Alpha Clip Threshold,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_DoubleSidedNormalEnable,Double Sided Normal Enable,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_DoubleSidedNormalMode,Double Sided Normal Mode,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_DoubleSidedNormalModeConstants,__DoubleSidedNormalModeConstants,1,1,"[1.0,1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_StencilRef,Stencil Ref,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_MotionVectorsStencilMask,Motion Vectors Stencil Mask,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_MotionVectorsStencilRef,Motion Vectors  Stencil Ref,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Flower,CAB-97B1920A1DB651AF16EE06FFCB113150,_StaticMeshCompression,Static Mesh Compression,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_SurfaceShaderMeta,"{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Material Model Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_CustomEnum','idt':0,'ds':'Enum','dsp':'OnlyLocal,ConstantTint,TintMap','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption0','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption1','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_CustomOption2','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':",2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_SurfaceShaderHash,-454340614,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ValidationSnapshot,_ValidationSnapshot,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BaseMap,Base Map,4,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_NormalMap,法线-Thickness-粗糙度贴图,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""bump"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_NormalScale,Normal Scale,3,0,"[1.0,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DetailNormalMap,Detail Normal Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""bump"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DetailNormalScale,Detail Normal Scale,3,0,"[1.0,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DetailNormalTiling,Detail Normal Tiling,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DetailNormalFadeDistance,Detail Normal Distance,2,0,"[20.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_AlphaMap,Alpha Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_SubsurfaceColor,SSS Tint,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_SubsurfaceColorSaturate,SSS 饱和度增加,3,0,"[0.6000000238418579,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ReflectanceScale,高光强度,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ThicknessScale,Thickness Scale,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_UseEmissiveFactorMapping,基于视觉亮度,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EmissiveMap,Emissive Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EmissiveColor,Emissive Tint,0,0,"[0.0,0.0,0.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_Luminance,物理亮度 EV,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_Intensity,视觉亮度,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_TintPalette,全局染色色条,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_LocalTintPalette,局部染色色条,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_TintValue,染色条值,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_TintScale,局部染色强度,3,0,"[0.0,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_LocalTintColor,局部染色颜色(叠加),0,0,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_TintHeightContrast,高度对比度,3,0,"[1.0,0.10000000149011612,10.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_MaxBendAngle,弯曲效果幅度,3,0,"[0.800000011920929,0.0,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_SwayDensity,弯曲的时间差,3,0,"[4.0,0.0,10.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_FlutterTipFrequency,叶尖抖动频率,3,0,"[0.10000000149011612,0.0,0.699999988079071,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_FlutterTipIntensity,叶尖抖动幅度,3,0,"[0.5,0.0,1.5,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BendMaskPow,弯曲Mask上下位置,3,0,"[0.699999988079071,0.10000000149011612,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_TipMaskPow,叶尖抖动Mask对比度,3,0,"[1.0,0.10000000149011612,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ForceIntensity,受力强度,3,0,"[0.10000000149011612,0.0,0.20000000298023224,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_CollisionDamping,碰撞交互Damping,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_RotateInHorizontal,芭蕉叶式水平方向拨开,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BoundingboxY,包围盒高度,2,0,"[2.200000047683716,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_MaxBurnedHeight,烧掉的最大高度占比,3,0,"[0.5,-0.30000001192092896,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_VerticalBurntEdgeDisturb,垂直方向烧掉边界处的噪声扰动,3,0,"[0.8420000076293945,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveTex,Dissolve-Tex,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveTexCoordType,Tex-Coord Type,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveTex1TilingOffset,Tex1-Tiling(XY) Offset(ZW),1,0,"[1.0,1.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveTex1FlowRot,Tex1-Flow(XY) Rot(Z) RotFlow(W),1,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_Dissolve1_Intensity,Tex1-Intensity,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveMask1Tex,Mask1-Tex,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveMask1CoordType,Mask1-Coord Type,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveMask1_TilingOffset,Mask1-Tiling(XY) Offset(ZW),1,0,"[1.0,1.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveMask1_FlowRot,Mask1-Flow(XY) Rot(Z) RotFlow(W),1,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveMask1_Intensity,Mask1-Intensity,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_Dissolve_Softness,Edge-Softness,3,0,"[0.4300000071525574,9.999999747378752e-05,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveEdge_Color,燃烧消融边界颜色,0,0,"[0.44999998807907104,0.2770000100135803,0.2280000001192093,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_BurnEffect_DissolveEdge_Width,Edge-Width,3,0,"[0.4650000035762787,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_CustomEnum,Enum TintType,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_CustomOption0,Emissive,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_CustomOption1,UseBakedNormals,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_CustomOption2,EnableDetailNormal,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_MVState,_MVState,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_Mask,_EvWeather_Mask,5,1,"[1.401298464324817e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_UseWeather,Use Weather,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_UseWorldSpaceUV,Use WorldSpace UV,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_UseFoliageHeightFieldShadow,Use Height Field Shadow,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_FoliageHeightOffset,Foliage Height Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_FoliageMask,Foliage Mask,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_FoliageTangentOffset,Foliage Tangent Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_EvWeather_StaticWorldPosition,Set Static World Position,1,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_Surface,Surface Type,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ZTest,ZTest Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ZTestMobile,ZTest Mobile Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ZWrite,ZWrite,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_ZWriteMobile,ZWrite Mobile,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_AlphaCutoff,Alpha Clip Threshold,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_Cull,Cull Mode,2,1,"[2.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DoubleSidedNormalEnable,Double Sided Normal Enable,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DoubleSidedNormalMode,Double Sided Normal Mode,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_DoubleSidedNormalModeConstants,__DoubleSidedNormalModeConstants,1,1,"[1.0,1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_StencilRef,Stencil Ref,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_MotionVectorsStencilMask,Motion Vectors Stencil Mask,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_MotionVectorsStencilRef,Motion Vectors  Stencil Ref,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Fern,CAB-2E9BFAA473BAB27AB99633F7393975B1,_StaticMeshCompression,Static Mesh Compression,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_SurfaceShaderMeta,"{StyleSheetGroup}{'n':'Surface Options','hc':'','co':false,'pm':''} {StyleSheetProperty}{'n':'_TransQueue','idt':0,'ds':'BuiltinEnum','dsp':'云,写深度,前置透明(远景),常规透明,待删,景深后,折射后','dsv':'1,2,3,4,5,6,7','tp':'','hc':'0 == 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_Cull','idt':0,'ds':'BuiltinEnum','dsp':'Off,Front,Back','dsv':'0,1,2','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_DoubleSidedNormalMode','idt':0,'ds':'BuiltinEnum','dsp':'None,Flip,Mirror','dsv':'0,1,2','tp':'','hc':'_Cull != 0','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaCutoff','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'false','dc':'','inl':-1}<sp>{StyleSheetGroup}{'n':'Surface','hc':'','co':false,'pm':''} {StyleSheetLabel}{'n':'','url':''} {StyleSheetProperty}{'n':'_AlphaMap','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_AlphaIncrease','idt':0,'ds':'','dsp':'','dsv':'','tp':'','hc':'','dc':'','inl':-1} {StyleSheetProperty}{'n':'_BaseColor','idt':0,'d",2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_SurfaceShaderHash,-1038550089,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ValidationSnapshot,_ValidationSnapshot,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_AlphaMap,Base Map,4,4,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_AlphaIncrease,Alpha随距离系数,3,0,"[4.0,0.0,8.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_BaseColorTip,尖部Base叠加,0,16,"[0.5,0.5,0.5,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_BaseColor,基准Base,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_TipMaskPow,尖部范围调整,3,0,"[3.0,0.10000000149011612,10.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Roughness,粗糙度,3,0,"[0.8100000023841858,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Specular,Specualr,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Reflectance,Reflectance,3,0,"[0.25,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_HeightAO,AO 强度,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_HeightAOFallOff,AO 衰减,3,0,"[30.0,0.0,100.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_SSShadowIntensity,接触阴影强度,3,0,"[1.0,0.0,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_SSShadowDistance,接触阴影接受距离,3,0,"[30.0,10.0,200.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_TiltingStrength,相机压倒强度,3,0,"[0.5,0.0,3.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_SSSIntensity,基础SSS强度,3,0,"[0.10000000149011612,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_FresnelIntensity,边缘SSS强度,3,0,"[4.0,0.0,10.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_FresnelNoVRemap,Fresnel NoV Remap,1,0,"[0.6859999895095825,0.800000011920929,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_GroundFadeIntensity,地表融合基准强度,3,0,"[0.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_NoiseMap,噪声贴图,4,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":""white"",""m_TexDim"":2}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_VariationIntensity01,R 强度,3,0,"[0.0,0.0,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_VariationIntensity02,G 强度,3,0,"[0.0,0.0,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Variation01Height,R 高低,3,0,"[0.5,0.10000000149011612,0.8999999761581421,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Variation02Height,G 高低,3,0,"[0.5,0.10000000149011612,0.8999999761581421,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Variation01,R 通道染色,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Variation02,G 通道染色,0,16,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_WindHeightMask,风力作用域草尖对比度,3,0,"[1.0,0.0010000000474974513,5.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_WindStrength,风力强度,3,0,"[0.3499999940395355,0.0,1.2000000476837158,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_WindNormalStrength,风力法线强度,3,0,"[1.0,0.0,2.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ForceIntensity,交互受力强度,3,0,"[0.20000000298023224,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_WindInteractionIntensity,风场交互强度,3,1,"[0.20000000298023224,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_MVState,_MVState,5,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_Mask,_EvWeather_Mask,5,1,"[1.401298464324817e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_Mask,_ECSBurntGrassPluginModel_Mask,5,1,"[2.802596928649634e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Desaturate_Mask,_Desaturate_Mask,5,1,"[5.605193857299268e-45,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_UseWeather,Use Weather,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_UseWorldSpaceUV,Use WorldSpace UV,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_UseFoliageHeightFieldShadow,Use Height Field Shadow,2,0,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_FoliageHeightOffset,Foliage Height Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_FoliageMask,Foliage Mask,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_FoliageTangentOffset,Foliage Tangent Offset,3,0,"[0.0,-1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_EvWeather_StaticWorldPosition,Set Static World Position,1,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_Enable,ECSBurntGrassPluginModel Toggle,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_PivotSample,Sample RT By Pivot,2,0,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_GradientRange,Gradient Range,1,0,"[0.0,0.23000000417232513,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_BurntColor,Burnt Color,0,16,"[0.10899999737739563,0.10899999737739563,0.10899999737739563,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ECSBurntGrassPluginModel_BurntRoughness,Burnt Roughness,3,0,"[1.0,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Desaturate_DesaturateTint,去色效果后Tint,0,0,"[1.0,1.0,1.0,1.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Surface,Surface Type,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ZTest,ZTest Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ZTestMobile,ZTest Mobile Mode,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ZWrite,ZWrite,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_ZWriteMobile,ZWrite Mobile,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_TransQueue,Transparent Queue,2,1,"[4.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_AlphaCutoff,Alpha Clip Threshold,3,0,"[0.5,0.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_Cull,Cull Mode,2,1,"[2.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",True
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_DoubleSidedNormalEnable,Double Sided Normal Enable,2,1,"[1.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_DoubleSidedNormalMode,Double Sided Normal Mode,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_DoubleSidedNormalModeConstants,__DoubleSidedNormalModeConstants,1,1,"[1.0,1.0,1.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_StencilRef,Stencil Ref,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_MotionVectorsStencilMask,Motion Vectors Stencil Mask,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_MotionVectorsStencilRef,Motion Vectors  Stencil Ref,5,1,"[1.1210387714598537e-44,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False
+XRender/Environment/EV_Grass,CAB-D26B73E24D216B67DDF679C380F2AE12,_StaticMeshCompression,Static Mesh Compression,2,1,"[0.0,0.0,0.0,0.0]","{""m_DefaultName"":"""",""m_TexDim"":1}",False

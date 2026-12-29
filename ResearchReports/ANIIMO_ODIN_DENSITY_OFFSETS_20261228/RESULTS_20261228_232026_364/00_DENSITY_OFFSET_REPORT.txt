@@ -1,0 +1,26 @@
+ANIIMO ODIN VEGETATION DENSITY BYTE-OFFSET TRACE
+UNITYPY=1.25.4
+MODE=READ_ONLY_ODIN_DENSITY_BYTE_OFFSET_TRACE
+GAME_FILES_MODIFIED=FALSE
+AUTOMATIC_BACKUP_CREATED=FALSE
+FULL_14336_BUNDLE_SCAN=FALSE
+BUNDLES_REQUESTED=19
+BUNDLES_PROCESSED=19
+STORAGE_OBJECTS=20
+VEGETATION_PROTO_TYPES=365
+DENSITY_FLOAT_OFFSETS=365
+DENSITY_CURVE_VALUE_OFFSETS=772
+DENSITY_CURVE_OVERRIDE_OFFSETS=365
+DENSITY_ENTRY_TYPES={"31": 365}
+DENSITY_BYTE_LENGTHS={"4": 365}
+DENSITY_MIN=0.100000001
+DENSITY_MAX=3.0
+DENSITY_ZERO_COUNT=0
+OFFSET_ERRORS=0
+
+INTERPRETATION:
+- byte_offset is relative to SerializationData.SerializedBytes, not to the .uab file.
+- The m_Density value is expected to occupy one 4-byte float; the script checks the bytes at every reported offset.
+- Density-curve keyframe values and override booleans are listed separately.
+- This phase only records offsets; it does not edit or rewrite any bundle.
+- Runtime effect of changing m_Density still requires a controlled in-game test.

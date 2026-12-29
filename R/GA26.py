@@ -66,7 +66,8 @@ def worker(batch):
      if BASE<=v<BASE+0x80000000:target=v-BASE;kind="IMM"
     if target is not None and inside(target):
      found.append({"fn_rva":st,"fn_end":en,"ins_rva":ins.address-BASE,
-       "target_rva":target,"offset":target-TABLE_START,"kind":kind,
+       "target_rva":target,"target_class":"TABLE_WINDOW" if TABLE_START<=target<TABLE_END else "TABLE_POINTER_CELL",
+       "offset":target-TABLE_START if TABLE_START<=target<TABLE_END else None,"kind":kind,
        "operand":oi,"mnemonic":ins.mnemonic,"op_str":ins.op_str,
        "bytes":ins.bytes.hex()})
   if found:
@@ -132,10 +133,10 @@ def main():
    "refs":v["refs"],"unique_targets":len(v["targets"]),
    "targets":";".join(hex(z) for z in sorted(v["targets"])),
    "kinds":";".join(sorted(v["kinds"]))})
- fields=["fn_rva","fn_end","ins_rva","target_rva","offset","kind","operand","mnemonic","op_str","bytes"]
+ fields=["fn_rva","fn_end","ins_rva","target_rva","target_class","offset","kind","operand","mnemonic","op_str","bytes"]
  csvout(out/"02.csv",fields,[{**x,"fn_rva":hex(x["fn_rva"]),"fn_end":hex(x["fn_end"]),
   "ins_rva":hex(x["ins_rva"]),"target_rva":hex(x["target_rva"]),
-  "offset":hex(x["offset"])} for x in allrows])
+  "offset":hex(x["offset"]) if x["offset"] is not None else ""} for x in allrows])
  csvout(out/"01.csv",["section","cell_rva","target_rva","target_offset"],
   [{**x,"cell_rva":hex(x["cell_rva"]),"target_rva":hex(x["target_rva"]),
     "target_offset":hex(x["target_offset"])} for x in ptr_rows])
@@ -150,7 +151,7 @@ def main():
  txt=["GA26 CODE REFERENCE DETAILS"]
  if not allrows:txt.append("NO_CODE_REFERENCES_TO_GROUP5_WINDOW")
  for x in allrows[:2000]:
-  txt.append("FN "+hex(x["fn_rva"])+" INS "+hex(x["ins_rva"])+" TARGET "+hex(x["target_rva"])+" "+x["kind"])
+  txt.append("FN "+hex(x["fn_rva"])+" INS "+hex(x["ins_rva"])+" TARGET "+hex(x["target_rva"])+" "+x["target_class"]+" "+x["kind"])
   txt.append("  "+x["mnemonic"]+" "+x["op_str"]+" BYTES="+x["bytes"])
  (out/"04.txt").write_text("\n".join(txt)+"\n",encoding="utf-8")
  for q in out.iterdir():

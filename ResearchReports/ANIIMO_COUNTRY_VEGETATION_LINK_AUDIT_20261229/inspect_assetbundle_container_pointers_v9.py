@@ -169,7 +169,7 @@ def main():
       for pp in ptrs:
        fid,pid=pp["file_id"],pp["path_id"]
        ext_path,ext_status=ext_target(sf,fid)
-       target_cab=cab_from(ext_path) or cab_from(sf_name)
+       target_cab=cab_from(sf_name) if fid==0 else cab_from(ext_path)
        status="MAPPED_LOCAL" if fid==0 else ("MAPPED_EXTERNAL" if target_cab else ext_status)
        matches=bypid.get(pid,[])
        match_ob=None
@@ -231,7 +231,7 @@ def main():
       else:err=""
       external_objects.append({"target_cab":cab,"candidate_file":file,"assets_file":sfname,"path_id":pid,"class":typ(ob),"object_name":name,"status":st,"source_count":len(sources),"source_resources_json":json.dumps(sources,ensure_ascii=False,separators=(",",":"))[:16000],"top_fields":fields,"tree_json":tree_json,"error":err})
       matched+=1
-   external_layout.append({"candidate_file":file,"cab_hits":";".join(cab for cab in cab_headers if False),"owned_target_cabs":";".join(owned),"assets_files":";".join(names),"object_count":len(obs),"assets_file_count":len(sfs),"target_pathid_matches":matched})
+   external_layout.append({"candidate_file":file,"cab_hits":";".join(sorted({x["target_cab"] for x in cab_headers if x["candidate_file"]==file})),"owned_target_cabs":";".join(owned),"assets_files":";".join(names),"object_count":len(obs),"assets_file_count":len(sfs),"target_pathid_matches":matched})
    print("EXTERNAL_OBJECT_PROBE={}/{} MATCHES={} FILE={}".format(i,len(needed_files),matched,Path(file).name),flush=True)
    del env
   except Exception as e:

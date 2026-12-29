@@ -72,7 +72,7 @@ def name_from(tree,ob):
         for k in ("m_Name","m_name","name"):
             if isinstance(tree.get(k),str) and tree[k]:return tree[k]
     return str(getattr(ob,"name","") or "")
-def collect_refs(tree,ob):
+def collect_refs(tree,ob,source_bundle):
     sf=getattr(ob,"assets_file",None)
     matname=name_from(tree,ob)
     out=[]
@@ -82,7 +82,7 @@ def collect_refs(tree,ob):
         fid,pid=p;ep,status=ext_path(sf,fid);cab=cab_from(ep)
         if fid==0:cab=cab_from(getattr(sf,"name",""))
         out.append({"material_name":matname,"material_path_id":str(getattr(ob,"path_id","")),
-                    "source_bundle":str(getattr(sf,"name","")),"pointer_field":field,
+                    "source_bundle":source_bundle,"source_assets_file":str(getattr(sf,"name","")),"pointer_field":field,
                     "property_name":prop,"file_id":fid,"path_id":pid,"reference_type":status,
                     "external_path":ep,"target_cab":cab,"target_object_class":"","target_object_name":"",
                     "resolution_status":"PENDING"})
@@ -249,7 +249,7 @@ def main():
                 except Exception as e:
                     errors.append({"stage":"SOURCE_TYPETREE","bundle":p.name,"detail":"{} {} {}".format(key[0],key[1],repr(e))});continue
                 if typ(ob)=="Material":
-                    refs.extend(collect_refs(tree,ob))
+                    refs.extend(collect_refs(tree,ob,p.name))
                 elif typ(ob)=="Mesh":
                     vd=tree.get("m_VertexData",{}) if isinstance(tree,dict) else {}
                     if not isinstance(vd,dict):vd={}
@@ -285,10 +285,9 @@ def main():
     for h in cab_hits:hit_by_cab[h["target_cab"]].append(h["candidate_file"])
     # Include local references in the candidate bundle map.
     for r in pointer_rows:
-        if r["file_id"]==0:
-            for _,p in bundles_loaded.values():
-                if p.name==Path(r["source_bundle"]).name:
-                    hit_by_cab[r["target_cab"]].append(str(p))
+        if r["file_id"]==0 and r["target_cab"]:
+            local_path=Path(a.search_root)/r["source_bundle"]
+            if local_path.is_file():hit_by_cab[r["target_cab"]].append(str(local_path))
     requested=collections.defaultdict(set)
     for r in pointer_rows:
         if r["target_cab"]:requested[r["target_cab"]].add(r["path_id"])
@@ -327,12 +326,12 @@ def main():
                 target_payload_bytes=0,resolution_status=("NO_TARGET_CAB" if not r["target_cab"] else ("NO_HEADER_MATCH" if not hit_by_cab.get(r["target_cab"]) else "PATH_ID_NOT_FOUND")),
                 candidate_file="",assets_file=""))
     csvwrite(out/"01_MATERIAL_REFERENCES.csv",
-             ["material_name","material_path_id","source_bundle","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","target_object_class","target_object_name","resolution_status"],refs)
+             ["material_name","material_path_id","source_bundle","source_assets_file","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","target_object_class","target_object_name","resolution_status"],refs)
     csvwrite(out/"02_REFERENCE_POINTERS.csv",
-             ["material_name","material_path_id","source_bundle","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","reference_count","provenance_json"],pointer_rows)
+             ["material_name","material_path_id","source_bundle","source_assets_file","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","reference_count","provenance_json"],pointer_rows)
     csvwrite(out/"03_EXTERNAL_CAB_SCAN.csv",["target_cab","candidate_file","header_offset"],cab_hits)
     csvwrite(out/"04_RESOLVED_SHADER_TEXTURE_OBJECTS.csv",
-             ["material_name","material_path_id","source_bundle","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","reference_count","provenance_json","target_class","target_object_name","target_tree_keys_json","target_interesting_fields_json","target_selected_values_json","target_binary_payloads_json","target_payload_bytes","resolution_status","candidate_file","assets_file"],object_rows)
+             ["material_name","material_path_id","source_bundle","source_assets_file","pointer_field","property_name","file_id","path_id","reference_type","external_path","target_cab","reference_count","provenance_json","target_class","target_object_name","target_tree_keys_json","target_interesting_fields_json","target_selected_values_json","target_binary_payloads_json","target_payload_bytes","resolution_status","candidate_file","assets_file"],object_rows)
     csvwrite(out/"05_MESH_VERTEX_BUFFER_SUMMARY.csv",
              ["asset_path","bundle","assets_file","path_id","object_name","vertex_count","vertex_data_declared_size","vertex_data_field_keys_json","vertex_data_binary_payloads_json","vertex_data_payload_bytes","index_buffer_type","index_buffer_declared_value","index_buffer_binary_payloads_json","index_buffer_payload_bytes","submeshes_json","mesh_bounds_json","top_level_keys_json"],mesh_summary)
     csvwrite(out/"06_MESH_VERTEX_CHANNELS.csv",

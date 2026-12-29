@@ -526,6 +526,10 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
     external_rows = []
     candidate_rows = []
 
+    m_proto_order = tree.get("m_ProtoOrder", [])
+    if not isinstance(m_proto_order, list):
+        m_proto_order = []
+
     for position, proto in enumerate(proto_items):
         if not isinstance(proto, dict):
             continue
@@ -648,10 +652,6 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
                             if str(p["proto_index"]) == str(index_value)
                         ),
                     })
-
-    m_proto_order = tree.get("m_ProtoOrder", [])
-    if not isinstance(m_proto_order, list):
-        m_proto_order = []
 
     storage_row = {
         "bundle": bundle_name,
@@ -819,7 +819,7 @@ def main():
     ], storages)
     write_csv(out / "02_VEGETATION_PROTO_TYPES.csv", [
         "bundle", "storage_path_id", "storage_name", "proto_position", "proto_type",
-        "proto_index", "prefab_name", "prefab_external_index", "prefab_object_name",
+        "proto_index", "proto_index_numeric", "proto_order_value", "prefab_name", "prefab_external_index", "prefab_object_name",
         "prefab_object_type", "prefab_bundle", "prefab_cab_key", "prefab_path_id",
         "prefab_resolution", "field_names", "fields_json"
     ], proto_rows)
@@ -845,7 +845,10 @@ def main():
     proto_fields = Counter(row["field"] for row in candidate_rows)
     resolved_prefabs = sum(1 for row in proto_rows if row.get("prefab_object_name"))
     direct_prefab_links = sum(1 for row in proto_rows if row.get("prefab_external_index") != "")
-    matched_group_members = sum(1 for row in group_rows if row.get("matched_proto_positions"))
+    matched_group_members = sum(
+        1 for row in group_rows
+        if row.get("matched_proto_positions_by_index") or row.get("matched_proto_positions_by_order")
+    )
     unique_prefabs = sorted(set(
         row.get("prefab_object_name", "") for row in proto_rows if row.get("prefab_object_name")
     ))

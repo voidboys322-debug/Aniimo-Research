@@ -1,0 +1,29 @@
+name: Aniimo Odin density offset tracer validation
+
+on:
+  push:
+    branches:
+      - aniimo-odin-density-offset-trace-20261228
+    paths:
+      - ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228/*.py
+      - ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/decode_vegetation_prototypes.py
+      - .github/workflows/aniimo-odin-density-offset-trace.yml
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile scripts
+        run: |
+          python -m py_compile ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228/trace_odin_density_offsets.py
+          python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/decode_vegetation_prototypes.py
+      - name: Run offset tracer self-test
+        run: |
+          cd ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228
+          python trace_odin_density_offsets.py --self-test

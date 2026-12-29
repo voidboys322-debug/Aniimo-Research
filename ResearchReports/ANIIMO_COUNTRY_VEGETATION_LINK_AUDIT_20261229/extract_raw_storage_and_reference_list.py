@@ -112,9 +112,8 @@ def main():
             try:t=o.read_typetree()
             except Exception as e:errors.append({"stage":"STORAGE","path_id":int(o.path_id),"error":repr(e)});continue
             sp=pptr(t.get("m_Script")) if isinstance(t,dict) else None
-            if not sp or sp[1]!=-5512893279433351375 and sp[1]!=-5512893279437466124: # exact known IDs + tolerate UnityPy integer normalization
-                # identify by object name too in case the type id is serialized as signed/rounded
-                if not isinstance(t,dict) or "VegetationStorageAsset" not in str(t.get("m_Script")):continue
+            if not sp or sp[1] != -5512893279437466124:
+                continue
             if not isinstance(t,dict) or "serializationData" not in t:continue
             sd=t["serializationData"];v=sd.get("SerializedBytes")
             raw,kind=as_bytes(v)

@@ -1,0 +1,3 @@
+This scan traces direct call sites to the vegetation-density and grass-cull registration/logging functions, all direct callers of the shared config getter, and accesses to object offsets +0x190 / +0x1F0.
+A field offset match is only a structural candidate; object identity must be confirmed by call flow and surrounding instructions. A registration/logging function does not prove the value is writable or applied to vegetation.
+The game process was only checked/read through ReadProcessMemory. No process writes or game-file modifications were performed.

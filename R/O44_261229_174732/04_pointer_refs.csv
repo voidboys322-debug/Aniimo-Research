@@ -1,0 +1,6 @@
+﻿section,rva,target,label
+.data,116682480,35656704,Config singleton getter
+.data,116758784,39727056,Register XRenderGrassCullDistance
+.data,116759256,39735504,Register XRenderVegetationDensity
+.data,120021880,57159920,Config log emitter
+.data,120404568,68288672,Registration setup helper

@@ -1,0 +1,13 @@
+ANIIMO VEGETATION CULL V15
+SHA256=782c614f72c31148143074911a177c7afa56ea326f204163bd2aabb73a0b0140
+FUNCTIONS=21
+DISASSEMBLED=17
+RIP_ROWS=774
+CALL_ROWS=490
+SLOT_COUNTS={}
+API_STRINGS=27
+CONSTANT_BUFFER_API=[{"rva": "0x59a1276", "match": "SetConstantBuffer", "text": "SetConstantBufferImpl(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)"}, {"rva": "0x59b3a40", "match": "SetConstantBuffer", "text": "SetConstantBuffer()"}, {"rva": "0x599e84d", "match": "ConstantBuffer", "text": "ConstantBufferImpl(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)"}, {"rva": "0x599fbd9", "match": "ConstantBuffer", "text": "ConstantBufferImpl(System.Int32)"}, {"rva": "0x59a1279", "match": "ConstantBuffer", "text": "ConstantBufferImpl(System.Int32,UnityEngine.ComputeBuffer,System.Int32,System.Int32)"}, {"rva": "0x59a1b59", "match": "ConstantBuffer", "text": "ConstantBufferImpl_Injected(System.Int32,UnityEngine.GraphicsBufferHandle&)"}, {"rva": "0x59b3a43", "match": "ConstantBuffer", "text": "ConstantBuffer()"}, {"rva": "0x59b3a73", "match": "ConstantBuffer", "text": "ConstantBufferOffsetAlignment()"}, {"rva": "0x59b3ab3", "match": "ConstantBuffer", "text": "ConstantBufferSize()"}]
+ERRORS=0
+GAME_FILES_MODIFIED=FALSE
+GAME_PROCESS_ACCESSED=FALSE
+READ_ONLY=True

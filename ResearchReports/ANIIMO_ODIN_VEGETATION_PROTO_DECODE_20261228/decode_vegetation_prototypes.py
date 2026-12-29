@@ -469,6 +469,32 @@ def resolve_external_ref(value, slot_rows, object_by_ref):
     }
 
 
+def scalar_int(value, depth=0):
+    if depth > MAX_NESTING:
+        return ""
+    if isinstance(value, int) and not isinstance(value, bool):
+        return value
+    if isinstance(value, dict):
+        preferred = ("m_Index", "index", "Index", "value", "m_Value", "$0")
+        for key in preferred:
+            if key in value:
+                found = scalar_int(value[key], depth + 1)
+                if found != "":
+                    return found
+        for key, child in value.items():
+            if key.startswith("$"):
+                continue
+            found = scalar_int(child, depth + 1)
+            if found != "":
+                return found
+    if isinstance(value, (list, tuple)):
+        for child in value:
+            found = scalar_int(child, depth + 1)
+            if found != "":
+                return found
+    return ""
+
+
 def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
     tree = obj.read_typetree()
     if not isinstance(tree, dict):
@@ -504,7 +530,9 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
         if not isinstance(proto, dict):
             continue
         proto_type = str(proto.get("$type", ""))
-        proto_index = proto.get("m_Index", "")
+        proto_index_raw = proto.get("m_Index", "")
+        proto_index_numeric = scalar_int(proto_index_raw)
+        proto_order_value = m_proto_order[position] if position < len(m_proto_order) else ""
         proto_name = proto.get("m_PrefabName", "")
         prefab_ref = proto.get("m_Prefab")
         prefab_resolution = resolve_external_ref(prefab_ref, slot_rows, object_by_ref)
@@ -515,7 +543,9 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
             "storage_name": str(tree.get("m_Name", "")),
             "proto_position": position,
             "proto_type": proto_type,
-            "proto_index": proto_index,
+            "proto_index": json.dumps(safe_json(proto_index_raw), ensure_ascii=True, separators=(",", ":")),
+            "proto_index_numeric": proto_index_numeric,
+            "proto_order_value": proto_order_value,
             "prefab_name": proto_name,
             "prefab_external_index": prefab_resolution.get("external_index", ""),
             "prefab_object_name": prefab_resolution.get("target_name", ""),
@@ -537,7 +567,7 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
                     "storage_path_id": str(path_id),
                     "storage_name": str(tree.get("m_Name", "")),
                     "proto_position": position,
-                    "proto_index": proto_index,
+                    "proto_index": proto_index_numeric,
                     "proto_prefab_name": proto_name,
                     "field_path": field_path,
                     "external_index": resolved.get("external_index", ""),
@@ -554,7 +584,7 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
                     "storage_path_id": str(path_id),
                     "storage_name": str(tree.get("m_Name", "")),
                     "proto_position": position,
-                    "proto_index": proto_index,
+                    "proto_index": proto_index_numeric,
                     "prefab_name": proto_name,
                     "field": key,
                     "field_path": field_path,
@@ -577,13 +607,18 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
                     "group_visible": "",
                     "group_order": order,
                     "vegetation_index": index_value,
-                    "matched_proto_positions": ";".join(
+                    "matched_proto_positions_by_index": ";".join(
                         str(p["proto_position"]) for p in proto_rows
-                        if str(p["proto_index"]) == str(index_value)
+                        if str(p["proto_index_numeric"]) == str(index_value)
+                    ),
+                    "matched_proto_positions_by_order": ";".join(
+                        str(p["proto_position"]) for p in proto_rows
+                        if str(p["proto_order_value"]) == str(index_value)
                     ),
                     "matched_prefab_names": ";".join(
                         str(p["prefab_name"]) for p in proto_rows
-                        if str(p["proto_index"]) == str(index_value)
+                        if str(p["proto_index_numeric"]) == str(index_value)
+                        or str(p["proto_order_value"]) == str(index_value)
                     ),
                 })
         state_groups = storage_groups.get("m_StateGroups", [])
@@ -790,8 +825,8 @@ def main():
     ], proto_rows)
     write_csv(out / "03_VEGETATION_GROUP_MEMBERS.csv", [
         "bundle", "storage_path_id", "storage_name", "group_kind", "group_name",
-        "group_visible", "group_order", "vegetation_index", "matched_proto_positions",
-        "matched_prefab_names"
+        "group_visible", "group_order", "vegetation_index", "matched_proto_positions_by_index",
+        "matched_proto_positions_by_order", "matched_prefab_names"
     ], group_rows)
     write_csv(out / "04_ODIN_EXTERNAL_REFERENCE_LINKS.csv", [
         "bundle", "storage_path_id", "storage_name", "proto_position", "proto_index",

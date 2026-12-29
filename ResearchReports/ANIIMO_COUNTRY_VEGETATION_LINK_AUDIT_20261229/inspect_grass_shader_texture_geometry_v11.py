@@ -197,7 +197,7 @@ def inspect_target_object(ob,request_rows):
         if not isinstance(tree,dict):tree={}
         t=typ(ob);nm=name_from(tree,ob)
         interesting=interesting_strings(tree)
-        values=first_values(tree,{"m_Width","m_Height","m_TextureFormat","m_MipCount","m_CompleteImageSize","m_ColorSpace","m_TextureDimension","m_StreamData","m_Name","m_PropInfo","m_ParsedForm","m_SubProgramBlob","m_Offset","m_CompressedBlob","m_ShaderIsBaked"})
+        values=first_values(tree,{"m_Width","m_Height","m_TextureFormat","m_MipCount","m_CompleteImageSize","m_ColorSpace","m_TextureDimension","m_StreamData","m_Name","m_PropInfo","m_ShaderIsBaked"})
         binary=blobs(tree)
         return {"target_class":t,"target_object_name":nm,"target_tree_keys_json":json.dumps(key_paths(tree),separators=(",",":")),
                 "target_interesting_fields_json":json.dumps(interesting,separators=(",",":")),

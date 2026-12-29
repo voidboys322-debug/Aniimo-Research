@@ -1,0 +1,39 @@
+﻿function,label,best_same_base_critical,critical_offsets,all_field_accesses,function_size
+0x17b8107,Local field writer 17B8107,4,0x38;0x3c;0x48;0x5c,20,531
+0x17ac5f0,Local field writer 17AC5F0,3,0x38;0x48;0x5c,14,430
+0x17ad6b0,Local cluster candidate,2,0x38;0x48,30,1212
+0x17b8433,Local field writer 17B8433,2,0x38;0x3c,19,531
+0x17a5f90,Local field writer 17A5F90,2,0x38;0x48,14,504
+0x17a0820,Local field writer 17A0820,2,0x38;0x48,10,333
+0x17af510,Local field writer 17AF510,2,0x3c;0x48,10,451
+0x17b2e00,Local field writer 17B2E00,2,0x38;0x3c,10,313
+0x17a7a00,Local field writer 17A7A00,2,0x38;0x3c,6,153
+0x17be230,Local field writer 17BE230,2,0x38;0x3c,6,180
+0x17b8650,Local field writer 17B8650,2,0x38;0x3c,5,187
+0x17a97a0,Local field writer 17A97A0,2,0x3c;0x48,3,112
+0x17b3700,Foliage property generation,1,0x3c,22,1245
+0x17a82e0,Foliage voxel data builder,1,0x5c,20,1127
+0x17b4fb0,Local field writer 17B4FB0,1,0x5c,18,1441
+0x17ac7a0,Local field writer 17AC7A0,1,0x48,11,338
+0x17a5de0,Local field writer 17A5DE0,1,0x38,3,68
+0x17a632e,Local field writer 17A632E,1,0x48,3,79
+0x17a6860,Foliage particle config,0,,45,1415
+0x17a9120,Foliage GrowDensity,0,,23,627
+0x17a7ad5,Foliage property IDs,0,,17,494
+0x17b3be0,Foliage property configuration,0,,15,709
+0x17a93a0,Foliage GrowDensity alternate,0,,14,448
+0x17a8750,Foliage voxel sampler,0,,10,1082
+0x17a8c10,Foliage grow dispatcher,0,,7,343
+0x17a8d70,Foliage grow fallback,0,,6,241
+0x17a9050,Foliage zero-count prep,0,,6,193
+0x17a80b0,Foliage generation coordinator,0,,5,248
+0x17a8260,Foliage generation continuation,0,,4,123
+0x17b6d7e,Foliage config caller,0,,4,236
+0x17a6460,Foliage vector converter,0,,3,172
+0x17b67d0,Foliage vector conversion,0,,3,172
+0x17b6a87,Foliage vector property caller,0,,3,165
+0x17b72b6,Foliage zero-property caller,0,,3,137
+0x17a8e70,Foliage growth preparation,0,,2,143
+0x17b7470,Foliage vector property setter,0,,2,171
+0x17a7da0,Foliage count helper,0,,1,23
+0x17b32a0,Foliage property value helper,0,,1,23

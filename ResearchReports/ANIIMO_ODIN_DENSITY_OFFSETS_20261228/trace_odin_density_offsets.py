@@ -1,6 +1,17 @@
-import argparse, csv, hashlib, json, math, re, struct, traceback
+import argparse, csv, hashlib, json, math, re, struct, traceback, sys
 from collections import Counter
 from pathlib import Path
+
+# The runner downloads both scripts into one temporary directory; GitHub CI
+# stores them in sibling report folders. Support both layouts.
+SCRIPT_DIR = Path(__file__).resolve().parent
+DECODER_DIRS = [
+    SCRIPT_DIR,
+    SCRIPT_DIR.parent / "ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228",
+]
+for decoder_dir in DECODER_DIRS:
+    if decoder_dir.is_dir() and str(decoder_dir) not in sys.path:
+        sys.path.insert(0, str(decoder_dir))
 from decode_vegetation_prototypes import (
     UNITYPY_EXPECTED, TARGET_SCRIPT_ID, OdinDecodeError, NAMED_ENTRY_TYPES,
     list_items, scalar_int,

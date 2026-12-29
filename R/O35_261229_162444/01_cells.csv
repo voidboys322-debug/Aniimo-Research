@@ -1,0 +1,10 @@
+﻿cell,label,raw_qword,live_ptr,decoded
+0x708b2c8,XRenderVegetationDensity,0x000002B1AC49EDC0,0x2B1AC49EDC0,XRenderVegetationDensity
+0x6ff2578,_GrowDensity,0x000002B1AC50AC00,0x2B1AC50AC00,_GrowDensity
+0x6ff2588,_FoliageVoxel_GrassParticlesPerVoxel,0x000002B1AC4FB310,0x2B1AC4FB310,_FoliageVoxel_GrassParticlesPerVoxel
+0x6ff2590,_FoliageVoxel_FlowerParticlesPerVoxel,0x000002B1AC4FB380,0x2B1AC4FB380,_FoliageVoxel_FlowerParticlesPerVoxel
+0x6fd5138,SetFloat property A,0x000002B1AC528180,0x2B1AC528180,_Slope
+0x6fd5140,SetFloat property B,0x000002B1AC648400,0x2B1AC648400,third_party
+0x6fd5150,SetFloat property C,0x000002B1AC647060,0x2B1AC647060,third_url
+0x6fd50a0,SetFloat property D,0x000002B1AC4CB8C0,0x2B1AC4CB8C0,"this hinders control hot path optimization, please call control.ApplyParameterChanges() after the changes to the control to fix this error."
+0x6fd50b0,SetFloat property E,0x000002B1AC647000,0x2B1AC647000,thistle

@@ -1,0 +1,11 @@
+﻿caller,site,cell,label,mnemonic,op,operand
+0x4160ba0,0x4160d5e,0x6fd50a0,SetFloat property D,mov,"r8, qword ptr [rip + 0x2e7433b]",1
+0x4635a80,0x4637908,0x6fd50b0,SetFloat property E,mov,"rdx, qword ptr [rip + 0x299d7a1]",1
+0x1c523f0,0x1c52580,0x6fd5138,SetFloat property A,mov,"rdx, qword ptr [rip + 0x5382bb1]",1
+0x3a7e200,0x3a7e251,0x6fd5140,SetFloat property B,mov,"r8, qword ptr [rip + 0x3556ee8]",1
+0x3a36850,0x3a36e37,0x6fd5150,SetFloat property C,mov,"rdx, qword ptr [rip + 0x359e312]",1
+0x17a9120,0x17a927d,0x6ff2578,_GrowDensity,mov,"rsi, qword ptr [rip + 0x58492f4]",1
+0x17a9120,0x17a92ec,0x6ff2578,_GrowDensity,mov,"rdx, qword ptr [rip + 0x5849285]",1
+0x17a7ad5,0x17a7baa,0x6ff2588,_FoliageVoxel_GrassParticlesPerVoxel,mov,"rax, qword ptr [rip + 0x584a9d7]",1
+0x17a7ad5,0x17a7b57,0x6ff2590,_FoliageVoxel_FlowerParticlesPerVoxel,mov,"rax, qword ptr [rip + 0x584aa32]",1
+0x25e50d0,0x25e50e6,0x708b2c8,XRenderVegetationDensity,mov,"rdx, qword ptr [rip + 0x4aa61db]",1

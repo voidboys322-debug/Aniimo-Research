@@ -1,0 +1,35 @@
+﻿cell,label,static_qword,static_type,static_index_v27,live_qword,live_string,xref_count,owner_count,read_refs,write_refs,read_write_refs,address_refs
+0x6ff2610,_FoliageVoxel_VoxelCount,0xa00111c5,5,35042,0x2b1ac4fe230,_FoliageVoxel_VoxelCount,1,1,1,0,0,0
+0x6ff2590,_FoliageVoxel_FlowerParticlesPerVoxel,0xa00111bf,5,35039,0x2b1ac4fb380,_FoliageVoxel_FlowerParticlesPerVoxel,1,1,1,0,0,0
+0x6ff2588,_FoliageVoxel_GrassParticlesPerVoxel,0xa00111c1,5,35040,0x2b1ac4fb310,_FoliageVoxel_GrassParticlesPerVoxel,1,1,1,0,0,0
+0x6ff2570,_GrowGroupCount,0xa0011537,5,35483,0x2b1ac50abc0,_GrowGroupCount,6,3,6,0,0,0
+0x6ff2558,_Blossom_GrowGroupCount,0xa00105b7,5,33499,0x2b1ac4e36e0,_Blossom_GrowGroupCount,6,3,6,0,0,0
+0x6ff2580,_GrowRange,0xa0011543,5,35489,0x2b1ac4f72a0,_GrowRange,2,1,2,0,0,0
+0x6ff2578,_GrowDensity,0xa0011535,5,35482,0x2b1ac50ac00,_GrowDensity,2,1,2,0,0,0
+0x6ff2520,_Blossom_GrowRange,0xa00105b9,5,33500,0x2b1ac4e4e00,_Blossom_GrowRange,2,1,2,0,0,0
+0x6ff2620,FoliageVoxel property cache pointer,0x200131e1,1,-1,0x2b19024ca80,,26,5,26,0,0,0
+0x6ff2628,FoliageVoxel property cache init flag,0x0,0,-1,0x0,,18,4,9,0,9,0
+0x7051bc0,FoliageVoxel secondary cache pointer,0x20015e0b,1,-1,0x2b1900f2b40,,625,415,625,0,0,0
+0x7051bc8,FoliageVoxel secondary cache init flag,0x0,0,-1,0x1,,1223,469,611,0,612,0
+0x7051d40,FoliageVoxel tertiary cache pointer,0x2001abc1,1,-1,0x2b190004640,,14334,7010,14334,0,0,0
+0x7051d48,FoliageVoxel tertiary cache init flag,0x0,0,-1,0x1,,28374,7981,14163,0,12135,2076
+0x6ff25a8,FoliageVoxel runtime metadata slot,0xc006cc63,6,-1,0x2b0d80bd708,,1,1,1,0,0,0
+0x6ff2598,FoliageVoxel list type slot,0x20008731,1,-1,0x2b0d38c5d00,,5,4,5,0,0,0
+0x6ff2600,FoliageVoxel list class slot,0x20008711,1,-1,0x2b19024ce80,,2,2,2,0,0,0
+0x6ff25f8,FoliageVoxel list method slot,0xc00375d9,6,-1,0x2b0d3a57298,,2,2,2,0,0,0
+0x6ff25b0,FoliageVoxel secondary list type slot,0xc00378c1,6,-1,0x2b0d3a879a8,,5,4,5,0,0,0
+0x6ff2550,FoliageVoxel builder type slot,0xc007e5a9,6,-1,0x2b0d80637a0,,1,1,1,0,0,0
+0x6ff25b8,FoliageVoxel builder class slot,0x20016035,1,-1,0x2b0d2d11700,,2,2,2,0,0,0
+0x6ff2548,FoliageVoxel sampler class slot,0xc00378c7,6,-1,0x2b0d3a87f90,,2,2,2,0,0,0
+0x6fa91d8,FoliageVoxel component property type,0xc007ba6b,6,-1,0x2b0d471da88,,15,9,15,0,0,0
+0x705ec60,FoliageVoxel sampler static config,0x2001b785,1,-1,0x2b19005e980,,1606,974,1606,0,0,0
+0x705aff0,FoliageVoxel world sampling config,0x2001b7e1,1,-1,0x2b1900586c0,,5259,3241,5259,0,0,0
+0x73cf8d8,IL2CPP write-barrier state,0x0,0,-1,0x7ffa4d521d60,,118097,50267,118096,1,0,0
+0x73d4b48,GraphicsBuffer count method cache,0x0,0,-1,0x7ffa56345290,,190,61,95,95,0,0
+0x73d6100,Unity Component transform method cache,0x0,0,-1,0x7ffa563c24d0,,4216,1490,2103,2113,0,0
+0x73d6ee8,Unity Transform position method cache,0x0,0,-1,0x7ffa563e6bb0,,2996,1055,1508,1488,0,0
+0x704fbd8,Voxel sampler metadata slot,0x20011423,1,-1,0x2b0d612f700,,3139,2168,3139,0,0,0
+0x704fbe0,Voxel sampler metadata init flag,0x0,0,-1,0x1,,6238,2373,3121,0,3110,7
+0x705b248,Voxel sample result storage,0x20014fc5,1,-1,0x2b190002000,,4807,2405,4807,0,0,0
+0x705afd8,Voxel sampler type slot,0x20015f01,1,-1,0x2b1900f2d40,,1780,1355,1780,0,0,0
+0x705afe0,Voxel sampler init flag,0x0,0,-1,0x1,,3530,1738,1755,0,1769,6

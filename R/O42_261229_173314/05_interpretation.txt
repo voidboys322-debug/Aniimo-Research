@@ -1,0 +1,4 @@
+READ ONLY. This scan searches global RIP-relative code references to the known FoliageVoxel StringLiteral cells and adjacent static/cache cells.
+It does not assume that all FoliageVoxel code controls the static world vegetation renderer.
+WRITE classifications are heuristic from instruction form and should be checked against disassembly.
+StringLiteral names are decoded only when the process slot points to a valid UTF-16 IL2CPP String object.

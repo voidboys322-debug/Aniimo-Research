@@ -334,9 +334,10 @@ if($hf.Count){$clipParts.Add((($hf | Format-Table target_rva,label,size,caller_r
 $clipParts.Add('')
 $wanted=@('0x445a320','0x445a120','0x445a420','0x445a520','0x4418730','0x4418470','0x44779d0','0x56dd20','0x1eedb70','0x1eec3c0','0x1eeccd0')
 $clipParts.Add('===== 02 HELPER CALLERS (FIXED FILTER) =====')
+$apiTargets=@('0x445a120','0x445a320','0x445a420','0x445a520')
 $hc=@(Import-Csv -LiteralPath (Join-Path $out '02_helper_callers.csv') | Where-Object {
-  $wanted -contains $_.target_rva
-} | Select-Object -First 90)
+  $apiTargets -contains $_.target_rva
+} | Select-Object -First 100)
 if($hc.Count){$clipParts.Add((($hc | Format-Table caller,site,target_rva,target_label -AutoSize | Out-String -Width 220).Trim()))}
 $clipParts.Add('')
 $clipParts.Add('===== 06 MISSING TARGETS =====')

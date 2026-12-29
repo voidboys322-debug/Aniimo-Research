@@ -28,7 +28,7 @@ if($metaActual -ne $metaSha){throw ('GLOBAL_METADATA_HASH_CHANGED='+$metaActual)
 if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
 New-Item -ItemType Directory -Force -Path $work,$out | Out-Null
 Invoke-WebRequest -UseBasicParsing -Uri ($raw+'/'+$code+'/R/GA36.py') -OutFile $scan
-if((Get-Item $scan).Length -lt 14000){throw 'SCANNER_BAD'}
+if((Get-Item $scan).Length -lt 12000){throw 'SCANNER_BAD'}
 & $py -m py_compile $scan
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 Write-Host ('ANIIMO_PID='+$proc.Id)

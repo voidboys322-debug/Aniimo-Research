@@ -322,35 +322,40 @@ def bundle_worker(arg):
                     "external_paths": " | ".join(str(getattr(x,"path",getattr(x,"m_PathName",""))) for x in extlist)
                 })
         object_rows = []
-        # Only parse object trees for bundles whose asset-file names or external table identify one of the target CABs.
-        if rows:
-            for sf in asset_files:
-                sf_name = str(getattr(sf, "name", ""))
-                if not any(t in sf_name or any(t in str(getattr(x,"path",getattr(x,"m_PathName",""))) for x in (getattr(sf,"externals",[]) or [])) for t in targets):
-                    continue
-                objects = getattr(sf, "objects", None)
-                if isinstance(objects, dict):
-                    candidates = []
-                    for pid in wanted_path_ids:
-                        ob = objects.get(pid)
-                        if ob is not None: candidates.append(ob)
-                    # Search the one placement pattern object by exact path ID, plus any class named PlacementPatternArray.
-                    for ob in candidates:
-                        try:
-                            tree = ob.read_typetree()
-                            object_rows.append({
-                                "bundle": path.name, "assets_file_name": sf_name, "path_id": int(ob.path_id),
-                                "class": typ(ob), "object_name": str(tree.get("m_Name","")) if isinstance(tree,dict) else "",
-                                "tree_preview": json.dumps(tree,ensure_ascii=False,default=str)[:4000]
-                            })
-                        except Exception as e:
-                            object_rows.append({"bundle":path.name,"assets_file_name":sf_name,"path_id":int(getattr(ob,"path_id",0)),"class":typ(ob),"error":repr(e)})
-                for ob in getattr(env, "objects", []) or []:
-                    if int(getattr(ob,"path_id",0)) == PLACEMENT_PATH_ID and not any(x.get("path_id")==PLACEMENT_PATH_ID for x in object_rows):
-                        try:
-                            tree=ob.read_typetree()
-                            object_rows.append({"bundle":path.name,"assets_file_name":str(getattr(getattr(ob,"assets_file",None),"name","")),"path_id":int(ob.path_id),"class":typ(ob),"object_name":str(tree.get("m_Name","")) if isinstance(tree,dict) else "","tree_preview":json.dumps(tree,ensure_ascii=False,default=str)[:4000]})
-                        except Exception as e: object_rows.append({"bundle":path.name,"path_id":int(ob.path_id),"class":typ(ob),"error":repr(e)})
+        object_lookup_fallback = False
+        # Probe exact referenced PathIDs in every asset file, independent of CAB-name hits.
+        # This can resolve objects even when an archive's internal CAB label is not exposed.
+        for sf in asset_files:
+            sf_name = str(getattr(sf, "name", ""))
+            objects = getattr(sf, "objects", None)
+            candidates = []
+            if isinstance(objects, dict):
+                for pid in wanted_path_ids:
+                    ob = objects.get(pid)
+                    if ob is None: ob = objects.get(str(pid))
+                    if ob is not None: candidates.append(ob)
+            else:
+                object_lookup_fallback = True
+            for ob in candidates:
+                try:
+                    tree = ob.read_typetree()
+                    object_rows.append({
+                        "bundle": path.name, "assets_file_name": sf_name, "path_id": int(ob.path_id),
+                        "class": typ(ob), "object_name": str(tree.get("m_Name","")) if isinstance(tree,dict) else "",
+                        "tree_preview": json.dumps(tree,ensure_ascii=False,default=str)[:4000]
+                    })
+                except Exception as e:
+                    object_rows.append({"bundle":path.name,"assets_file_name":sf_name,"path_id":int(getattr(ob,"path_id",0)),"class":typ(ob),"error":repr(e)})
+        # Fallback for UnityPy builds whose AssetsFile does not expose its object table as a dictionary.
+        if object_lookup_fallback:
+            for ob in getattr(env, "objects", []) or []:
+                pid = int(getattr(ob,"path_id",0))
+                if pid not in wanted_path_ids: continue
+                try:
+                    tree=ob.read_typetree()
+                    object_rows.append({"bundle":path.name,"assets_file_name":str(getattr(getattr(ob,"assets_file",None),"name","")),"path_id":pid,"class":typ(ob),"object_name":str(tree.get("m_Name","")) if isinstance(tree,dict) else "","tree_preview":json.dumps(tree,ensure_ascii=False,default=str)[:4000]})
+                except Exception as e:
+                    object_rows.append({"bundle":path.name,"path_id":pid,"class":typ(ob),"error":repr(e)})
         count_files = len(asset_files)
         del env
         return {"bundle": str(path), "asset_files": count_files, "hits": rows, "objects": object_rows, "error": ""}

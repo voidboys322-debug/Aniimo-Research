@@ -121,7 +121,7 @@ def main():
  batches=[funcs[i:i+BATCH] for i in range(0,len(funcs),BATCH)]
  direct=[];near=[];pages={};nf=ni=0
  with ProcessPoolExecutor(max_workers=max(1,a.workers),initializer=init,
-   initargs=(str(dll),CALLS.keys(),data)) as pool:
+   initargs=(str(dll),tuple(CALLS.keys()),data)) as pool:
   for i,(a1,a2,dr,nr,pg) in enumerate(pool.map(work,batches,chunksize=1),1):
    nf+=a1;ni+=a2;direct.extend(dr);near.extend(nr)
    for k,v in pg.items():

@@ -1,0 +1,33 @@
+name: Aniimo grass density test-copy validation
+
+on:
+  push:
+    branches:
+      - aniimo-grass-density-testcopy-20261228
+    paths:
+      - ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228/*.py
+      - ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228/*.py
+      - ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/*.py
+      - .github/workflows/aniimo-grass-density-testcopy.yml
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Compile relevant scripts
+        run: |
+          python -m py_compile ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228/patch_odin_grass_density_copy.py
+          python -m py_compile ResearchReports/ANIIMO_ODIN_DENSITY_OFFSETS_20261228/trace_odin_density_offsets.py
+          python -m py_compile ResearchReports/ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/decode_vegetation_prototypes.py
+      - name: Run parser and patcher self-tests
+        run: |
+          cd ResearchReports/ANIIMO_GRASS_DENSITY_TESTCOPY_20261228
+          python patch_odin_grass_density_copy.py --self-test
+          python ../ANIIMO_ODIN_DENSITY_OFFSETS_20261228/trace_odin_density_offsets.py --self-test
+          python ../ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228/test_odin_decoder.py

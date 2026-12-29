@@ -1,0 +1,22 @@
+﻿section,file_offset,cell_rva,target_rva,target_label,raw_value,aligned
+.data,0x6ece4d8,0x6ed06d8,0x17a6860,FoliageVoxel particle configuration,0x1817a6860,True
+.data,0x6ece5a8,0x6ed07a8,0x17a7da0,FoliageVoxel count helper,0x1817a7da0,True
+.data,0x6ece4b0,0x6ed06b0,0x17a6460,FoliageVoxel vector property converter,0x1817a6460,True
+.data,0x6ece5e0,0x6ed07e0,0x17a82e0,FoliageVoxel voxel data builder,0x1817a82e0,True
+.data,0x6ece5e8,0x6ed07e8,0x17a8750,FoliageVoxel voxel sampling / generation,0x1817a8750,True
+.data,0x6ece608,0x6ed0808,0x17a8c10,FoliageVoxel grow dispatcher,0x1817a8c10,True
+.data,0x6ece610,0x6ed0810,0x17a8d70,FoliageVoxel grow fallback,0x1817a8d70,True
+.data,0x6ece618,0x6ed0818,0x17a8e70,FoliageVoxel growth preparation,0x1817a8e70,True
+.data,0x6ece620,0x6ed0820,0x17a9050,FoliageVoxel zero-count preparation,0x1817a9050,True
+.data,0x6ece628,0x6ed0828,0x17a9120,FoliageVoxel GrowDensity,0x1817a9120,True
+.data,0x6ece630,0x6ed0830,0x17a93a0,FoliageVoxel GrowDensity alternate,0x1817a93a0,True
+.data,0x6f1c570,0x6f1e770,0x1c523f0,ComputeShader SetFloat caller,0x181c523f0,True
+.data,0x6f483b8,0x6f4a5b8,0x22d4260,Foliage property record resolver,0x1822d4260,True
+.data,0x6f483c8,0x6f4a5c8,0x22d45b0,Foliage property setter,0x1822d45b0,True
+.data,0x6f48450,0x6f4a650,0x22d6e70,Foliage property lookup,0x1822d6e70,True
+.data,0x6f578d8,0x6f59ad8,0x25e50d0,XRenderVegetationDensity registration,0x1825e50d0,True
+.data,0x6f48298,0x6f4a498,0x22d34b0,Foliage property exists check,0x1822d34b0,True
+.data,0x6f482a0,0x6f4a4a0,0x22d3510,Foliage property update helper,0x1822d3510,True
+.data,0x72fb790,0x72fd990,0x445ad50,ComputeShader.SetFloat(string),0x18445ad50,True
+.data,0x72fb6c8,0x72fd8c8,0x445a520,ComputeShader.Dispatch,0x18445a520,True
+.data,0x72fb628,0x72fd828,0x4459ce0,ComputeShader.FindKernel,0x184459ce0,True

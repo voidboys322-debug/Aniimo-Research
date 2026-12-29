@@ -1,0 +1,3 @@
+This read-only scan maps direct callers and static pointer references to the two functions that consume density/cull config values, then records the direct callees and RIP-relative constants of those functions.
+A caller or static pointer reference is not proof that it executes in a particular scene. The density consumer uses +0x190 in a scale/grid calculation; the identity of the generated grid must be determined from its callers and data flow.
+No process memory writes or game-file modifications were performed.

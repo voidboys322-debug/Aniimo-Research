@@ -300,6 +300,7 @@ def self_test():
     def enc_string(value):
         raw = value.encode("utf-16le")
         return bytes([1]) + struct.pack("<i", len(value)) + raw
+
     stream = bytearray()
     stream.append(39)  # NamedString
     stream.extend(enc_string("test"))
@@ -310,12 +311,43 @@ def self_test():
     stream.append(11)  # NamedExternalReferenceByIndex
     stream.extend(enc_string("m_Prefab"))
     stream.extend(struct.pack("<i", 3))
+
     parsed = OdinBinaryReader(stream).parse_members()
     assert parsed["test"] == "abc"
     assert parsed["m_Index"] == 42
     assert parsed["m_Prefab"] == {"$ext": 3}
-    return True
 
+    nested = bytearray()
+    nested.append(1)  # NamedStartOfReferenceNode: m_ProtoType
+    nested.extend(enc_string("m_ProtoType"))
+    nested.append(47)  # TypeName
+    nested.extend(struct.pack("<i", 0))
+    nested.extend(enc_string("System.Collections.Generic.List" + chr(96) + "1[[TestProto, TestAsm]]"))
+    nested.extend(struct.pack("<i", 0))  # Reference node ID
+    nested.append(6)  # StartOfArray
+    nested.extend(struct.pack("<q", 1))
+    nested.append(2)  # UnnamedStartOfReferenceNode
+    nested.append(47)  # TypeName
+    nested.extend(struct.pack("<i", 1))
+    nested.extend(enc_string("TestProto, TestAsm"))
+    nested.extend(struct.pack("<i", 1))  # Proto reference node ID
+    nested.append(23)  # NamedInt: m_Index
+    nested.extend(enc_string("m_Index"))
+    nested.extend(struct.pack("<i", 7))
+    nested.append(11)  # NamedExternalReferenceByIndex: m_Prefab
+    nested.extend(enc_string("m_Prefab"))
+    nested.extend(struct.pack("<i", 0))
+    nested.append(5)  # EndOfNode: proto
+    nested.append(7)  # EndOfArray
+    nested.append(5)  # EndOfNode: List<T>
+
+    parsed_nested = OdinBinaryReader(nested).parse_members()
+    protos = list_items(parsed_nested["m_ProtoType"])
+    assert len(protos) == 1
+    assert protos[0]["m_Index"] == 7
+    assert protos[0]["m_Prefab"] == {"$ext": 0}
+    assert protos[0]["$type"] == "TestProto, TestAsm"
+    return True
 
 def ptr_pair(value):
     if not isinstance(value, dict):

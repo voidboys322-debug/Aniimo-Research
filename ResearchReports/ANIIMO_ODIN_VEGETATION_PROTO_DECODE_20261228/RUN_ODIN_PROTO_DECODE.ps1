@@ -106,6 +106,14 @@ $prefabExit = $LASTEXITCODE
 Write-Result ('PREFAB_COMPONENT_EXIT_CODE=' + $prefabExit)
 if ($prefabExit -ne 0) { throw ('REFERENCED_PREFAB_COMPONENT_EXPANSION_FAILED_EXIT=' + $prefabExit) }
 
+$PrefabRows = @(Import-Csv -LiteralPath (Join-Path $Out '08_REFERENCED_PREFAB_GAMEOBJECTS.csv')).Count
+$ComponentRows = @(Import-Csv -LiteralPath (Join-Path $Out '09_REFERENCED_PREFAB_COMPONENTS.csv')).Count
+$PrefabCandidateRows = @(Import-Csv -LiteralPath (Join-Path $Out '11_REFERENCED_PREFAB_CANDIDATE_FIELDS.csv')).Count
+Write-Result ('PREFAB_GAMEOBJECT_ROWS=' + $PrefabRows)
+Write-Result ('PREFAB_COMPONENT_ROWS=' + $ComponentRows)
+Write-Result ('PREFAB_CANDIDATE_FIELD_ROWS=' + $PrefabCandidateRows)
+if ($PrefabRows -eq 0 -or $ComponentRows -eq 0) { throw 'NO_PREFAB_COMPONENT_DATA_EXTRACTED' }
+
 $Files = Get-ChildItem -LiteralPath $Out -File -Recurse
 $TooLarge = $Files | Where-Object { $_.Length -gt 100000000 }
 if ($TooLarge) { throw 'OUTPUT_FILE_OVER_100MB' }

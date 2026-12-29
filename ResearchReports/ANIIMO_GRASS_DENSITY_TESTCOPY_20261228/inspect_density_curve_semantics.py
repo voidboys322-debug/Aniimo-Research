@@ -1,3 +1,4 @@
+# Read-only audit; intentionally never opens the game process or writes a bundle.
 import argparse
 import csv
 import hashlib

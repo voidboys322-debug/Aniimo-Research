@@ -1,0 +1,60 @@
+
+================================================================================
+FUNCTION=0x25E50D0 END=0x25E5190 LABEL=XRenderVegetationDensity
+
+================================================================================
+FUNCTION=0x1EF45A0 END=0x1EF48FA LABEL=AddDensityStorage
+
+================================================================================
+FUNCTION=0x1EF5FA0 END=0x1EF6483 LABEL=DensityChunkTask processor
+
+================================================================================
+FUNCTION=0x1EEC120 END=0x1EEC33C LABEL=DensityChunkTask storage reference check
+
+================================================================================
+FUNCTION=0x1EED840 END=0x1EEDB08 LABEL=DensityChunkTask instance count
+
+================================================================================
+FUNCTION=0x1EEC3C0 END=0x1EECCC8 LABEL=Density chunk and leaf processing
+
+================================================================================
+FUNCTION=0x1EEDB70 END=0x1EEF008 LABEL=GenerateLeafAABBCompress compute setup
+
+================================================================================
+FUNCTION=0x1EEF880 END=0x1EEFEDD LABEL=DensityMap
+
+================================================================================
+FUNCTION=0x1ECE420 END=0x1ECF6BE LABEL=Vegetation LOD/cull buffer setup
+
+================================================================================
+FUNCTION=0x1ED46D0 END=0x1ED4EC2 LABEL=VegetationNew PerCameraCull
+
+================================================================================
+FUNCTION=0x1ED54A0 END=0x1ED5CCE LABEL=VegetationNew Draw
+
+================================================================================
+FUNCTION=0x1EDAC00 END=0x1EDE993 LABEL=Vegetation submesh/mesh processing
+
+================================================================================
+FUNCTION=0x1F13AC0 END=0x1F140B4 LABEL=SegmentGrass
+
+================================================================================
+FUNCTION=0x120EB9E END=0x120F99F LABEL=AcquireCullMapGrass / HomeGrass init
+
+================================================================================
+FUNCTION=0x122175E END=0x12233A9 LABEL=Grass/tree/impostor cull distance
+
+================================================================================
+FUNCTION=0x134BBA1 END=0x134D0CF LABEL=Vegetation control registration
+
+================================================================================
+FUNCTION=0x135EAC1 END=0x135F833 LABEL=Vegetation storage LOD controls
+
+================================================================================
+FUNCTION=0x1376F3E END=0x1378811 LABEL=showVegetationMode registration
+
+================================================================================
+FUNCTION=0x21DC340 END=0x21DE343 LABEL=m_EnableVegetation registration
+
+================================================================================
+FUNCTION=0x1C523F0 END=0x1C52AE9 LABEL=ComputeShader float setters (5 params)

@@ -886,9 +886,13 @@ def main():
     ]
     report.extend("{}={}".format(k, v) for k, v in proto_fields.most_common(120))
     report += ["", "RESOLVED PREFAB SAMPLE:"]
-    report.extend("{} | {} | proto_index={} | prefab_name={} | resolved_name={}".format(
-        row["storage_name"], row["bundle"], row["proto_index"], row["prefab_name"], row["prefab_object_name"]
-    ) for row in proto_rows if row.get("prefab_object_name")][:100])
+    prefab_sample = [
+        "{} | {} | proto_index={} | prefab_name={} | resolved_name={}".format(
+            row["storage_name"], row["bundle"], row["proto_index"], row["prefab_name"], row["prefab_object_name"]
+        )
+        for row in proto_rows if row.get("prefab_object_name")
+    ]
+    report.extend(prefab_sample[:100])
     report += ["", "PARSE ERROR SAMPLE:"]
     report.extend("{} | {} | {}".format(
         row.get("bundle", ""), row.get("path_id", ""), row.get("error", "")

@@ -326,7 +326,7 @@ foreach($rv in $wanted){
   }
 }
 $clipText=$clipParts -join [Environment]::NewLine
-if($clipText.Length -gt 42000){
+if($clipText.Length -gt 32000){
   $clipText=$clipText.Substring(0,42000)+[Environment]::NewLine+'[CLIPBOARD OUTPUT CAPPED; COMPLETE REPORTS ARE IN GITHUB]'
 }
 $clipFile=Join-Path $work 'GA54C_CLIPBOARD.txt'
@@ -358,4 +358,8 @@ Write-Host 'PROCESS_MEMORY_ACCESSED=FALSE'
 Write-Host 'READ_ONLY=True'
 Write-Host ('READBACK='+$verified)
 Write-Host ('REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O54C_'+$tag)
+Write-Host ('CLIPBOARD_CHARS='+$clipText.Length)
+Write-Host ('CLIPBOARD_READY='+$clipOK.ToString().ToUpperInvariant())
+Write-Host ('CLIPBOARD_FILE='+$clipFile)
+if(!$clipOK){Write-Warning 'Clipboard copy failed; clipboard text was saved in CLIPBOARD_FILE.'}
 Write-Host 'GA54C_COMPLETE=True'

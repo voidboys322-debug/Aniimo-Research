@@ -6,7 +6,19 @@ import json
 import math
 import re
 import struct
+import sys
 from pathlib import Path
+
+# CI stores the decoder and offset tracer in sibling research folders.
+# The local runner downloads all three scripts into one temporary folder.
+SCRIPT_DIR = Path(__file__).resolve().parent
+for dependency_dir in (
+    SCRIPT_DIR,
+    SCRIPT_DIR.parent / "ANIIMO_ODIN_VEGETATION_PROTO_DECODE_20261228",
+    SCRIPT_DIR.parent / "ANIIMO_ODIN_DENSITY_OFFSETS_20261228",
+):
+    if dependency_dir.is_dir() and str(dependency_dir) not in sys.path:
+        sys.path.insert(0, str(dependency_dir))
 
 from decode_vegetation_prototypes import TARGET_SCRIPT_ID, list_items
 from trace_odin_density_offsets import OdinOffsetReader, payload_bytes
@@ -126,7 +138,8 @@ def build_variant(source_path, output_path, density_value):
             selected_offsets.append(int(hit["offset"]))
             expected_protos[pos]["m_Density"] = float(density_value)
             curve = proto.get("m_DensityCurve")
-            curve_points = list_items(curve)
+            curve_container = curve.get("$0", {}) if isinstance(curve, dict) else {}
+            curve_points = list_items(curve_container)
             override = bool(proto.get("m_OverrideDensityCurve", False))
             target_rows.append({
                 "variant_density": "{:.6g}".format(float(density_value)),

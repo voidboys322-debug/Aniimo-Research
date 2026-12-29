@@ -1,0 +1,25 @@
+﻿fn,label,type5_cells,decoded,strings
+0x1eeb411,Density upstream A,0,0,
+0x1eeb570,Density upstream B,0,0,
+0x1eec120,DensityChunkTask storage check,1,1,"DensityChunkTask: Storage Ref count is 0, ChunkKey: {0}, TypeIndex: {1}"
+0x1eec3c0,Density chunk and leaf processing,0,0,
+0x1eeccd0,Density compute dispatch helper,2,2,Dynamic XRender runtime resources were accessed before they were ready.; GenerateCompress
+0x1eed840,DensityChunkTask instance count,1,1,"DensityChunkTask: Invalid instance count {0}, capacity {1}, ChunkKey: {2}, TypeIndex: {3}"
+0x1eedb70,GenerateLeafAABBCompress,8,8,CalculateBlockOffset; CalculateBlockOffset1; CalculateBlockOffset2; ClearIntBufferAligned; GenerateLeafAABBCompress; GroupInstanceCompress; ReduceAABBOnlyReadback; SortInstanceCompress
+0x1eef880,DensityMap,18,18,AABBResult; AABB_P1; AABB_P2; BlockInstanceCount; BlockInstanceOffset; ChunkAABB; ChunkStartOffset; DensityMap; GenerateParam; GroupInstanceOffset; InstanceBlockID; InstanceCount; InstanceData; IntBuffer; OutInstanceData; PatternTexture; TerrainHeightMap; TerrainNormalMap
+0x1ef3a40,AddDensityStorage wrapper,0,0,
+0x1ef45a0,AddDensityStorage,1,1,AddDensityStorage: {0} - {1} Already Exists
+0x1ef4900,Density storage adjacent A,1,1,AddInstanceStorage: {0} - {1} Already Exists
+0x1ef4c20,Density storage adjacent B,0,0,
+0x1ef53d0,Density storage adjacent C,0,0,
+0x1ef5b40,Density task adjacent A,0,0,
+0x1ef5c42,Density task adjacent B,0,0,
+0x1ef5cbb,Density task adjacent C,0,0,
+0x1ef5e50,Density task adjacent D,0,0,
+0x1ef5fa0,DensityChunkTask processor,0,0,
+0x1ef6490,Density task adjacent E,0,0,
+0x1ef7e28,DensityChunkTask wrapper,0,0,
+0x1ef8c65,AddDensityStorage upstream,0,0,
+0x1ef8d30,Density caller adjacent A,0,0,
+0x1ef8e60,Density caller adjacent B,0,0,
+0x1f13ac0,SegmentGrass,16,16,BendRange; ColorDither; CustomTransformDataBuffer; GenerateCount; InstanceDataGlobalBuffer; InstanceTransformBuffer; OutInstanceDataPerFrame; OverallColor1; OverallColor2; RotationRange; SegmentGrass; WidthRange; WindDirection; WindStrength; _XCurveData; _YCurveData

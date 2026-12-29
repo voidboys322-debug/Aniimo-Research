@@ -1,0 +1,53 @@
+﻿cell,token,index,fn,label,ins,op,operand
+117384144,0xA000E985,29890,0x1f13ac0,SegmentGrass,0x1f13e26,"rbx, qword ptr [rip + 0x50de5a3]",1
+117402560,0xA0004FC3,10209,0x1eeccd0,Density compute dispatch helper,0x1eed76b,"rdx, qword ptr [rip + 0x510944e]",1
+117402560,0xA0004FC3,10209,0x1eedb70,GenerateLeafAABBCompress,0x1eeef81,"rdx, qword ptr [rip + 0x5107c38]",1
+117402560,0xA0004FC3,10209,0x1eedb70,GenerateLeafAABBCompress,0x1eeefb2,"rdx, qword ptr [rip + 0x5107c07]",1
+117402560,0xA0004FC3,10209,0x1eedb70,GenerateLeafAABBCompress,0x1eeefe3,"rdx, qword ptr [rip + 0x5107bd6]",1
+117504144,0xA00072D9,14700,0x1eef880,DensityMap,0x1eefba5,"rbx, qword ptr [rip + 0x511fce4]",1
+117504192,0xA0001F2F,3991,0x1eef880,DensityMap,0x1eefcb6,"rbx, qword ptr [rip + 0x511fc03]",1
+117504216,0xA0001F2D,3990,0x1eef880,DensityMap,0x1eefc71,"rbx, qword ptr [rip + 0x511fc60]",1
+117512888,0xA00021A1,4304,0x1ef4900,Density storage adjacent A,0x1ef4bc6,"rcx, qword ptr [rip + 0x511ceeb]",1
+117512920,0xA0002177,4283,0x1ef45a0,AddDensityStorage,0x1ef48a1,"rcx, qword ptr [rip + 0x511d230]",1
+117513728,0xA00091C1,18656,0x1eef880,DensityMap,0x1eefb63,"rbx, qword ptr [rip + 0x5122296]",1
+117513728,0xA00091C1,18656,0x1f13ac0,SegmentGrass,0x1f13b50,"rbx, qword ptr [rip + 0x50fe2a9]",1
+117513744,0xA0003C75,7738,0x1eef880,DensityMap,0x1eefbe7,"rbx, qword ptr [rip + 0x5122222]",1
+117513760,0xA000312B,6293,0x1eef880,DensityMap,0x1eefadf,"rbx, qword ptr [rip + 0x512233a]",1
+117513776,0xA000312D,6294,0x1eef880,DensityMap,0x1eefb21,"rbx, qword ptr [rip + 0x5122308]",1
+117513792,0xA00072D1,14696,0x1eef880,DensityMap,0x1eefa5b,"rbx, qword ptr [rip + 0x51223de]",1
+117513808,0xA0006A45,13602,0x1eef880,DensityMap,0x1eefa9d,"rbx, qword ptr [rip + 0x51223ac]",1
+117513824,0xA0007323,14737,0x1eef880,DensityMap,0x1eef9d7,"rbx, qword ptr [rip + 0x5122482]",1
+117513840,0xA00072DB,14701,0x1eef880,DensityMap,0x1eefa19,"rbx, qword ptr [rip + 0x5122450]",1
+117513928,0xA0001F2B,3989,0x1eef880,DensityMap,0x1eefc2c,"rbx, qword ptr [rip + 0x5122295]",1
+117513944,0xA0003C6D,7734,0x1eef880,DensityMap,0x1eefcfb,"rbx, qword ptr [rip + 0x51221d6]",1
+117514088,0xA000CEF1,26488,0x1eef880,DensityMap,0x1eef953,"rbx, qword ptr [rip + 0x512260e]",1
+117514104,0xA000CF0D,26502,0x1eef880,DensityMap,0x1eef995,"rbx, qword ptr [rip + 0x51225dc]",1
+117514120,0xA0009835,19482,0x1eef880,DensityMap,0x1eef8cf,"rbx, qword ptr [rip + 0x51226b2]",1
+117514136,0xA0004B53,9641,0x1eef880,DensityMap,0x1eef911,"rbx, qword ptr [rip + 0x5122680]",1
+117514160,0xA000628F,12615,0x1eef880,DensityMap,0x1eef88d,"rbx, qword ptr [rip + 0x512271c]",1
+117514216,0xA0004B4D,9638,0x1eed840,DensityChunkTask instance count,0x1eeda45,"rcx, qword ptr [rip + 0x512459c]",1
+117514296,0xA0006285,12610,0x1eeccd0,Density compute dispatch helper,0x1eecf50,"rdx, qword ptr [rip + 0x51250e1]",1
+117514320,0xA000A24D,20774,0x1eedb70,GenerateLeafAABBCompress,0x1eedfb0,"rdi, qword ptr [rip + 0x5124099]",1
+117514336,0xA0003D6F,7863,0x1eedb70,GenerateLeafAABBCompress,0x1eee0e9,"rdi, qword ptr [rip + 0x5123f70]",1
+117514352,0xA000C257,24875,0x1eedb70,GenerateLeafAABBCompress,0x1eede6f,"rdi, qword ptr [rip + 0x51241fa]",1
+117514368,0xA0006289,12612,0x1eedb70,GenerateLeafAABBCompress,0x1eedf53,"rdi, qword ptr [rip + 0x5124126]",1
+117514384,0xA00035C7,6883,0x1eedb70,GenerateLeafAABBCompress,0x1eeddb5,"rdi, qword ptr [rip + 0x51242d4]",1
+117514400,0xA00035C9,6884,0x1eedb70,GenerateLeafAABBCompress,0x1eede12,"rdi, qword ptr [rip + 0x5124287]",1
+117514416,0xA0006A43,13601,0x1eedb70,GenerateLeafAABBCompress,0x1eedcfb,"rdi, qword ptr [rip + 0x51243ae]",1
+117514432,0xA00035C5,6882,0x1eedb70,GenerateLeafAABBCompress,0x1eedd58,"rdi, qword ptr [rip + 0x5124361]",1
+117514520,0xA0004B4F,9639,0x1eec120,DensityChunkTask storage check,0x1eec1d4,"rcx, qword ptr [rip + 0x5125f3d]",1
+117537800,0xA00132A7,39251,0x1f13ac0,SegmentGrass,0x1f13eec,"rbx, qword ptr [rip + 0x5103d15]",1
+117537976,0xA00091C3,18657,0x1f13ac0,SegmentGrass,0x1f13c16,"rbx, qword ptr [rip + 0x510409b]",1
+117537992,0xA00091F1,18680,0x1f13ac0,SegmentGrass,0x1f13c58,"rbx, qword ptr [rip + 0x5104069]",1
+117538008,0xA00072E3,14705,0x1f13ac0,SegmentGrass,0x1f13b92,"rbx, qword ptr [rip + 0x510413f]",1
+117538024,0xA00072DD,14702,0x1f13ac0,SegmentGrass,0x1f13bd4,"rbx, qword ptr [rip + 0x510410d]",1
+117538064,0xA0004635,8986,0x1f13ac0,SegmentGrass,0x1f13b0e,"rbx, qword ptr [rip + 0x51041fb]",1
+117538104,0xA0006287,12611,0x1f13ac0,SegmentGrass,0x1f13acd,"rbx, qword ptr [rip + 0x5104264]",1
+117538120,0xA000ADD3,22249,0x1f13ac0,SegmentGrass,0x1f13e68,"rbx, qword ptr [rip + 0x5103ed9]",1
+117538128,0xA0013053,38953,0x1f13ac0,SegmentGrass,0x1f13eaa,"rbx, qword ptr [rip + 0x5103e9f]",1
+117538136,0xA000A85B,21549,0x1f13ac0,SegmentGrass,0x1f13da2,"rbx, qword ptr [rip + 0x5103faf]",1
+117538152,0xA000E97F,29887,0x1f13ac0,SegmentGrass,0x1f13de4,"rbx, qword ptr [rip + 0x5103f7d]",1
+117538160,0xA000E95D,29870,0x1f13ac0,SegmentGrass,0x1f13d1e,"rbx, qword ptr [rip + 0x510404b]",1
+117538168,0xA0002F67,6067,0x1f13ac0,SegmentGrass,0x1f13d60,"rbx, qword ptr [rip + 0x5104011]",1
+117538184,0xA00091F3,18681,0x1f13ac0,SegmentGrass,0x1f13c9a,"rbx, qword ptr [rip + 0x51040e7]",1
+117538200,0xA000401D,8206,0x1f13ac0,SegmentGrass,0x1f13cdc,"rbx, qword ptr [rip + 0x51040b5]",1

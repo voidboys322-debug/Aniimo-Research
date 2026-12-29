@@ -126,7 +126,7 @@ def main():
     if typ=="AssetBundle":
      for item in walk_paths(tree.get("m_Container",tree)):
       low=item["asset_path"].lower()
-      if low in target_paths:
+      if low in {k[1] for k in target_paths}:
        container_rows.append({"candidate_file":str(p),"assets_file":str(getattr(getattr(ob,"assets_file",None),"name","")),"assetbundle_path_id":str(getattr(ob,"path_id","")),"field_path":item["field_path"],"asset_path":item["asset_path"],"file_id":item["file_id"],"path_id":item["path_id"]})
    class_counts.update(counts)
    bundle_rows.append({"candidate_file":str(p),"file_size":p.stat().st_size,"object_count":len(obs),"assetbundle_objects":bundle_obj,"mesh_objects":counts.get("Mesh",0),"material_objects":counts.get("Material",0),"texture_objects":counts.get("Texture2D",0),"sprite_objects":counts.get("Sprite",0),"matched_target_objects":local_matches,"object_classes_json":json.dumps({k:v for k,v in counts.items() if k in ("AssetBundle","Mesh","Material","Texture2D","Sprite","MonoBehaviour")},separators=(",",":"))})

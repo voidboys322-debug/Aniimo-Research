@@ -1,0 +1,48 @@
+ANIIMO ACTIVE VEGETATION GENERATOR DIAGNOSTIC
+MODE=READ_ONLY_FIXED_BUNDLE_COMPONENT_SCAN
+UNITYPY=1.25.4
+BUNDLES_REQUESTED=19
+BUNDLES_SCANNED=19
+OBJECTS_SEEN=64783
+SCRIPT_BUNDLE=allscripts_defaultpackage_4f55a8b93cd4acada67c84c74dda9f32.uab
+MONOSCRIPT_OBJECTS=887
+COMPONENTS_WITH_TARGET_FIELDS=2178
+SPAWN_PARAM_ROWS=2494
+POINTER_ROWS=186
+PARSE_ERRORS=0
+GAME_FILES_MODIFIED=FALSE
+GAME_PROCESS_ACCESSED=FALSE
+FULL_14336_BUNDLE_SCAN=FALSE
+
+TARGET FIELD COUNTS:
+m_SpawnParamsList=1572
+drawVegetation=235
+drawGrass=235
+m_DensityScale=185
+m_DensityTex=185
+m_DensityOffset=185
+m_EnableVegetation=119
+m_VegetationFolder=23
+m_VegetationFolderRaw=23
+chunkIndexList=23
+previous_chunkIndexList=23
+m_GrassCullDistance=20
+m_GrassFadeCurve=20
+m_DensityTexture=1
+
+SCRIPT ID COUNTS:
+-6660455830453351375=1572
+655924731241630425=235
+5066602669850607655=185
+3829710433768389365=119
+-7970156700324201059=23
+1157195131564546046=23
+-5512893279437466124=20
+-1484271426690940022=1
+
+INTERPRETATION:
+- Fixed scan of 19 previously identified bundles plus one known allscripts bundle.
+- MonoScript path IDs are resolved to class/namespace/assembly when present in the allscripts bundle.
+- Component rows include GameObject names, parent chain, selected fields and script identity.
+- Spawn list elements and PPtrs are summarized for focused follow-up.
+- This scan does not access the game process or modify any game files.

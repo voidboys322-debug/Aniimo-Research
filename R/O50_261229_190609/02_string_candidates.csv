@@ -1,0 +1,2 @@
+﻿source,source_ptr,field_offset,candidate_ptr,encoding,text
+NATIVE_FIELD10,0x19000f46df0,0x28,0x18f912cd238,ASCII,GenerateQuadTreeLeaf

@@ -1,0 +1,7 @@
+﻿item,address,value
+GameAssembly live base,0x7ffa46100000,0x7ffa46100000
+Static class slot RVA,0x7ffa4d112190,0x190a0438580
+Static class pointer candidate,0x190a0438580,0x18fe5fe0f00
+Static fields pointer candidate,0x18fe5fe0f00,0x19164b19160
+ComputeShader object candidate,0x19164b19160,class=0x18fb7dc0640 monitor=0x0 field10=0x19000f46df0
+ComputeShader class candidate,0x18fb7dc0640,name@+0x10='' namespace@+0x18=''

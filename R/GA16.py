@@ -178,7 +178,19 @@ def main():
  calls=[]
  if owners:
   rawcalls=run_pool(dll,secs,base,TARGETS,fns,owners=owners,kind="calls",workers=workers)
-  calls=[{"caller":a,"end":b,"owner":c,"site":d} for a,b,c,d in rawcalls]
+  candidate_starts=sorted({a for a,b,c,d in rawcalls})
+  mdv=Cs(CS_ARCH_X86,CS_MODE_64);mdv.detail=True
+  owner_set=set(owners)
+  for caller in candidate_starts:
+   end=endmap.get(caller)
+   o=off(caller)
+   if not end or o is None:continue
+   data=bytes(mm[o:o+end-caller])
+   for ins in mdv.disasm(data,base+caller):
+    if ins.mnemonic=="call" and ins.operands and ins.operands[0].type==X86_OP_IMM:
+     dest=ins.operands[0].imm-base
+     if dest in owner_set:
+      calls.append({"caller":caller,"end":end,"owner":dest,"site":ins.address-base})
  csvout(out/"02.csv",["caller","end","owner","site"],[
   {"caller":"0x%X"%z["caller"],"end":"0x%X"%z["end"],
    "owner":"0x%X"%z["owner"],"site":"0x%X"%z["site"]} for z in calls])

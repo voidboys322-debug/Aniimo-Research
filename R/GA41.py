@@ -165,7 +165,7 @@ def main():
     live_q=0
     if typ==5 and reader:
      raw_live=reader[0](live_base+cell,8)
-     if raw_live:live_q=u64(raw_live)
+     if raw_live:live_q=u64(raw_live,0)
     ltxt=live_string(reader,live_q) if typ==5 and reader and live_q else ""
     row={"function":hex(rva),"label":label,"site":hex(ins.address-BASE),"mnemonic":ins.mnemonic,
       "op":ins.op_str,"cell_rva":hex(cell),"section":s["name"] if s else "UNMAPPED",

@@ -66,7 +66,8 @@ Git @('-C',$GitWork,'add',$FolderRel) 'GIT_ADD_FAILED'
 & git -C $GitWork commit -m 'Publish focused Country of Time vegetation link audit'
 if($LASTEXITCODE -ne 0){throw 'GIT_COMMIT_FAILED'}
 $Local=(& git -C $GitWork rev-parse HEAD).Trim()
-if(@(& git -C $GitWork status --porcelain).Count){throw 'GIT_WORKTREE_DIRTY'}
+$Dirty=@(& git -C $GitWork status --porcelain)
+if($Dirty.Count -ne 0){throw 'GIT_WORKTREE_DIRTY'}
 & git -C $GitWork push origin ('HEAD:refs/heads/aniimo-country-vegetation-link-run-'+$RunTag)
 if($LASTEXITCODE -ne 0){throw 'GIT_PUSH_FAILED'}
 $RemoteLine=& git -C $GitWork ls-remote origin ('refs/heads/aniimo-country-vegetation-link-run-'+$RunTag)

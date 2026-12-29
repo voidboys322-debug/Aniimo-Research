@@ -1,0 +1,7 @@
+﻿section,slot,target,label,owner_count
+.data,0x6f46ef0,0x2201400,Shared config singleton getter,0
+.data,0x6f59900,0x25e2fd0,Register XRenderGrassCullDistance,0
+.data,0x6f59ad8,0x25e50d0,Register XRenderVegetationDensity,0
+.data,0x6f59af0,0x25e52d0,Write vegetation density config field +0x190,0
+.data,0x7276378,0x36830f0,Config log emitter,0
+.data,0x72d3a58,0x41200a0,Config registration setup helper,0

@@ -1,0 +1,3 @@
+This read-only scan searches .data/.rdata for exact pointers to density/culling registration, getter, setter and log methods, then scans every .pdata function for RIP-relative loads of those pointer slots and direct calls to the methods.
+An indirect-call path is only established when an owner function loads a discovered method pointer and the local control flow calls through that value. Pointer ownership alone is not proof of execution.
+No process memory writes or game-file modifications were performed.

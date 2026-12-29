@@ -1,0 +1,48 @@
+GA27 FOCUSED REFERENCES
+CALL 0x19a8bd FN 0x19a7f0 -> 0x1ed46d0 VegetationNew PerCameraCull
+  call 0x181ed46d0 BYTES=e80e9ed301
+CALL 0x1ee523b FN 0x1ee4590 -> 0x1ed46d0 VegetationNew PerCameraCull
+  call 0x181ed46d0 BYTES=e890f4feff
+CALL 0x1ee617b FN 0x1ee54d0 -> 0x1ed46d0 VegetationNew PerCameraCull
+  call 0x181ed46d0 BYTES=e850e5feff
+CALL 0x19a9ce FN 0x19a8f0 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e8cdaad301
+CALL 0x1ee661e FN 0x1ee653d -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e87deefeff
+CALL 0x1ee6884 FN 0x1ee66f3 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e817ecfeff
+CALL 0x1ee6ad0 FN 0x1ee69fe -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e8cbe9feff
+CALL 0x1efd9f7 FN 0x1efd85f -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e8a47afdff
+CALL 0x1efdca4 FN 0x1efdb15 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e8f777fdff
+CALL 0x1efdf24 FN 0x1efdd92 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e87775fdff
+CALL 0x1eff6c4 FN 0x1eff290 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e8d75dfdff
+CALL 0x1effb56 FN 0x1eff780 -> 0x1ed54a0 VegetationNew Draw
+  call 0x181ed54a0 BYTES=e84559fdff
+CALL 0x1ee1d8a FN 0x1ee1cd9 -> 0x1edac00 Vegetation submesh/mesh processing
+  call 0x181edac00 BYTES=e8718effff
+CALL 0x1efb78b FN 0x1efb73d -> 0x1edac00 Vegetation submesh/mesh processing
+  call 0x181edac00 BYTES=e870f4fdff
+CALL 0x1ef61f6 FN 0x1ef5fa0 -> 0x1eec120 DensityChunkTask storage reference check
+  call 0x181eec120 BYTES=e8255fffff
+CALL 0x1eec165 FN 0x1eec120 -> 0x1eec3c0 Density chunk and leaf processing
+  call 0x181eec3c0 BYTES=e856020000
+CALL 0x1eec54b FN 0x1eec3c0 -> 0x1eeccd0 Density compute dispatch helper
+  call 0x181eeccd0 BYTES=e880070000
+CALL 0x1eec73d FN 0x1eec3c0 -> 0x1eedb70 GenerateLeafAABBCompress
+  call 0x181eedb70 BYTES=e82e140000
+CALL 0x1eec829 FN 0x1eec3c0 -> 0x1eedb70 GenerateLeafAABBCompress
+  call 0x181eedb70 BYTES=e842130000
+CALL 0x1ef8d0f FN 0x1ef8c65 -> 0x1ef3a40 AddDensityStorage caller
+  call 0x181ef3a40 BYTES=e82cadffff
+CALL 0x1ef4121 FN 0x1ef3a40 -> 0x1ef45a0 AddDensityStorage
+  call 0x181ef45a0 BYTES=e87a040000
+CALL 0x1ef7e60 FN 0x1ef7e28 -> 0x1ef5fa0 DensityChunkTask processor
+  call 0x181ef5fa0 BYTES=e83be1ffff
+CALL 0x1ef7e8b FN 0x1ef7e28 -> 0x1ef5fa0 DensityChunkTask processor
+  call 0x181ef5fa0 BYTES=e810e1ffff
+NO_DIRECT_CODE_XREFS_TO_DATA_WINDOW

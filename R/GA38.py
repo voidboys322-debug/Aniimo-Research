@@ -257,7 +257,7 @@ def main():
  for sec in secs:
   if sec["name"] not in (".rdata",".data") or not sec["rs"]:continue
   blob=bytes(m[sec["raw"]:sec["raw"]+sec["rs"]])
-  for rx,enc in ((ascii_rx,"ascii"),(wide_rx,"utf16le")):
+  for rx,enc in ((ascii_rx,"ascii"),(wide_rx,"utf-16le")):
    for mt in rx.finditer(blob):
     try:s=mt.group().decode(enc)
     except UnicodeDecodeError:continue
@@ -267,7 +267,7 @@ def main():
    if len(names)>=5000:break
   if len(names)>=5000:break
  with open(meta,"rb") as mf:mb=mf.read()
- for rx,enc in ((ascii_rx,"ascii"),(wide_rx,"utf16le")):
+ for rx,enc in ((ascii_rx,"ascii"),(wide_rx,"utf-16le")):
   for mt in rx.finditer(mb):
    try:s=mt.group().decode(enc)
    except UnicodeDecodeError:continue

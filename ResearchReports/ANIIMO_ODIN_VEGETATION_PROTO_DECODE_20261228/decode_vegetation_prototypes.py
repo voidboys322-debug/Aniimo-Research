@@ -643,13 +643,18 @@ def extract_storage(env, bundle_name, obj, slot_refs, object_by_ref):
                         "group_visible": group.get("m_IsVisible", ""),
                         "group_order": order,
                         "vegetation_index": index_value,
-                        "matched_proto_positions": ";".join(
+                        "matched_proto_positions_by_index": ";".join(
                             str(p["proto_position"]) for p in proto_rows
-                            if str(p["proto_index"]) == str(index_value)
+                            if str(p["proto_index_numeric"]) == str(index_value)
+                        ),
+                        "matched_proto_positions_by_order": ";".join(
+                            str(p["proto_position"]) for p in proto_rows
+                            if str(p["proto_order_value"]) == str(index_value)
                         ),
                         "matched_prefab_names": ";".join(
                             str(p["prefab_name"]) for p in proto_rows
-                            if str(p["proto_index"]) == str(index_value)
+                            if str(p["proto_index_numeric"]) == str(index_value)
+                            or str(p["proto_order_value"]) == str(index_value)
                         ),
                     })
 
@@ -867,7 +872,7 @@ def main():
         "PROTO_ROWS_WITH_RESOLVED_PREFAB_NAME=" + str(resolved_prefabs),
         "UNIQUE_RESOLVED_PREFABS=" + str(len(unique_prefabs)),
         "GROUP_MEMBER_ROWS=" + str(len(group_rows)),
-        "GROUP_MEMBERS_MATCHED_TO_PROTO_INDEX=" + str(matched_group_members),
+        "GROUP_MEMBERS_MATCHED_BY_INDEX_OR_ORDER=" + str(matched_group_members),
         "ODIN_EXTERNAL_REFERENCE_ROWS=" + str(len(external_rows)),
         "PROTO_CANDIDATE_FIELD_ROWS=" + str(len(candidate_rows)),
         "ODIN_PARSE_ERRORS=" + str(len(errors)),

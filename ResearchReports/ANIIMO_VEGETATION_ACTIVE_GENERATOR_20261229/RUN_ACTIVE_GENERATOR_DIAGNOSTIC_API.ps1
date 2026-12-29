@@ -32,9 +32,16 @@ function Download-GitHubContents([string]$RelativePath, [string]$Destination) {
         'X-GitHub-Api-Version' = '2022-11-28'
         'User-Agent' = 'Aniimo-Research-Diagnostic'
     }
-    if ($response.encoding -ne 'base64' -or !$response.content) { throw ('GITHUB_API_CONTENT_INVALID=' + $RelativePath) }
-    $bytes = [Convert]::FromBase64String(($response.content -replace '\s',''))
-    [System.IO.File]::WriteAllBytes($Destination,$bytes)
+    if ($response.encoding -eq 'base64' -and $response.content) {
+        $bytes = [Convert]::FromBase64String(($response.content -replace '\s',''))
+        [System.IO.File]::WriteAllBytes($Destination,$bytes)
+    } else {
+        Invoke-WebRequest -UseBasicParsing -Method Get -Uri $uri -Headers @{
+            Accept = 'application/vnd.github.raw'
+            'X-GitHub-Api-Version' = '2022-11-28'
+            'User-Agent' = 'Aniimo-Research-Diagnostic'
+        } -OutFile $Destination
+    }
     if (!(Test-Path -LiteralPath $Destination -PathType Leaf)) { throw ('GITHUB_API_DOWNLOAD_FAILED=' + $RelativePath) }
 }
 function Normalize-Text([string]$Path) {

@@ -100,9 +100,11 @@ def raw_file_scan(arg):
                 base=offset-len(tail)
                 for m in rx.finditer(data):
                     absolute=base+m.start()
-                    if absolute<offset: continue
                     labels=group_map.get(m.lastgroup)
                     if not labels: continue
+                    blob, _ = group_map[m.lastgroup]
+                    # Ignore matches already complete in the preceding chunk; retain cross-boundary matches.
+                    if absolute + len(blob) <= offset: continue
                     for label in labels:
                         key=(label["kind"],label["term"],label["encoding"])
                         counts[key]+=1

@@ -77,7 +77,7 @@ def printable(m,off,target,limit=192):
  if len(b)<5:return ""
  try:s=b.decode("utf-8")
  except UnicodeDecodeError:return ""
- if sum(ch.isprintable() or ch in "\\t\\r\\n" for ch in s)/max(1,len(s))<0.92:return ""
+ if sum(ch.isprintable() or ch in "\t\r\n" for ch in s)/max(1,len(s))<0.92:return ""
  return s[:180]
 def get_live_strings(pid,slot_rvas):
  if os.name!="nt" or ctypes.sizeof(ctypes.c_void_p)!=8:return {},"WINDOWS_X64_REQUIRED"

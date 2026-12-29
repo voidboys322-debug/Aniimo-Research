@@ -212,7 +212,7 @@ def main():
  csvout(out/"08_focus_callers.csv",["function","site","kind","target","detail"],focusrefs)
  csvout(out/"09_focus_index.csv",["function","size","instructions","api_wrappers"],focusindex)
  (out/"10_focus_callers_disasm.txt").write_text("\n".join(focusdis)+"\n",encoding="utf-8")
-csvout(out/"01_helper_functions.csv",
+ csvout(out/"01_helper_functions.csv",
   ["target_rva","target_va","label","size","section","caller_refs","caller_functions"],helperrows)
  csvout(out/"03_helper_datarefs.csv",["function","site","kind","target","detail"],datarefs)
  csvout(out/"04_matching_strings.csv",["rva","section","length","text"],strings)

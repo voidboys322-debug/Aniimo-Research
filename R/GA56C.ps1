@@ -209,9 +209,9 @@ def main():
     if not txt and BASE<=q<BASE+0x80000000:txt=stringmap.get(q-BASE,"")
     if txt or secname(rv) in (".data",".rdata"):
      focusrefs.append({"function":hex(fn),"site":hex(ins.address-BASE),"kind":"RIP_DATA","target":hex(rv),"detail":txt if txt else "QWORD="+hex(q)})
-csvout(out/"08_focus_callers.csv",["function","site","kind","target","detail"],focusrefs)
-csvout(out/"09_focus_index.csv",["function","size","instructions","api_wrappers"],focusindex)
-(out/"10_focus_callers_disasm.txt").write_text("\n".join(focusdis)+"\n",encoding="utf-8")
+ csvout(out/"08_focus_callers.csv",["function","site","kind","target","detail"],focusrefs)
+ csvout(out/"09_focus_index.csv",["function","size","instructions","api_wrappers"],focusindex)
+ (out/"10_focus_callers_disasm.txt").write_text("\n".join(focusdis)+"\n",encoding="utf-8")
 csvout(out/"01_helper_functions.csv",
   ["target_rva","target_va","label","size","section","caller_refs","caller_functions"],helperrows)
  csvout(out/"03_helper_datarefs.csv",["function","site","kind","target","detail"],datarefs)
@@ -266,12 +266,12 @@ foreach($rv in @('0x445a120','0x445a320','0x445a420','0x445a520','0x4418730','0x
 }
 $drCheck=@(Import-Csv -LiteralPath (Join-Path $out '03_helper_datarefs.csv'))
 $apiChecks=@(
- @('0x445a120','SetTexture(System.Int32'),
- @('0x445a320','Internal_SetGraphicsBuffer(System.Int32'),
- @('0x445a420','SetConstantGraphicsBuffer(System.Int32'),
- @('0x445a520','Dispatch(System.Int32')
+ [pscustomobject]@{Rva='0x445a120';Need='SetTexture(System.Int32'},
+ [pscustomobject]@{Rva='0x445a320';Need='Internal_SetGraphicsBuffer(System.Int32'},
+ [pscustomobject]@{Rva='0x445a420';Need='SetConstantGraphicsBuffer(System.Int32'},
+ [pscustomobject]@{Rva='0x445a520';Need='Dispatch(System.Int32'}
 )
-foreach($c in $apiChecks){if(!($drCheck | Where-Object {$_.function -eq $c[0] -and $_.detail -like ('*'+$c[1]+'*')})){throw ('API_WRAPPER_UNVERIFIED='+$c[0])}}
+foreach($c in $apiChecks){if(!($drCheck | Where-Object {$_.function -eq $c.Rva -and $_.detail -like ('*'+$c.Need+'*')})){throw ('API_WRAPPER_UNVERIFIED='+$c.Rva)}}
 Write-Host 'CRITICAL_TARGETS_VERIFIED=True'
 Write-Host 'UNITY_API_WRAPPERS_VERIFIED=True'
 $names=@('00.txt','01_helper_functions.csv','02_helper_callers.csv','03_helper_datarefs.csv','04_matching_strings.csv','05_helper_disasm.txt','06_missing_targets.csv','07_notes.txt','08_focus_callers.csv','09_focus_index.csv','10_focus_callers_disasm.txt')

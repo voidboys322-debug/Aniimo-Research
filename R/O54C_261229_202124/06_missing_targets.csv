@@ -1,0 +1,8 @@
+﻿target_rva,label,status
+0x45a120,Buffer helper A,FUNCTION_START_NOT_FOUND
+0x45a320,Buffer helper B,FUNCTION_START_NOT_FOUND
+0x45a420,Buffer helper C,FUNCTION_START_NOT_FOUND
+0x45a520,Buffer helper D,FUNCTION_START_NOT_FOUND
+0x418730,GraphicsBuffer allocator,FUNCTION_START_NOT_FOUND
+0x418470,GraphicsBuffer/resource release,FUNCTION_START_NOT_FOUND
+0x4779d0,GraphicsBuffer result helper,FUNCTION_START_NOT_FOUND

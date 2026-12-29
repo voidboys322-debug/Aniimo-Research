@@ -1,0 +1,6 @@
+﻿target_rva,target_va,label,size,section,caller_refs,caller_functions
+0x56dd20,0x18056dd20,Native resource allocator,257,.text,57122,26159
+0x586a40,0x180586a40,IL2CPP method resolver,1220,.text,54908,23650
+0x1eedb70,0x181eedb70,ComputeShader dispatch orchestrator,5272,il2cpp,2,1
+0x1eec3c0,0x181eec3c0,Density grid orchestrator,2312,il2cpp,1,1
+0x1eeccd0,0x181eeccd0,Density-scaled grid producer,2798,il2cpp,1,1

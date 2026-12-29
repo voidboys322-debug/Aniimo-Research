@@ -117,7 +117,7 @@ def api_string_rows(m,secs):
 def init_worker(path,helper_keys,api_keys):
  f=open(path,"rb");m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
- _G.update(file=f,mm=m,md=md,helpers=set(helper_keys),apis=set(api_keys))
+ _G.update(file=f,mm=m,md=md,helpers=set(helper_keys),apis=dict(api_keys))
 def worker(batch):
  m=_G["mm"];md=_G["md"];helpers=_G["helpers"];apis=_G["apis"]
  api_hits=[];helper_hits=[];function_rows=[];windows=[];ni=0

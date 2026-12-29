@@ -1,0 +1,2616 @@
+ANIIMO GA40 GLOBAL CALLERS / FOLIAGE CONFIG CONSTRUCTOR TRACE
+GAMEASSEMBLY_SHA256=2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936
+METADATA_SHA256=a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5
+METADATA_SIZE=31773700
+P_DATA_FUNCTIONS=383976
+FUNCTIONS_SCANNED=383976
+INSTRUCTIONS_SCANNED=22576935
+TARGET_METHODS=28
+DIRECT_CALL_XREFS=50
+CALLERS_OF_KEY_METHODS=4
+POINTER_REFS=19
+EXACT_METHOD_SLOTS=21
+RIP_SLOT_XREFS=0
+SELECTED_FUNCTIONS=30
+STATIC_STRING_REFS=17
+PROCESS_MEMORY_ACCESSED=False
+PROCESS_MEMORY_WRITTEN=FALSE
+GAME_FILES_MODIFIED=FALSE
+READ_ONLY=True
+
+======================================================================================
+FUNCTION=0x17a6860 LABEL=FoliageVoxel particle-property application
+ 017A6860  mov      rax, rsp
+ 017A6863  mov      qword ptr [rax + 8], rbx
+ 017A6867  mov      qword ptr [rax + 0x10], rbp
+ 017A686B  mov      qword ptr [rax + 0x18], rsi
+ 017A686F  push     rdi
+ 017A6870  sub      rsp, 0x80
+ 017A6877  movaps   xmmword ptr [rax - 0x18], xmm6
+ 017A687B  mov      rbx, rcx
+ 017A687E  movaps   xmmword ptr [rax - 0x28], xmm7
+ 017A6882  xor      edx, edx
+ 017A6884  movaps   xmmword ptr [rax - 0x38], xmm8
+ 017A6889  mov      ecx, 0x1118
+ 017A688E  movaps   xmmword ptr [rax - 0x48], xmm9
+ 017A6893  call     0x1810dbba0
+ 017A6898  test     al, al
+ 017A689A  jne      0x1817a6d7e
+ 017A68A0  mov      rdi, qword ptr [rbx + 0x68]
+ 017A68A4  test     rdi, rdi
+ 017A68A7  je       0x1817a6de1
+ 017A68AD  mov      edi, dword ptr [rdi + 0x18]
+ 017A68B0  test     edi, edi
+ 017A68B2  je       0x1817a6d9d
+ 017A68B8  xor      edx, edx
+ 017A68BA  mov      ecx, 0x1119
+ 017A68BF  call     0x1810dbba0
+ 017A68C4  test     al, al
+ 017A68C6  jne      0x1817a6945
+ 017A68C8  cmp      qword ptr [rbx + 0x20], 0
+ 017A68CD  je       0x1817a691e
+ 017A68CF  mov      rax, qword ptr [rip + 0x5c2e272]
+ 017A68D6  mov      rsi, qword ptr [rbx + 0x20]
+ 017A68DA  test     rax, rax
+ 017A68DD  jne      0x1817a68fb
+ 017A68DF  lea      rcx, [rip + 0x41fafb2] ; RDATA=UnityEngine.GraphicsBuffer::get_count()
+ 017A68E6  call     0x180586a40
+ 017A68EB  test     rax, rax
+ 017A68EE  je       0x1817a6dca
+ 017A68F4  mov      qword ptr [rip + 0x5c2e24d], rax
+ 017A68FB  mov      rcx, rsi
+ 017A68FE  call     rax
+ 017A6900  cmp      eax, edi
+ 017A6902  jge      0x1817a69c7
+ 017A6908  cmp      qword ptr [rbx + 0x20], 0
+ 017A690D  je       0x1817a691e
+ 017A690F  mov      rcx, qword ptr [rbx + 0x20]
+ 017A6913  xor      edx, edx
+ 017A6915  call     0x184418b10
+ 017A691A  mov      edx, eax
+ 017A691C  jmp      0x1817a6923
+ 017A691E  mov      edx, 8
+ 017A6923  cmp      edx, edi
+ 017A6925  jge      0x1817a692d
+ 017A6927  add      edx, edx
+ 017A6929  cmp      edx, edi
+ 017A692B  jl       0x1817a6927
+ 017A692D  mov      r8, qword ptr [rbx]
+ 017A6930  mov      rcx, rbx
+ 017A6933  mov      rax, qword ptr [r8 + 0xc0]
+ 017A693A  mov      r8, qword ptr [r8 + 0xc8]
+ 017A6941  call     rax
+ 017A6943  jmp      0x1817a696f
+ 017A6945  xor      edx, edx
+ 017A6947  mov      ecx, 0x1119
+ 017A694C  call     0x1810dbb20
+ 017A6951  test     rax, rax
+ 017A6954  je       0x1817a6de1
+ 017A695A  xor      r9d, r9d
+ 017A695D  mov      r8d, edi
+ 017A6960  mov      rdx, rbx
+ 017A6963  mov      rcx, rax
+ 017A6966  call     0x180f7d920
+ 017A696B  test     al, al
+ 017A696D  je       0x1817a69c7
+ 017A696F  mov      eax, dword ptr [rip + 0x584bcb3]
+ 017A6975  mov      rbp, qword ptr [rbx + 0x30]
+ 017A6979  test     eax, eax
+ 017A697B  jne      0x1817a69a2
+ 017A697D  mov      rsi, qword ptr [rip + 0x584bc9c]
+ 017A6984  cmp      dword ptr [rsi + 0x5c], eax
+ 017A6987  jne      0x1817a6997
+ 017A6989  mov      rcx, rsi
+ 017A698C  call     0x18051dbb0
+ 017A6991  cmp      dword ptr [rsi + 0x5c], 0
+ 017A6995  je       0x1817a69a2
+ 017A6997  mov      eax, 1
+ 017A699C  xchg     dword ptr [rip + 0x584bc86], eax
+ 017A69A2  mov      rax, qword ptr [rip + 0x584bc77]
+ 017A69A9  mov      rdx, qword ptr [rax + 0x20]
+ 017A69AD  test     rbp, rbp
+ 017A69B0  je       0x1817a6de1
+ 017A69B6  mov      r8, qword ptr [rbx + 0x20]
+ 017A69BA  xor      r9d, r9d
+ 017A69BD  mov      edx, dword ptr [rdx]
+ 017A69BF  mov      rcx, rbp
+ 017A69C2  call     0x1822d7750
+ 017A69C7  mov      rcx, qword ptr [rbx + 0x20]
+ 017A69CB  test     rcx, rcx
+ 017A69CE  je       0x1817a6de1
+ 017A69D4  mov      rdx, qword ptr [rbx + 0x68]
+ 017A69D8  call     0x18016d7e0
+ 017A69DD  mov      eax, dword ptr [rip + 0x584bc45]
+ 017A69E3  mov      rbp, qword ptr [rbx + 0x30]
+ 017A69E7  test     eax, eax
+ 017A69E9  jne      0x1817a6a10
+ 017A69EB  mov      rsi, qword ptr [rip + 0x584bc2e]
+ 017A69F2  cmp      dword ptr [rsi + 0x5c], eax
+ 017A69F5  jne      0x1817a6a05
+ 017A69F7  mov      rcx, rsi
+ 017A69FA  call     0x18051dbb0
+ 017A69FF  cmp      dword ptr [rsi + 0x5c], 0
+ 017A6A03  je       0x1817a6a10
+ 017A6A05  mov      eax, 1
+ 017A6A0A  xchg     dword ptr [rip + 0x584bc18], eax
+ 017A6A10  mov      rax, qword ptr [rip + 0x584bc09]
+ 017A6A17  mov      rdx, qword ptr [rax + 0x20]
+ 017A6A1B  test     rbp, rbp
+ 017A6A1E  je       0x1817a6de1
+ 017A6A24  mov      rdx, qword ptr [rdx + 8]
+ 017A6A28  xor      r8d, r8d
+ 017A6A2B  mov      rcx, rbp
+ 017A6A2E  call     0x1822d34b0
+ 017A6A33  test     al, al
+ 017A6A35  je       0x1817a6aa0
+ 017A6A37  mov      eax, dword ptr [rip + 0x584bbeb]
+ 017A6A3D  mov      rbp, qword ptr [rbx + 0x30]
+ 017A6A41  test     eax, eax
+ 017A6A43  jne      0x1817a6a6a
+ 017A6A45  mov      rsi, qword ptr [rip + 0x584bbd4]
+ 017A6A4C  cmp      dword ptr [rsi + 0x5c], eax
+ 017A6A4F  jne      0x1817a6a5f
+ 017A6A51  mov      rcx, rsi
+ 017A6A54  call     0x18051dbb0
+ 017A6A59  cmp      dword ptr [rsi + 0x5c], 0
+ 017A6A5D  je       0x1817a6a6a
+ 017A6A5F  mov      eax, 1
+ 017A6A64  xchg     dword ptr [rip + 0x584bbbe], eax
+ 017A6A6A  mov      rax, qword ptr [rip + 0x584bbaf]
+ 017A6A71  mov      rdx, qword ptr [rax + 0x20]
+ 017A6A75  test     rbp, rbp
+ 017A6A78  je       0x1817a6de1
+ 017A6A7E  mov      rdx, qword ptr [rdx + 8]
+ 017A6A82  mov      r8d, 1
+ 017A6A88  movd     xmm3, edi
+ 017A6A8C  mov      rcx, rbp
+ 017A6A8F  cvtdq2ps xmm3, xmm3
+ 017A6A92  mov      qword ptr [rsp + 0x20], 0
+ 017A6A9B  call     0x1822d45b0
+ 017A6AA0  movups   xmm0, xmmword ptr [rbx + 0x40]
+ 017A6AA4  xor      r8d, r8d
+ 017A6AA7  lea      rdx, [rsp + 0x30]
+ 017A6AAC  mov      rcx, rbx
+ 017A6AAF  movaps   xmmword ptr [rsp + 0x30], xmm0
+ 017A6AB4  call     0x1817a6460
+ 017A6AB9  movups   xmm1, xmmword ptr [rbx + 0x50]
+ 017A6ABD  xor      r8d, r8d
+ 017A6AC0  lea      rdx, [rsp + 0x30]
+ 017A6AC5  mov      rcx, rbx
+ 017A6AC8  movaps   xmm8, xmm0
+ 017A6ACC  movaps   xmmword ptr [rsp + 0x30], xmm1
+ 017A6AD1  call     0x1817a6460
+ 017A6AD6  movaps   xmm9, xmm0
+ 017A6ADA  movd     xmm7, edi
+ 017A6ADE  cvtdq2ps xmm7, xmm7
+ 017A6AE1  movd     xmm6, edi
+ 017A6AE5  mov      rdi, qword ptr [rbx + 0x30]
+ 017A6AE9  cvtdq2ps xmm6, xmm6
+ 017A6AEC  mulss    xmm7, xmm8
+ 017A6AF1  mulss    xmm6, xmm9
+ 017A6AF6  movaps   xmm0, xmm7
+ 017A6AF9  call     0x18065e500
+ 017A6AFE  test     rdi, rdi
+ 017A6B01  je       0x1817a6de1
+ 017A6B07  xor      r9d, r9d
+ 017A6B0A  mov      r8d, eax
+ 017A6B0D  xor      edx, edx
+ 017A6B0F  mov      rcx, rdi
+ 017A6B12  call     0x1822d8810
+ 017A6B17  mov      rcx, qword ptr [rbx + 0x30]
+ 017A6B1B  test     rcx, rcx
+ 017A6B1E  je       0x1817a6de1
+ 017A6B24  xor      r9d, r9d
+ 017A6B27  movaps   xmm2, xmm7
+ 017A6B2A  xor      edx, edx
+ 017A6B2C  call     0x1822d85f0
+ 017A6B31  mov      rdi, qword ptr [rbx + 0x30]
+ 017A6B35  movaps   xmm0, xmm6
+ 017A6B38  call     0x18065e500
+ 017A6B3D  test     rdi, rdi
+ 017A6B40  je       0x1817a6de1
+ 017A6B46  xor      r9d, r9d
+ 017A6B49  mov      r8d, eax
+ 017A6B4C  mov      edx, 1
+ 017A6B51  mov      rcx, rdi
+ 017A6B54  call     0x1822d8810
+ 017A6B59  mov      rcx, qword ptr [rbx + 0x30]
+ 017A6B5D  test     rcx, rcx
+ 017A6B60  je       0x1817a6de1
+ 017A6B66  xor      r9d, r9d
+ 017A6B69  movaps   xmm2, xmm6
+ 017A6B6C  mov      edx, 1
+ 017A6B71  call     0x1822d85f0
+ 017A6B76  mov      eax, dword ptr [rip + 0x584baac]
+ 017A6B7C  mov      rsi, qword ptr [rbx + 0x30]
+ 017A6B80  test     eax, eax
+ 017A6B82  jne      0x1817a6ba9
+ 017A6B84  mov      rdi, qword ptr [rip + 0x584ba95]
+ 017A6B8B  cmp      dword ptr [rdi + 0x5c], eax
+ 017A6B8E  jne      0x1817a6b9e
+ 017A6B90  mov      rcx, rdi
+ 017A6B93  call     0x18051dbb0
+ 017A6B98  cmp      dword ptr [rdi + 0x5c], 0
+ 017A6B9C  je       0x1817a6ba9
+ 017A6B9E  mov      eax, 1
+ 017A6BA3  xchg     dword ptr [rip + 0x584ba7f], eax
+ 017A6BA9  mov      rax, qword ptr [rip + 0x584ba70]
+ 017A6BB0  mov      rdx, qword ptr [rax + 0x20]
+ 017A6BB4  test     rsi, rsi
+ 017A6BB7  je       0x1817a6de1
+ 017A6BBD  mov      rdx, qword ptr [rdx + 0x18]
+ 017A6BC1  xor      r8d, r8d
+ 017A6BC4  mov      rcx, rsi
+ 017A6BC7  call     0x1822d34b0
+ 017A6BCC  test     al, al
+ 017A6BCE  je       0x1817a6c36
+ 017A6BD0  mov      eax, dword ptr [rip + 0x584ba52]
+ 017A6BD6  mov      rsi, qword ptr [rbx + 0x30]
+ 017A6BDA  test     eax, eax
+ 017A6BDC  jne      0x1817a6c03
+ 017A6BDE  mov      rdi, qword ptr [rip + 0x584ba3b]
+ 017A6BE5  cmp      dword ptr [rdi + 0x5c], eax
+ 017A6BE8  jne      0x1817a6bf8
+ 017A6BEA  mov      rcx, rdi
+ 017A6BED  call     0x18051dbb0
+ 017A6BF2  cmp      dword ptr [rdi + 0x5c], 0
+ 017A6BF6  je       0x1817a6c03
+ 017A6BF8  mov      eax, 1
+ 017A6BFD  xchg     dword ptr [rip + 0x584ba25], eax
+ 017A6C03  mov      rax, qword ptr [rip + 0x584ba16]
+ 017A6C0A  mov      rdx, qword ptr [rax + 0x20]
+ 017A6C0E  test     rsi, rsi
+ 017A6C11  je       0x1817a6de1
+ 017A6C17  mov      rdx, qword ptr [rdx + 0x18]
+ 017A6C1B  movaps   xmm3, xmm8
+ 017A6C1F  mov      r8d, 1
+ 017A6C25  mov      qword ptr [rsp + 0x20], 0
+ 017A6C2E  mov      rcx, rsi
+ 017A6C31  call     0x1822d45b0
+ 017A6C36  mov      eax, dword ptr [rip + 0x584b9ec]
+ 017A6C3C  mov      rsi, qword ptr [rbx + 0x30]
+ 017A6C40  test     eax, eax
+ 017A6C42  jne      0x1817a6c69
+ 017A6C44  mov      rdi, qword ptr [rip + 0x584b9d5]
+ 017A6C4B  cmp      dword ptr [rdi + 0x5c], eax
+ 017A6C4E  jne      0x1817a6c5e
+ 017A6C50  mov      rcx, rdi
+ 017A6C53  call     0x18051dbb0
+ 017A6C58  cmp      dword ptr [rdi + 0x5c], 0
+ 017A6C5C  je       0x1817a6c69
+ 017A6C5E  mov      eax, 1
+ 017A6C63  xchg     dword ptr [rip + 0x584b9bf], eax
+ 017A6C69  mov      rax, qword ptr [rip + 0x584b9b0]
+ 017A6C70  mov      rdx, qword ptr [rax + 0x20]
+ 017A6C74  test     rsi, rsi
+ 017A6C77  je       0x1817a6de1
+ 017A6C7D  mov      rdx, qword ptr [rdx + 0x10]
+ 017A6C81  xor      r8d, r8d
+ 017A6C84  mov      rcx, rsi
+ 017A6C87  call     0x1822d34b0
+ 017A6C8C  test     al, al
+ 017A6C8E  je       0x1817a6cf6
+ 017A6C90  mov      eax, dword ptr [rip + 0x584b992]
+ 017A6C96  mov      rsi, qword ptr [rbx + 0x30]
+ 017A6C9A  test     eax, eax
+ 017A6C9C  jne      0x1817a6cc3
+ 017A6C9E  mov      rdi, qword ptr [rip + 0x584b97b]
+ 017A6CA5  cmp      dword ptr [rdi + 0x5c], eax
+ 017A6CA8  jne      0x1817a6cb8
+ 017A6CAA  mov      rcx, rdi
+ 017A6CAD  call     0x18051dbb0
+ 017A6CB2  cmp      dword ptr [rdi + 0x5c], 0
+ 017A6CB6  je       0x1817a6cc3
+ 017A6CB8  mov      eax, 1
+ 017A6CBD  xchg     dword ptr [rip + 0x584b965], eax
+ 017A6CC3  mov      rax, qword ptr [rip + 0x584b956]
+ 017A6CCA  mov      rdx, qword ptr [rax + 0x20]
+ 017A6CCE  test     rsi, rsi
+ 017A6CD1  je       0x1817a6de1
+ 017A6CD7  mov      rdx, qword ptr [rdx + 0x10]
+ 017A6CDB  movaps   xmm3, xmm9
+ 017A6CDF  mov      r8d, 1
+ 017A6CE5  mov      qword ptr [rsp + 0x20], 0
+ 017A6CEE  mov      rcx, rsi
+ 017A6CF1  call     0x1822d45b0
+ 017A6CF6  mov      rdi, qword ptr [rbx + 0x30]
+ 017A6CFA  test     rdi, rdi
+ 017A6CFD  je       0x1817a6de1
+ 017A6D03  cmp      byte ptr [rdi + 0x52], 0
+ 017A6D07  mov      byte ptr [rdi + 0x51], 0
+ 017A6D0B  je       0x1817a6d34
+ 017A6D0D  xor      edx, edx
+ 017A6D0F  mov      rcx, rdi
+ 017A6D12  call     0x1822d25f0
+ 017A6D17  test     rax, rax
+ 017A6D1A  je       0x1817a6d2a
+ 017A6D1C  xor      r8d, r8d
+ 017A6D1F  mov      rdx, rdi
+ 017A6D22  mov      rcx, rax
+ 017A6D25  call     0x1822f29e0
+ 017A6D2A  xor      edx, edx
+ 017A6D2C  mov      rcx, rdi
+ 017A6D2F  call     0x1822d2580
+ 017A6D34  mov      rbx, qword ptr [rbx + 0x30]
+ 017A6D38  test     rbx, rbx
+ 017A6D3B  je       0x1817a6de1
+ 017A6D41  cmp      byte ptr [rbx + 0x52], 0
+ 017A6D45  mov      byte ptr [rbx + 0x51], 0
+ 017A6D49  je       0x1817a6d72
+ 017A6D4B  xor      edx, edx
+ 017A6D4D  mov      rcx, rbx
+ 017A6D50  call     0x1822d25f0
+ 017A6D55  test     rax, rax
+ 017A6D58  je       0x1817a6d68
+ 017A6D5A  xor      r8d, r8d
+ 017A6D5D  mov      rdx, rbx
+ 017A6D60  mov      rcx, rax
+ 017A6D63  call     0x1822f29e0
+ 017A6D68  xor      edx, edx
+ 017A6D6A  mov      rcx, rbx
+ 017A6D6D  call     0x1822d2580
+ 017A6D72  xor      edx, edx
+ 017A6D74  mov      rcx, rbx
+ 017A6D77  call     0x1822d21d0
+ 017A6D7C  jmp      0x1817a6d9d
+ 017A6D7E  xor      edx, edx
+ 017A6D80  mov      ecx, 0x1118
+ 017A6D85  call     0x1810dbb20
+ 017A6D8A  test     rax, rax
+ 017A6D8D  je       0x1817a6de1
+ 017A6D8F  xor      r8d, r8d
+ 017A6D92  mov      rdx, rbx
+ 017A6D95  mov      rcx, rax
+ 017A6D98  call     0x180f725e0
+ 017A6D9D  movaps   xmm6, xmmword ptr [rsp + 0x70]
+ 017A6DA2  lea      r11, [rsp + 0x80]
+ 017A6DAA  mov      rbx, qword ptr [r11 + 0x10]
+ 017A6DAE  mov      rbp, qword ptr [r11 + 0x18]
+ 017A6DB2  mov      rsi, qword ptr [r11 + 0x20]
+ 017A6DB6  movaps   xmm8, xmmword ptr [r11 - 0x30]
+ 017A6DBB  movaps   xmm9, xmmword ptr [r11 - 0x40]
+ 017A6DC0  movaps   xmm7, xmmword ptr [rsp + 0x60]
+ 017A6DC5  mov      rsp, r11
+ 017A6DC8  pop      rdi
+ 017A6DC9  ret      
+ 017A6DCA  lea      rcx, [rip + 0x41faac7] ; RDATA=UnityEngine.GraphicsBuffer::get_count()
+ 017A6DD1  call     0x180586640
+ 017A6DD6  mov      rcx, rax
+ 017A6DD9  xor      edx, edx
+ 017A6DDB  call     0x180584680
+ 017A6DE0  int3     
+ 017A6DE1  call     0x1804fa7d0
+ 017A6DE6  int3     
+
+======================================================================================
+FUNCTION=0x17a7a00 LABEL=Foliage candidate object initializer
+ 017A7A00  mov      qword ptr [rsp + 8], rbx
+ 017A7A05  mov      qword ptr [rsp + 0x10], rsi
+ 017A7A0A  push     rdi
+ 017A7A0B  sub      rsp, 0x20
+ 017A7A0F  movdqa   xmm0, xmmword ptr [rip + 0x4ed9889]
+ 017A7A17  mov      rdi, rcx
+ 017A7A1A  movups   xmmword ptr [rcx + 0x40], xmm0
+ 017A7A1E  mov      dword ptr [rcx + 0x38], 0x3f000000
+ 017A7A25  mov      esi, 1
+ 017A7A2A  mov      dword ptr [rcx + 0x3c], esi
+ 017A7A2D  movups   xmmword ptr [rcx + 0x50], xmm0
+ 017A7A31  mov      dword ptr [rcx + 0x64], 0x40000000
+ 017A7A38  mov      rcx, qword ptr [rip + 0x584abc1]
+ 017A7A3F  call     0x18056dd20
+ 017A7A44  mov      rdx, qword ptr [rip + 0x584abad]
+ 017A7A4B  mov      rcx, rax
+ 017A7A4E  mov      rbx, rax
+ 017A7A51  call     0x180002ed0
+ 017A7A56  mov      r8, qword ptr [rip + 0x5c27e7b]
+ 017A7A5D  lea      rcx, [rdi + 0x68]
+ 017A7A61  shr      rcx, 0xc
+ 017A7A65  and      ecx, 0x1fffff
+ 017A7A6B  mov      qword ptr [rdi + 0x68], rbx
+ 017A7A6F  mov      edx, ecx
+ 017A7A71  and      cl, 0x3f
+ 017A7A74  shr      rdx, 6
+ 017A7A78  shl      rsi, cl
+ 017A7A7B  mov      rax, qword ptr [r8 + rdx*8]
+ 017A7A7F  test     rsi, rax
+ 017A7A82  jne      0x1817a7a89
+ 017A7A84  lock or  qword ptr [r8 + rdx*8], rsi
+ 017A7A89  mov      rbx, qword ptr [rsp + 0x30]
+ 017A7A8E  mov      rsi, qword ptr [rsp + 0x38]
+ 017A7A93  add      rsp, 0x20
+ 017A7A97  pop      rdi
+ 017A7A98  ret      
+
+======================================================================================
+FUNCTION=0x17a7ad5 LABEL=FoliageVoxel property-ID setup
+ 017A7AD5  mov      qword ptr [rsp + 0x30], rsi
+ 017A7ADA  mov      rcx, rbx
+ 017A7ADD  mov      qword ptr [rsp + 0x38], rdi
+ 017A7AE2  call     rax
+ 017A7AE4  mov      rcx, qword ptr [rip + 0x584ab35]
+ 017A7AEB  mov      edi, 1
+ 017A7AF0  mov      r8d, edi
+ 017A7AF3  mov      rdx, qword ptr [rcx + 0x20]
+ 017A7AF7  mov      dword ptr [rdx], eax
+ 017A7AF9  mov      rax, qword ptr [rip + 0x584ab20]
+ 017A7B00  mov      rcx, qword ptr [rax + 0x20]
+ 017A7B04  mov      rax, qword ptr [rip + 0x584ab05]
+ 017A7B0B  mov      qword ptr [rcx + 8], rax
+ 017A7B0F  mov      rax, qword ptr [rip + 0x584ab0a]
+ 017A7B16  mov      r9, qword ptr [rip + 0x5c27dbb]
+ 017A7B1D  mov      rcx, qword ptr [rax + 0x20]
+ 017A7B21  add      rcx, 8
+ 017A7B25  shr      rcx, 0xc
+ 017A7B29  and      ecx, 0x1fffff
+ 017A7B2F  mov      edx, ecx
+ 017A7B31  and      cl, 0x3f
+ 017A7B34  shr      rdx, 6
+ 017A7B38  shl      r8, cl
+ 017A7B3B  mov      rax, qword ptr [r9 + rdx*8]
+ 017A7B3F  test     r8, rax
+ 017A7B42  jne      0x1817a7b49
+ 017A7B44  lock or  qword ptr [r9 + rdx*8], r8
+ 017A7B49  mov      rax, qword ptr [rip + 0x584aad0]
+ 017A7B50  mov      r8, rdi
+ 017A7B53  mov      rcx, qword ptr [rax + 0x20]
+ 017A7B57  mov      rax, qword ptr [rip + 0x584aa32]
+ 017A7B5E  mov      qword ptr [rcx + 0x10], rax
+ 017A7B62  mov      rax, qword ptr [rip + 0x584aab7]
+ 017A7B69  mov      r9, qword ptr [rip + 0x5c27d68]
+ 017A7B70  mov      rcx, qword ptr [rax + 0x20]
+ 017A7B74  add      rcx, 0x10
+ 017A7B78  shr      rcx, 0xc
+ 017A7B7C  and      ecx, 0x1fffff
+ 017A7B82  mov      edx, ecx
+ 017A7B84  and      cl, 0x3f
+ 017A7B87  shr      rdx, 6
+ 017A7B8B  shl      r8, cl
+ 017A7B8E  mov      rax, qword ptr [r9 + rdx*8]
+ 017A7B92  test     r8, rax
+ 017A7B95  jne      0x1817a7b9c
+ 017A7B97  lock or  qword ptr [r9 + rdx*8], r8
+ 017A7B9C  mov      rax, qword ptr [rip + 0x584aa7d]
+ 017A7BA3  mov      r8, rdi
+ 017A7BA6  mov      rcx, qword ptr [rax + 0x20]
+ 017A7BAA  mov      rax, qword ptr [rip + 0x584a9d7]
+ 017A7BB1  mov      qword ptr [rcx + 0x18], rax
+ 017A7BB5  mov      rax, qword ptr [rip + 0x584aa64]
+ 017A7BBC  mov      r9, qword ptr [rip + 0x5c27d15]
+ 017A7BC3  mov      rcx, qword ptr [rax + 0x20]
+ 017A7BC7  add      rcx, 0x18
+ 017A7BCB  shr      rcx, 0xc
+ 017A7BCF  and      ecx, 0x1fffff
+ 017A7BD5  mov      edx, ecx
+ 017A7BD7  and      cl, 0x3f
+ 017A7BDA  shr      rdx, 6
+ 017A7BDE  shl      r8, cl
+ 017A7BE1  mov      rax, qword ptr [r9 + rdx*8]
+ 017A7BE5  test     r8, rax
+ 017A7BE8  jne      0x1817a7bef
+ 017A7BEA  lock or  qword ptr [r9 + rdx*8], r8
+ 017A7BEF  mov      eax, dword ptr [rip + 0x58a9fd3]
+ 017A7BF5  test     eax, eax
+ 017A7BF7  jne      0x1817a7c1b
+ 017A7BF9  mov      rbx, qword ptr [rip + 0x58a9fc0]
+ 017A7C00  cmp      dword ptr [rbx + 0x5c], eax
+ 017A7C03  jne      0x1817a7c13
+ 017A7C05  mov      rcx, rbx
+ 017A7C08  call     0x18051dbb0
+ 017A7C0D  cmp      dword ptr [rbx + 0x5c], 0
+ 017A7C11  je       0x1817a7c1b
+ 017A7C13  mov      eax, edi
+ 017A7C15  xchg     dword ptr [rip + 0x58a9fad], eax
+ 017A7C1B  mov      rbx, qword ptr [rip + 0x584a986]
+ 017A7C22  cmp      qword ptr [rbx + 0x38], 0
+ 017A7C27  jne      0x1817a7c31
+ 017A7C29  mov      rcx, rbx
+ 017A7C2C  call     0x1804f7b30
+ 017A7C31  mov      rbx, qword ptr [rbx + 0x38]
+ 017A7C35  mov      eax, dword ptr [rip + 0x58aa10d]
+ 017A7C3B  mov      rbx, qword ptr [rbx]
+ 017A7C3E  test     eax, eax
+ 017A7C40  jne      0x1817a7c64
+ 017A7C42  mov      rsi, qword ptr [rip + 0x58aa0f7]
+ 017A7C49  cmp      dword ptr [rsi + 0x5c], eax
+ 017A7C4C  jne      0x1817a7c5c
+ 017A7C4E  mov      rcx, rsi
+ 017A7C51  call     0x18051dbb0
+ 017A7C56  cmp      dword ptr [rsi + 0x5c], 0
+ 017A7C5A  je       0x1817a7c64
+ 017A7C5C  mov      eax, edi
+ 017A7C5E  xchg     dword ptr [rip + 0x58aa0e4], eax
+ 017A7C64  xor      edx, edx
+ 017A7C66  mov      rcx, rbx
+ 017A7C69  call     0x183832b80
+ 017A7C6E  mov      ecx, dword ptr [rip + 0x58a9f54]
+ 017A7C74  mov      rsi, rax
+ 017A7C77  test     ecx, ecx
+ 017A7C79  jne      0x1817a7c9b
+ 017A7C7B  mov      rbx, qword ptr [rip + 0x58a9f3e]
+ 017A7C82  cmp      dword ptr [rbx + 0x5c], ecx
+ 017A7C85  jne      0x1817a7c95
+ 017A7C87  mov      rcx, rbx
+ 017A7C8A  call     0x18051dbb0
+ 017A7C8F  cmp      dword ptr [rbx + 0x5c], 0
+ 017A7C93  je       0x1817a7c9b
+ 017A7C95  xchg     dword ptr [rip + 0x58a9f2d], edi
+ 017A7C9B  xor      edx, edx
+ 017A7C9D  mov      rcx, rsi
+ 017A7CA0  call     0x18371e0d0
+ 017A7CA5  mov      rcx, qword ptr [rip + 0x584a974]
+ 017A7CAC  mov      rdi, qword ptr [rsp + 0x38]
+ 017A7CB1  mov      rsi, qword ptr [rsp + 0x30]
+ 017A7CB6  mov      rdx, qword ptr [rcx + 0x20]
+ 017A7CBA  mov      dword ptr [rdx + 0x20], eax
+ 017A7CBD  add      rsp, 0x20
+ 017A7CC1  pop      rbx
+ 017A7CC2  ret      
+
+======================================================================================
+FUNCTION=0x17a7da0 LABEL=FoliageVoxel count helper
+ 017A7DA0  push     rdi
+ 017A7DA2  sub      rsp, 0x20
+ 017A7DA6  cmp      qword ptr [rcx + 0x60], 0
+ 017A7DAB  mov      rdi, rcx
+ 017A7DAE  jne      0x1817a7e1b
+ 017A7DB0  mov      rcx, qword ptr [rip + 0x584a7e1]
+
+======================================================================================
+FUNCTION=0x17a80b0 LABEL=FoliageVoxel generation coordinator
+ 017A80B0  push     rbx
+ 017A80B2  sub      rsp, 0x20
+ 017A80B6  mov      rbx, rcx
+ 017A80B9  xor      edx, edx
+ 017A80BB  mov      ecx, 0x1123
+ 017A80C0  call     0x1810dbba0
+ 017A80C5  test     al, al
+ 017A80C7  jne      0x1817a8178
+ 017A80CD  mov      rax, qword ptr [rbx + 0x50]
+ 017A80D1  test     rax, rax
+ 017A80D4  je       0x1817a819c
+ 017A80DA  cmp      qword ptr [rax + 0x10], 0
+ 017A80DF  je       0x1817a819c
+ 017A80E5  mov      rdx, qword ptr [rbx]
+ 017A80E8  mov      rcx, rbx
+ 017A80EB  mov      rax, qword ptr [rdx + 0xd0]
+ 017A80F2  mov      rdx, qword ptr [rdx + 0xd8]
+ 017A80F9  call     rax
+ 017A80FB  xor      edx, edx
+ 017A80FD  mov      ecx, 0x1124
+ 017A8102  call     0x1810dbba0
+ 017A8107  test     al, al
+ 017A8109  jne      0x1817a813d
+ 017A810B  mov      eax, dword ptr [rbx + 0x30]
+ 017A810E  test     eax, eax
+ 017A8110  je       0x1817a8128
+ 017A8112  cmp      eax, 1
+ 017A8115  jne      0x1817a8128
+ 017A8117  mov      rdx, qword ptr [rbx + 0x40]
+ 017A811B  xor      r8d, r8d
+ 017A811E  mov      rcx, rbx
+ 017A8121  call     0x1817a82e0 ; CALL=FoliageVoxel voxel-data builder
+ 017A8126  jmp      0x1817a815c
+ 017A8128  movss    xmm2, dword ptr [rbx + 0x38]
+ 017A812D  xor      r9d, r9d
+ 017A8130  mov      edx, dword ptr [rbx + 0x34]
+ 017A8133  mov      rcx, rbx
+ 017A8136  call     0x1817a8750 ; CALL=FoliageVoxel voxel sampler
+ 017A813B  jmp      0x1817a815c
+ 017A813D  xor      edx, edx
+ 017A813F  mov      ecx, 0x1124
+ 017A8144  call     0x1810dbb20
+ 017A8149  test     rax, rax
+ 017A814C  je       0x1817a81a2
+ 017A814E  xor      r8d, r8d
+ 017A8151  mov      rdx, rbx
+ 017A8154  mov      rcx, rax
+ 017A8157  call     0x180f725e0
+ 017A815C  mov      rdx, qword ptr [rbx]
+ 017A815F  mov      rcx, rbx
+ 017A8162  mov      rax, qword ptr [rdx + 0xe0]
+ 017A8169  mov      rdx, qword ptr [rdx + 0xe8]
+ 017A8170  add      rsp, 0x20
+ 017A8174  pop      rbx
+ 017A8175  jmp      rax
+ 017A8178  xor      edx, edx
+ 017A817A  mov      ecx, 0x1123
+ 017A817F  call     0x1810dbb20
+ 017A8184  test     rax, rax
+ 017A8187  je       0x1817a81a2
+ 017A8189  xor      r8d, r8d
+ 017A818C  mov      rdx, rbx
+ 017A818F  mov      rcx, rax
+ 017A8192  add      rsp, 0x20
+ 017A8196  pop      rbx
+ 017A8197  jmp      0x180f725e0
+ 017A819C  add      rsp, 0x20
+ 017A81A0  pop      rbx
+ 017A81A1  ret      
+ 017A81A2  call     0x1804fa7d0
+ 017A81A7  int3     
+
+======================================================================================
+FUNCTION=0x17a82e0 LABEL=FoliageVoxel voxel-data builder
+ 017A82E0  mov      rax, rsp
+ 017A82E3  mov      qword ptr [rax + 8], rbx
+ 017A82E7  mov      qword ptr [rax + 0x10], rbp
+ 017A82EB  mov      qword ptr [rax + 0x18], rsi
+ 017A82EF  push     rdi
+ 017A82F0  push     r14
+ 017A82F2  push     r15
+ 017A82F4  sub      rsp, 0xb0
+ 017A82FB  movaps   xmmword ptr [rax - 0x28], xmm6
+ 017A82FF  mov      rbx, rdx
+ 017A8302  mov      rsi, rcx
+ 017A8305  movaps   xmmword ptr [rax - 0x38], xmm7
+ 017A8309  xor      edi, edi
+ 017A830B  movaps   xmmword ptr [rax - 0x48], xmm8
+ 017A8310  xor      edx, edx
+ 017A8312  mov      qword ptr [rax + 0x20], rdi
+ 017A8316  mov      ecx, 0x1125
+ 017A831B  call     0x1810dbba0
+ 017A8320  xor      edx, edx
+ 017A8322  test     al, al
+ 017A8324  jne      0x1817a86a6
+ 017A832A  mov      rcx, rsi
+ 017A832D  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A8332  test     rax, rax
+ 017A8335  je       0x1817a8741
+ 017A833B  inc      dword ptr [rax + 0x1c]
+ 017A833E  mov      dword ptr [rax + 0x18], edi
+ 017A8341  mov      rax, qword ptr [rip + 0x5c2ddb8]
+ 017A8348  mov      dword ptr [rsi + 0x5c], edi
+ 017A834B  test     rax, rax
+ 017A834E  jne      0x1817a836c
+ 017A8350  lea      rcx, [rip + 0x4205d11] ; RDATA=UnityEngine.Component::get_transform()
+ 017A8357  call     0x180586a40
+ 017A835C  test     rax, rax
+ 017A835F  je       0x1817a86f6
+ 017A8365  mov      qword ptr [rip + 0x5c2dd94], rax
+ 017A836C  mov      rcx, rsi
+ 017A836F  call     rax
+ 017A8371  test     rbx, rbx
+ 017A8374  je       0x1817a86ca
+ 017A837A  mov      rax, qword ptr [rip + 0x58b6b87]
+ 017A8381  mov      rbp, rdi
+ 017A8384  cmp      qword ptr [rbx], rax
+ 017A8387  cmove    rbp, rbx
+ 017A838B  test     rbp, rbp
+ 017A838E  jne      0x1817a842e
+ 017A8394  mov      rax, qword ptr [rip + 0x584a21d]
+ 017A839B  mov      r14, rdi
+ 017A839E  cmp      qword ptr [rbx], rax
+ 017A83A1  cmove    r14, rbx
+ 017A83A5  test     r14, r14
+ 017A83A8  jne      0x1817a840e
+ 017A83AA  mov      rax, qword ptr [rip + 0x58d7a6f]
+ 017A83B1  mov      rcx, rdi
+ 017A83B4  cmp      qword ptr [rbx], rax
+ 017A83B7  cmove    rcx, rbx
+ 017A83BB  test     rcx, rcx
+ 017A83BE  je       0x1817a86ca
+ 017A83C4  mov      r8, qword ptr [rip + 0x584a185]
+ 017A83CB  lea      rdx, [rsp + 0xe8]
+ 017A83D3  call     0x182845e40
+ 017A83D8  test     al, al
+ 017A83DA  je       0x1817a86ca
+ 017A83E0  mov      rcx, qword ptr [rsp + 0xe8]
+ 017A83E8  test     rcx, rcx
+ 017A83EB  je       0x1817a8741
+ 017A83F1  xor      edx, edx
+ 017A83F3  call     0x18441a910
+ 017A83F8  mov      rcx, qword ptr [rsp + 0xe8]
+ 017A8400  mov      rbp, rax
+ 017A8403  test     rcx, rcx
+ 017A8406  je       0x1817a8741
+ 017A840C  jmp      0x1817a841e
+ 017A840E  xor      edx, edx
+ 017A8410  mov      rcx, r14
+ 017A8413  call     0x18441a910
+ 017A8418  mov      rbp, rax
+ 017A841B  mov      rcx, r14
+ 017A841E  xor      edx, edx
+ 017A8420  call     0x18068fd30
+ 017A8425  test     rbp, rbp
+ 017A8428  je       0x1817a86ca
+ 017A842E  cmp      qword ptr [rbp + 0x10], rdi
+ 017A8432  je       0x1817a86ca
+ 017A8438  mov      rax, qword ptr [rip + 0x5c2dcc1]
+ 017A843F  test     rax, rax
+ 017A8442  jne      0x1817a8460
+ 017A8444  lea      rcx, [rip + 0x4205c1d] ; RDATA=UnityEngine.Component::get_transform()
+ 017A844B  call     0x180586a40
+ 017A8450  test     rax, rax
+ 017A8453  je       0x1817a870d
+ 017A8459  mov      qword ptr [rip + 0x5c2dca0], rax
+ 017A8460  mov      rcx, rsi
+ 017A8463  call     rax
+ 017A8465  mov      rbx, rax
+ 017A8468  test     rax, rax
+ 017A846B  je       0x1817a8741
+ 017A8471  xor      eax, eax
+ 017A8473  mov      qword ptr [rsp + 0x30], rax
+ 017A8478  mov      dword ptr [rsp + 0x38], eax
+ 017A847C  mov      rax, qword ptr [rip + 0x5c2ea65]
+ 017A8483  test     rax, rax
+ 017A8486  jne      0x1817a84a4
+ 017A8488  lea      rcx, [rip + 0x420d951] ; RDATA=UnityEngine.Transform::get_position_Injected(UnityEngine.Vector3&)
+ 017A848F  call     0x180586a40
+ 017A8494  test     rax, rax
+ 017A8497  je       0x1817a8724
+ 017A849D  mov      qword ptr [rip + 0x5c2ea44], rax
+ 017A84A4  lea      rdx, [rsp + 0x30]
+ 017A84A9  mov      rcx, rbx
+ 017A84AC  call     rax
+ 017A84AE  mov      rbx, qword ptr [rip + 0x58e0ba3]
+ 017A84B5  cmp      qword ptr [rbx + 0x38], rdi
+ 017A84B9  jne      0x1817a84c3
+ 017A84BB  mov      rcx, rbx
+ 017A84BE  call     0x1804f7b30
+ 017A84C3  mov      rax, qword ptr [rbx + 0x38]
+ 017A84C7  mov      r9d, 3
+ 017A84CD  xor      r8d, r8d
+ 017A84D0  xor      edx, edx
+ 017A84D2  mov      rcx, qword ptr [rax]
+ 017A84D5  mov      qword ptr [rsp + 0x20], rcx
+ 017A84DA  mov      rcx, rbp
+ 017A84DD  call     0x1828efb00
+ 017A84E2  mov      r15, rax
+ 017A84E5  mov      ecx, edi
+ 017A84E7  test     rax, rax
+ 017A84EA  je       0x1817a8741
+ 017A84F0  lea      rbp, [rax + 0x20]
+ 017A84F4  cmp      ecx, dword ptr [r15 + 0x18]
+ 017A84F8  jge      0x1817a86ca
+ 017A84FE  cmp      edi, dword ptr [r15 + 0x18]
+ 017A8502  jae      0x1817a873b
+ 017A8508  cmp      qword ptr [rsi + 0x60], 0
+ 017A850D  movsd    xmm0, qword ptr [rbp]
+ 017A8512  mov      r14d, dword ptr [rbp + 8]
+ 017A8516  movsd    qword ptr [rsp + 0x40], xmm0
+ 017A851C  jne      0x1817a8575
+ 017A851E  mov      rcx, qword ptr [rip + 0x584a073]
+ 017A8525  call     0x18056dd20
+ 017A852A  mov      rdx, qword ptr [rip + 0x584a07f]
+ 017A8531  mov      rcx, rax
+ 017A8534  mov      rbx, rax
+ 017A8537  call     0x180002ed0
+ 017A853C  mov      r8, qword ptr [rip + 0x5c27395]
+ 017A8543  lea      rcx, [rsi + 0x60]
+ 017A8547  shr      rcx, 0xc
+ 017A854B  mov      r9d, 1
+ 017A8551  and      ecx, 0x1fffff
+ 017A8557  mov      qword ptr [rsi + 0x60], rbx
+ 017A855B  mov      edx, ecx
+ 017A855D  and      cl, 0x3f
+ 017A8560  shr      rdx, 6
+ 017A8564  shl      r9, cl
+ 017A8567  mov      rax, qword ptr [r8 + rdx*8]
+ 017A856B  test     r9, rax
+ 017A856E  jne      0x1817a8575
+ 017A8570  lock or  qword ptr [r8 + rdx*8], r9
+ 017A8575  mov      rcx, qword ptr [rsi + 0x60]
+ 017A8579  test     rcx, rcx
+ 017A857C  je       0x1817a8741
+ 017A8582  mov      r9, qword ptr [rsp + 0x40]
+ 017A8587  mov      r10, qword ptr [rip + 0x5849fba]
+ 017A858E  inc      dword ptr [rcx + 0x1c]
+ 017A8591  mov      rdx, qword ptr [rcx + 0x10]
+ 017A8595  movss    xmm7, dword ptr [rsp + 0x40]
+ 017A859B  shr      r9, 0x20
+ 017A859F  movss    dword ptr [rsp + 0x50], xmm7
+ 017A85A5  mov      dword ptr [rsp + 0x54], r9d
+ 017A85AA  movd     xmm6, r14d
+ 017A85AF  test     rdx, rdx
+ 017A85B2  je       0x1817a8741
+ 017A85B8  movsxd   r8, dword ptr [rcx + 0x18]
+ 017A85BC  cmp      r8d, dword ptr [rdx + 0x18]
+ 017A85C0  jb       0x1817a85ec
+ 017A85C2  mov      rax, qword ptr [r10 + 0x20]
+ 017A85C6  lea      rdx, [rsp + 0x60]
+ 017A85CB  movsd    xmm0, qword ptr [rsp + 0x50]
+ 017A85D1  movss    dword ptr [rsp + 0x68], xmm6
+ 017A85D7  movsd    qword ptr [rsp + 0x60], xmm0
+ 017A85DD  mov      r8, qword ptr [rax + 0x18]
+ 017A85E1  mov      r8, qword ptr [r8 + 0x70]
+ 017A85E5  call     0x182c6af20
+ 017A85EA  jmp      0x1817a861e
+ 017A85EC  lea      eax, [r8 + 1]
+ 017A85F0  movss    dword ptr [rsp + 0x70], xmm7
+ 017A85F6  mov      dword ptr [rcx + 0x18], eax
+ 017A85F9  mov      dword ptr [rsp + 0x74], r9d
+ 017A85FE  cmp      r8d, dword ptr [rdx + 0x18]
+ 017A8602  jae      0x1817a873b
+ 017A8608  movsd    xmm0, qword ptr [rsp + 0x70]
+ 017A860E  lea      rcx, [r8 + r8*2]
+ 017A8612  movsd    qword ptr [rdx + rcx*4 + 0x20], xmm0
+ 017A8618  movss    dword ptr [rdx + rcx*4 + 0x28], xmm6
+ 017A861E  mov      eax, dword ptr [rip + 0x58b29bc]
+ 017A8624  movss    xmm8, dword ptr [rsi + 0x5c]
+ 017A862A  subss    xmm7, dword ptr [rsp + 0x30]
+ 017A8630  subss    xmm6, dword ptr [rsp + 0x38]
+ 017A8636  test     eax, eax
+ 017A8638  jne      0x1817a865f
+ 017A863A  mov      rbx, qword ptr [rip + 0x58b2997]
+ 017A8641  cmp      dword ptr [rbx + 0x5c], eax
+ 017A8644  jne      0x1817a8654
+ 017A8646  mov      rcx, rbx
+ 017A8649  call     0x18051dbb0
+ 017A864E  cmp      dword ptr [rbx + 0x5c], 0
+ 017A8652  je       0x1817a865f
+ 017A8654  mov      eax, 1
+ 017A8659  xchg     dword ptr [rip + 0x58b2981], eax
+ 017A865F  mulss    xmm6, xmm6
+ 017A8663  xorps    xmm0, xmm0
+ 017A8666  mulss    xmm7, xmm7
+ 017A866A  addss    xmm6, xmm7
+ 017A866E  cvtps2pd xmm1, xmm6
+ 017A8671  ucomisd  xmm0, xmm1
+ 017A8675  ja       0x1817a867d
+ 017A8677  sqrtpd   xmm0, xmm1
+ 017A867B  jmp      0x1817a8685
+ 017A867D  movaps   xmm0, xmm1
+ 017A8680  call     0x1805cef90
+ 017A8685  cvtsd2ss xmm0, xmm0
+ 017A8689  comiss   xmm8, xmm0
+ 017A868D  ja       0x1817a8693
+ 017A868F  movaps   xmm8, xmm0
+ 017A8693  inc      edi
+ 017A8695  movss    dword ptr [rsi + 0x5c], xmm8
+ 017A869B  add      rbp, 0xc
+ 017A869F  mov      ecx, edi
+ 017A86A1  jmp      0x1817a84f4
+ 017A86A6  mov      ecx, 0x1125
+ 017A86AB  call     0x1810dbb20
+ 017A86B0  test     rax, rax
+ 017A86B3  je       0x1817a8741
+ 017A86B9  xor      r9d, r9d
+ 017A86BC  mov      r8, rbx
+ 017A86BF  mov      rdx, rsi
+ 017A86C2  mov      rcx, rax
+ 017A86C5  call     0x180f72790
+ 017A86CA  lea      r11, [rsp + 0xb0]
+ 017A86D2  mov      rbx, qword ptr [r11 + 0x20]
+ 017A86D6  mov      rbp, qword ptr [r11 + 0x28]
+ 017A86DA  mov      rsi, qword ptr [r11 + 0x30]
+ 017A86DE  movaps   xmm6, xmmword ptr [r11 - 0x10]
+ 017A86E3  movaps   xmm7, xmmword ptr [r11 - 0x20]
+ 017A86E8  movaps   xmm8, xmmword ptr [r11 - 0x30]
+ 017A86ED  mov      rsp, r11
+ 017A86F0  pop      r15
+ 017A86F2  pop      r14
+ 017A86F4  pop      rdi
+ 017A86F5  ret      
+ 017A86F6  lea      rcx, [rip + 0x420596b] ; RDATA=UnityEngine.Component::get_transform()
+ 017A86FD  call     0x180586640
+ 017A8702  mov      rcx, rax
+ 017A8705  xor      edx, edx
+ 017A8707  call     0x180584680
+ 017A870C  int3     
+ 017A870D  lea      rcx, [rip + 0x4205954] ; RDATA=UnityEngine.Component::get_transform()
+ 017A8714  call     0x180586640
+ 017A8719  mov      rcx, rax
+ 017A871C  xor      edx, edx
+ 017A871E  call     0x180584680
+ 017A8723  int3     
+ 017A8724  lea      rcx, [rip + 0x420d6b5] ; RDATA=UnityEngine.Transform::get_position_Injected(UnityEngine.Vector3&)
+ 017A872B  call     0x180586640
+ 017A8730  mov      rcx, rax
+ 017A8733  xor      edx, edx
+ 017A8735  call     0x180584680
+ 017A873A  int3     
+ 017A873B  call     0x1804fa7e0
+ 017A8740  int3     
+ 017A8741  call     0x1804fa7d0
+ 017A8746  int3     
+
+======================================================================================
+FUNCTION=0x17a8750 LABEL=FoliageVoxel voxel sampler
+ 017A8750  mov      rax, rsp
+ 017A8753  mov      qword ptr [rax + 8], rbx
+ 017A8757  mov      qword ptr [rax + 0x10], rsi
+ 017A875B  mov      qword ptr [rax + 0x18], rdi
+ 017A875F  push     rbp
+ 017A8760  push     r12
+ 017A8762  push     r13
+ 017A8764  push     r14
+ 017A8766  push     r15
+ 017A8768  lea      rbp, [rsp - 0x80]
+ 017A876D  sub      rsp, 0x180
+ 017A8774  movaps   xmmword ptr [rax - 0x38], xmm6
+ 017A8778  xorps    xmm0, xmm0
+ 017A877B  movaps   xmmword ptr [rax - 0x48], xmm7
+ 017A877F  mov      r12d, edx
+ 017A8782  movaps   xmmword ptr [rax - 0x58], xmm8
+ 017A8787  mov      rdi, rcx
+ 017A878A  movaps   xmmword ptr [rax - 0x68], xmm9
+ 017A878F  xor      edx, edx
+ 017A8791  movaps   xmmword ptr [rax - 0x78], xmm10
+ 017A8796  mov      ecx, 0x1126
+ 017A879B  movaps   xmmword ptr [rax - 0x88], xmm11
+ 017A87A3  movaps   xmm10, xmm2
+ 017A87A7  movaps   xmmword ptr [rax - 0x98], xmm12
+ 017A87AF  movaps   xmmword ptr [rax - 0xa8], xmm13
+ 017A87B7  movaps   xmmword ptr [rax - 0xb8], xmm14
+ 017A87BF  movaps   xmmword ptr [rax - 0xc8], xmm15
+ 017A87C7  xor      eax, eax
+ 017A87C9  mov      dword ptr [rbp - 0x40], eax
+ 017A87CC  movups   xmmword ptr [rbp - 0x70], xmm0
+ 017A87D0  movups   xmmword ptr [rbp - 0x60], xmm0
+ 017A87D4  movups   xmmword ptr [rbp - 0x50], xmm0
+ 017A87D8  call     0x1810dbba0
+ 017A87DD  xor      edx, edx
+ 017A87DF  test     al, al
+ 017A87E1  jne      0x1817a8ae7
+ 017A87E7  mov      rcx, rdi
+ 017A87EA  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A87EF  test     rax, rax
+ 017A87F2  je       0x1817a8b84
+ 017A87F8  inc      dword ptr [rax + 0x1c]
+ 017A87FB  xor      r13d, r13d
+ 017A87FE  mov      dword ptr [rax + 0x18], r13d
+ 017A8802  movd     xmm1, r12d
+ 017A8807  xorps    xmm0, xmm0
+ 017A880A  cvtdq2ps xmm1, xmm1
+ 017A880D  ucomiss  xmm0, xmm1
+ 017A8810  ja       0x1817a881b
+ 017A8812  xorps    xmm0, xmm0
+ 017A8815  sqrtss   xmm0, xmm1
+ 017A8819  jmp      0x1817a8823
+ 017A881B  movaps   xmm0, xmm1
+ 017A881E  call     0x1805dffc0
+ 017A8823  call     0x1805db890
+ 017A8828  movaps   xmm12, xmm0
+ 017A882C  mov      dword ptr [rsp + 0x40], r13d
+ 017A8831  xorps    xmm15, xmm15
+ 017A8835  movaps   xmm13, xmm10
+ 017A8839  comiss   xmm12, xmm15
+ 017A883D  mov      r14d, 1
+ 017A8843  divss    xmm13, xmm12
+ 017A8848  jbe      0x1817a8a81
+ 017A884E  mulss    xmm10, dword ptr [rip + 0x4ed71f1]
+ 017A8857  xorps    xmm11, xmm11
+ 017A885B  movss    xmm14, dword ptr [rip + 0x4ed78a0]
+ 017A8864  mov      esi, r13d
+ 017A8867  mulss    xmm11, xmm13
+ 017A886C  movaps   xmm6, xmm15
+ 017A8870  mulss    xmm6, xmm13
+ 017A8875  movaps   xmm7, xmm11
+ 017A8879  subss    xmm7, xmm10
+ 017A887E  subss    xmm6, xmm10
+ 017A8883  mov      rax, qword ptr [rip + 0x58b63d6]
+ 017A888A  mov      rcx, qword ptr [rax + 0x20]
+ 017A888E  movss    xmm1, dword ptr [rcx + 4]
+ 017A8893  movss    xmm0, dword ptr [rcx]
+ 017A8897  unpcklps xmm0, xmm1
+ 017A889A  movaps   xmm1, xmm7
+ 017A889D  unpcklps xmm1, xmm6
+ 017A88A0  movq     rdx, xmm0
+ 017A88A5  movq     rcx, xmm1
+ 017A88AA  call     0x1806c2bf0
+ 017A88AF  comiss   xmm0, xmm10
+ 017A88B3  jae      0x1817a8a38
+ 017A88B9  xor      edx, edx
+ 017A88BB  mov      rcx, rdi
+ 017A88BE  call     0x18068fd30
+ 017A88C3  mov      rbx, rax
+ 017A88C6  test     rax, rax
+ 017A88C9  je       0x1817a8b84
+ 017A88CF  xor      eax, eax
+ 017A88D1  mov      qword ptr [rsp + 0x48], rax
+ 017A88D6  mov      dword ptr [rsp + 0x50], eax
+ 017A88DA  mov      rax, qword ptr [rip + 0x5c2e607]
+ 017A88E1  test     rax, rax
+ 017A88E4  jne      0x1817a8902
+ 017A88E6  lea      rcx, [rip + 0x420d4f3] ; RDATA=UnityEngine.Transform::get_position_Injected(UnityEngine.Vector3&)
+ 017A88ED  call     0x180586a40
+ 017A88F2  test     rax, rax
+ 017A88F5  je       0x1817a8b6d
+ 017A88FB  mov      qword ptr [rip + 0x5c2e5e6], rax
+ 017A8902  lea      rdx, [rsp + 0x48]
+ 017A8907  mov      rcx, rbx
+ 017A890A  call     rax
+ 017A890C  mov      rcx, qword ptr [rip + 0x58b26dd]
+ 017A8913  mov      rax, qword ptr [rcx + 0x20]
+ 017A8917  movsd    xmm0, qword ptr [rax + 0x18]
+ 017A891C  mulss    xmm0, dword ptr [rip + 0x4ed74d8]
+ 017A8924  addss    xmm7, dword ptr [rsp + 0x48]
+ 017A892A  movss    xmm8, dword ptr [rax + 0x1c]
+ 017A8930  movss    xmm9, dword ptr [rsp + 0x50]
+ 017A8937  addss    xmm8, xmm8
+ 017A893C  addss    xmm9, xmm6
+ 017A8941  addss    xmm7, xmm0
+ 017A8945  movss    xmm0, dword ptr [rsp + 0x4c]
+ 017A894B  addss    xmm0, dword ptr [rip + 0x4ed6e8d]
+ 017A8953  addss    xmm8, xmm0
+ 017A8958  movss    xmm0, dword ptr [rax + 0x20]
+ 017A895D  addss    xmm0, xmm0
+ 017A8961  addss    xmm9, xmm0
+ 017A8966  movsd    xmm6, qword ptr [rax + 0x24]
+ 017A896B  mov      r15d, dword ptr [rax + 0x2c]
+ 017A896F  mov      eax, dword ptr [rip + 0x586477b]
+ 017A8975  test     eax, eax
+ 017A8977  jne      0x1817a899d
+ 017A8979  mov      rbx, qword ptr [rip + 0x5864768]
+ 017A8980  cmp      dword ptr [rbx + 0x5c], r13d
+ 017A8984  jne      0x1817a8994
+ 017A8986  mov      rcx, rbx
+ 017A8989  call     0x18051dbb0
+ 017A898E  cmp      dword ptr [rbx + 0x5c], r13d
+ 017A8992  je       0x1817a899d
+ 017A8994  mov      eax, r14d
+ 017A8997  xchg     dword ptr [rip + 0x5864753], eax
+ 017A899D  movaps   xmm0, xmm7
+ 017A89A0  mov      qword ptr [rsp + 0x30], r13
+ 017A89A5  unpcklps xmm0, xmm8
+ 017A89A9  lea      r8, [rbp - 0x70]
+ 017A89AD  mov      dword ptr [rsp + 0x28], r14d
+ 017A89B2  lea      rdx, [rsp + 0x60]
+ 017A89B7  movaps   xmm3, xmm14
+ 017A89BB  movsd    qword ptr [rsp + 0x70], xmm0
+ 017A89C1  lea      rcx, [rsp + 0x70]
+ 017A89C6  movss    dword ptr [rsp + 0x78], xmm9
+ 017A89CD  movsd    qword ptr [rsp + 0x60], xmm6
+ 017A89D3  mov      dword ptr [rsp + 0x68], r15d
+ 017A89D8  mov      dword ptr [rsp + 0x20], 0x2019
+ 017A89E0  call     0x18170a570
+ 017A89E5  test     al, al
+ 017A89E7  je       0x1817a8a1f
+ 017A89E9  xor      edx, edx
+ 017A89EB  mov      rcx, rdi
+ 017A89EE  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A89F3  test     rax, rax
+ 017A89F6  je       0x1817a8b84
+ 017A89FC  mov      ecx, dword ptr [rbp - 0x68]
+ 017A89FF  lea      rdx, [rbp - 0x80]
+ 017A8A03  movsd    xmm0, qword ptr [rbp - 0x70]
+ 017A8A08  mov      r8, qword ptr [rip + 0x5849b39]
+ 017A8A0F  mov      dword ptr [rbp - 0x78], ecx
+ 017A8A12  mov      rcx, rax
+ 017A8A15  movsd    qword ptr [rbp - 0x80], xmm0
+ 017A8A1A  call     0x180004430
+ 017A8A1F  xor      edx, edx
+ 017A8A21  mov      rcx, rdi
+ 017A8A24  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A8A29  test     rax, rax
+ 017A8A2C  je       0x1817a8b84
+ 017A8A32  cmp      dword ptr [rax + 0x18], r12d
+ 017A8A36  jge      0x1817a8a4b
+ 017A8A38  inc      esi
+ 017A8A3A  movd     xmm6, esi
+ 017A8A3E  cvtdq2ps xmm6, xmm6
+ 017A8A41  comiss   xmm12, xmm6
+ 017A8A45  ja       0x1817a8870
+ 017A8A4B  xor      edx, edx
+ 017A8A4D  mov      rcx, rdi
+ 017A8A50  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A8A55  test     rax, rax
+ 017A8A58  je       0x1817a8b84
+ 017A8A5E  cmp      dword ptr [rax + 0x18], r12d
+ 017A8A62  jge      0x1817a8a81
+ 017A8A64  mov      eax, dword ptr [rsp + 0x40]
+ 017A8A68  inc      eax
+ 017A8A6A  mov      dword ptr [rsp + 0x40], eax
+ 017A8A6E  movd     xmm11, eax
+ 017A8A73  cvtdq2ps xmm11, xmm11
+ 017A8A77  comiss   xmm12, xmm11
+ 017A8A7B  ja       0x1817a8864
+ 017A8A81  xor      edx, edx
+ 017A8A83  mov      rcx, rdi
+ 017A8A86  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A8A8B  test     rax, rax
+ 017A8A8E  je       0x1817a8b84
+ 017A8A94  mov      eax, dword ptr [rax + 0x18]
+ 017A8A97  lea      rdx, [rsp + 0x40]
+ 017A8A9C  mov      rcx, qword ptr [rip + 0x58b27a5]
+ 017A8AA3  mov      dword ptr [rsp + 0x40], eax
+ 017A8AA7  call     0x18056d9a0
+ 017A8AAC  mov      ecx, dword ptr [rip + 0x58a712e]
+ 017A8AB2  mov      rdi, rax
+ 017A8AB5  test     ecx, ecx
+ 017A8AB7  jne      0x1817a8adb
+ 017A8AB9  mov      rbx, qword ptr [rip + 0x58a7118]
+ 017A8AC0  cmp      dword ptr [rbx + 0x5c], r13d
+ 017A8AC4  jne      0x1817a8ad4
+ 017A8AC6  mov      rcx, rbx
+ 017A8AC9  call     0x18051dbb0
+ 017A8ACE  cmp      dword ptr [rbx + 0x5c], r13d
+ 017A8AD2  je       0x1817a8adb
+ 017A8AD4  xchg     dword ptr [rip + 0x58a7105], r14d
+ 017A8ADB  xor      edx, edx
+ 017A8ADD  mov      rcx, rdi
+ 017A8AE0  call     0x1843f05e0
+ 017A8AE5  jmp      0x1817a8b14
+ 017A8AE7  mov      ecx, 0x1126
+ 017A8AEC  call     0x1810dbb20
+ 017A8AF1  test     rax, rax
+ 017A8AF4  je       0x1817a8b84
+ 017A8AFA  xor      r13d, r13d
+ 017A8AFD  movaps   xmm3, xmm10
+ 017A8B01  mov      r8d, r12d
+ 017A8B04  mov      qword ptr [rsp + 0x20], r13
+ 017A8B09  mov      rdx, rdi
+ 017A8B0C  mov      rcx, rax
+ 017A8B0F  call     0x180fbfc00
+ 017A8B14  lea      r11, [rsp + 0x180]
+ 017A8B1C  mov      rbx, qword ptr [r11 + 0x30]
+ 017A8B20  mov      rsi, qword ptr [r11 + 0x38]
+ 017A8B24  mov      rdi, qword ptr [r11 + 0x40]
+ 017A8B28  movaps   xmm6, xmmword ptr [r11 - 0x10]
+ 017A8B2D  movaps   xmm7, xmmword ptr [r11 - 0x20]
+ 017A8B32  movaps   xmm8, xmmword ptr [r11 - 0x30]
+ 017A8B37  movaps   xmm9, xmmword ptr [r11 - 0x40]
+ 017A8B3C  movaps   xmm10, xmmword ptr [r11 - 0x50]
+ 017A8B41  movaps   xmm11, xmmword ptr [r11 - 0x60]
+ 017A8B46  movaps   xmm12, xmmword ptr [r11 - 0x70]
+ 017A8B4B  movaps   xmm13, xmmword ptr [r11 - 0x80]
+ 017A8B50  movaps   xmm14, xmmword ptr [r11 - 0x90]
+ 017A8B58  movaps   xmm15, xmmword ptr [r11 - 0xa0]
+ 017A8B60  mov      rsp, r11
+ 017A8B63  pop      r15
+ 017A8B65  pop      r14
+ 017A8B67  pop      r13
+ 017A8B69  pop      r12
+ 017A8B6B  pop      rbp
+ 017A8B6C  ret      
+ 017A8B6D  lea      rcx, [rip + 0x420d26c] ; RDATA=UnityEngine.Transform::get_position_Injected(UnityEngine.Vector3&)
+ 017A8B74  call     0x180586640
+ 017A8B79  mov      rcx, rax
+ 017A8B7C  xor      edx, edx
+ 017A8B7E  call     0x180584680
+ 017A8B83  int3     
+ 017A8B84  call     0x1804fa7d0
+ 017A8B89  int3     
+
+======================================================================================
+FUNCTION=0x17a8c10 LABEL=FoliageVoxel grow dispatcher
+ 017A8C10  push     rbx
+ 017A8C12  sub      rsp, 0x30
+ 017A8C16  mov      rbx, rcx
+ 017A8C19  xor      edx, edx
+ 017A8C1B  mov      ecx, 0x1129
+ 017A8C20  call     0x1810dbba0
+ 017A8C25  xor      edx, edx
+ 017A8C27  test     al, al
+ 017A8C29  jne      0x1817a8d52
+ 017A8C2F  mov      rcx, rbx
+ 017A8C32  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A8C37  test     rax, rax
+ 017A8C3A  je       0x1817a8d61
+ 017A8C40  xor      edx, edx
+ 017A8C42  cmp      dword ptr [rax + 0x18], edx
+ 017A8C45  jle      0x1817a8c6e
+ 017A8C47  mov      rcx, rbx
+ 017A8C4A  call     0x1817a8e70
+ 017A8C4F  xor      edx, edx
+ 017A8C51  mov      rcx, rbx
+ 017A8C54  cmp      dword ptr [rbx + 0x30], 1
+ 017A8C58  je       0x1817a8c64
+ 017A8C5A  add      rsp, 0x30
+ 017A8C5E  pop      rbx
+ 017A8C5F  jmp      0x1817a9120 ; CALL=FoliageVoxel GrowDensity
+ 017A8C64  add      rsp, 0x30
+ 017A8C68  pop      rbx
+ 017A8C69  jmp      0x1817a93a0 ; CALL=FoliageVoxel GrowDensity alternate
+ 017A8C6E  mov      ecx, 0x112a
+ 017A8C73  call     0x1810dbba0
+ 017A8C78  test     al, al
+ 017A8C7A  jne      0x1817a8d2e
+ 017A8C80  mov      r8, qword ptr [rbx]
+ 017A8C83  mov      edx, 8
+ 017A8C88  mov      rcx, rbx
+ 017A8C8B  mov      rax, qword ptr [r8 + 0xc0]
+ 017A8C92  mov      r8, qword ptr [r8 + 0xc8]
+ 017A8C99  call     rax
+ 017A8C9B  xor      edx, edx
+ 017A8C9D  mov      rcx, rbx
+ 017A8CA0  call     0x1817a9050
+ 017A8CA5  mov      rcx, qword ptr [rbx + 0x50]
+ 017A8CA9  test     rcx, rcx
+ 017A8CAC  je       0x1817a8d61
+ 017A8CB2  xor      r8d, r8d
+ 017A8CB5  cmp      dword ptr [rbx + 0x30], 1
+ 017A8CB9  je       0x1817a8ce1
+ 017A8CBB  mov      rdx, qword ptr [rip + 0x58498ae]
+ 017A8CC2  call     0x1822d34b0
+ 017A8CC7  test     al, al
+ 017A8CC9  je       0x1817a8d18
+ 017A8CCB  mov      rcx, qword ptr [rbx + 0x50]
+ 017A8CCF  test     rcx, rcx
+ 017A8CD2  je       0x1817a8d61
+ 017A8CD8  mov      rdx, qword ptr [rip + 0x5849891]
+ 017A8CDF  jmp      0x1817a8d01
+ 017A8CE1  mov      rdx, qword ptr [rip + 0x5849870]
+ 017A8CE8  call     0x1822d34b0
+ 017A8CED  test     al, al
+ 017A8CEF  je       0x1817a8d18
+ 017A8CF1  mov      rcx, qword ptr [rbx + 0x50]
+ 017A8CF5  test     rcx, rcx
+ 017A8CF8  je       0x1817a8d61
+ 017A8CFA  mov      rdx, qword ptr [rip + 0x5849857]
+ 017A8D01  xorps    xmm3, xmm3
+ 017A8D04  mov      qword ptr [rsp + 0x20], 0
+ 017A8D0D  mov      r8d, 1
+ 017A8D13  call     0x1822d45b0
+ 017A8D18  mov      rax, qword ptr [rbx + 0x50]
+ 017A8D1C  test     rax, rax
+ 017A8D1F  je       0x1817a8d61
+ 017A8D21  mov      dword ptr [rax + 0x30], 0
+ 017A8D28  add      rsp, 0x30
+ 017A8D2C  pop      rbx
+ 017A8D2D  ret      
+ 017A8D2E  xor      edx, edx
+ 017A8D30  mov      ecx, 0x112a
+ 017A8D35  call     0x1810dbb20
+ 017A8D3A  test     rax, rax
+ 017A8D3D  je       0x1817a8d61
+ 017A8D3F  xor      r8d, r8d
+ 017A8D42  mov      rdx, rbx
+ 017A8D45  mov      rcx, rax
+ 017A8D48  add      rsp, 0x30
+ 017A8D4C  pop      rbx
+ 017A8D4D  jmp      0x180f725e0
+ 017A8D52  mov      ecx, 0x1129
+ 017A8D57  call     0x1810dbb20
+ 017A8D5C  test     rax, rax
+ 017A8D5F  jne      0x1817a8d3f
+ 017A8D61  call     0x1804fa7d0
+ 017A8D66  int3     
+
+======================================================================================
+FUNCTION=0x17a9120 LABEL=FoliageVoxel GrowDensity
+ 017A9120  mov      qword ptr [rsp + 8], rbx
+ 017A9125  mov      qword ptr [rsp + 0x10], rbp
+ 017A912A  mov      qword ptr [rsp + 0x18], rsi
+ 017A912F  push     rdi
+ 017A9130  sub      rsp, 0x40
+ 017A9134  mov      rbx, rcx
+ 017A9137  movaps   xmmword ptr [rsp + 0x30], xmm6
+ 017A913C  mov      ecx, 0x112e
+ 017A9141  xor      edx, edx
+ 017A9143  call     0x1810dbba0
+ 017A9148  test     al, al
+ 017A914A  jne      0x1817a9354
+ 017A9150  mov      rdi, qword ptr [rbx + 0x50]
+ 017A9154  test     rdi, rdi
+ 017A9157  je       0x1817a938d
+ 017A915D  mov      rsi, qword ptr [rip + 0x584941c]
+ 017A9164  xor      edx, edx
+ 017A9166  mov      rcx, rdi
+ 017A9169  call     0x1822d6e70
+ 017A916E  mov      rcx, qword ptr [rdi + 0x148]
+ 017A9175  test     rcx, rcx
+ 017A9178  je       0x1817a938d
+ 017A917E  mov      rax, qword ptr [rip + 0x5800053]
+ 017A9185  mov      rdx, rsi
+ 017A9188  mov      r8, qword ptr [rax + 0x20]
+ 017A918C  mov      r8, qword ptr [r8 + 0x18]
+ 017A9190  mov      r8, qword ptr [r8 + 0x40]
+ 017A9194  call     0x1802d5b30
+ 017A9199  mov      ebp, 1
+ 017A919E  test     eax, eax
+ 017A91A0  js       0x1817a91e0
+ 017A91A2  mov      rcx, qword ptr [rbx + 0x50]
+ 017A91A6  cmp      dword ptr [rbx + 0x30], ebp
+ 017A91A9  jne      0x1817a91ba
+ 017A91AB  movss    xmm3, dword ptr [rbx + 0x5c]
+ 017A91B0  maxss    xmm3, dword ptr [rip + 0x4ed65dc]
+ 017A91B8  jmp      0x1817a91bf
+ 017A91BA  movss    xmm3, dword ptr [rbx + 0x38]
+ 017A91BF  test     rcx, rcx
+ 017A91C2  je       0x1817a938d
+ 017A91C8  mov      rdx, qword ptr [rip + 0x58493b1]
+ 017A91CF  mov      r8d, ebp
+ 017A91D2  mov      qword ptr [rsp + 0x20], 0
+ 017A91DB  call     0x1822d45b0
+ 017A91E0  mov      rdi, qword ptr [rbx + 0x50]
+ 017A91E4  test     rdi, rdi
+ 017A91E7  je       0x1817a938d
+ 017A91ED  mov      rsi, qword ptr [rip + 0x584937c]
+ 017A91F4  xor      edx, edx
+ 017A91F6  mov      rcx, rdi
+ 017A91F9  call     0x1822d6e70
+ 017A91FE  mov      rcx, qword ptr [rdi + 0x148]
+ 017A9205  test     rcx, rcx
+ 017A9208  je       0x1817a938d
+ 017A920E  mov      rax, qword ptr [rip + 0x57fffc3]
+ 017A9215  mov      rdx, rsi
+ 017A9218  mov      r8, qword ptr [rax + 0x20]
+ 017A921C  mov      r8, qword ptr [r8 + 0x18]
+ 017A9220  mov      r8, qword ptr [r8 + 0x40]
+ 017A9224  call     0x1802d5b30
+ 017A9229  test     eax, eax
+ 017A922B  js       0x1817a9270
+ 017A922D  mov      rdi, qword ptr [rbx + 0x50]
+ 017A9231  xor      edx, edx
+ 017A9233  mov      rcx, rbx
+ 017A9236  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A923B  test     rax, rax
+ 017A923E  je       0x1817a938d
+ 017A9244  test     rdi, rdi
+ 017A9247  je       0x1817a938d
+ 017A924D  movd     xmm3, dword ptr [rax + 0x18]
+ 017A9252  mov      r8d, ebp
+ 017A9255  mov      rdx, qword ptr [rip + 0x5849314]
+ 017A925C  mov      rcx, rdi
+ 017A925F  cvtdq2ps xmm3, xmm3
+ 017A9262  mov      qword ptr [rsp + 0x20], 0
+ 017A926B  call     0x1822d45b0
+ 017A9270  mov      rdi, qword ptr [rbx + 0x50]
+ 017A9274  test     rdi, rdi
+ 017A9277  je       0x1817a938d
+ 017A927D  mov      rsi, qword ptr [rip + 0x58492f4]
+ 017A9284  xor      edx, edx
+ 017A9286  mov      rcx, rdi
+ 017A9289  call     0x1822d6e70
+ 017A928E  mov      rcx, qword ptr [rdi + 0x148]
+ 017A9295  test     rcx, rcx
+ 017A9298  je       0x1817a938d
+ 017A929E  mov      rax, qword ptr [rip + 0x57fff33]
+ 017A92A5  mov      rdx, rsi
+ 017A92A8  mov      r8, qword ptr [rax + 0x20]
+ 017A92AC  mov      r8, qword ptr [r8 + 0x18]
+ 017A92B0  mov      r8, qword ptr [r8 + 0x40]
+ 017A92B4  call     0x1802d5b30
+ 017A92B9  test     eax, eax
+ 017A92BB  js       0x1817a9307
+ 017A92BD  mov      rdi, qword ptr [rbx + 0x50]
+ 017A92C1  cmp      dword ptr [rbx + 0x30], ebp
+ 017A92C4  jne      0x1817a92de
+ 017A92C6  movss    xmm0, dword ptr [rbx + 0x48]
+ 017A92CB  call     0x1806594e0
+ 017A92D0  cmp      eax, ebp
+ 017A92D2  cmovl    eax, ebp
+ 017A92D5  movd     xmm3, eax
+ 017A92D9  cvtdq2ps xmm3, xmm3
+ 017A92DC  jmp      0x1817a92e3
+ 017A92DE  movss    xmm3, dword ptr [rbx + 0x3c]
+ 017A92E3  test     rdi, rdi
+ 017A92E6  je       0x1817a938d
+ 017A92EC  mov      rdx, qword ptr [rip + 0x5849285]
+ 017A92F3  mov      r8d, ebp
+ 017A92F6  mov      rcx, rdi
+ 017A92F9  mov      qword ptr [rsp + 0x20], 0
+ 017A9302  call     0x1822d45b0
+ 017A9307  mov      rdi, qword ptr [rbx + 0x50]
+ 017A930B  cmp      dword ptr [rbx + 0x30], ebp
+ 017A930E  jne      0x1817a9328
+ 017A9310  movss    xmm0, dword ptr [rbx + 0x48]
+ 017A9315  call     0x1806594e0
+ 017A931A  cmp      eax, ebp
+ 017A931C  cmovl    eax, ebp
+ 017A931F  movd     xmm6, eax
+ 017A9323  cvtdq2ps xmm6, xmm6
+ 017A9326  jmp      0x1817a932d
+ 017A9328  movss    xmm6, dword ptr [rbx + 0x3c]
+ 017A932D  xor      edx, edx
+ 017A932F  mov      rcx, rbx
+ 017A9332  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A9337  test     rax, rax
+ 017A933A  je       0x1817a938d
+ 017A933C  test     rdi, rdi
+ 017A933F  je       0x1817a938d
+ 017A9341  movd     xmm0, dword ptr [rax + 0x18]
+ 017A9346  cvtdq2ps xmm0, xmm0
+ 017A9349  mulss    xmm0, xmm6
+ 017A934D  movss    dword ptr [rdi + 0x30], xmm0
+ 017A9352  jmp      0x1817a9373
+ 017A9354  xor      edx, edx
+ 017A9356  mov      ecx, 0x112e
+ 017A935B  call     0x1810dbb20
+ 017A9360  test     rax, rax
+ 017A9363  je       0x1817a938d
+ 017A9365  xor      r8d, r8d
+ 017A9368  mov      rdx, rbx
+ 017A936B  mov      rcx, rax
+ 017A936E  call     0x180f725e0
+ 017A9373  mov      rbx, qword ptr [rsp + 0x50]
+ 017A9378  mov      rbp, qword ptr [rsp + 0x58]
+ 017A937D  mov      rsi, qword ptr [rsp + 0x60]
+ 017A9382  movaps   xmm6, xmmword ptr [rsp + 0x30]
+ 017A9387  add      rsp, 0x40
+ 017A938B  pop      rdi
+ 017A938C  ret      
+ 017A938D  call     0x1804fa7d0
+ 017A9392  int3     
+
+======================================================================================
+FUNCTION=0x17a93a0 LABEL=FoliageVoxel GrowDensity alternate
+ 017A93A0  mov      qword ptr [rsp + 8], rbx
+ 017A93A5  mov      qword ptr [rsp + 0x10], rbp
+ 017A93AA  mov      qword ptr [rsp + 0x18], rsi
+ 017A93AF  push     rdi
+ 017A93B0  sub      rsp, 0x30
+ 017A93B4  mov      rbx, rcx
+ 017A93B7  xor      edx, edx
+ 017A93B9  mov      ecx, 0x112d
+ 017A93BE  call     0x1810dbba0
+ 017A93C3  test     al, al
+ 017A93C5  jne      0x1817a9526
+ 017A93CB  mov      rdi, qword ptr [rbx + 0x50]
+ 017A93CF  test     rdi, rdi
+ 017A93D2  je       0x1817a955a
+ 017A93D8  mov      rsi, qword ptr [rip + 0x5849141]
+ 017A93DF  xor      edx, edx
+ 017A93E1  mov      rcx, rdi
+ 017A93E4  call     0x1822d6e70
+ 017A93E9  mov      rcx, qword ptr [rdi + 0x148]
+ 017A93F0  test     rcx, rcx
+ 017A93F3  je       0x1817a955a
+ 017A93F9  mov      rax, qword ptr [rip + 0x57ffdd8]
+ 017A9400  mov      rdx, rsi
+ 017A9403  mov      r8, qword ptr [rax + 0x20]
+ 017A9407  mov      r8, qword ptr [r8 + 0x18]
+ 017A940B  mov      r8, qword ptr [r8 + 0x40]
+ 017A940F  call     0x1802d5b30
+ 017A9414  mov      ebp, 1
+ 017A9419  test     eax, eax
+ 017A941B  js       0x1817a945b
+ 017A941D  mov      rcx, qword ptr [rbx + 0x50]
+ 017A9421  cmp      dword ptr [rbx + 0x30], ebp
+ 017A9424  jne      0x1817a9435
+ 017A9426  movss    xmm3, dword ptr [rbx + 0x5c]
+ 017A942B  maxss    xmm3, dword ptr [rip + 0x4ed6361]
+ 017A9433  jmp      0x1817a943a
+ 017A9435  movss    xmm3, dword ptr [rbx + 0x38]
+ 017A943A  test     rcx, rcx
+ 017A943D  je       0x1817a955a
+ 017A9443  mov      rdx, qword ptr [rip + 0x58490d6]
+ 017A944A  mov      r8d, ebp
+ 017A944D  mov      qword ptr [rsp + 0x20], 0
+ 017A9456  call     0x1822d45b0
+ 017A945B  mov      rdi, qword ptr [rbx + 0x50]
+ 017A945F  test     rdi, rdi
+ 017A9462  je       0x1817a955a
+ 017A9468  mov      rsi, qword ptr [rip + 0x58490e9]
+ 017A946F  xor      edx, edx
+ 017A9471  mov      rcx, rdi
+ 017A9474  call     0x1822d6e70
+ 017A9479  mov      rcx, qword ptr [rdi + 0x148]
+ 017A9480  test     rcx, rcx
+ 017A9483  je       0x1817a955a
+ 017A9489  mov      rax, qword ptr [rip + 0x57ffd48]
+ 017A9490  mov      rdx, rsi
+ 017A9493  mov      r8, qword ptr [rax + 0x20]
+ 017A9497  mov      r8, qword ptr [r8 + 0x18]
+ 017A949B  mov      r8, qword ptr [r8 + 0x40]
+ 017A949F  call     0x1802d5b30
+ 017A94A4  test     eax, eax
+ 017A94A6  js       0x1817a94eb
+ 017A94A8  mov      rdi, qword ptr [rbx + 0x50]
+ 017A94AC  xor      edx, edx
+ 017A94AE  mov      rcx, rbx
+ 017A94B1  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A94B6  test     rax, rax
+ 017A94B9  je       0x1817a955a
+ 017A94BF  test     rdi, rdi
+ 017A94C2  je       0x1817a955a
+ 017A94C8  movd     xmm3, dword ptr [rax + 0x18]
+ 017A94CD  mov      r8d, ebp
+ 017A94D0  mov      rdx, qword ptr [rip + 0x5849081]
+ 017A94D7  mov      rcx, rdi
+ 017A94DA  cvtdq2ps xmm3, xmm3
+ 017A94DD  mov      qword ptr [rsp + 0x20], 0
+ 017A94E6  call     0x1822d45b0
+ 017A94EB  movss    xmm0, dword ptr [rbx + 0x48]
+ 017A94F0  mov      rsi, qword ptr [rbx + 0x50]
+ 017A94F4  call     0x1806594e0
+ 017A94F9  cmp      eax, ebp
+ 017A94FB  mov      edi, eax
+ 017A94FD  cmovl    edi, ebp
+ 017A9500  xor      edx, edx
+ 017A9502  mov      rcx, rbx
+ 017A9505  call     0x1817a7da0 ; CALL=FoliageVoxel count helper
+ 017A950A  test     rax, rax
+ 017A950D  je       0x1817a955a
+ 017A950F  test     rsi, rsi
+ 017A9512  je       0x1817a955a
+ 017A9514  imul     edi, dword ptr [rax + 0x18]
+ 017A9518  movd     xmm0, edi
+ 017A951C  cvtdq2ps xmm0, xmm0
+ 017A951F  movss    dword ptr [rsi + 0x30], xmm0
+ 017A9524  jmp      0x1817a9545
+ 017A9526  xor      edx, edx
+ 017A9528  mov      ecx, 0x112d
+ 017A952D  call     0x1810dbb20
+ 017A9532  test     rax, rax
+ 017A9535  je       0x1817a955a
+ 017A9537  xor      r8d, r8d
+ 017A953A  mov      rdx, rbx
+ 017A953D  mov      rcx, rax
+ 017A9540  call     0x180f725e0
+ 017A9545  mov      rbx, qword ptr [rsp + 0x40]
+ 017A954A  mov      rbp, qword ptr [rsp + 0x48]
+ 017A954F  mov      rsi, qword ptr [rsp + 0x50]
+ 017A9554  add      rsp, 0x30
+ 017A9558  pop      rdi
+ 017A9559  ret      
+ 017A955A  call     0x1804fa7d0
+ 017A955F  int3     
+
+======================================================================================
+FUNCTION=0x17b6a87 LABEL=Direct caller of key Foliage method
+ 017B6A87  mov      eax, 1
+ 017B6A8C  xchg     dword ptr [rip + 0x583b636], eax
+ 017B6A92  mov      rax, qword ptr [rip + 0x583b627]
+ 017B6A99  mov      rdx, qword ptr [rax + 0x20]
+ 017B6A9D  test     rsi, rsi
+ 017B6AA0  je       0x1817b6b26
+ 017B6AA6  mov      r8, qword ptr [rbx + 0x20]
+ 017B6AAA  xor      r9d, r9d
+ 017B6AAD  mov      edx, dword ptr [rdx]
+ 017B6AAF  mov      rcx, rsi
+ 017B6AB2  call     0x1822d7750
+ 017B6AB7  xor      r9d, r9d
+ 017B6ABA  xorps    xmm2, xmm2
+ 017B6ABD  xor      edx, edx
+ 017B6ABF  mov      rcx, rbx
+ 017B6AC2  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6AC7  xor      r9d, r9d
+ 017B6ACA  xorps    xmm2, xmm2
+ 017B6ACD  mov      edx, 1
+ 017B6AD2  mov      rcx, rbx
+ 017B6AD5  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6ADA  xor      r9d, r9d
+ 017B6ADD  xorps    xmm2, xmm2
+ 017B6AE0  mov      edx, 2
+ 017B6AE5  mov      rcx, rbx
+ 017B6AE8  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6AED  mov      byte ptr [rbx + 0x28], 1
+ 017B6AF1  mov      rbx, qword ptr [rsp + 0x38]
+ 017B6AF6  add      rsp, 0x20
+ 017B6AFA  pop      rsi
+ 017B6AFB  ret      
+ 017B6AFC  xor      edx, edx
+ 017B6AFE  mov      ecx, 0x1194
+ 017B6B03  call     0x1810dbb20
+ 017B6B08  test     rax, rax
+ 017B6B0B  je       0x1817b6b26
+ 017B6B0D  xor      r8d, r8d
+ 017B6B10  mov      rdx, rbx
+ 017B6B13  mov      rcx, rax
+ 017B6B16  call     0x180f725e0
+ 017B6B1B  mov      rbx, qword ptr [rsp + 0x38]
+ 017B6B20  add      rsp, 0x20
+ 017B6B24  pop      rsi
+ 017B6B25  ret      
+ 017B6B26  call     0x1804fa7d0
+ 017B6B2B  int3     
+
+======================================================================================
+FUNCTION=0x17b6d7e LABEL=Foliage property configuration caller
+ 017B6D7E  movaps   xmmword ptr [rsp + 0x60], xmm6
+ 017B6D83  mov      rcx, rbp
+ 017B6D86  movd     xmm3, edi
+ 017B6D8A  movaps   xmmword ptr [rsp + 0x50], xmm7
+ 017B6D8F  cvtdq2ps xmm3, xmm3
+ 017B6D92  mov      qword ptr [rsp + 0x20], 0
+ 017B6D9B  movaps   xmmword ptr [rsp + 0x40], xmm8
+ 017B6DA1  call     0x1822d45b0
+ 017B6DA6  movups   xmm0, xmmword ptr [rbx + 0x38]
+ 017B6DAA  xor      r8d, r8d
+ 017B6DAD  lea      rdx, [rsp + 0x30]
+ 017B6DB2  mov      rcx, rbx
+ 017B6DB5  movaps   xmmword ptr [rsp + 0x30], xmm0
+ 017B6DBA  call     0x1817b67d0
+ 017B6DBF  movaps   xmm8, xmm0
+ 017B6DC3  lea      rdx, [rsp + 0x30]
+ 017B6DC8  movd     xmm0, edi
+ 017B6DCC  xor      r8d, r8d
+ 017B6DCF  cvtdq2ps xmm0, xmm0
+ 017B6DD2  mov      rcx, rbx
+ 017B6DD5  mulss    xmm8, xmm0
+ 017B6DDA  movups   xmm0, xmmword ptr [rbx + 0x48]
+ 017B6DDE  movaps   xmmword ptr [rsp + 0x30], xmm0
+ 017B6DE3  call     0x1817b67d0
+ 017B6DE8  movaps   xmm7, xmm0
+ 017B6DEB  lea      rdx, [rsp + 0x30]
+ 017B6DF0  movd     xmm0, edi
+ 017B6DF4  xor      r8d, r8d
+ 017B6DF7  cvtdq2ps xmm0, xmm0
+ 017B6DFA  mov      rcx, rbx
+ 017B6DFD  mulss    xmm7, xmm0
+ 017B6E01  movups   xmm0, xmmword ptr [rbx + 0x58]
+ 017B6E05  movaps   xmmword ptr [rsp + 0x30], xmm0
+ 017B6E0A  call     0x1817b67d0
+ 017B6E0F  movaps   xmm6, xmm0
+ 017B6E12  xor      r9d, r9d
+ 017B6E15  movd     xmm0, edi
+ 017B6E19  movaps   xmm2, xmm8
+ 017B6E1D  cvtdq2ps xmm0, xmm0
+ 017B6E20  xor      edx, edx
+ 017B6E22  mov      rcx, rbx
+ 017B6E25  mulss    xmm6, xmm0
+ 017B6E29  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6E2E  xor      r9d, r9d
+ 017B6E31  movaps   xmm2, xmm7
+ 017B6E34  mov      edx, 1
+ 017B6E39  mov      rcx, rbx
+ 017B6E3C  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6E41  xor      r9d, r9d
+ 017B6E44  movaps   xmm2, xmm6
+ 017B6E47  mov      edx, 2
+ 017B6E4C  mov      rcx, rbx
+ 017B6E4F  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B6E54  cmp      byte ptr [rbx + 0x70], 0
+ 017B6E58  movaps   xmm8, xmmword ptr [rsp + 0x40]
+ 017B6E5E  movaps   xmm7, xmmword ptr [rsp + 0x50]
+ 017B6E63  movaps   xmm6, xmmword ptr [rsp + 0x60]
+ 017B6E68  je       0x1817b6eb1
+
+======================================================================================
+FUNCTION=0x17b72b6 LABEL=Direct caller of key Foliage method
+ 017B72B6  mov      eax, 1
+ 017B72BB  xchg     dword ptr [rip + 0x583ae07], eax
+ 017B72C1  mov      rcx, qword ptr [rip + 0x583adf8]
+ 017B72C8  mov      rax, qword ptr [rcx + 0x20]
+ 017B72CC  mov      rdx, qword ptr [rax + 8]
+ 017B72D0  jmp      0x1817b72e1
+ 017B72D2  mov      rax, qword ptr [rip + 0x583ade7]
+ 017B72D9  mov      rdx, qword ptr [rax + 0x20]
+ 017B72DD  mov      rdx, qword ptr [rdx + 8]
+ 017B72E1  xorps    xmm3, xmm3
+ 017B72E4  mov      qword ptr [rsp + 0x20], 0
+ 017B72ED  mov      r8d, 1
+ 017B72F3  mov      rcx, rsi
+ 017B72F6  call     0x1822d45b0
+ 017B72FB  xor      r9d, r9d
+ 017B72FE  xorps    xmm2, xmm2
+ 017B7301  xor      edx, edx
+ 017B7303  mov      rcx, rbx
+ 017B7306  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B730B  xor      r9d, r9d
+ 017B730E  xorps    xmm2, xmm2
+ 017B7311  mov      edx, 1
+ 017B7316  mov      rcx, rbx
+ 017B7319  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B731E  xor      r9d, r9d
+ 017B7321  xorps    xmm2, xmm2
+ 017B7324  mov      edx, 2
+ 017B7329  mov      rcx, rbx
+ 017B732C  call     0x1817b7470 ; CALL=Foliage vector property setter
+ 017B7331  mov      rbx, qword ptr [rbx + 0x30]
+ 017B7335  mov      rsi, qword ptr [rsp + 0x40]
+ 017B733A  test     rbx, rbx
+ 017B733D  je       0x1817b739f
+
+======================================================================================
+FUNCTION=0x17b7470 LABEL=Foliage vector property setter
+ 017B7470  mov      qword ptr [rsp + 8], rbx
+ 017B7475  mov      qword ptr [rsp + 0x10], rsi
+ 017B747A  push     rdi
+ 017B747B  sub      rsp, 0x40
+ 017B747F  mov      ebx, edx
+ 017B7481  movaps   xmmword ptr [rsp + 0x30], xmm6
+ 017B7486  mov      rdi, rcx
+ 017B7489  xor      edx, edx
+ 017B748B  mov      ecx, 0x1192
+ 017B7490  movaps   xmm6, xmm2
+ 017B7493  call     0x1810dbba0
+ 017B7498  test     al, al
+ 017B749A  jne      0x1817b74d5
+ 017B749C  mov      rsi, qword ptr [rdi + 0x30]
+ 017B74A0  movaps   xmm0, xmm6
+ 017B74A3  call     0x18065e500
+ 017B74A8  test     rsi, rsi
+ 017B74AB  je       0x1817b7515
+ 017B74AD  xor      r9d, r9d
+ 017B74B0  mov      r8d, eax
+ 017B74B3  mov      edx, ebx
+ 017B74B5  mov      rcx, rsi
+ 017B74B8  call     0x1822d8810
+ 017B74BD  mov      rcx, qword ptr [rdi + 0x30]
+ 017B74C1  test     rcx, rcx
+ 017B74C4  je       0x1817b7515
+ 017B74C6  xor      r9d, r9d
+ 017B74C9  movaps   xmm2, xmm6
+ 017B74CC  mov      edx, ebx
+ 017B74CE  call     0x1822d85f0
+ 017B74D3  jmp      0x1817b7500
+ 017B74D5  xor      edx, edx
+ 017B74D7  mov      ecx, 0x1192
+ 017B74DC  call     0x1810dbb20
+ 017B74E1  test     rax, rax
+ 017B74E4  je       0x1817b7515
+ 017B74E6  movaps   xmm3, xmm6
+ 017B74E9  mov      qword ptr [rsp + 0x20], 0
+ 017B74F2  mov      r8d, ebx
+ 017B74F5  mov      rdx, rdi
+ 017B74F8  mov      rcx, rax
+ 017B74FB  call     0x180fbfc00
+ 017B7500  mov      rbx, qword ptr [rsp + 0x50]
+ 017B7505  mov      rsi, qword ptr [rsp + 0x58]
+ 017B750A  movaps   xmm6, xmmword ptr [rsp + 0x30]
+ 017B750F  add      rsp, 0x40
+ 017B7513  pop      rdi
+ 017B7514  ret      
+ 017B7515  call     0x1804fa7d0
+ 017B751A  int3     
+
+======================================================================================
+FUNCTION=0x17b78b7 LABEL=Foliage state caller
+ 017B78B7  mov      eax, 1
+ 017B78BC  xchg     dword ptr [rip + 0x5898ade], eax
+ 017B78C2  mov      rax, qword ptr [rip + 0x5c1b7cf]
+ 017B78C9  test     rax, rax
+ 017B78CC  jne      0x1817b78e6
+ 017B78CE  lea      rcx, [rip + 0x41db233] ; RDATA=UnityEngine.Application::get_isPlaying()
+ 017B78D5  call     0x180586a40
+ 017B78DA  test     rax, rax
+ 017B78DD  je       0x1817b792f
+ 017B78DF  mov      qword ptr [rip + 0x5c1b7b2], rax
+ 017B78E6  call     rax
+ 017B78E8  test     al, al
+ 017B78EA  je       0x1817b7929
+ 017B78EC  xor      edx, edx
+ 017B78EE  mov      rcx, rdi
+ 017B78F1  call     0x1817b9690
+ 017B78F6  xor      edx, edx
+ 017B78F8  mov      rcx, rdi
+ 017B78FB  add      rsp, 0x20
+ 017B78FF  pop      rdi
+ 017B7900  jmp      0x1817b83d0 ; CALL=Foliage state update continuation
+ 017B7905  xor      edx, edx
+ 017B7907  mov      ecx, 0x11a7
+ 017B790C  call     0x1810dbb20
+ 017B7911  test     rax, rax
+ 017B7914  je       0x1817b7946
+ 017B7916  xor      r8d, r8d
+ 017B7919  mov      rdx, rdi
+ 017B791C  mov      rcx, rax
+ 017B791F  add      rsp, 0x20
+ 017B7923  pop      rdi
+ 017B7924  jmp      0x180f725e0
+ 017B7929  add      rsp, 0x20
+ 017B792D  pop      rdi
+ 017B792E  ret      
+ 017B792F  lea      rcx, [rip + 0x41db1d2] ; RDATA=UnityEngine.Application::get_isPlaying()
+ 017B7936  call     0x180586640
+ 017B793B  mov      rcx, rax
+ 017B793E  xor      edx, edx
+ 017B7940  call     0x180584680
+ 017B7945  int3     
+ 017B7946  call     0x1804fa7d0
+ 017B794B  int3     
+
+======================================================================================
+FUNCTION=0x17b7c44 LABEL=Foliage helper caller
+ 017B7C44  mov      qword ptr [rsp + 0x68], rbp
+ 017B7C49  xor      r8d, r8d
+ 017B7C4C  lea      rcx, [rsp + 0x30]
+ 017B7C51  mov      rdx, rdi
+ 017B7C54  call     0x1817b7f30 ; CALL=Foliage value helper
+ 017B7C59  movsd    xmm0, qword ptr [rax]
+ 017B7C5D  mov      ebp, dword ptr [rax + 8]
+ 017B7C60  mov      eax, dword ptr [rip + 0x583a3fa]
+ 017B7C66  movsd    qword ptr [rsp + 0x78], xmm0
+ 017B7C6C  test     eax, eax
+ 017B7C6E  jne      0x1817b7ca5
+
+======================================================================================
+FUNCTION=0x17b7c9a LABEL=Foliage helper caller
+ 017B7C9A  mov      eax, 1
+ 017B7C9F  xchg     dword ptr [rip + 0x583a3bb], eax
+ 017B7CA5  mov      eax, dword ptr [rsi + 8]
+ 017B7CA8  lea      r8, [rsp + 0x20]
+ 017B7CAD  movsd    qword ptr [rsp + 0x20], xmm0
+ 017B7CB3  lea      rdx, [rsp + 0x30]
+ 017B7CB8  movsd    xmm0, qword ptr [rsi]
+ 017B7CBC  lea      rcx, [rsp + 0x40]
+ 017B7CC1  xor      r9d, r9d
+ 017B7CC4  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B7CCA  mov      dword ptr [rsp + 0x28], ebp
+ 017B7CCE  mov      dword ptr [rsp + 0x38], eax
+ 017B7CD2  call     0x1817b9a40 ; CALL=Foliage value conversion/helper
+ 017B7CD7  mov      rbp, qword ptr [rsp + 0x68]
+ 017B7CDC  movsd    xmm0, qword ptr [rax]
+ 017B7CE0  mov      ecx, dword ptr [rax + 8]
+ 017B7CE3  movsd    qword ptr [rdi + 0x60], xmm0
+ 017B7CE8  mov      dword ptr [rdi + 0x68], ecx
+ 017B7CEB  mov      byte ptr [rdi + 0x6c], 1
+ 017B7CEF  mov      rsi, qword ptr [rsp + 0x70]
+ 017B7CF4  add      rsp, 0x50
+ 017B7CF8  pop      rdi
+ 017B7CF9  ret      
+
+======================================================================================
+FUNCTION=0x17b7f30 LABEL=Foliage value helper
+ 017B7F30  mov      qword ptr [rsp + 8], rbx
+ 017B7F35  push     rdi
+ 017B7F36  sub      rsp, 0x30
+ 017B7F3A  mov      rdi, rdx
+ 017B7F3D  mov      rbx, rcx
+ 017B7F40  xor      edx, edx
+ 017B7F42  mov      ecx, 0x11a3
+ 017B7F47  call     0x1810dbba0
+ 017B7F4C  test     al, al
+ 017B7F4E  jne      0x1817b7f9f
+ 017B7F50  cmp      byte ptr [rdi + 0x6c], al
+ 017B7F53  je       0x1817b7f5f
+ 017B7F55  movsd    xmm0, qword ptr [rdi + 0x60]
+ 017B7F5A  mov      eax, dword ptr [rdi + 0x68]
+ 017B7F5D  jmp      0x1817b7fca
+ 017B7F5F  mov      rax, qword ptr [rip + 0x5c1e19a]
+ 017B7F66  test     rax, rax
+ 017B7F69  jne      0x1817b7f83
+ 017B7F6B  lea      rcx, [rip + 0x41f60f6] ; RDATA=UnityEngine.Component::get_transform()
+ 017B7F72  call     0x180586a40
+ 017B7F77  test     rax, rax
+ 017B7F7A  je       0x1817b7fdf
+ 017B7F7C  mov      qword ptr [rip + 0x5c1e17d], rax
+ 017B7F83  mov      rcx, rdi
+ 017B7F86  call     rax
+ 017B7F88  test     rax, rax
+ 017B7F8B  je       0x1817b7ff6
+ 017B7F8D  xor      r8d, r8d
+ 017B7F90  lea      rcx, [rsp + 0x20]
+ 017B7F95  mov      rdx, rax
+ 017B7F98  call     0x1844650f0
+ 017B7F9D  jmp      0x1817b7fc3
+ 017B7F9F  xor      edx, edx
+ 017B7FA1  mov      ecx, 0x11a3
+ 017B7FA6  call     0x1810dbb20
+ 017B7FAB  test     rax, rax
+ 017B7FAE  je       0x1817b7ff6
+ 017B7FB0  xor      r9d, r9d
+ 017B7FB3  lea      rcx, [rsp + 0x20]
+ 017B7FB8  mov      r8, rdi
+ 017B7FBB  mov      rdx, rax
+ 017B7FBE  call     0x180f8e2a0
+ 017B7FC3  movsd    xmm0, qword ptr [rax]
+ 017B7FC7  mov      eax, dword ptr [rax + 8]
+ 017B7FCA  movsd    qword ptr [rbx], xmm0
+ 017B7FCE  mov      dword ptr [rbx + 8], eax
+ 017B7FD1  mov      rax, rbx
+ 017B7FD4  mov      rbx, qword ptr [rsp + 0x40]
+ 017B7FD9  add      rsp, 0x30
+ 017B7FDD  pop      rdi
+ 017B7FDE  ret      
+ 017B7FDF  lea      rcx, [rip + 0x41f6082] ; RDATA=UnityEngine.Component::get_transform()
+ 017B7FE6  call     0x180586640
+ 017B7FEB  mov      rcx, rax
+ 017B7FEE  xor      edx, edx
+ 017B7FF0  call     0x180584680
+ 017B7FF5  int3     
+ 017B7FF6  call     0x1804fa7d0
+ 017B7FFB  int3     
+
+======================================================================================
+FUNCTION=0x17b8000 LABEL=Foliage state coordinator
+ 017B8000  mov      qword ptr [rsp + 0x10], rbx
+ 017B8005  push     rdi
+ 017B8006  sub      rsp, 0xa0
+ 017B800D  mov      rbx, rcx
+ 017B8010  xor      edx, edx
+ 017B8012  mov      ecx, 0x119d
+ 017B8017  call     0x1810dbba0
+ 017B801C  test     al, al
+ 017B801E  jne      0x1817b831a
+ 017B8024  mov      rax, qword ptr [rip + 0x5c1e0cd]
+ 017B802B  test     rax, rax
+ 017B802E  jne      0x1817b804c
+ 017B8030  lea      rcx, [rip + 0x41f6001] ; RDATA=UnityEngine.Behaviour::get_isActiveAndEnabled()
+ 017B8037  call     0x180586a40
+ 017B803C  test     rax, rax
+ 017B803F  je       0x1817b834a
+ 017B8045  mov      qword ptr [rip + 0x5c1e0ac], rax
+ 017B804C  mov      rcx, rbx
+ 017B804F  call     rax
+ 017B8051  test     al, al
+ 017B8053  je       0x1817b8339
+ 017B8059  xor      edx, edx
+ 017B805B  mov      rcx, rbx
+ 017B805E  call     0x1817b89a0
+ 017B8063  test     al, al
+ 017B8065  je       0x1817b8339
+ 017B806B  cmp      byte ptr [rbx + 0xac], 0
+ 017B8072  jne      0x1817b807d
+ 017B8074  cmp      byte ptr [rbx + 0xad], 0
+ 017B807B  je       0x1817b8087
+ 017B807D  xor      edx, edx
+ 017B807F  mov      rcx, rbx
+ 017B8082  call     0x1817b8650 ; CALL=Foliage state reset/update
+ 017B8087  xor      edx, edx
+ 017B8089  mov      rcx, rbx
+ 017B808C  call     0x1817b99e0
+ 017B8091  mov      eax, dword ptr [rip + 0x5839fe1]
+ 017B8097  test     eax, eax
+ 017B8099  jne      0x1817b80c0
+ 017B809B  mov      rdi, qword ptr [rip + 0x5839fce]
+ 017B80A2  cmp      dword ptr [rdi + 0x5c], eax
+ 017B80A5  jne      0x1817b80b5
+ 017B80A7  mov      rcx, rdi
+ 017B80AA  call     0x18051dbb0
+ 017B80AF  cmp      dword ptr [rdi + 0x5c], 0
+ 017B80B3  je       0x1817b80c0
+ 017B80B5  mov      eax, 1
+ 017B80BA  xchg     dword ptr [rip + 0x5839fb8], eax
+ 017B80C0  mov      eax, dword ptr [rip + 0x5839fb2]
+ 017B80C6  test     eax, eax
+ 017B80C8  jne      0x1817b80ef
+ 017B80CA  mov      rdi, qword ptr [rip + 0x5839f9f]
+ 017B80D1  cmp      dword ptr [rdi + 0x5c], eax
+ 017B80D4  jne      0x1817b80e4
+ 017B80D6  mov      rcx, rdi
+ 017B80D9  call     0x18051dbb0
+ 017B80DE  cmp      dword ptr [rdi + 0x5c], 0
+ 017B80E2  je       0x1817b80ef
+ 017B80E4  mov      eax, 1
+ 017B80E9  xchg     dword ptr [rip + 0x5839f89], eax
+ 017B80EF  mov      rax, qword ptr [rip + 0x5839f7a]
+ 017B80F6  mov      rcx, qword ptr [rax + 0x20]
+ 017B80FA  mov      rax, qword ptr [rcx + 8]
+ 017B80FE  test     rax, rax
+ 017B8101  je       0x1817b8361
+
+======================================================================================
+FUNCTION=0x17b8107 LABEL=Foliage state configuration updater
+ 017B8107  mov      qword ptr [rsp + 0xb0], rsi
+ 017B810F  movaps   xmmword ptr [rsp + 0x90], xmm6
+ 017B8117  movups   xmm6, xmmword ptr [rax + 0x470]
+ 017B811E  movaps   xmmword ptr [rsp + 0x80], xmm7
+ 017B8126  movaps   xmmword ptr [rsp + 0x70], xmm8
+ 017B812C  movaps   xmm7, xmm6
+ 017B812F  movaps   xmm8, xmm6
+ 017B8133  shufps   xmm7, xmm6, 0x55
+ 017B8137  shufps   xmm8, xmm6, 0xaa
+ 017B813C  movaps   xmmword ptr [rsp + 0x60], xmm9
+ 017B8142  mov      rax, qword ptr [rip + 0x58a2ea7]
+ 017B8149  mov      rcx, qword ptr [rax + 0x20]
+ 017B814D  mov      eax, dword ptr [rip + 0x5839f0d]
+ 017B8153  movsd    xmm9, qword ptr [rcx + 0x3c]
+ 017B8159  mov      esi, dword ptr [rcx + 0x44]
+ 017B815C  test     eax, eax
+ 017B815E  jne      0x1817b8185
+ 017B8160  mov      rdi, qword ptr [rip + 0x5839ef1]
+ 017B8167  cmp      dword ptr [rdi + 0x5c], eax
+ 017B816A  jne      0x1817b817a
+ 017B816C  mov      rcx, rdi
+ 017B816F  call     0x18051dbb0
+ 017B8174  cmp      dword ptr [rdi + 0x5c], 0
+ 017B8178  je       0x1817b8185
+ 017B817A  mov      eax, 1
+ 017B817F  xchg     dword ptr [rip + 0x5839edb], eax
+ 017B8185  movaps   xmm0, xmm6
+ 017B8188  movss    dword ptr [rsp + 0x48], xmm8
+ 017B818F  unpcklps xmm0, xmm7
+ 017B8192  lea      r8, [rsp + 0x30]
+ 017B8197  xor      r9d, r9d
+ 017B819A  movsd    qword ptr [rsp + 0x40], xmm0
+ 017B81A0  lea      rdx, [rsp + 0x40]
+ 017B81A5  movsd    qword ptr [rsp + 0x30], xmm9
+ 017B81AC  lea      rcx, [rsp + 0x50]
+ 017B81B1  mov      dword ptr [rsp + 0x38], esi
+ 017B81B5  call     0x1817b9a40 ; CALL=Foliage value conversion/helper
+ 017B81BA  xor      r8d, r8d
+ 017B81BD  mov      rdx, rbx
+ 017B81C0  mov      ecx, dword ptr [rax + 8]
+ 017B81C3  movsd    xmm0, qword ptr [rax]
+ 017B81C7  movsd    qword ptr [rbx + 0x48], xmm0
+ 017B81CC  mov      dword ptr [rbx + 0x50], ecx
+ 017B81CF  lea      rcx, [rsp + 0x50]
+ 017B81D4  call     0x1817b7f30 ; CALL=Foliage value helper
+ 017B81D9  movsd    xmm0, qword ptr [rbx + 0x48]
+ 017B81DE  lea      r8, [rsp + 0x40]
+ 017B81E3  mov      ecx, dword ptr [rbx + 0x50]
+ 017B81E6  lea      rdx, [rsp + 0x30]
+ 017B81EB  movsd    qword ptr [rsp + 0x40], xmm0
+ 017B81F1  xor      r9d, r9d
+ 017B81F4  movsd    xmm0, qword ptr [rax]
+ 017B81F8  mov      eax, dword ptr [rax + 8]
+ 017B81FB  mov      dword ptr [rsp + 0x48], ecx
+ 017B81FF  lea      rcx, [rsp + 0x50]
+ 017B8204  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B820A  mov      dword ptr [rsp + 0x38], eax
+ 017B820E  call     0x1817b9a40 ; CALL=Foliage value conversion/helper
+ 017B8213  movsd    xmm2, qword ptr [rax]
+ 017B8217  mov      ecx, dword ptr [rax + 8]
+ 017B821A  movsd    qword ptr [rbx + 0x54], xmm2
+ 017B821F  mov      dword ptr [rbx + 0x5c], ecx
+ 017B8222  xorps    xmm0, xmm0
+ 017B8225  xorps    xmm1, xmm1
+ 017B8228  maxss    xmm0, dword ptr [rbx + 0x20]
+ 017B822D  movss    dword ptr [rbx + 0x70], xmm0
+ 017B8232  xorps    xmm0, xmm0
+ 017B8235  maxss    xmm0, dword ptr [rbx + 0x28]
+ 017B823A  movss    dword ptr [rbx + 0x74], xmm0
+ 017B823F  xorps    xmm0, xmm0
+ 017B8242  maxss    xmm0, dword ptr [rbx + 0x2c]
+ 017B8247  movss    dword ptr [rbx + 0x78], xmm0
+ 017B824C  maxss    xmm1, dword ptr [rbx + 0x30]
+ 017B8251  movsd    qword ptr [rbx + 0x3c], xmm2
+ 017B8256  xor      edi, edi
+ 017B8258  mov      dword ptr [rbx + 0x44], ecx
+ 017B825B  mov      dword ptr [rbx + 0x38], edi
+ 017B825E  movss    dword ptr [rbx + 0x7c], xmm1
+ 017B8263  mov      rax, qword ptr [rip + 0x58a69f6]
+ 017B826A  mov      rcx, qword ptr [rax + 0x20]
+ 017B826E  movss    xmm0, dword ptr [rcx]
+ 017B8272  movss    xmm1, dword ptr [rcx + 4]
+ 017B8277  xor      ecx, ecx
+ 017B8279  movss    dword ptr [rbx + 0x88], xmm0
+ 017B8281  movss    dword ptr [rbx + 0x8c], xmm1
+ 017B8289  mov      dword ptr [rbx + 0x98], 0x3f800000
+ 017B8293  mov      dword ptr [rbx + 0x34], 1
+ 017B829A  call     0x1817b9bc0 ; CALL=Foliage state helper
+ 017B829F  mov      eax, dword ptr [rbx + 0x44]
+ 017B82A2  lea      rdx, [rsp + 0x40]
+ 017B82A7  movss    xmm2, dword ptr [rbx + 0x38]
+ 017B82AC  mov      r9b, 1
+ 017B82AF  movsd    qword ptr [rbx + 0x80], xmm0
+ 017B82B7  mov      rcx, rbx
+ 017B82BA  movsd    xmm0, qword ptr [rbx + 0x3c]
+ 017B82BF  movsd    qword ptr [rsp + 0x40], xmm0
+ 017B82C5  mov      word ptr [rbx + 0xac], 0x101
+ 017B82CE  mov      dword ptr [rsp + 0x48], eax
+ 017B82D2  mov      qword ptr [rsp + 0x20], rdi
+ 017B82D7  call     0x1817b8fc0 ; CALL=Foliage state apply helper
+ 017B82DC  xor      edx, edx
+ 017B82DE  mov      rcx, rbx
+ 017B82E1  movaps   xmm9, xmmword ptr [rsp + 0x60]
+ 017B82E7  movaps   xmm8, xmmword ptr [rsp + 0x70]
+ 017B82ED  movaps   xmm7, xmmword ptr [rsp + 0x80]
+ 017B82F5  movaps   xmm6, xmmword ptr [rsp + 0x90]
+ 017B82FD  mov      rsi, qword ptr [rsp + 0xb0]
+ 017B8305  mov      rbx, qword ptr [rsp + 0xb8]
+ 017B830D  add      rsp, 0xa0
+ 017B8314  pop      rdi
+ 017B8315  jmp      0x1817b83d0 ; CALL=Foliage state update continuation
+
+======================================================================================
+FUNCTION=0x17b8370 LABEL=Foliage state caller
+ 017B8370  push     rbx
+ 017B8372  sub      rsp, 0x20
+ 017B8376  mov      rbx, rcx
+ 017B8379  xor      edx, edx
+ 017B837B  mov      ecx, 0x11b5
+ 017B8380  call     0x1810dbba0
+ 017B8385  test     al, al
+ 017B8387  jne      0x1817b83a0
+ 017B8389  cmp      byte ptr [rbx + 0xae], al
+ 017B838F  je       0x1817b83c4
+ 017B8391  xor      edx, edx
+ 017B8393  mov      rcx, rbx
+ 017B8396  add      rsp, 0x20
+ 017B839A  pop      rbx
+ 017B839B  jmp      0x1817b8650 ; CALL=Foliage state reset/update
+ 017B83A0  xor      edx, edx
+ 017B83A2  mov      ecx, 0x11b5
+ 017B83A7  call     0x1810dbb20
+ 017B83AC  test     rax, rax
+ 017B83AF  je       0x1817b83ca
+ 017B83B1  xor      r8d, r8d
+ 017B83B4  mov      rdx, rbx
+ 017B83B7  mov      rcx, rax
+ 017B83BA  add      rsp, 0x20
+ 017B83BE  pop      rbx
+ 017B83BF  jmp      0x180f725e0
+ 017B83C4  add      rsp, 0x20
+ 017B83C8  pop      rbx
+ 017B83C9  ret      
+ 017B83CA  call     0x1804fa7d0
+ 017B83CF  int3     
+
+======================================================================================
+FUNCTION=0x17b83d0 LABEL=Foliage state update continuation
+ 017B83D0  push     rbx
+ 017B83D2  sub      rsp, 0x40
+ 017B83D6  mov      rbx, rcx
+ 017B83D9  xor      edx, edx
+ 017B83DB  mov      ecx, 0x11a5
+ 017B83E0  call     0x1810dbba0
+ 017B83E5  test     al, al
+ 017B83E7  jne      0x1817b8616
+ 017B83ED  cmp      byte ptr [rbx + 0xac], al
+ 017B83F3  je       0x1817b863a
+ 017B83F9  cmp      byte ptr [rbx + 0xae], al
+ 017B83FF  je       0x1817b863a
+ 017B8405  mov      eax, dword ptr [rip + 0x5839c55]
+ 017B840B  test     eax, eax
+ 017B840D  jne      0x1817b843e
+
+======================================================================================
+FUNCTION=0x17b8433 LABEL=Foliage state interpolation/update
+ 017B8433  mov      eax, 1
+ 017B8438  xchg     dword ptr [rip + 0x5839c22], eax
+ 017B843E  xor      ecx, ecx
+ 017B8440  call     0x1817b9bc0 ; CALL=Foliage state helper
+ 017B8445  movss    xmm1, dword ptr [rbx + 0x74]
+ 017B844A  movaps   xmm4, xmm0
+ 017B844D  movss    xmm3, dword ptr [rbx + 0x78]
+ 017B8452  xorps    xmm2, xmm2
+ 017B8455  movss    xmm0, dword ptr [rbx + 0x74]
+ 017B845A  comiss   xmm0, xmm2
+ 017B845D  subsd    xmm4, qword ptr [rbx + 0x80]
+ 017B8465  cvtps2pd xmm1, xmm1
+ 017B8468  cvtps2pd xmm3, xmm3
+ 017B846B  addsd    xmm3, xmm1
+ 017B846F  jbe      0x1817b8530
+ 017B8475  comisd   xmm1, xmm4
+ 017B8479  jbe      0x1817b8530
+ 017B847F  movaps   xmm1, xmm4
+ 017B8482  mov      dword ptr [rbx + 0x34], 1
+ 017B8489  cvtps2pd xmm0, xmm0
+ 017B848C  xorps    xmm3, xmm3
+ 017B848F  divsd    xmm1, xmm0
+ 017B8493  cvtsd2ss xmm3, xmm1
+ 017B8497  movss    xmm1, dword ptr [rip + 0x4ec7715]
+ 017B849F  comiss   xmm2, xmm3
+ 017B84A2  ja       0x1817b84ae
+ 017B84A4  comiss   xmm3, xmm1
+ 017B84A7  jbe      0x1817b84b1
+ 017B84A9  movaps   xmm3, xmm1
+ 017B84AC  jmp      0x1817b84b1
+ 017B84AE  xorps    xmm3, xmm3
+ 017B84B1  comiss   xmm2, xmm3
+ 017B84B4  mov      eax, dword ptr [rbx + 0x5c]
+ 017B84B7  movsd    xmm0, qword ptr [rbx + 0x54]
+ 017B84BC  movsd    qword ptr [rbx + 0x3c], xmm0
+ 017B84C1  movss    xmm0, dword ptr [rbx + 0x70]
+ 017B84C6  mov      dword ptr [rbx + 0x44], eax
+ 017B84C9  ja       0x1817b84d5
+ 017B84CB  comiss   xmm3, xmm1
+ 017B84CE  jbe      0x1817b84d8
+ 017B84D0  movaps   xmm3, xmm1
+ 017B84D3  jmp      0x1817b84d8
+ 017B84D5  xorps    xmm3, xmm3
+ 017B84D8  subss    xmm0, xmm2
+ 017B84DC  mulss    xmm0, xmm3
+ 017B84E0  addss    xmm0, xmm2
+ 017B84E4  movss    dword ptr [rbx + 0x38], xmm0
+ 017B84E9  movaps   xmm2, xmm1
+ 017B84EC  xor      r9d, r9d
+ 017B84EF  movaps   xmm1, xmm4
+ 017B84F2  mov      rcx, rbx
+ 017B84F5  call     0x1817b8b50 ; CALL=Foliage interpolation helper
+ 017B84FA  movsd    xmm0, qword ptr [rbx + 0x3c]
+ 017B84FF  lea      rdx, [rsp + 0x30]
+ 017B8504  mov      eax, dword ptr [rbx + 0x44]
+ 017B8507  mov      r9b, 1
+ 017B850A  movss    xmm2, dword ptr [rbx + 0x38]
+ 017B850F  mov      rcx, rbx
+ 017B8512  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B8518  mov      dword ptr [rsp + 0x38], eax
+ 017B851C  mov      qword ptr [rsp + 0x20], 0
+ 017B8525  call     0x1817b8fc0 ; CALL=Foliage state apply helper
+ 017B852A  add      rsp, 0x40
+ 017B852E  pop      rbx
+ 017B852F  ret      
+ 017B8530  movss    xmm0, dword ptr [rbx + 0x78]
+ 017B8535  comiss   xmm0, xmm2
+ 017B8538  jbe      0x1817b8567
+ 017B853A  comisd   xmm3, xmm4
+ 017B853E  jbe      0x1817b8567
+ 017B8540  mov      eax, dword ptr [rbx + 0x5c]
+ 017B8543  movsd    xmm0, qword ptr [rbx + 0x54]
+ 017B8548  movss    xmm2, dword ptr [rip + 0x4ec7664]
+ 017B8550  movsd    qword ptr [rbx + 0x3c], xmm0
+ 017B8555  mov      dword ptr [rbx + 0x44], eax
+ 017B8558  mov      eax, dword ptr [rbx + 0x70]
+ 017B855B  mov      dword ptr [rbx + 0x38], eax
+ 017B855E  mov      dword ptr [rbx + 0x34], 2
+ 017B8565  jmp      0x1817b84ec
+ 017B8567  movss    xmm0, dword ptr [rbx + 0x7c]
+ 017B856C  comiss   xmm0, xmm2
+ 017B856F  jbe      0x1817b8607
+ 017B8575  cvtps2pd xmm0, xmm0
+ 017B8578  addsd    xmm0, xmm3
+ 017B857C  comisd   xmm0, xmm4
+ 017B8580  jbe      0x1817b8607
+ 017B8586  movss    xmm0, dword ptr [rbx + 0x7c]
+ 017B858B  movaps   xmm1, xmm4
+ 017B858E  subsd    xmm1, xmm3
+ 017B8592  mov      dword ptr [rbx + 0x34], 3
+ 017B8599  cvtps2pd xmm0, xmm0
+ 017B859C  xorps    xmm3, xmm3
+ 017B859F  divsd    xmm1, xmm0
+ 017B85A3  cvtsd2ss xmm3, xmm1
+ 017B85A7  movss    xmm1, dword ptr [rip + 0x4ec7605]
+ 017B85AF  comiss   xmm2, xmm3
+ 017B85B2  ja       0x1817b85be
+ 017B85B4  comiss   xmm3, xmm1
+ 017B85B7  jbe      0x1817b85c1
+ 017B85B9  movaps   xmm3, xmm1
+ 017B85BC  jmp      0x1817b85c1
+ 017B85BE  xorps    xmm3, xmm3
+ 017B85C1  comiss   xmm2, xmm3
+ 017B85C4  mov      eax, dword ptr [rbx + 0x5c]
+ 017B85C7  movsd    xmm0, qword ptr [rbx + 0x54]
+ 017B85CC  movss    xmm5, dword ptr [rbx + 0x70]
+ 017B85D1  movsd    qword ptr [rbx + 0x3c], xmm0
+ 017B85D6  mov      dword ptr [rbx + 0x44], eax
+ 017B85D9  ja       0x1817b85ea
+ 017B85DB  comiss   xmm3, xmm1
+ 017B85DE  ja       0x1817b85e5
+ 017B85E0  movaps   xmm0, xmm3
+ 017B85E3  jmp      0x1817b85ed
+ 017B85E5  movaps   xmm0, xmm1
+ 017B85E8  jmp      0x1817b85ed
+ 017B85EA  xorps    xmm0, xmm0
+ 017B85ED  subss    xmm2, xmm5
+ 017B85F1  subss    xmm1, xmm3
+ 017B85F5  mulss    xmm2, xmm0
+ 017B85F9  addss    xmm2, xmm5
+ 017B85FD  movss    dword ptr [rbx + 0x38], xmm2
+ 017B8602  jmp      0x1817b84e9
+ 017B8607  xor      edx, edx
+ 017B8609  mov      rcx, rbx
+ 017B860C  add      rsp, 0x40
+ 017B8610  pop      rbx
+ 017B8611  jmp      0x1817b8650 ; CALL=Foliage state reset/update
+ 017B8616  xor      edx, edx
+ 017B8618  mov      ecx, 0x11a5
+ 017B861D  call     0x1810dbb20
+ 017B8622  test     rax, rax
+ 017B8625  je       0x1817b8640
+ 017B8627  xor      r8d, r8d
+ 017B862A  mov      rdx, rbx
+ 017B862D  mov      rcx, rax
+ 017B8630  add      rsp, 0x40
+ 017B8634  pop      rbx
+ 017B8635  jmp      0x180f725e0
+ 017B863A  add      rsp, 0x40
+ 017B863E  pop      rbx
+ 017B863F  ret      
+ 017B8640  call     0x1804fa7d0
+ 017B8645  int3     
+
+======================================================================================
+FUNCTION=0x17b8650 LABEL=Foliage state reset/update
+ 017B8650  mov      qword ptr [rsp + 0x10], rbx
+ 017B8655  push     rsi
+ 017B8656  sub      rsp, 0x40
+ 017B865A  mov      rbx, rcx
+ 017B865D  xor      edx, edx
+ 017B865F  mov      ecx, 0x119e
+ 017B8664  call     0x1810dbba0
+ 017B8669  test     al, al
+ 017B866B  jne      0x1817b87e2
+ 017B8671  xor      esi, esi
+ 017B8673  mov      byte ptr [rbx + 0xac], al
+ 017B8679  cmp      byte ptr [rbx + 0xad], sil
+ 017B8680  je       0x1817b87cd
+ 017B8686  movsd    xmm0, qword ptr [rbx + 0x54]
+ 017B868B  mov      eax, dword ptr [rbx + 0x5c]
+ 017B868E  movsd    qword ptr [rbx + 0x3c], xmm0
+ 017B8693  mov      dword ptr [rbx + 0x44], eax
+ 017B8696  mov      dword ptr [rbx + 0x38], esi
+ 017B8699  mov      rax, qword ptr [rip + 0x58a65c0]
+ 017B86A0  mov      rcx, qword ptr [rax + 0x20]
+ 017B86A4  movss    xmm0, dword ptr [rcx]
+ 017B86A8  movss    xmm1, dword ptr [rcx + 4]
+ 017B86AD  mov      eax, dword ptr [rbx + 0x5c]
+ 017B86B0  lea      rdx, [rsp + 0x30]
+ 017B86B5  movss    dword ptr [rbx + 0x88], xmm0
+ 017B86BD  xor      r9d, r9d
+ 017B86C0  movsd    xmm0, qword ptr [rbx + 0x54]
+ 017B86C5  xorps    xmm2, xmm2
+ 017B86C8  mov      rcx, rbx
+ 017B86CB  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B86D1  movss    dword ptr [rbx + 0x8c], xmm1
+ 017B86D9  mov      dword ptr [rbx + 0x98], esi
+ 017B86DF  mov      dword ptr [rsp + 0x38], eax
+ 017B86E3  mov      qword ptr [rsp + 0x20], rsi
+ 017B86E8  call     0x1817b8fc0 ; CALL=Foliage state apply helper
+ 017B86ED  xor      edx, edx
+ 017B86EF  mov      ecx, 0x11a0
+ 017B86F4  call     0x1810dbba0
+ 017B86F9  test     al, al
+ 017B86FB  jne      0x1817b87ae
+ 017B8701  mov      eax, dword ptr [rip + 0x5897c99]
+ 017B8707  test     eax, eax
+ 017B8709  jne      0x1817b8739
+
+======================================================================================
+FUNCTION=0x17b8869 LABEL=Foliage state caller
+ 017B8869  mov      qword ptr [rsp + 0x38], rdi
+ 017B886E  mov      qword ptr [rsp + 0x30], rsi
+ 017B8873  xor      edx, edx
+ 017B8875  mov      rcx, rbx
+ 017B8878  call     0x1817b8650 ; CALL=Foliage state reset/update
+ 017B887D  xor      edx, edx
+ 017B887F  mov      rcx, rbx
+ 017B8882  call     0x1817b99e0
+ 017B8887  mov      eax, dword ptr [rip + 0x58397d3]
+ 017B888D  mov      edi, 1
+ 017B8892  test     eax, eax
+ 017B8894  jne      0x1817b88b8
+ 017B8896  mov      rsi, qword ptr [rip + 0x58397bb]
+ 017B889D  cmp      dword ptr [rsi + 0x5c], eax
+ 017B88A0  jne      0x1817b88b0
+ 017B88A2  mov      rcx, rsi
+ 017B88A5  call     0x18051dbb0
+ 017B88AA  cmp      dword ptr [rsi + 0x5c], 0
+ 017B88AE  je       0x1817b88b8
+ 017B88B0  mov      eax, edi
+ 017B88B2  xchg     dword ptr [rip + 0x58397a8], eax
+ 017B88B8  xor      ecx, ecx
+ 017B88BA  call     0x1817b8da0
+ 017B88BF  mov      rax, qword ptr [rip + 0x5839792]
+ 017B88C6  mov      rcx, qword ptr [rax + 0x20]
+ 017B88CA  mov      rax, qword ptr [rcx + 0x18]
+ 017B88CE  cmp      rax, rbx
+ 017B88D1  je       0x1817b88de
+ 017B88D3  test     rax, rax
+ 017B88D6  jne      0x1817b8957
+ 017B88D8  cmp      qword ptr [rbx + 0x10], rax
+ 017B88DC  jne      0x1817b8957
+ 017B88DE  mov      eax, dword ptr [rip + 0x583977c]
+ 017B88E4  test     eax, eax
+ 017B88E6  jne      0x1817b890a
+ 017B88E8  mov      rsi, qword ptr [rip + 0x5839769]
+ 017B88EF  cmp      dword ptr [rsi + 0x5c], eax
+ 017B88F2  jne      0x1817b8902
+ 017B88F4  mov      rcx, rsi
+ 017B88F7  call     0x18051dbb0
+ 017B88FC  cmp      dword ptr [rsi + 0x5c], 0
+ 017B8900  je       0x1817b890a
+ 017B8902  mov      eax, edi
+ 017B8904  xchg     dword ptr [rip + 0x5839756], eax
+ 017B890A  mov      rax, qword ptr [rip + 0x5839747]
+ 017B8911  mov      rcx, qword ptr [rax + 0x20]
+ 017B8915  mov      qword ptr [rcx + 0x18], 0
+ 017B891D  mov      rax, qword ptr [rip + 0x5839734]
+ 017B8924  mov      r8, qword ptr [rip + 0x5c16fad]
+ 017B892B  mov      rcx, qword ptr [rax + 0x20]
+ 017B892F  add      rcx, 0x18
+ 017B8933  shr      rcx, 0xc
+ 017B8937  and      ecx, 0x1fffff
+ 017B893D  mov      edx, ecx
+ 017B893F  and      cl, 0x3f
+ 017B8942  shr      rdx, 6
+ 017B8946  shl      rdi, cl
+ 017B8949  mov      rax, qword ptr [r8 + rdx*8]
+ 017B894D  test     rdi, rax
+ 017B8950  jne      0x1817b8957
+ 017B8952  lock or  qword ptr [r8 + rdx*8], rdi
+ 017B8957  mov      rdi, qword ptr [rsp + 0x38]
+ 017B895C  mov      rsi, qword ptr [rsp + 0x30]
+ 017B8961  mov      byte ptr [rbx + 0xae], 0
+ 017B8968  add      rsp, 0x20
+ 017B896C  pop      rbx
+ 017B896D  ret      
+
+======================================================================================
+FUNCTION=0x17b8b50 LABEL=Foliage interpolation helper
+ 017B8B50  mov      rax, rsp
+ 017B8B53  push     rbx
+ 017B8B54  sub      rsp, 0xc0
+ 017B8B5B  movaps   xmmword ptr [rax - 0x18], xmm6
+ 017B8B5F  mov      rbx, rcx
+ 017B8B62  movaps   xmmword ptr [rax - 0x28], xmm7
+ 017B8B66  mov      ecx, 0x11a6
+ 017B8B6B  xor      edx, edx
+ 017B8B6D  movaps   xmm7, xmm1
+ 017B8B70  movaps   xmm6, xmm2
+ 017B8B73  call     0x1810dbba0
+ 017B8B78  test     al, al
+ 017B8B7A  jne      0x1817b8c6f
+ 017B8B80  xorps    xmm0, xmm0
+ 017B8B83  xorps    xmm2, xmm2
+ 017B8B86  cvtsd2ss xmm0, xmm7
+ 017B8B8A  xorps    xmm4, xmm4
+ 017B8B8D  maxss    xmm2, xmm0
+ 017B8B91  movss    xmm0, dword ptr [rbx + 0x74]
+ 017B8B96  xorps    xmm3, xmm3
+ 017B8B99  comiss   xmm0, xmm4
+ 017B8B9C  jbe      0x1817b8bc1
+ 017B8B9E  movaps   xmm1, xmm2
+ 017B8BA1  minss    xmm1, xmm0
+ 017B8BA5  movaps   xmm3, xmm1
+ 017B8BA8  addss    xmm0, xmm0
+ 017B8BAC  mulss    xmm3, dword ptr [rbx + 0x70]
+ 017B8BB1  subss    xmm2, xmm1
+ 017B8BB5  mulss    xmm3, xmm1
+ 017B8BB9  divss    xmm3, xmm0
+ 017B8BBD  addss    xmm3, xmm4
+ 017B8BC1  comiss   xmm2, xmm4
+ 017B8BC4  jbe      0x1817b8c16
+ 017B8BC6  movss    xmm0, dword ptr [rbx + 0x78]
+ 017B8BCB  comiss   xmm0, xmm4
+ 017B8BCE  jbe      0x1817b8be7
+ 017B8BD0  movaps   xmm1, xmm2
+ 017B8BD3  minss    xmm1, xmm0
+ 017B8BD7  movaps   xmm0, xmm1
+ 017B8BDA  subss    xmm2, xmm1
+ 017B8BDE  mulss    xmm0, dword ptr [rbx + 0x70]
+ 017B8BE3  addss    xmm3, xmm0
+ 017B8BE7  comiss   xmm2, xmm4
+ 017B8BEA  jbe      0x1817b8c16
+ 017B8BEC  movss    xmm0, dword ptr [rbx + 0x7c]
+ 017B8BF1  comiss   xmm0, xmm4
+ 017B8BF4  jbe      0x1817b8c16
+ 017B8BF6  minss    xmm2, xmm0
+ 017B8BFA  movaps   xmm1, xmm2
+ 017B8BFD  addss    xmm0, xmm0
+ 017B8C01  mulss    xmm1, xmm2
+ 017B8C05  divss    xmm1, xmm0
+ 017B8C09  subss    xmm2, xmm1
+ 017B8C0D  mulss    xmm2, dword ptr [rbx + 0x70]
+ 017B8C12  addss    xmm3, xmm2
+ 017B8C16  movaps   xmm1, xmm3
+ 017B8C19  mulss    xmm1, dword ptr [rbx + 0x5c]
+ 017B8C1E  mulss    xmm1, dword ptr [rbx + 0x24]
+ 017B8C23  comiss   xmm4, xmm6
+ 017B8C26  mulss    xmm3, dword ptr [rbx + 0x54]
+ 017B8C2B  movss    dword ptr [rbx + 0x8c], xmm1
+ 017B8C33  mulss    xmm3, dword ptr [rbx + 0x24]
+ 017B8C38  movss    dword ptr [rbx + 0x88], xmm3
+ 017B8C40  ja       0x1817b8c5f
+ 017B8C42  movss    xmm0, dword ptr [rip + 0x4ec6f6a]
+ 017B8C4A  comiss   xmm6, xmm0
+ 017B8C4D  jbe      0x1817b8c62
+ 017B8C4F  movaps   xmm6, xmm0
+ 017B8C52  movss    dword ptr [rbx + 0x98], xmm6
+ 017B8C5A  jmp      0x1817b8d76 ; CALL=Foliage interpolation continuation
+ 017B8C5F  xorps    xmm6, xmm6
+ 017B8C62  movss    dword ptr [rbx + 0x98], xmm6
+ 017B8C6A  jmp      0x1817b8d76 ; CALL=Foliage interpolation continuation
+ 017B8C6F  xor      edx, edx
+
+======================================================================================
+FUNCTION=0x17b8d76 LABEL=Foliage interpolation continuation
+ 017B8D76  movaps   xmm6, xmmword ptr [rsp + 0xb0]
+ 017B8D7E  movaps   xmm7, xmmword ptr [rsp + 0xa0]
+ 017B8D86  add      rsp, 0xc0
+ 017B8D8D  pop      rbx
+ 017B8D8E  ret      
+
+======================================================================================
+FUNCTION=0x17b8fc0 LABEL=Foliage state apply helper
+ 017B8FC0  mov      rax, rsp
+ 017B8FC3  mov      qword ptr [rax + 8], rbx
+ 017B8FC7  mov      qword ptr [rax + 0x10], rsi
+ 017B8FCB  mov      qword ptr [rax + 0x18], rdi
+ 017B8FCF  mov      qword ptr [rax + 0x20], r14
+ 017B8FD3  push     rbp
+ 017B8FD4  lea      rbp, [rax - 0x38]
+ 017B8FD8  sub      rsp, 0x130
+ 017B8FDF  mov      rsi, rdx
+ 017B8FE2  movaps   xmmword ptr [rax - 0x38], xmm8
+ 017B8FE7  mov      rbx, rcx
+ 017B8FEA  movzx    r14d, r9b
+ 017B8FEE  xor      edx, edx
+ 017B8FF0  mov      ecx, 0x119f
+ 017B8FF5  movaps   xmm8, xmm2
+ 017B8FF9  call     0x1810dbba0
+ 017B8FFE  test     al, al
+ 017B9000  jne      0x1817b93b3
+
+======================================================================================
+FUNCTION=0x17b9a40 LABEL=Foliage value conversion/helper
+ 017B9A40  mov      qword ptr [rsp + 8], rbx
+ 017B9A45  mov      qword ptr [rsp + 0x10], rsi
+ 017B9A4A  push     rdi
+ 017B9A4B  sub      rsp, 0x60
+ 017B9A4F  mov      rdi, rdx
+ 017B9A52  mov      rbx, rcx
+ 017B9A55  xor      edx, edx
+ 017B9A57  mov      ecx, 0x11a2
+ 017B9A5C  mov      rsi, r8
+ 017B9A5F  call     0x1810dbba0
+ 017B9A64  test     al, al
+ 017B9A66  jne      0x1817b9b43
+ 017B9A6C  xor      eax, eax
+ 017B9A6E  mov      dword ptr [rdi + 4], eax
+ 017B9A71  movss    xmm1, dword ptr [rdi]
+ 017B9A75  xorps    xmm2, xmm2
+ 017B9A78  movss    xmm0, dword ptr [rdi + 8]
+ 017B9A7D  movss    xmm3, dword ptr [rip + 0x4ec5ce3]
+ 017B9A85  mulss    xmm1, xmm1
+ 017B9A89  mulss    xmm0, xmm0
+ 017B9A8D  addss    xmm1, xmm2
+ 017B9A91  addss    xmm1, xmm0
+ 017B9A95  comiss   xmm1, xmm3
+ 017B9A98  jae      0x1817b9ae5
+ 017B9A9A  mov      dword ptr [rsi + 4], eax
+ 017B9A9D  movss    xmm1, dword ptr [rsi]
+ 017B9AA1  movss    xmm0, dword ptr [rsi + 8]
+ 017B9AA6  mulss    xmm1, xmm1
+ 017B9AAA  mulss    xmm0, xmm0
+ 017B9AAE  addss    xmm1, xmm2
+ 017B9AB2  addss    xmm1, xmm0
+ 017B9AB6  comiss   xmm1, xmm3
+ 017B9AB9  jb       0x1817b9acd
+ 017B9ABB  mov      rdx, rsi
+ 017B9ABE  lea      rcx, [rsp + 0x40]
+ 017B9AC3  call     0x18068d2f0
+ 017B9AC8  jmp      0x1817b9b94
+ 017B9ACD  mov      rax, qword ptr [rip + 0x58a151c]
+ 017B9AD4  mov      rax, qword ptr [rax + 0x20]
+ 017B9AD8  movsd    xmm0, qword ptr [rax + 0x3c]
+ 017B9ADD  mov      eax, dword ptr [rax + 0x44]
+ 017B9AE0  jmp      0x1817b9b9b
+ 017B9AE5  movsd    xmm0, qword ptr [rdi]
+ 017B9AE9  lea      rcx, [rsp + 0x30]
+ 017B9AEE  mov      eax, dword ptr [rdi + 8]
+ 017B9AF1  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B9AF7  mov      dword ptr [rsp + 0x38], eax
+ 017B9AFB  call     0x18062a870
+ 017B9B00  comiss   xmm0, dword ptr [rip + 0x4ec5c51]
+ 017B9B07  ja       0x1817b9b1d
+ 017B9B09  mov      rax, qword ptr [rip + 0x58a14e0]
+ 017B9B10  mov      rcx, qword ptr [rax + 0x20]
+ 017B9B14  movsd    xmm0, qword ptr [rcx]
+ 017B9B18  mov      eax, dword ptr [rcx + 8]
+ 017B9B1B  jmp      0x1817b9b9b
+ 017B9B1D  movsd    xmm3, qword ptr [rdi]
+ 017B9B21  movss    xmm1, dword ptr [rdi + 4]
+ 017B9B26  movss    xmm2, dword ptr [rdi + 8]
+ 017B9B2B  divss    xmm3, xmm0
+ 017B9B2F  divss    xmm1, xmm0
+ 017B9B33  divss    xmm2, xmm0
+ 017B9B37  movaps   xmm0, xmm3
+ 017B9B3A  movd     eax, xmm2
+ 017B9B3E  unpcklps xmm0, xmm1
+ 017B9B41  jmp      0x1817b9b9b
+ 017B9B43  xor      edx, edx
+ 017B9B45  mov      ecx, 0x11a2
+ 017B9B4A  call     0x1810dbb20
+ 017B9B4F  mov      rdx, rax
+ 017B9B52  test     rax, rax
+ 017B9B55  je       0x1817b9bb5
+ 017B9B57  mov      eax, dword ptr [rsi + 8]
+ 017B9B5A  lea      r9, [rsp + 0x30]
+ 017B9B5F  movsd    xmm0, qword ptr [rsi]
+ 017B9B63  lea      r8, [rsp + 0x40]
+ 017B9B68  mov      dword ptr [rsp + 0x38], eax
+ 017B9B6C  lea      rcx, [rsp + 0x50]
+ 017B9B71  mov      eax, dword ptr [rdi + 8]
+ 017B9B74  mov      dword ptr [rsp + 0x48], eax
+ 017B9B78  xor      eax, eax
+ 017B9B7A  movsd    qword ptr [rsp + 0x30], xmm0
+ 017B9B80  movsd    xmm0, qword ptr [rdi]
+ 017B9B84  mov      qword ptr [rsp + 0x20], rax
+ 017B9B89  movsd    qword ptr [rsp + 0x40], xmm0
+ 017B9B8F  call     0x180fa2780
+ 017B9B94  movsd    xmm0, qword ptr [rax]
+ 017B9B98  mov      eax, dword ptr [rax + 8]
+ 017B9B9B  mov      rsi, qword ptr [rsp + 0x78]
+ 017B9BA0  movsd    qword ptr [rbx], xmm0
+ 017B9BA4  mov      dword ptr [rbx + 8], eax
+ 017B9BA7  mov      rax, rbx
+ 017B9BAA  mov      rbx, qword ptr [rsp + 0x70]
+ 017B9BAF  add      rsp, 0x60
+ 017B9BB3  pop      rdi
+ 017B9BB4  ret      
+ 017B9BB5  call     0x1804fa7d0
+ 017B9BBA  int3     
+
+======================================================================================
+FUNCTION=0x17b9bc0 LABEL=Foliage state helper
+ 017B9BC0  sub      rsp, 0x28
+ 017B9BC4  xor      edx, edx
+ 017B9BC6  mov      ecx, 0x11a4
+ 017B9BCB  call     0x1810dbba0
+ 017B9BD0  test     al, al
+ 017B9BD2  jne      0x1817b9c03
+ 017B9BD4  mov      rax, qword ptr [rip + 0x5c1d0b5]
+ 017B9BDB  test     rax, rax
+ 017B9BDE  jne      0x1817b9bf8
+ 017B9BE0  lea      rcx, [rip + 0x41faf69] ; RDATA=UnityEngine.Time::get_realtimeSinceStartup()
+ 017B9BE7  call     0x180586a40
+ 017B9BEC  test     rax, rax
+ 017B9BEF  je       0x1817b9c22
+ 017B9BF1  mov      qword ptr [rip + 0x5c1d098], rax
+ 017B9BF8  call     rax
+ 017B9BFA  cvtss2sd xmm0, xmm0
+ 017B9BFE  add      rsp, 0x28
+ 017B9C02  ret      
+ 017B9C03  xor      edx, edx
+ 017B9C05  mov      ecx, 0x11a4
+ 017B9C0A  call     0x1810dbb20
+ 017B9C0F  test     rax, rax
+ 017B9C12  je       0x1817b9c39
+ 017B9C14  xor      edx, edx
+ 017B9C16  mov      rcx, rax
+ 017B9C19  add      rsp, 0x28
+ 017B9C1D  jmp      0x180fc0990
+ 017B9C22  lea      rcx, [rip + 0x41faf27] ; RDATA=UnityEngine.Time::get_realtimeSinceStartup()
+ 017B9C29  call     0x180586640
+ 017B9C2E  mov      rcx, rax
+ 017B9C31  xor      edx, edx
+ 017B9C33  call     0x180584680
+ 017B9C38  int3     
+ 017B9C39  call     0x1804fa7d0
+ 017B9C3E  int3     

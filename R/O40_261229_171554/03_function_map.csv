@@ -1,0 +1,31 @@
+﻿function,label,size,calls_key_methods
+0x17a6860,FoliageVoxel particle-property application,1415,0
+0x17a7a00,Foliage candidate object initializer,153,0
+0x17a7ad5,FoliageVoxel property-ID setup,494,0
+0x17a7da0,FoliageVoxel count helper,23,0
+0x17a80b0,FoliageVoxel generation coordinator,248,2
+0x17a82e0,FoliageVoxel voxel-data builder,1127,1
+0x17a8750,FoliageVoxel voxel sampler,1082,5
+0x17a8c10,FoliageVoxel grow dispatcher,343,3
+0x17a9120,FoliageVoxel GrowDensity,627,2
+0x17a93a0,FoliageVoxel GrowDensity alternate,448,2
+0x17b6a87,Direct caller of key Foliage method,165,3
+0x17b6d7e,Foliage property configuration caller,236,3
+0x17b72b6,Direct caller of key Foliage method,137,3
+0x17b7470,Foliage vector property setter,171,0
+0x17b78b7,Foliage state caller,149,1
+0x17b7c44,Foliage helper caller,44,1
+0x17b7c9a,Foliage helper caller,96,1
+0x17b7f30,Foliage value helper,204,0
+0x17b8000,Foliage state coordinator,263,1
+0x17b8107,Foliage state configuration updater,531,6
+0x17b8370,Foliage state caller,96,1
+0x17b83d0,Foliage state update continuation,63,0
+0x17b8433,Foliage state interpolation/update,531,4
+0x17b8650,Foliage state reset/update,187,1
+0x17b8869,Foliage state caller,261,1
+0x17b8b50,Foliage interpolation helper,289,2
+0x17b8d76,Foliage interpolation continuation,25,0
+0x17b8fc0,Foliage state apply helper,70,0
+0x17b9a40,Foliage value conversion/helper,379,0
+0x17b9bc0,Foliage state helper,127,0

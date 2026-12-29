@@ -1,0 +1,20 @@
+﻿section,file_offset,cell_rva,target_rva,label,aligned
+.data,0x6ece520,0x6ed0720,0x17a7a00,Foliage candidate object initializer,True
+.data,0x6ece4d8,0x6ed06d8,0x17a6860,FoliageVoxel particle-property application,True
+.data,0x6ece5a8,0x6ed07a8,0x17a7da0,FoliageVoxel count helper,True
+.data,0x6ece5c0,0x6ed07c0,0x17a80b0,FoliageVoxel generation coordinator,True
+.data,0x6ece5e0,0x6ed07e0,0x17a82e0,FoliageVoxel voxel-data builder,True
+.data,0x6ece5e8,0x6ed07e8,0x17a8750,FoliageVoxel voxel sampler,True
+.data,0x6ece608,0x6ed0808,0x17a8c10,FoliageVoxel grow dispatcher,True
+.data,0x6ece628,0x6ed0828,0x17a9120,FoliageVoxel GrowDensity,True
+.data,0x6ece630,0x6ed0830,0x17a93a0,FoliageVoxel GrowDensity alternate,True
+.data,0x6ecead0,0x6ed0cd0,0x17b7470,Foliage vector property setter,True
+.data,0x6eceb80,0x6ed0d80,0x17b8650,Foliage state reset/update,True
+.data,0x6eceb78,0x6ed0d78,0x17b83d0,Foliage state update continuation,True
+.data,0x6ecebd0,0x6ed0dd0,0x17b9a40,Foliage value conversion/helper,True
+.data,0x6eceb60,0x6ed0d60,0x17b7f30,Foliage value helper,True
+.data,0x6ecebd8,0x6ed0dd8,0x17b9bc0,Foliage state helper,True
+.data,0x6eceba8,0x6ed0da8,0x17b8fc0,Foliage state apply helper,True
+.data,0x6eceb98,0x6ed0d98,0x17b8b50,Foliage interpolation helper,True
+.data,0x6eceb68,0x6ed0d68,0x17b8000,Foliage state coordinator,True
+.data,0x6eceb70,0x6ed0d70,0x17b8370,Foliage state caller,True

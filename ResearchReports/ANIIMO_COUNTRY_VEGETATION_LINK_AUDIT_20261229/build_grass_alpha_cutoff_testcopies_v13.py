@@ -105,7 +105,7 @@ def texture_histograms(search_root,material_refs,resolved_rows):
                 histograms[key]=hist
                 metadata.append({"texture_name":r.get("target_object_name",""),"cab":key[0],"path_id":key[1],
                                  "width":image.size[0],"height":image.size[1],"pixel_count":image.size[0]*image.size[1],
-                                 "stream_sha256":hashlib.sha256(bytes(image.tobytes())).hexdigest()})
+                                 "decoded_luma_sha256":hashlib.sha256(bytes(image.tobytes())).hexdigest()})
             except Exception as e:errors.append({"stage":"ALPHA_TEXTURE_DECODE","detail":r.get("target_object_name","")+" "+repr(e)})
     return histograms,metadata,material_tex,errors
 def passing_percent(hist,cutoff):
@@ -235,7 +235,7 @@ def main():
     write_csv(out/"03_TESTCOPY_BUNDLE_VERIFICATION.csv",
         ["variant","cutoff","source_bundle","source_sha256","source_bytes","testcopy_path","testcopy_sha256","testcopy_bytes","materials_patched","materials_reopened_verified","bundle_objects_before","bundle_objects_after","verification"],bundle_rows)
     write_csv(out/"04_ALPHA_TEXTURE_METADATA.csv",
-        ["texture_name","cab","path_id","width","height","pixel_count","stream_sha256"],texture_metadata)
+        ["texture_name","cab","path_id","width","height","pixel_count","decoded_luma_sha256"],texture_metadata)
     write_csv(out/"05_ERRORS.csv",["stage","detail"],tex_errors)
     lines=["ANIIMO GRASS ALPHA-CUTOFF TEST-COPY BUILDER V13","UNITYPY="+ver,
         "SOURCE_BUNDLE="+source.name,"SOURCE_BUNDLE_BYTES="+str(source_size),

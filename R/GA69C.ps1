@@ -481,6 +481,7 @@ def main():
   "target_rva":hex(x["target"]),"target_label":CODE_TARGETS[x["target"]]} for x in code_call_map.values()]
  code_ref_map={(x["caller"],x["site"],x["target"]):x for x in code_refs}
  code_refs=list(code_ref_map.values())
+ module_code_refs=list({(x['caller'],x['site'],x['target_data_rva']):x for x in module_code_refs}.values())
  pointer_ref_map={(x["caller"],x["site"],x["slot"],x["target"]):x for x in pointer_refs}
  pointer_refs=list(pointer_ref_map.values())
  target_rows=[]
@@ -816,7 +817,7 @@ $px=@(Import-Csv -LiteralPath (Join-Path $out '15_pointer_slot_xrefs.csv') | Sel
 if($px.Count){$clipParts.Add((($px | Format-Table caller,site,slot_rva,slot_label,target_rva,delta,mnemonic,operand -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('')
 $clipParts.Add('===== 20 DENSITY MODULE POINTER WINDOW SUMMARY =====')
-$clipParts.Add('RunStart=0x'+('{0:X}' -f $table_run_start)+' RunEnd=0x'+('{0:X}' -f $table_run_end)+' QWORDS='+$table_run_rows.Count+' DATA_REFS='+$table_data_refs.Count+' CODE_REFS='+$module_code_refs.Count)
+$run=@(Import-Csv -LiteralPath (Join-Path $out '21_density_module_run.csv'));$dr=@(Import-Csv -LiteralPath (Join-Path $out '22_density_module_refs.csv'));$cr=@(Import-Csv -LiteralPath (Join-Path $out '23_density_module_code_refs.csv'));$clipParts.Add('Run QWORDS='+$run.Count+' DATA_REFS='+$dr.Count+' CODE_REFS='+$cr.Count)
 $clipParts.Add('===== 16 POINTER NEIGHBORHOODS =====')
 $pn=@(Import-Csv -LiteralPath (Join-Path $out '16_pointer_neighborhoods.csv') | Where-Object {$_.pdata_function_start -eq 'true'} | Select-Object -First 80)
 if($pn.Count){$clipParts.Add((($pn | Format-Table slot_label,delta,qword,target_rva,function_size -AutoSize | Out-String -Width 220).Trim()))}
@@ -834,13 +835,15 @@ $rt=@(Import-Csv -LiteralPath (Join-Path $out '19_il2cpp_runtime_strings.csv') |
 if($rt.Count){$clipParts.Add((($rt | Format-Table rva,length,text -Wrap -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('===== 22 DENSITY CODE POINTER ARRAY DATA REFERENCES =====')
 $mr=@(Import-Csv -LiteralPath (Join-Path $out '22_density_module_refs.csv') | Select-Object -First 60)
-if($mr.Count){$clipParts.Add((($mr | Format-Table source_section,source_rva,target_data_rva,delta_from_writer_slot,prev1,next1 -AutoSize | Out-String -Width 240).Trim()))}
+if($mr.Count){$clipParts.Add((($mr | Format-Table source_section,source_rva,target_data_rva,delta_from_run_start,prev1,next1 -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('===== 23 DENSITY CODE POINTER ARRAY CODE REFERENCES =====')
 $mc=@(Import-Csv -LiteralPath (Join-Path $out '23_density_module_code_refs.csv') | Select-Object -First 80)
 if($mc.Count){$clipParts.Add((($mc | Format-Table caller,site,target_data_rva,delta_from_run_start,mnemonic,operand -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('===== 24 GLOBAL METADATA KEYWORD STRINGS =====')
 $ms=@(Import-Csv -LiteralPath (Join-Path $out '24_meta_keyword_strings.csv') | Select-Object -First 150)
 if($ms.Count){$clipParts.Add((($ms | Format-Table file_offset,encoding,text -Wrap -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('===== 26 METADATA HEADER =====')
+$clipParts.Add((Get-Content -LiteralPath (Join-Path $out '26_metadata_header.txt') -Raw).Trim())
 $clipParts.Add('===== 25 IL2CPP LAYOUT MAP =====')
 $lm=@(Import-Csv -LiteralPath (Join-Path $out '25_il2cpp_layout_map.csv'))
 if($lm.Count){$clipParts.Add((($lm | Format-Table item,value,source -AutoSize | Out-String -Width 220).Trim()))}

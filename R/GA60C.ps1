@@ -304,7 +304,7 @@ def main():
    "wrapper_functions":";".join(sorted(set(hex(x["caller"]) for x in rr)))})
  caller_functions=set(api_functions)|set(x["caller"] for x in second_calls if x["target"] in api_functions)
  focus_functions=set(FOCUS)
- code_ref_callers=set(x['caller'] for x in code_refs);code_call_callers=set(x['caller'] for x in code_call_rows)
+ code_ref_callers=set(x['caller'] for x in code_refs);code_call_callers=set(int(x['caller'],16) for x in code_call_rows)
  dis_targets=sorted(caller_functions|focus_functions|density_callers|code_ref_callers|code_call_callers)
  if len(dis_targets)>1800:raise SystemExit("DENSITY_CALLER_DISASSEMBLY_LIMIT_EXCEEDED="+str(len(dis_targets)))
  dis=[];datarefs=[];funcrows=[];density_rows=[];field_access_rows=[]
@@ -413,7 +413,7 @@ def main():
   "DENSITY_SETTER_CALLER_FUNCTIONS="+str(len(set(x["caller"] for x in density_setter_sites))),
   "DENSITY_CALLERS_DISASSEMBLED="+str(sum(1 for x in density_rows if int(x["getter_calls"])+int(x["setter_calls"])>0)),
   "FUNCTIONS_DISASSEMBLED="+str(len(funcrows)),
-  "FUNCTIONS_DISASM_OMITTED="+str(max(0,len(caller_functions|focus_functions|density_callers)-len(funcrows))),
+  "FUNCTIONS_DISASM_OMITTED="+str(max(0,len(dis_targets)-len(funcrows))),
   "MATCHING_STRINGS="+str(len(strings)),
   "FUNCTION_DATA_REFERENCES="+str(len(datarefs)),
   "CODE_TARGETS="+str(len(CODE_TARGETS)),

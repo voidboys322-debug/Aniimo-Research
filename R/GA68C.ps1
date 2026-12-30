@@ -563,6 +563,11 @@ def main():
    "return_use_mnemonic":x["return_use_mnemonic"],"return_use_operand":x["return_use_operand"],
    "base":x["base"],"function_load_site":x["function_load_site"],
    "argument_load_sites":x["argument_load_sites"],"instruction":x["instruction"]} for x in float_sites])
+ table_window_rows,table_run_rows,table_ref_rows,table_run_start,table_run_end,table_run_file_start,table_run_file_end=scan_density_codeptr(m,secs,off,secname,bystart)
+ csvout(out/"19_il2cpp_runtime_strings.csv",["rva","section","length","text"],runtime_string_rows)
+ csvout(out/"20_density_module_window.csv",["delta_from_writer_slot","data_rva","file_offset","qword","target_rva","target_section","function_start","function_size","value_type"],table_window_rows)
+ csvout(out/"21_density_module_run.csv",["delta_from_writer_slot","data_rva","file_offset","qword","target_rva","target_section","function_start","function_size","value_type"],table_run_rows)
+ csvout(out/"22_density_module_refs.csv",["source_section","source_rva","source_file_offset","target_data_rva","delta_from_writer_slot","prev2","prev1","next1","next2"],table_ref_rows)
  notes=[
   "GA68 READ-ONLY DENSITY VIRTUAL DISPATCH AND FLOAT RETURN SCAN",
   "Searches exact RIP-relative references to Unity vegetation, Terrain grass, and softVegetation API method strings.",
@@ -639,11 +644,6 @@ def main():
  for x in code_call_rows:print("CODE_CALL",x["caller"],x["site"],x["target_rva"],x["target_label"])
  for x in pointer_rows:print("CODE_POINTER",x["section"],x["data_rva"],x["target_rva"],x["target_label"])
 
- table_window_rows,table_run_rows,table_ref_rows,table_run_start,table_run_end,table_run_file_start,table_run_file_end=scan_density_codeptr(m,secs,off,secname,bystart)
- csvout(out/"19_il2cpp_runtime_strings.csv",["rva","section","length","text"],runtime_string_rows)
- csvout(out/"20_density_module_window.csv",["delta_from_writer_slot","data_rva","file_offset","qword","target_rva","target_section","function_start","function_size","value_type"],table_window_rows)
- csvout(out/"21_density_module_run.csv",["delta_from_writer_slot","data_rva","file_offset","qword","target_rva","target_section","function_start","function_size","value_type"],table_run_rows)
- csvout(out/"22_density_module_refs.csv",["source_section","source_rva","source_file_offset","target_data_rva","delta_from_writer_slot","prev2","prev1","next1","next2"],table_ref_rows)
  for x in float_sites:
   if x["caller"]==0x25e52d0:print("DENSITY_WRITER_FLOAT_RETURN",hex(x["site"]),hex(x["return_use_site"]),x["return_use_mnemonic"],x["return_use_operand"])
  for x in pointer_refs:print("POINTER_SLOT_XREF",hex(x["caller"]),hex(x["site"]),hex(x["slot"]),hex(x["target"]),x["slot_label"],x["mnemonic"],x["operand"])

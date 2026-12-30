@@ -590,7 +590,7 @@ if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 $dest=Join-Path $repoDir ('R\O67C_'+$tag)
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
-& $git -C $repoDir add -f -- ('R/O67C_'+$tag)
+& $git -C $repoDir add --sparse -f -- ('R/O67C_'+$tag)
 if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
 & $git -C $repoDir commit -m 'Publish GA67 virtual float-return scan'
 if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}

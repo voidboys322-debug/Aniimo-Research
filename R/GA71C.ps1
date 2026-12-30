@@ -790,7 +790,7 @@ def main():
  csvout(out/"34_class_vtable_candidates.csv",["source_section","method_ptr_slot_rva","candidate_class_rva","class_first_qword","class_first_qword_section","method_info_qword","method_info_section","inside_codegen_method_array","static_class_layout_plausible"],class_vtable_rows)
  csvout(out/"35_density_family_code_refs.csv",["caller","site","target_data_rva","delta_from_run_start","mnemonic","operand"],[{"caller":hex(x["caller"]),"site":hex(x["site"]),"target_data_rva":hex(x["target_data_rva"]),"delta_from_run_start":hex(x["delta_from_run_start"]),"mnemonic":x["mnemonic"],"operand":x["operand"]} for x in module_code_refs])
  notes=[
-  "GA70 READ-ONLY XRENDER MODULE AND VIRTUAL FLOAT RETURN SCAN",
+  "GA71 READ-ONLY CODEGEN MODULE INDEX TRACE",
   "Searches exact RIP-relative references to Unity vegetation, Terrain grass, and softVegetation API method strings.",
   "Pass 1 also tracks direct calls to the GA56 density/ComputeShader focus functions.",
   "Pass 2 finds direct callers of every function that references a target API string, plus the GA56 focus functions.",

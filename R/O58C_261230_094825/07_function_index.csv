@@ -1,0 +1,84 @@
+﻿function,size,instructions,vegetation_api_labels,focus_label
+0x1c523f0,1785,423,,ComputeShader kernel/dispatch caller G
+0x1d7f3f7,588,142,,ComputeShader buffer/int/dispatch caller E
+0x1d7f757,588,142,,ComputeShader buffer/int/dispatch caller F
+0x1ea0168,734,172,,BatchRendererGroup caller A
+0x1ea4860,5789,1267,,BatchRendererGroup caller B
+0x1ecaf7a,1722,395,,ComputeShader buffer/vector/int/dispatch caller A
+0x1ecb745,1064,252,,ComputeShader buffer/vector/int/dispatch caller B
+0x1ecbc91,478,115,,ComputeShader buffer/int/dispatch caller C
+0x1ecbf65,458,111,,ComputeShader buffer/int/dispatch caller D
+0x1ed3660,169,43,MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected,Vegetation occlusion culling wrapper A
+0x1ed39f6,989,211,MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected,Vegetation occlusion culling wrapper B
+0x1ed3e2f,92,24,MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected,Vegetation occlusion culling wrapper C
+0x1ed7180,1553,389,CommandBuffer2.Internal_CaptureMultiDrawIndirectVegetation,Indirect vegetation draw command capture
+0x1edac00,15763,3682,VegetationMultiDraw.Init;VegetationMultiDraw.SetBoundsList;VegetationMultiDraw.SetMaterialIndexList;VegetationMultiDraw.SetMeshIndexList;VegetationMultiDraw.SetSubMeshIndexList,VegetationMultiDraw data builder
+0x1ee1cd9,200,51,,VegetationMultiDraw caller A
+0x1eec3c0,2312,551,,Density grid orchestrator
+0x1eeccd0,2798,653,,Density-scaled grid producer
+0x1eedb70,5272,1223,,ComputeShader dispatch orchestrator
+0x1efb73d,101,23,,VegetationMultiDraw caller B
+0x20b80d0,343,88,,
+0x2201400,725,186,,XRenderVegetationDensity getter
+0x25e52d0,123,33,,XRenderVegetationDensity setter
+0x4401b80,70,17,QualitySettings.get_softVegetation,
+0x4401bd0,79,21,QualitySettings.set_softVegetation,
+0x4402460,70,17,QualitySettings.get_terrainDetailDensityScale,
+0x44024b0,86,21,QualitySettings.set_terrainDetailDensityScale,
+0x443bef0,302,78,VegetationMultiDraw.DisposeImpl,
+0x443c020,49,11,VegetationMultiDraw.DisposeImpl,
+0x443c108,23,6,VegetationMultiDraw.DisposeImpl,
+0x443c120,80,22,VegetationMultiDraw.Init,
+0x443c170,70,17,VegetationMultiDraw.Init,
+0x443c1c0,79,21,VegetationMultiDraw.DisposeImpl,
+0x443c210,110,29,VegetationMultiDraw.SetMeshIndexList,
+0x443c280,110,29,VegetationMultiDraw.SetSubMeshIndexList,
+0x443c2f0,110,29,VegetationMultiDraw.SetMaterialIndexList,
+0x443c360,126,33,VegetationMultiDraw.SetBoundsList,
+0x4486890,263,67,CommandBuffer2.Internal_CaptureMultiDrawIndirectVegetation,
+0x44879f0,129,34,CommandBuffer2.Internal_CaptureMultiDrawIndirectVegetation,
+0x4488b90,193,45,BatchRendererGroup.AddDrawCommandBatch1_Injected,
+0x4488c60,166,39,BatchRendererGroup.AddDrawCommandBatch1_Injected,
+0x44895a0,129,34,BatchRendererGroup.AddDrawCommandBatch1_Injected,
+0x4511360,141,38,MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected,
+0x4511700,127,34,MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected,
+0x4512de0,79,21,Terrain.get_detailObjectDistance,
+0x4512e30,95,25,Terrain.set_detailObjectDistance,
+0x4512e90,79,21,Terrain.get_detailObjectDensity,
+0x4512ee0,95,25,Terrain.set_detailObjectDensity,
+0x45138b0,79,21,Terrain.get_drawInstanced,
+0x4513900,94,25,Terrain.set_drawInstanced,
+0x4513a60,79,21,Terrain.get_drawTreesAndFoliage,
+0x4513ab0,94,25,Terrain.set_drawTreesAndFoliage,
+0x45182e0,79,21,TerrainData.get_wavingGrassStrength,
+0x4518330,95,25,TerrainData.set_wavingGrassStrength,
+0x4518390,79,21,TerrainData.get_wavingGrassAmount,
+0x45183e0,95,25,TerrainData.set_wavingGrassAmount,
+0x4518440,79,21,TerrainData.get_wavingGrassSpeed,
+0x45184f0,103,29,TerrainData.get_wavingGrassTint_Injected,
+0x4518560,94,26,TerrainData.set_wavingGrassTint_Injected,
+0x45185c0,79,21,TerrainData.get_detailWidth,
+0x4518610,79,21,TerrainData.get_detailHeight,
+0x4518660,79,21,TerrainData.get_maxDetailScatterPerRes,
+0x45186b0,1242,322,TerrainData.Internal_SetDetailResolution,
+0x4518b90,108,29,TerrainData.Internal_SetDetailResolution,
+0x4518c00,92,25,TerrainData.Internal_SetDetailScatterMode,
+0x4518c60,79,21,TerrainData.get_detailPatchCount,
+0x4518cb0,79,21,TerrainData.get_detailResolution,
+0x4518d00,79,21,TerrainData.get_detailResolutionPerPatch,
+0x4518d50,79,21,TerrainData.get_detailScatterMode,
+0x4518da0,79,21,TerrainData.ResetDirtyDetails,
+0x4518e40,79,21,TerrainData.get_detailPrototypes,
+0x4518e90,94,25,TerrainData.set_detailPrototypes,
+0x4519010,127,34,TerrainData.GetDetailLayer,
+0x4519090,156,44,TerrainData.GetDetailLayer,
+0x4519130,127,34,TerrainData.ComputeDetailInstanceTransforms,
+0x45191b0,92,25,TerrainData.ComputeDetailCoverage,
+0x4519253,151,40,TerrainData.Internal_SetDetailLayer,
+0x4519310,23,6,TerrainData.Internal_SetDetailLayer,
+0x4519371,151,40,TerrainData.Internal_SetDetailLayer,
+0x451942e,23,6,TerrainData.Internal_SetDetailLayer,
+0x4519450,127,34,TerrainData.Internal_SetDetailLayer,
+0x4519990,92,25,TerrainData.RemoveDetailPrototype,
+0x451e010,94,25,TerrainData.get_wavingGrassTint_Injected,
+0x451e070,94,25,TerrainData.set_wavingGrassTint_Injected,

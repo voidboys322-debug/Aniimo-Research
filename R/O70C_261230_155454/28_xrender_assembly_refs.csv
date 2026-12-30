@@ -1,0 +1,4 @@
+﻿assembly,string_rva,source_section,source_rva,file_offset,pointer_value
+XRender.LowLevel,0x5a73148,.rdata,0x5a73bc0,0x5a721c0,0x185a73148
+XRender.Runtime,0x5a73c48,.rdata,0x5a991d0,0x5a977d0,0x185a73c48
+XRender.XCollections,0x5a99258,.rdata,0x5a9a830,0x5a98e30,0x185a99258

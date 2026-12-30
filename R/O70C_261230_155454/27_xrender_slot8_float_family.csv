@@ -1,0 +1,6 @@
+﻿function,code_pointer_rva,pointer_index,target_rva,call_site,return_use_site,return_use_mnemonic,return_use_operand
+0x25e31d0,0x6f59918,112,0x25e31d0,0x25e322a,0x25e3235,movaps,"xmm1, xmm0"
+0x25e3490,0x6f59950,119,0x25e3490,0x25e34ea,0x25e34f5,movaps,"xmm1, xmm0"
+0x25e3d80,0x6f599e0,137,0x25e3d80,0x25e3dda,0x25e3de2,movss,"dword ptr [rbx + 0x1ac], xmm0"
+0x25e4fc0,0x6f59ac0,165,0x25e4fc0,0x25e501a,0x25e5025,movaps,"xmm1, xmm0"
+0x25e52d0,0x6f59af0,171,0x25e52d0,0x25e532a,0x25e5332,movss,"dword ptr [rbx + 0x190], xmm0"

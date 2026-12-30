@@ -201,7 +201,7 @@ def main():
   target_rows.append({"target_rva":hex(rv),"api_label":label,"xref_sites":len(rr),
    "xref_functions":len(set(x["caller"] for x in rr)),
    "wrapper_functions":";".join(sorted(set(hex(x["caller"]) for x in rr)))})
- caller_functions=set(api_functions)|set(x["caller"] for x in api_caller_rows)
+ caller_functions=set(api_functions)|set(x["caller"] for x in second_calls if x["target"] in api_functions)
  focus_functions=set(FOCUS)
  dis_targets=sorted(caller_functions|focus_functions)
  if len(dis_targets)>220:

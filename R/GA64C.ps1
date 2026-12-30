@@ -8,7 +8,7 @@ $metaSha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $branchSrc='ga61-density-writer-pointer-xrefs'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
-$work=Join-Path $env:TEMP ('G63C_'+$tag)
+$work=Join-Path $env:TEMP ('G64C_'+$tag)
 $out=Join-Path $work 'OUT'
 $repoDir=Join-Path $work 'R'
 $scan=Join-Path $work 'GA64C.py'
@@ -457,9 +457,9 @@ def main():
   {"caller":hex(x["caller"]),"site":hex(x["site"]),"slot_rva":hex(x["slot"]),
    "slot_label":x["slot_label"],"target_rva":hex(x["target"]),"delta":hex(x["delta"]),
    "mnemonic":x["mnemonic"],"operand":x["operand"]} for x in pointer_refs])
- csvout(out/"17_callback_dispatches.csv",["caller","site","call_reg","base","function_load_site","argument_load_sites","instruction"],[
+ csvout(out/"17_callback_dispatches.csv",["caller","site","call_reg","base","function_load_site","argument_load_sites","pair_distance","instruction"],[
   {"caller":hex(x["caller"]),"site":hex(x["site"]),"call_reg":x["call_reg"],"base":x["base"],
-   "function_load_site":x["function_load_site"],"argument_load_sites":x["argument_load_sites"],
+   "function_load_site":x["function_load_site"],"argument_load_sites":x["argument_load_sites"],"pair_distance":x["pair_distance"],
    "instruction":x["instruction"]} for x in callback_sites])
  notes=[
   "GA64 READ-ONLY DENSITY POINTER AND CALLBACK SCAN",
@@ -477,7 +477,7 @@ def main():
  ]
  (out/"09_notes.txt").write_text("\n".join(notes)+"\n",encoding="utf-8")
  summary=[
-  "ANIIMO GA61 DENSITY POINTER SLOT XREF (READ ONLY)",
+  "ANIIMO GA64 STRICT CALLBACK-PAIR SCAN (READ ONLY)",
   "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"IMAGE_BASE=0x%X"%base,
   "PDATA_FUNCTIONS="+str(len(funcs)),
   "PASS1_FUNCTIONS="+str(nf),"PASS1_INSTRUCTIONS="+str(ni),
@@ -635,7 +635,7 @@ if($pn.Count){$clipParts.Add((($pn | Format-Table slot_label,delta,qword,target_
 $clipParts.Add('')
 $clipParts.Add('===== 17 CALLBACK DISPATCHES =====')
 $cb=@(Import-Csv -LiteralPath (Join-Path $out '17_callback_dispatches.csv') | Select-Object -First 80)
-if($cb.Count){$clipParts.Add((($cb | Format-Table caller,site,call_reg,base,function_load_site,argument_load_sites,instruction -AutoSize | Out-String -Width 240).Trim()))}
+if($cb.Count){$clipParts.Add((($cb | Format-Table caller,site,call_reg,base,function_load_site,argument_load_sites,pair_distance,instruction -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('')
 $clipParts.Add('===== 13 CODE POINTER TABLES =====')
 $pt=@(Import-Csv -LiteralPath (Join-Path $out '13_code_pointer_tables.csv'))
@@ -669,7 +669,7 @@ $maxClip=30000
 if($clipText.Length -gt $maxClip){
  $clipText=$clipText.Substring(0,$maxClip)+[Environment]::NewLine+'[CLIPBOARD CAPPED AT 30000 CHARS; FULL REPORTS IN GITHUB]'
 }
-$clipFile=Join-Path $work 'GA61C_CLIPBOARD.txt'
+$clipFile=Join-Path $work 'GA64C_CLIPBOARD.txt'
 [System.IO.File]::WriteAllText($clipFile,$clipText,(New-Object System.Text.UTF8Encoding($false)))
 $clipOK=$false
 try {
@@ -701,4 +701,4 @@ Write-Host ('CLIPBOARD_CHARS='+$clipText.Length)
 Write-Host ('CLIPBOARD_READY='+$clipOK.ToString().ToUpperInvariant())
 Write-Host ('CLIPBOARD_FILE='+$clipFile)
 if(!$clipOK){Write-Warning 'Clipboard copy failed; clipboard text was saved in CLIPBOARD_FILE.'}
-Write-Host 'GA61C_COMPLETE=True'
+Write-Host 'GA64C_COMPLETE=True'

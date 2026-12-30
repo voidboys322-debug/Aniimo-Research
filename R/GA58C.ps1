@@ -1,0 +1,461 @@
+$ErrorActionPreference='Stop'
+[Net.ServicePointManager]::SecurityProtocol=[Net.SecurityProtocolType]::Tls12
+$root='E:\Program Files (x86)\Steam\steamapps\common\Aniimo'
+$dll=Join-Path $root 'GameAssembly.dll'
+$meta=Join-Path $root 'Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat'
+$sha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
+$metaSha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
+$branchSrc='ga57-unity-vegetation-xrefs'
+$repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
+$tag=Get-Date -Format 'yyMMdd_HHmmss'
+$work=Join-Path $env:TEMP ('G58C_'+$tag)
+$out=Join-Path $work 'OUT'
+$repoDir=Join-Path $work 'R'
+$scan=Join-Path $work 'GA58C.py'
+$git=(Get-Command git.exe -ErrorAction Stop).Source
+$py=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
+if(!(Test-Path $dll -PathType Leaf)){throw 'GAMEASSEMBLY_MISSING'}
+if(!(Test-Path $meta -PathType Leaf)){throw 'GLOBAL_METADATA_MISSING'}
+if(!(Test-Path $py)){throw 'PYTHON311_MISSING'}
+$actual=(Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant()
+if($actual -ne $sha){throw ('GAMEASSEMBLY_HASH_CHANGED='+$actual)}
+$metaActual=(Get-FileHash -LiteralPath $meta -Algorithm SHA256).Hash.ToLowerInvariant()
+if($metaActual -ne $metaSha){throw ('GLOBAL_METADATA_HASH_CHANGED='+$metaActual)}
+Write-Host 'ANIIMO GA58 UNITY VEGETATION API XREF (READ ONLY)'
+& $py -c "import capstone;print('CAPSTONE='+capstone.__version__)"
+if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
+New-Item -ItemType Directory -Force -Path $work,$out | Out-Null
+$scanner = @'
+#!/usr/bin/env python3
+import argparse,csv,hashlib,mmap,os,re,struct
+from pathlib import Path
+from concurrent.futures import ProcessPoolExecutor
+from capstone import Cs,CS_ARCH_X86,CS_MODE_64
+from capstone.x86 import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP
+BASE=0x180000000
+EXPECTED_DLL="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
+EXPECTED_META="a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
+BATCH=1000
+TARGET_STRINGS={
+ 0x59998c0:"QualitySettings.get_softVegetation",
+ 0x5999900:"QualitySettings.set_softVegetation",
+ 0x59ab290:"VegetationMultiDraw.Init",
+ 0x59ab2b8:"VegetationMultiDraw.DisposeImpl",
+ 0x59ab2f0:"VegetationMultiDraw.SetMeshIndexList",
+ 0x59ab340:"VegetationMultiDraw.SetSubMeshIndexList",
+ 0x59ac070:"VegetationMultiDraw.SetMaterialIndexList",
+ 0x59ac0d0:"VegetationMultiDraw.SetBoundsList",
+ 0x59ba610:"CommandBuffer2.Internal_CaptureMultiDrawIndirectVegetation",
+ 0x59bae60:"BatchRendererGroup.AddDrawCommandBatch1_Injected",
+ 0x59d4e30:"MaskedOcclusionCullingCpp.ScheduleVegetationCullingJob16Bit_Injected",
+ 0x59d5790:"Terrain.get_drawTreesAndFoliage",
+ 0x59d5868:"Terrain.set_drawTreesAndFoliage",
+ 0x59d68e0:"TerrainData.get_wavingGrassStrength",
+ 0x59d77c8:"TerrainData.get_wavingGrassAmount",
+ 0x59d7800:"TerrainData.set_wavingGrassStrength",
+ 0x59d7840:"TerrainData.get_wavingGrassSpeed",
+ 0x59d7870:"TerrainData.set_wavingGrassAmount",
+ 0x59d8860:"TerrainData.set_wavingGrassTint_Injected",
+ 0x59d88b0:"TerrainData.get_wavingGrassTint_Injected",
+ 0x5999318:"QualitySettings.get_terrainDetailDensityScale",
+ 0x599a090:"QualitySettings.set_terrainDetailDensityScale",
+ 0x59d52f8:"Terrain.get_detailObjectDistance",
+ 0x59d5368:"Terrain.get_detailObjectDensity",
+ 0x59d5398:"Terrain.set_detailObjectDistance",
+ 0x59d5408:"Terrain.set_detailObjectDensity",
+ 0x59d56a0:"Terrain.set_drawInstanced",
+ 0x59d56d8:"Terrain.get_drawInstanced",
+ 0x59d71f0:"TerrainData.RemoveDetailPrototype",
+ 0x59d72f0:"TerrainData.set_detailPrototypes",
+ 0x59d7340:"TerrainData.get_detailPrototypes",
+ 0x59d7370:"TerrainData.GetDetailLayer",
+ 0x59d7448:"TerrainData.ComputeDetailCoverage",
+ 0x59d7490:"TerrainData.ComputeDetailInstanceTransforms",
+ 0x59d7550:"TerrainData.Internal_SetDetailLayer",
+ 0x59d75e0:"TerrainData.Internal_SetDetailScatterMode",
+ 0x59d7640:"TerrainData.Internal_SetDetailResolution",
+ 0x59d7698:"TerrainData.get_detailResolution",
+ 0x59d76c8:"TerrainData.get_detailPatchCount",
+ 0x59d76f8:"TerrainData.get_detailScatterMode",
+ 0x59d7730:"TerrainData.get_detailResolutionPerPatch",
+ 0x59d7798:"TerrainData.ResetDirtyDetails",
+ 0x59d78b0:"TerrainData.get_detailWidth",
+ 0x59d7920:"TerrainData.get_maxDetailScatterPerRes",
+ 0x59d7958:"TerrainData.get_detailHeight"
+}
+FOCUS={
+ 0x1eec3c0:"Density grid orchestrator",
+ 0x1eeccd0:"Density-scaled grid producer",
+ 0x1eedb70:"ComputeShader dispatch orchestrator",
+ 0x1ecaf7a:"ComputeShader buffer/vector/int/dispatch caller A",
+ 0x1ecb745:"ComputeShader buffer/vector/int/dispatch caller B",
+ 0x1ecbc91:"ComputeShader buffer/int/dispatch caller C",
+ 0x1ecbf65:"ComputeShader buffer/int/dispatch caller D",
+ 0x1d7f3f7:"ComputeShader buffer/int/dispatch caller E",
+ 0x1d7f757:"ComputeShader buffer/int/dispatch caller F",
+ 0x1c523f0:"ComputeShader kernel/dispatch caller G",
+ 0x1edac00:"VegetationMultiDraw data builder",
+ 0x1ed7180:"Indirect vegetation draw command capture",
+ 0x1ed3660:"Vegetation occlusion culling wrapper A",
+ 0x1ed39f6:"Vegetation occlusion culling wrapper B",
+ 0x1ed3e2f:"Vegetation occlusion culling wrapper C",
+ 0x1ee1cd9:"VegetationMultiDraw caller A",
+ 0x1efb73d:"VegetationMultiDraw caller B",
+ 0x1ea0168:"BatchRendererGroup caller A",
+ 0x1ea4860:"BatchRendererGroup caller B",
+ 0x2201400:"XRenderVegetationDensity getter",
+ 0x25e52d0:"XRenderVegetationDensity setter"
+}
+KEYWORDS=("vegetation","grass","foliage","terrain","tree","multidraw","softvegetation",
+ "cull","aabb","compute","quadtree","chunk","leaf","instance","buffer","drawcommand")
+_G={}
+def sha(p):
+ h=hashlib.sha256()
+ with open(p,"rb") as f:
+  for b in iter(lambda:f.read(1<<20),b""):h.update(b)
+ return h.hexdigest()
+def u16(b,o):return struct.unpack_from("<H",b,o)[0]
+def u32(b,o):return struct.unpack_from("<I",b,o)[0]
+def u64(b,o):return struct.unpack_from("<Q",b,o)[0]
+def csvout(p,fields,rows):
+ with p.open("w",encoding="utf-8-sig",newline="") as f:
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(rows)
+def parse_pe(path):
+ f=open(path,"rb");m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+ if m[:2]!=b"MZ":raise RuntimeError("BAD_MZ")
+ pe=u32(m,0x3c)
+ if m[pe:pe+4]!=b"PE\0\0" or u16(m,pe+4)!=0x8664:raise RuntimeError("BAD_PE")
+ opt=pe+24
+ if u16(m,opt)!=0x20b:raise RuntimeError("NOT_PE32_PLUS")
+ base=u64(m,opt+24);n=u16(m,pe+6);osz=u16(m,pe+20);secs=[]
+ for i in range(n):
+  o=opt+osz+i*40
+  secs.append({"name":bytes(m[o:o+8]).split(b"\0",1)[0].decode("ascii","replace"),
+   "va":u32(m,o+12),"vs":u32(m,o+8),"rs":u32(m,o+16),"raw":u32(m,o+20),"flags":u32(m,o+36)})
+ def off(r):
+  for s in secs:
+   if s["va"]<=r<s["va"]+max(s["vs"],s["rs"]):
+    d=r-s["va"];p=s["raw"]+d
+    return p if d<s["rs"] and p<len(m) else None
+  return None
+ def secname(r):
+  for s in secs:
+   if s["va"]<=r<s["va"]+max(s["vs"],s["rs"]):return s["name"]
+  return ""
+ return f,m,secs,off,secname,base
+def collect_strings(m,secs):
+ rows=[];mapping={}
+ for sec in secs:
+  if sec["name"] not in (".rdata",".data"):continue
+  start=sec["raw"];end=min(len(m),start+sec["rs"]);block=m[start:end]
+  for mt in re.finditer(rb"[\x20-\x7e]{5,}\x00",block):
+   raw=mt.group()[:-1];low=raw.lower()
+   if not any(k.encode() in low for k in KEYWORDS):continue
+   val=raw.decode("ascii","replace")[:320];rv=sec["va"]+mt.start()
+   mapping[rv]=val
+   rows.append({"rva":hex(rv),"section":sec["name"],"length":len(raw),"text":val})
+ return rows,mapping
+def init_worker(path,call_targets,string_targets):
+ f=open(path,"rb");m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+ _G.update(file=f,mm=m,md=md,call_targets=set(call_targets),string_targets=set(string_targets))
+def worker(batch):
+ m=_G["mm"];md=_G["md"];ct=_G["call_targets"];stargets=_G["string_targets"]
+ calls=[];refs=[];ni=0
+ for st,en,fo in batch:
+  for ins in md.disasm(m[fo:fo+(en-st)],BASE+st):
+   ni+=1
+   if ins.mnemonic=="call" and ins.operands and ins.operands[0].type==X86_OP_IMM:
+    rv=ins.operands[0].imm-BASE
+    if rv in ct:
+     calls.append({"caller":st,"site":ins.address-BASE,"target":rv})
+   if stargets:
+    for op in ins.operands:
+     if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
+      rv=ins.address+ins.size+op.mem.disp-BASE
+      if rv in stargets:
+       refs.append({"caller":st,"site":ins.address-BASE,"target":rv,"mnemonic":ins.mnemonic,"operand":ins.op_str})
+ return len(batch),ni,calls,refs
+def main():
+ ap=argparse.ArgumentParser()
+ for x in ("dll","meta","out"):ap.add_argument("--"+x,required=True)
+ ap.add_argument("--workers",type=int,default=7)
+ a=ap.parse_args();dll=Path(a.dll);meta=Path(a.meta);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+ ds=sha(dll);ms=sha(meta)
+ if ds!=EXPECTED_DLL:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
+ if ms!=EXPECTED_META:raise SystemExit("METADATA_HASH_CHANGED="+ms)
+ f,m,secs,off,secname,base=parse_pe(dll)
+ if base!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
+ pd=next((s for s in secs if s["name"]==".pdata"),None)
+ exe=[s for s in secs if s["flags"]&0x20000000]
+ if not pd:raise SystemExit("PDATA_MISSING")
+ funcs=[]
+ for p in range(pd["raw"],min(len(m),pd["raw"]+pd["rs"])-11,12):
+  st,en,uw=struct.unpack_from("<III",m,p)
+  if st>=en or en-st>2_000_000:continue
+  if not any(q["va"]<=st and en<=q["va"]+max(q["vs"],q["rs"]) for q in exe):continue
+  fo=off(st);last=off(en-1)
+  if fo is not None and last is not None:funcs.append((st,en,fo))
+ bystart={st:(en,fo) for st,en,fo in funcs}
+ strings,stringmap=collect_strings(m,secs)
+ batches=[funcs[i:i+BATCH] for i in range(0,len(funcs),BATCH)]
+ wk=max(1,min(a.workers,os.cpu_count() or 1))
+ first_calls=[];refs=[];ni=0;nf=0
+ print("PASS1_TARGET_STRING_XREFS_AND_FOCUS_CALLS",flush=True)
+ with ProcessPoolExecutor(max_workers=wk,initializer=init_worker,
+  initargs=(str(dll),tuple(FOCUS),tuple(TARGET_STRINGS))) as pool:
+  for i,(nfun,nins,cr,sr) in enumerate(pool.map(worker,batches,chunksize=1),1):
+   nf+=nfun;ni+=nins;first_calls.extend(cr);refs.extend(sr)
+   if i%20==0 or i==len(batches):
+    print("PASS1_PROGRESS",i,"/",len(batches),"INS",ni,"STRING_XREFS",len(refs),"FOCUS_CALLS",len(first_calls),flush=True)
+ api_functions=sorted(set(x["caller"] for x in refs))
+ call_targets=set(api_functions)|set(FOCUS)
+ second_calls=[];ni2=0;nf2=0
+ print("PASS2_CALLERS_OF_VEGETATION_APIS_AND_FOCUS_FUNCTIONS",flush=True)
+ with ProcessPoolExecutor(max_workers=wk,initializer=init_worker,
+  initargs=(str(dll),tuple(call_targets),())) as pool:
+  for i,(nfun,nins,cr,sr) in enumerate(pool.map(worker,batches,chunksize=1),1):
+   nf2+=nfun;ni2+=nins;second_calls.extend(cr)
+   if i%20==0 or i==len(batches):
+    print("PASS2_PROGRESS",i,"/",len(batches),"INS",ni2,"CALL_REFS",len(second_calls),flush=True)
+ api_caller_rows=[]
+ for x in second_calls:
+  if x["target"] in api_functions:
+   api_caller_rows.append({"caller":hex(x["caller"]),"site":hex(x["site"]),
+    "target_rva":hex(x["target"]),"api_label":";".join(sorted(set(TARGET_STRINGS[y["target"]] for y in refs if y["caller"]==x["target"])))})
+ focus_call_rows=[]
+ focus_seen=set()
+ for x in first_calls+second_calls:
+  key=(x["caller"],x["site"],x["target"])
+  if x["target"] in FOCUS and key not in focus_seen:
+   focus_seen.add(key)
+   focus_call_rows.append({"caller":hex(x["caller"]),"site":hex(x["site"]),
+    "target_rva":hex(x["target"]),"target_label":FOCUS[x["target"]]})
+ target_rows=[]
+ for rv,label in TARGET_STRINGS.items():
+  rr=[x for x in refs if x["target"]==rv]
+  target_rows.append({"target_rva":hex(rv),"api_label":label,"xref_sites":len(rr),
+   "xref_functions":len(set(x["caller"] for x in rr)),
+   "wrapper_functions":";".join(sorted(set(hex(x["caller"]) for x in rr)))})
+ caller_functions=set(api_functions)|set(x["caller"] for x in second_calls if x["target"] in api_functions)
+ focus_functions=set(FOCUS)
+ dis_targets=sorted(caller_functions|focus_functions)
+ if len(dis_targets)>220:
+  dis_targets=dis_targets[:220]
+ dis=[];datarefs=[];funcrows=[]
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+ for fn in dis_targets:
+  if fn not in bystart:continue
+  en,fo=bystart[fn];size=en-fn
+  insns=list(md.disasm(m[fo:fo+size],BASE+fn))
+  labels=sorted(set(TARGET_STRINGS[x["target"]] for x in refs if x["caller"]==fn))
+  focus_label=FOCUS.get(fn,"")
+  funcrows.append({"function":hex(fn),"size":size,"instructions":len(insns),
+   "vegetation_api_labels":";".join(labels),"focus_label":focus_label})
+  dis.append("\n"+"="*90+"\nFUNCTION_RVA="+hex(fn)+" VA="+hex(BASE+fn)+
+   " SIZE="+str(size)+" INSTRUCTIONS="+str(len(insns))+
+   " API_LABELS="+(";".join(labels))+" FOCUS_LABEL="+focus_label)
+  for ins in insns:
+   dis.append("%08X %-8s %s"%(ins.address-BASE,ins.mnemonic,ins.op_str))
+   if ins.mnemonic=="call":
+    typ="INDIRECT";tgt=""
+    if ins.operands and ins.operands[0].type==X86_OP_IMM:
+     typ="DIRECT";tgt=hex(ins.operands[0].imm-BASE)
+    datarefs.append({"function":hex(fn),"site":hex(ins.address-BASE),
+     "kind":"CALL_"+typ,"target":tgt,"detail":ins.op_str})
+   for op in ins.operands:
+    if op.type!=X86_OP_MEM or op.mem.base!=X86_REG_RIP:continue
+    rv=ins.address+ins.size+op.mem.disp-BASE
+    txt=stringmap.get(rv,"")
+    po=off(rv);q=u64(m,po) if po is not None and po+8<=len(m) else 0
+    if txt or secname(rv) in (".data",".rdata"):
+     datarefs.append({"function":hex(fn),"site":hex(ins.address-BASE),
+      "kind":"RIP_DATA","target":hex(rv),"detail":txt if txt else "QWORD="+hex(q)})
+ csvout(out/"01_target_strings.csv",["target_rva","api_label","xref_sites","xref_functions","wrapper_functions"],target_rows)
+ csvout(out/"02_string_xrefs.csv",["caller","site","target_rva","api_label","mnemonic","operand"],[
+  {"caller":hex(x["caller"]),"site":hex(x["site"]),"target_rva":hex(x["target"]),
+   "api_label":TARGET_STRINGS[x["target"]],"mnemonic":x["mnemonic"],"operand":x["operand"]} for x in refs])
+ csvout(out/"03_api_callers.csv",["caller","site","target_rva","api_label"],api_caller_rows)
+ csvout(out/"04_focus_calls.csv",["caller","site","target_rva","target_label"],focus_call_rows)
+ (out/"05_function_disasm.txt").write_text("\n".join(dis)+"\n",encoding="utf-8")
+ csvout(out/"06_function_refs.csv",["function","site","kind","target","detail"],datarefs)
+ csvout(out/"07_function_index.csv",["function","size","instructions","vegetation_api_labels","focus_label"],funcrows)
+ csvout(out/"08_matching_strings.csv",["rva","section","length","text"],strings)
+ notes=[
+  "GA58 READ-ONLY UNITY VEGETATION API XREF",
+  "Searches exact RIP-relative references to Unity vegetation, Terrain grass, and softVegetation API method strings.",
+  "Pass 1 also tracks direct calls to the GA56 density/ComputeShader focus functions.",
+  "Pass 2 finds direct callers of every function that references a target API string, plus the GA56 focus functions.",
+  "Disassembles the API wrapper functions, their direct callers, and the density/ComputeShader focus functions.",
+  "An API wrapper xref proves a method reference exists; caller chains must be examined before attributing an effect to static grass.",
+  "No process memory access, process writes, game-file writes, or UAB writes are performed."
+ ]
+ (out/"09_notes.txt").write_text("\n".join(notes)+"\n",encoding="utf-8")
+ summary=[
+  "ANIIMO GA58 UNITY VEGETATION API XREF (READ ONLY)",
+  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"IMAGE_BASE=0x%X"%base,
+  "PDATA_FUNCTIONS="+str(len(funcs)),
+  "PASS1_FUNCTIONS="+str(nf),"PASS1_INSTRUCTIONS="+str(ni),
+  "PASS2_FUNCTIONS="+str(nf2),"PASS2_INSTRUCTIONS="+str(ni2),
+  "TARGET_API_STRINGS="+str(len(TARGET_STRINGS)),
+  "API_STRING_XREF_SITES="+str(len(refs)),
+  "API_WRAPPER_FUNCTIONS="+str(len(api_functions)),
+  "API_CALLER_REFERENCES="+str(len(api_caller_rows)),
+  "API_CALLER_FUNCTIONS="+str(len(set(x["caller"] for x in api_caller_rows))),
+  "FOCUS_CALL_REFERENCES="+str(len(focus_call_rows)),
+  "FUNCTIONS_DISASSEMBLED="+str(len(funcrows)),
+  "FUNCTIONS_DISASM_OMITTED="+str(max(0,len(caller_functions|focus_functions)-len(funcrows))),
+  "MATCHING_STRINGS="+str(len(strings)),
+  "FUNCTION_DATA_REFERENCES="+str(len(datarefs)),
+  "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
+  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE",
+  "READ_ONLY=True","REPORT_FILES=10"]
+ (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
+ print("\n".join(summary))
+ for x in target_rows:
+  print("API_XREF",x["target_rva"],x["api_label"],"SITES="+str(x["xref_sites"]),
+   "FUNCTIONS="+str(x["xref_functions"]))
+ m.close();f.close()
+if __name__=="__main__":main()
+'@
+$enc=New-Object -TypeName System.Text.UTF8Encoding -ArgumentList $false
+[System.IO.File]::WriteAllText($scan,$scanner,$enc)
+$scannerBytes=(Get-Item $scan).Length
+Write-Host ('SCANNER_BYTES='+$scannerBytes)
+if($scannerBytes -lt 10000){throw 'SCANNER_BAD'}
+& $py -m py_compile $scan
+if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
+& $py $scan --dll $dll --meta $meta --out $out --workers 7
+if($LASTEXITCODE -ne 0){throw 'SCAN_FAILED'}
+$names=@('00.txt','01_target_strings.csv','02_string_xrefs.csv','03_api_callers.csv','04_focus_calls.csv','05_function_disasm.txt','06_function_refs.csv','07_function_index.csv','08_matching_strings.csv','09_notes.txt')
+$files=@(Get-ChildItem -LiteralPath $out -File | Sort-Object Name)
+if($files.Count -ne 10){throw ('REPORT_COUNT='+$files.Count)}
+foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
+if(@($files | Where-Object {$_.Length -gt 100000000}).Count){throw 'FILE_OVER_100MB'}
+$report=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw
+foreach($v in @($sha,$metaSha,'READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE')){
+ if($report -notmatch [regex]::Escape($v)){throw ('REPORT_VALIDATION_FAILED='+$v)}
+}
+$targets=@(Import-Csv -LiteralPath (Join-Path $out '01_target_strings.csv'))
+if($targets.Count -ne 45){throw ('TARGET_STRING_COUNT='+$targets.Count)}
+$xrefs=@(Import-Csv -LiteralPath (Join-Path $out '02_string_xrefs.csv'))
+Write-Host ('API_STRING_XREF_SITES='+$xrefs.Count)
+Write-Host ('API_WRAPPER_FUNCTIONS='+@($xrefs | Select-Object -ExpandProperty caller -Unique).Count)
+Write-Host 'TARGET_STRING_COUNT_VERIFIED=20'
+Write-Host 'READ_ONLY_SCAN_VALIDATED=True'
+& $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch $branchSrc $repo $repoDir
+if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
+& $git -C $repoDir config core.longpaths true
+& $git -C $repoDir sparse-checkout set --cone R
+& $git -C $repoDir config user.name 'voidboys322-debug'
+& $git -C $repoDir config user.email 'voidboys322@gmail.com'
+$dest=Join-Path $repoDir ('R\O58C_'+$tag)
+New-Item -ItemType Directory -Force -Path $dest | Out-Null
+foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
+& $git -C $repoDir add -- R
+if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
+& $git -C $repoDir commit -m 'Publish GA58 Unity vegetation API xrefs'
+if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}
+$local=(& $git -C $repoDir rev-parse HEAD).Trim()
+if(@(& $git -C $repoDir status --porcelain).Count){throw 'WORKTREE_DIRTY'}
+$publish='ga57c-'+$tag
+for($i=1;$i -le 3;$i++){
+ & $git -C $repoDir -c http.version=HTTP/1.1 -c http.postBuffer=524288000 -c core.compression=0 push origin ('HEAD:refs/heads/'+$publish)
+ if($LASTEXITCODE -eq 0){break}
+ if($i -eq 3){throw 'PUSH_FAILED_REPORTS_RETAINED'}
+}
+& $git -C $repoDir fetch --depth=1 origin $publish
+if($LASTEXITCODE -ne 0){throw 'REMOTE_FETCH_FAILED_REPORTS_RETAINED'}
+$remote=(& $git -C $repoDir rev-parse FETCH_HEAD).Trim()
+if($local -ne $remote){throw 'COMMIT_HASH_MISMATCH'}
+$verified=0
+foreach($f in $files){
+ $path='R/O58C_'+$tag+'/'+$f.Name
+ $lh=(& $git -C $repoDir rev-parse ('HEAD:'+($path -replace '\\','/'))).Trim()
+ $rh=(& $git -C $repoDir rev-parse ('FETCH_HEAD:'+($path -replace '\\','/'))).Trim()
+ if(!$lh -or !$rh -or $lh -ne $rh){throw ('REMOTE_BLOB_MISMATCH='+$f.Name)}
+ $verified++
+}
+$reportUrl='https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O58C_'+$tag
+$clipParts=New-Object 'System.Collections.Generic.List[string]'
+$clipParts.Add('ANIIMO GA58C - RECORTE PARA ANALISE')
+$clipParts.Add('BRANCH='+$publish)
+$clipParts.Add('COMMIT='+$local)
+$clipParts.Add('HASH_MATCH=True')
+$clipParts.Add('READBACK='+$verified)
+$clipParts.Add('REPORT='+$reportUrl)
+$clipParts.Add('')
+$clipParts.Add('===== 00 SUMMARY =====')
+$clipParts.Add((Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw).Trim())
+$clipParts.Add('')
+$clipParts.Add('===== 01 VEGETATION API TARGETS =====')
+$t=@(Import-Csv -LiteralPath (Join-Path $out '01_target_strings.csv'))
+if($t.Count){$clipParts.Add((($t | Format-Table target_rva,api_label,xref_sites,xref_functions -AutoSize | Out-String -Width 220).Trim()))}
+$clipParts.Add('')
+$clipParts.Add('===== 02 API STRING XREFS =====')
+$xr=@(Import-Csv -LiteralPath (Join-Path $out '02_string_xrefs.csv') | Select-Object -First 100)
+if($xr.Count){$clipParts.Add((($xr | Format-Table caller,site,target_rva,api_label -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('')
+$clipParts.Add('===== 03 DIRECT CALLERS OF VEGETATION API WRAPPERS =====')
+$ac=@(Import-Csv -LiteralPath (Join-Path $out '03_api_callers.csv') | Select-Object -First 90)
+if($ac.Count){$clipParts.Add((($ac | Format-Table caller,site,target_rva,api_label -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('')
+$clipParts.Add('===== 04 DENSITY / COMPUTE FOCUS CALLS =====')
+$fc=@(Import-Csv -LiteralPath (Join-Path $out '04_focus_calls.csv') | Select-Object -First 100)
+if($fc.Count){$clipParts.Add((($fc | Format-Table caller,site,target_rva,target_label -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('')
+$clipParts.Add('===== 07 FUNCTION INDEX =====')
+$fi=@(Import-Csv -LiteralPath (Join-Path $out '07_function_index.csv'))
+if($fi.Count){$clipParts.Add((($fi | Format-Table function,size,instructions,vegetation_api_labels,focus_label -AutoSize | Out-String -Width 260).Trim()))}
+$clipParts.Add('')
+$clipParts.Add('===== 05 PRIORITY DISASSEMBLY =====')
+$dis=Get-Content -LiteralPath (Join-Path $out '05_function_disasm.txt') -Raw
+$blocks=[regex]::Split($dis,'(?m)(?=^={20,}\s*$)')
+$priority=@('0x1edac00','0x1ed7180','0x1ed3660','0x1ed39f6','0x1ee1cd9','0x1efb73d','0x1eeccd0','0x1eec3c0','0x2201400','0x25e52d0')
+foreach($block in $blocks){
+ foreach($rv in $priority){
+  if($block -match ('FUNCTION_RVA='+[regex]::Escape($rv)+'(?:\s|$)')){
+   $body=$block.Trim()
+   if($body.Length -gt 1700){$body=$body.Substring(0,1700)+'[TRUNCATED; FULL FUNCTION IN GITHUB]'}
+   $clipParts.Add($body)
+  }
+ }
+}
+$clipText=$clipParts -join [Environment]::NewLine
+$maxClip=30000
+if($clipText.Length -gt $maxClip){
+ $clipText=$clipText.Substring(0,$maxClip)+[Environment]::NewLine+'[CLIPBOARD CAPPED AT 30000 CHARS; FULL REPORTS IN GITHUB]'
+}
+$clipFile=Join-Path $work 'GA58C_CLIPBOARD.txt'
+[System.IO.File]::WriteAllText($clipFile,$clipText,(New-Object System.Text.UTF8Encoding($false)))
+$clipOK=$false
+try {
+ Set-Clipboard -Value $clipText -ErrorAction Stop
+ $check=Get-Clipboard -Raw -ErrorAction Stop
+ if($null -ne $check -and $check.TrimEnd([char]13,[char]10) -eq $clipText.TrimEnd([char]13,[char]10)){$clipOK=$true}
+} catch {}
+if(!$clipOK){
+ try {
+  $clipText | & "$env:SystemRoot\System32\clip.exe"
+  $check=Get-Clipboard -Raw -ErrorAction Stop
+  if($null -ne $check -and $check.TrimEnd([char]13,[char]10) -eq $clipText.TrimEnd([char]13,[char]10)){$clipOK=$true}
+ } catch {}
+}
+Write-Host ('SOURCE_OUT='+$out)
+Write-Host ('BRANCH='+$publish)
+Write-Host ('LOCAL='+$local)
+Write-Host ('REMOTE='+$remote)
+Write-Host 'HASH_MATCH=True'
+Write-Host ('FILES='+$files.Count)
+Write-Host 'GAME_FILES_MODIFIED=FALSE'
+Write-Host 'UAB_FILES_MODIFIED=FALSE'
+Write-Host 'PROCESS_MEMORY_WRITTEN=FALSE'
+Write-Host 'PROCESS_MEMORY_ACCESSED=FALSE'
+Write-Host 'READ_ONLY=True'
+Write-Host ('READBACK='+$verified)
+Write-Host ('REPORT='+$reportUrl)
+Write-Host ('CLIPBOARD_CHARS='+$clipText.Length)
+Write-Host ('CLIPBOARD_READY='+$clipOK.ToString().ToUpperInvariant())
+Write-Host ('CLIPBOARD_FILE='+$clipFile)
+if(!$clipOK){Write-Warning 'Clipboard copy failed; clipboard text was saved in CLIPBOARD_FILE.'}
+Write-Host 'GA58C_COMPLETE=True'

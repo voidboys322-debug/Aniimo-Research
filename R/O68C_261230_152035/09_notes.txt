@@ -1,0 +1,18 @@
+GA68 READ-ONLY DENSITY VIRTUAL DISPATCH AND FLOAT RETURN SCAN
+Searches exact RIP-relative references to Unity vegetation, Terrain grass, and softVegetation API method strings.
+Pass 1 also tracks direct calls to the GA56 density/ComputeShader focus functions.
+Pass 2 finds direct callers of every function that references a target API string, plus the GA56 focus functions.
+Disassembles every direct caller of XRenderVegetationDensity getter/setter, all Unity vegetation API wrappers/callers, and the density/ComputeShader focus functions.
+GA61 continues direct-call, RIP-relative code-reference, and aligned .data/.rdata QWORD pointer checks for density writer/helper RVAs.
+Getter field tracking follows RAX return aliases through MOV copies, records exact reads/writes at selected singleton offsets, and conservatively drops volatile aliases at calls.
+GA68 scans executable RIP-relative operands within 64 KiB of the three .data pointer cells, not only exact cell references.
+GA68 records generic IL2CPP virtual-dispatch candidates in 17_virtual_calls.csv; the pattern alone is not evidence of a vegetation callback.
+18_float_returns.csv records virtual calls whose XMM0 return value is read within the next 12 instructions, stopping before another call or an XMM0 overwrite.
+The density writer at RVA 0x25E52D0 is expected to appear because its indirect return is stored to singleton+0x190.
+Full disassembly is restricted to independent vegetation/density callers and focus functions; generic virtual-dispatch matches remain in CSV only.
+The legacy density caller table counts broad memory operands; use 14_getter_field_accesses.csv for precise getter-return-object accesses.
+An API wrapper xref proves a method reference exists; caller chains must be examined before attributing an effect to static grass.
+The IL2CPP class-layout and delegate warning strings are targeted for xrefs and their full text is preserved in 19_il2cpp_runtime_strings.csv.
+The density function-pointer neighborhood and heuristic contiguous .text-pointer run are recorded in 20/21; references to that run are in 22.
+The pointer run is only a candidate codegen/method pointer array; its references must be interpreted before naming a module or method.
+No process memory access, process writes, game-file writes, or UAB writes are performed.

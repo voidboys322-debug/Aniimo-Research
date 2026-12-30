@@ -1,0 +1,2 @@
+﻿delta_from_writer_slot,data_rva,file_offset,qword,target_rva,target_section,function_start,function_size,value_type
+0x0,0x6f59af0,0x6f578f0,0x1825e52d0,0x25e52d0,il2cpp,true,123,OTHER

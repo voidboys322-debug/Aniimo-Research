@@ -540,6 +540,7 @@ def main():
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE",
   "READ_ONLY=True","REPORT_FILES=19"
+ ]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  print("\n".join(summary))
  for x in target_rows:

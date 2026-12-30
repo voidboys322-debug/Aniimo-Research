@@ -11,9 +11,9 @@ $defs=@(
  @{Name='GA60';Branch='ga60c-261230_102344';Commit='0799a6d287998b9f191161b8416fe7d320698e5d';Folder='R/O60C_261230_102344'},
  @{Name='GA61';Branch='ga61c-261230_131231';Commit='2e1132db6a9e8f0f6eb1fef10ff67151cc78500e';Folder='R/O61C_261230_131231'}
 )
-$git clone --depth 1 --filter=blob:none --sparse --single-branch --branch 'ga66-callback-evidence-filter' $repo $dest
+& $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch 'ga66-callback-evidence-filter' $repo $dest
 if($LASTEXITCODE -ne 0){throw 'DEST_CLONE_FAILED'}
-$git -C $dest config core.longpaths true
+& $git -C $dest config core.longpaths true
 $bundleRel='R/BASE_'+$tag
 $bundle=Join-Path $dest ($bundleRel -replace '/','\')
 New-Item -ItemType Directory -Force -Path $bundle | Out-Null
@@ -26,13 +26,13 @@ $index.Add('Este pacote apenas consolida relatórios já publicados; não conté
 $index.Add('')
 foreach($def in $defs){
  $sd=Join-Path $srcRoot $def.Name
- $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch $def.Branch $repo $sd
+ & $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch $def.Branch $repo $sd
  if($LASTEXITCODE -ne 0){throw ('SOURCE_CLONE_FAILED='+$def.Name)}
  $got=(& $git -C $sd rev-parse HEAD).Trim()
  if($got -ne $def.Commit){throw ('SOURCE_COMMIT_MISMATCH='+$def.Name+';'+$got)}
- $git -C $sd config core.longpaths true
+ & $git -C $sd config core.longpaths true
  $pattern='/'+$def.Folder+'/*'
- $git -C $sd sparse-checkout set --no-cone $pattern
+ & $git -C $sd sparse-checkout set --no-cone $pattern
  if($LASTEXITCODE -ne 0){throw ('SOURCE_SPARSE_FAILED='+$def.Name)}
  $srcFolder=Join-Path $sd ($def.Folder -replace '/','\')
  if(!(Test-Path -LiteralPath $srcFolder -PathType Container)){throw ('SOURCE_REPORT_FOLDER_MISSING='+$def.Name)}
@@ -67,24 +67,24 @@ $index.Add('Próximo passo: usar os relatórios e disassemblies GA59-GA61 como b
 $index.Add('A investigação foi somente leitura; não editar os arquivos originais do jogo/UAB nem acessar/escrever memória do processo.')
 [System.IO.File]::WriteAllLines((Join-Path $bundle '00_INDEX.txt'),$index,(New-Object System.Text.UTF8Encoding($false)))
 $manifest | Export-Csv -LiteralPath (Join-Path $bundle 'MANIFEST.csv') -NoTypeInformation -Encoding UTF8
-$git -C $dest sparse-checkout set --no-cone '/R/GA66C.ps1' ('/'+$bundleRel+'/*')
+& $git -C $dest sparse-checkout set --no-cone '/R/GA66C.ps1' ('/'+$bundleRel+'/*')
 if($LASTEXITCODE -ne 0){throw 'DEST_SPARSE_FAILED'}
 $all=@(Get-ChildItem -LiteralPath $bundle -File -Recurse)
 if($all.Count -lt 35){throw ('BUNDLE_FILE_COUNT='+$all.Count)}
 $overs=@($all | Where-Object {$_.Length -gt 100000000})
 if($overs.Count){throw 'BUNDLE_FILE_OVER_100MB'}
-$git -C $dest config user.name 'voidboys322-debug'
-$git -C $dest config user.email 'voidboys322@gmail.com'
-$git -C $dest add -- $bundleRel
+& $git -C $dest config user.name 'voidboys322-debug'
+& $git -C $dest config user.email 'voidboys322@gmail.com'
+& $git -C $dest add -- $bundleRel
 if($LASTEXITCODE -ne 0){throw 'GIT_ADD_FAILED'}
-$git -C $dest commit -m 'Consolidate GA59-GA61 prior evidence'
+& $git -C $dest commit -m 'Consolidate GA59-GA61 prior evidence'
 if($LASTEXITCODE -ne 0){throw 'GIT_COMMIT_FAILED'}
 $local=(& $git -C $dest rev-parse HEAD).Trim()
 if(@(& $git -C $dest status --porcelain).Count){throw 'WORKTREE_DIRTY'}
 $publish='aniimo-base-'+$tag
-$git -C $dest -c http.version=HTTP/1.1 -c http.postBuffer=524288000 -c core.compression=0 push origin ('HEAD:refs/heads/'+$publish)
+& $git -C $dest -c http.version=HTTP/1.1 -c http.postBuffer=524288000 -c core.compression=0 push origin ('HEAD:refs/heads/'+$publish)
 if($LASTEXITCODE -ne 0){throw 'GIT_PUSH_FAILED'}
-$git -C $dest fetch --depth=1 origin $publish
+& $git -C $dest fetch --depth=1 origin $publish
 if($LASTEXITCODE -ne 0){throw 'REMOTE_FETCH_FAILED'}
 $remote=(& $git -C $dest rev-parse FETCH_HEAD).Trim()
 if($local -ne $remote){throw 'COMMIT_HASH_MISMATCH'}

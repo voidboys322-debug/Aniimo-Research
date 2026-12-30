@@ -1,0 +1,2 @@
+﻿module_struct_rva,module_name_ptr,module_name_rva,module_name,method_pointer_count,method_pointer_array_ptr,method_pointer_array_rva,observed_array_qwords,array_pointer_match,count_match,module_name_valid,confirmed_codegen_module,density_writer_index
+0x6f59588,0x0,,,0,0x1825da130,0x25da130,190,false,false,false,false,171

@@ -1,0 +1,32 @@
+﻿item,value,source
+sizeof(Il2CppClass),0x80,format arg 1
+main.klass,0x0,format arg 2
+main.gc_desc,0x8,format arg 3
+main.sidecar,0x50,format arg 4
+main.flags,0x58,format arg 5
+main.cctor_finished,0x5c,format arg 6
+main.method_count,0x66,format arg 7
+main.instance_size,0x68,format arg 8
+main.element_size,0x6c,format arg 9
+main.rgctx_class_cache,0x70,format arg 10
+main.cctor_started,0x74,format arg 11
+main.init_exc,0x78,format arg 12
+main.interface_offsets_count,0x7c,format arg 13
+main.vtable_count,0x7e,format arg 14
+main.vtable,0x80,format arg 15
+sidecar.this_arg,0x0,format arg 16
+sidecar.methods,0x10,format arg 17
+sidecar.name,0x30,format arg 18
+sidecar.fields,0x48,format arg 19
+sidecar.cctor_thread,0x78,format arg 20
+sidecar.image,0x80,format arg 21
+sidecar.actualSize,0x88,format arg 22
+sidecar.token,0x9c,format arg 23
+sidecar.parent,0xb0,format arg 24
+sidecar.object_init_ctor,0xb8,format arg 25
+sizeof(VirtualInvokeData),0x10,format arg 26
+sizeof(MethodInfo),0x58,format arg 27
+sizeof(Il2CppClass_Sidecar),0xc0,format arg 28
+density writer methodPtr offset,0x100,GA67: [klass+0x100]
+density writer MethodInfo offset,0x108,GA67: [klass+0x108]
+density writer vtable slot index,8,(methodPtr_offset - vtable_offset) / sizeof(VirtualInvokeData)

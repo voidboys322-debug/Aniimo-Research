@@ -1,0 +1,6 @@
+﻿source_section,source_rva,source_file_offset,target_rva,target_label,prev_qword,next_qword
+.rdata,0x5a73bd0,0x5a721d0,0x6f205c0,xrender_assembly_data_XRender.LowLevel,0x144,0x1f
+.rdata,0x5a73be0,0x5a721e0,0x6f20fe0,xrender_assembly_data_XRender.LowLevel,0x1f,0x185a73170
+.rdata,0x5a991e0,0x5a977e0,0x6f211d0,xrender_assembly_data_XRender.Runtime,0x7141,0xc56
+.rdata,0x5a991f0,0x5a977f0,0x6f59be0,xrender_assembly_data_XRender.Runtime,0xc56,0x185a73c70
+.rdata,0x5a9a840,0x5a98e40,0x6f66140,xrender_assembly_data_XRender.XCollections,0xcc,0x0

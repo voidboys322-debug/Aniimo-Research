@@ -547,9 +547,11 @@ def main():
    "FUNCTIONS="+str(x["xref_functions"]))
  for x in code_call_rows:print("CODE_CALL",x["caller"],x["site"],x["target_rva"],x["target_label"])
  for x in pointer_rows:print("CODE_POINTER",x["section"],x["data_rva"],x["target_rva"],x["target_label"])
- for x in float_sites:print("XMM0_FLOAT_RETURN",hex(x["caller"]),hex(x["site"]),hex(x["return_use_site"]),x["return_use_mnemonic"],x["return_use_operand"])
+ for x in float_sites:
+  if x["caller"]==0x25e52d0:print("DENSITY_WRITER_FLOAT_RETURN",hex(x["site"]),hex(x["return_use_site"]),x["return_use_mnemonic"],x["return_use_operand"])
  for x in pointer_refs:print("POINTER_SLOT_XREF",hex(x["caller"]),hex(x["site"]),hex(x["slot"]),hex(x["target"]),x["slot_label"],x["mnemonic"],x["operand"])
- for x in virtual_sites:print("IL2CPP_VIRTUAL_DISPATCH",hex(x["caller"]),hex(x["site"]),x["call_reg"],x["base"])
+ for x in virtual_sites:
+  if x["caller"]==0x25e52d0:print("DENSITY_WRITER_VIRTUAL_DISPATCH",hex(x["site"]),x["call_reg"],x["base"])
  m.close();f.close()
 if __name__=="__main__":main()
 '@
@@ -589,7 +591,7 @@ New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
 & $git -C $repoDir add -- R
 if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
-& $git -C $repoDir commit -m 'Publish GA67 density pointer and callback scan'
+& $git -C $repoDir commit -m 'Publish GA67 virtual float-return scan'
 if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}
 $local=(& $git -C $repoDir rev-parse HEAD).Trim()
 if(@(& $git -C $repoDir status --porcelain).Count){throw 'WORKTREE_DIRTY'}

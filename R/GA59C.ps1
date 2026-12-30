@@ -394,7 +394,7 @@ if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
 if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}
 $local=(& $git -C $repoDir rev-parse HEAD).Trim()
 if(@(& $git -C $repoDir status --porcelain).Count){throw 'WORKTREE_DIRTY'}
-$publish='ga57c-'+$tag
+$publish='ga59c-'+$tag
 for($i=1;$i -le 3;$i++){
  & $git -C $repoDir -c http.version=HTTP/1.1 -c http.postBuffer=524288000 -c core.compression=0 push origin ('HEAD:refs/heads/'+$publish)
  if($LASTEXITCODE -eq 0){break}
@@ -466,7 +466,7 @@ $maxClip=30000
 if($clipText.Length -gt $maxClip){
  $clipText=$clipText.Substring(0,$maxClip)+[Environment]::NewLine+'[CLIPBOARD CAPPED AT 30000 CHARS; FULL REPORTS IN GITHUB]'
 }
-$clipFile=Join-Path $work 'GA58C_CLIPBOARD.txt'
+$clipFile=Join-Path $work 'GA59C_CLIPBOARD.txt'
 [System.IO.File]::WriteAllText($clipFile,$clipText,(New-Object System.Text.UTF8Encoding($false)))
 $clipOK=$false
 try {

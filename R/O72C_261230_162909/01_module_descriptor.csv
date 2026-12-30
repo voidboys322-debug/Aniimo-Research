@@ -1,0 +1,2 @@
+﻿source_section,descriptor_rva,module_name,module_name_rva,method_pointer_count,method_pointers_va,method_pointers_rva,method_pointers_end_rva,adjustor_thunk_count,adjustor_thunks_va,adjustor_thunks_rva,adjustor_gap_bytes,method_array_sample_exec,module_descriptor_valid
+.rdata,0x5a991d0,FunPlus.WorldX.XRender.Runtime.dll,0x5a73c48,28993,0x186f211d0,0x6f211d0,0x6f59bd8,3158,0x186f59be0,0x6f59be0,8,44/48,true

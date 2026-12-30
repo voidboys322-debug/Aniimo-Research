@@ -1,0 +1,4 @@
+﻿source_section,source_rva,target_rva,target_label
+.rdata,0x5a991e0,0x6f211d0,method_pointers_array
+.rdata,0x5a991f0,0x6f59be0,adjustor_thunks_array
+.data,0x6e7f568,0x5a991d0,codegen_module_descriptor

@@ -1,0 +1,192 @@
+
+================================================================================
+FUNCTION_RVA=0x25e31d0 LABEL=slot8_float_0 SIZE=128 INSTRUCTIONS=35
+025E31D0 mov      qword ptr [rsp + 8], rbx
+025E31D5 push     rdi
+025E31D6 sub      rsp, 0x20
+025E31DA mov      eax, dword ptr [rip + 0x49cc748]
+025E31E0 mov      rdi, rcx
+025E31E3 test     eax, eax
+025E31E5 jne      0x1825e320c
+025E31E7 mov      rbx, qword ptr [rip + 0x49cc732]
+025E31EE cmp      dword ptr [rbx + 0x5c], eax
+025E31F1 jne      0x1825e3201
+025E31F3 mov      rcx, rbx
+025E31F6 call     0x18051dbb0
+025E31FB cmp      dword ptr [rbx + 0x5c], 0
+025E31FF je       0x1825e320c
+025E3201 mov      eax, 1
+025E3206 xchg     dword ptr [rip + 0x49cc71c], eax
+025E320C xor      ecx, ecx
+025E320E call     0x182201400
+025E3213 mov      rdx, qword ptr [rdi]
+025E3216 mov      rcx, rdi
+025E3219 mov      rbx, rax
+025E321C mov      r8, qword ptr [rdx + 0x100]
+025E3223 mov      rdx, qword ptr [rdx + 0x108]
+025E322A call     r8
+025E322D test     rbx, rbx
+025E3230 je       0x1825e324a
+025E3232 xor      r8d, r8d
+025E3235 movaps   xmm1, xmm0
+025E3238 mov      rcx, rbx
+025E323B mov      rbx, qword ptr [rsp + 0x30]
+025E3240 add      rsp, 0x20
+025E3244 pop      rdi
+025E3245 jmp      0x1821f9de0
+025E324A call     0x1804fa7d0
+025E324F int3     
+
+================================================================================
+FUNCTION_RVA=0x25e3490 LABEL=slot8_float_1 SIZE=128 INSTRUCTIONS=35
+025E3490 mov      qword ptr [rsp + 8], rbx
+025E3495 push     rdi
+025E3496 sub      rsp, 0x20
+025E349A mov      eax, dword ptr [rip + 0x49cc488]
+025E34A0 mov      rdi, rcx
+025E34A3 test     eax, eax
+025E34A5 jne      0x1825e34cc
+025E34A7 mov      rbx, qword ptr [rip + 0x49cc472]
+025E34AE cmp      dword ptr [rbx + 0x5c], eax
+025E34B1 jne      0x1825e34c1
+025E34B3 mov      rcx, rbx
+025E34B6 call     0x18051dbb0
+025E34BB cmp      dword ptr [rbx + 0x5c], 0
+025E34BF je       0x1825e34cc
+025E34C1 mov      eax, 1
+025E34C6 xchg     dword ptr [rip + 0x49cc45c], eax
+025E34CC xor      ecx, ecx
+025E34CE call     0x182201400
+025E34D3 mov      rdx, qword ptr [rdi]
+025E34D6 mov      rcx, rdi
+025E34D9 mov      rbx, rax
+025E34DC mov      r8, qword ptr [rdx + 0x100]
+025E34E3 mov      rdx, qword ptr [rdx + 0x108]
+025E34EA call     r8
+025E34ED test     rbx, rbx
+025E34F0 je       0x1825e350a
+025E34F2 xor      r8d, r8d
+025E34F5 movaps   xmm1, xmm0
+025E34F8 mov      rcx, rbx
+025E34FB mov      rbx, qword ptr [rsp + 0x30]
+025E3500 add      rsp, 0x20
+025E3504 pop      rdi
+025E3505 jmp      0x1821f9f20
+025E350A call     0x1804fa7d0
+025E350F int3     
+
+================================================================================
+FUNCTION_RVA=0x25e3d80 LABEL=slot8_float_2_offset_1ac SIZE=123 INSTRUCTIONS=33
+025E3D80 mov      qword ptr [rsp + 8], rbx
+025E3D85 push     rdi
+025E3D86 sub      rsp, 0x20
+025E3D8A mov      eax, dword ptr [rip + 0x49cbb98]
+025E3D90 mov      rdi, rcx
+025E3D93 test     eax, eax
+025E3D95 jne      0x1825e3dbc
+025E3D97 mov      rbx, qword ptr [rip + 0x49cbb82]
+025E3D9E cmp      dword ptr [rbx + 0x5c], eax
+025E3DA1 jne      0x1825e3db1
+025E3DA3 mov      rcx, rbx
+025E3DA6 call     0x18051dbb0
+025E3DAB cmp      dword ptr [rbx + 0x5c], 0
+025E3DAF je       0x1825e3dbc
+025E3DB1 mov      eax, 1
+025E3DB6 xchg     dword ptr [rip + 0x49cbb6c], eax
+025E3DBC xor      ecx, ecx
+025E3DBE call     0x182201400
+025E3DC3 mov      rdx, qword ptr [rdi]
+025E3DC6 mov      rcx, rdi
+025E3DC9 mov      rbx, rax
+025E3DCC mov      r8, qword ptr [rdx + 0x100]
+025E3DD3 mov      rdx, qword ptr [rdx + 0x108]
+025E3DDA call     r8
+025E3DDD test     rbx, rbx
+025E3DE0 je       0x1825e3df5
+025E3DE2 movss    dword ptr [rbx + 0x1ac], xmm0
+025E3DEA mov      rbx, qword ptr [rsp + 0x30]
+025E3DEF add      rsp, 0x20
+025E3DF3 pop      rdi
+025E3DF4 ret      
+025E3DF5 call     0x1804fa7d0
+025E3DFA int3     
+
+================================================================================
+FUNCTION_RVA=0x25e4fc0 LABEL=slot8_float_3 SIZE=128 INSTRUCTIONS=35
+025E4FC0 mov      qword ptr [rsp + 8], rbx
+025E4FC5 push     rdi
+025E4FC6 sub      rsp, 0x20
+025E4FCA mov      eax, dword ptr [rip + 0x49ca958]
+025E4FD0 mov      rdi, rcx
+025E4FD3 test     eax, eax
+025E4FD5 jne      0x1825e4ffc
+025E4FD7 mov      rbx, qword ptr [rip + 0x49ca942]
+025E4FDE cmp      dword ptr [rbx + 0x5c], eax
+025E4FE1 jne      0x1825e4ff1
+025E4FE3 mov      rcx, rbx
+025E4FE6 call     0x18051dbb0
+025E4FEB cmp      dword ptr [rbx + 0x5c], 0
+025E4FEF je       0x1825e4ffc
+025E4FF1 mov      eax, 1
+025E4FF6 xchg     dword ptr [rip + 0x49ca92c], eax
+025E4FFC xor      ecx, ecx
+025E4FFE call     0x182201400
+025E5003 mov      rdx, qword ptr [rdi]
+025E5006 mov      rcx, rdi
+025E5009 mov      rbx, rax
+025E500C mov      r8, qword ptr [rdx + 0x100]
+025E5013 mov      rdx, qword ptr [rdx + 0x108]
+025E501A call     r8
+025E501D test     rbx, rbx
+025E5020 je       0x1825e503a
+025E5022 xor      r8d, r8d
+025E5025 movaps   xmm1, xmm0
+025E5028 mov      rcx, rbx
+025E502B mov      rbx, qword ptr [rsp + 0x30]
+025E5030 add      rsp, 0x20
+025E5034 pop      rdi
+025E5035 jmp      0x1821f9e80
+025E503A call     0x1804fa7d0
+025E503F int3     
+
+================================================================================
+FUNCTION_RVA=0x25e52d0 LABEL=density_writer SIZE=123 INSTRUCTIONS=33
+025E52D0 mov      qword ptr [rsp + 8], rbx
+025E52D5 push     rdi
+025E52D6 sub      rsp, 0x20
+025E52DA mov      eax, dword ptr [rip + 0x49ca648]
+025E52E0 mov      rdi, rcx
+025E52E3 test     eax, eax
+025E52E5 jne      0x1825e530c
+025E52E7 mov      rbx, qword ptr [rip + 0x49ca632]
+025E52EE cmp      dword ptr [rbx + 0x5c], eax
+025E52F1 jne      0x1825e5301
+025E52F3 mov      rcx, rbx
+025E52F6 call     0x18051dbb0
+025E52FB cmp      dword ptr [rbx + 0x5c], 0
+025E52FF je       0x1825e530c
+025E5301 mov      eax, 1
+025E5306 xchg     dword ptr [rip + 0x49ca61c], eax
+025E530C xor      ecx, ecx
+025E530E call     0x182201400
+025E5313 mov      rdx, qword ptr [rdi]
+025E5316 mov      rcx, rdi
+025E5319 mov      rbx, rax
+025E531C mov      r8, qword ptr [rdx + 0x100]
+025E5323 mov      rdx, qword ptr [rdx + 0x108]
+025E532A call     r8
+025E532D test     rbx, rbx
+025E5330 je       0x1825e5345
+025E5332 movss    dword ptr [rbx + 0x190], xmm0
+025E533A mov      rbx, qword ptr [rsp + 0x30]
+025E533F add      rsp, 0x20
+025E5343 pop      rdi
+025E5344 ret      
+025E5345 call     0x1804fa7d0
+025E534A int3     
+
+================================================================================
+FUNCTION_RVA=0x519080 LABEL=metadata_loader PDATA_NOT_FOUND
+
+================================================================================
+FUNCTION_RVA=0x55cbe0 LABEL=metadata_loader_caller PDATA_NOT_FOUND

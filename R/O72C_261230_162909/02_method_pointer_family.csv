@@ -1,0 +1,6 @@
+﻿family,function_rva,function_va,method_pointer_index,method_pointer_index_hex,method_token,token_rid,pointer_slot_rva,legacy_190_block_index,function_size,pdata_function
+slot8_float_0,0x25e31d0,0x1825e31d0,28905,0x70e9,0x60070ea,28906,0x6f59918,112,128,true
+slot8_float_1,0x25e3490,0x1825e3490,28912,0x70f0,0x60070f1,28913,0x6f59950,119,128,true
+slot8_float_2_offset_1ac,0x25e3d80,0x1825e3d80,28930,0x7102,0x6007103,28931,0x6f599e0,137,123,true
+slot8_float_3,0x25e4fc0,0x1825e4fc0,28958,0x711e,0x600711f,28959,0x6f59ac0,165,128,true
+density_writer,0x25e52d0,0x1825e52d0,28964,0x7124,0x6007125,28965,0x6f59af0,171,123,true

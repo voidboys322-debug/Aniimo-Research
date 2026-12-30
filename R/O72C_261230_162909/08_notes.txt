@@ -1,0 +1,8 @@
+GA72 READ-ONLY XRENDER.RUNTIME CODEGEN METHOD-TOKEN MAP
+The module descriptor is found by its exact moduleName string pointer, not by assuming it is adjacent to the 190-pointer excerpt.
+The accepted layout is the 64-bit Il2CppCodeGenModule layout: moduleName@0, methodPointerCount@8, methodPointers@0x10, adjustorThunkCount@0x18, adjustorThunks@0x20.
+The five GA70 slot-8 float-return functions are mapped against the entire XRender.Runtime methodPointers array.
+method token is computed as 0x06000000 | (methodPointerIndex + 1), consistent with IL2CPP method-token indexing; raw metadata token hits are tested separately.
+A raw metadata token miss does not disprove the mapping because this title's global-metadata.dat has a nonstandard/protected header.
+The native metadata loader and its caller are disassembled read-only to guide a later metadata decoding investigation.
+No process memory is accessed or written. GameAssembly, global-metadata.dat, and UAB files are read-only.

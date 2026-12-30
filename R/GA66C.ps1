@@ -5,7 +5,7 @@ $dll=Join-Path $root 'GameAssembly.dll'
 $meta=Join-Path $root 'Aniimo_Data\il2cpp_data\Metadata\global-metadata.dat'
 $sha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $metaSha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
-$branchSrc='ga61-density-writer-pointer-xrefs'
+$branchSrc='ga66-callback-evidence-filter'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G66C_'+$tag)
@@ -578,13 +578,13 @@ $remote=(& $git -C $repoDir rev-parse FETCH_HEAD).Trim()
 if($local -ne $remote){throw 'COMMIT_HASH_MISMATCH'}
 $verified=0
 foreach($f in $files){
- $path='R/O61C_'+$tag+'/'+$f.Name
+ $path='R/O66C_'+$tag+'/'+$f.Name
  $lh=(& $git -C $repoDir rev-parse ('HEAD:'+($path -replace '\\','/'))).Trim()
  $rh=(& $git -C $repoDir rev-parse ('FETCH_HEAD:'+($path -replace '\\','/'))).Trim()
  if(!$lh -or !$rh -or $lh -ne $rh){throw ('REMOTE_BLOB_MISMATCH='+$f.Name)}
  $verified++
 }
-$reportUrl='https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O61C_'+$tag
+$reportUrl='https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/R/O66C_'+$tag
 $clipParts=New-Object 'System.Collections.Generic.List[string]'
 $clipParts.Add('ANIIMO GA66C - RECORTE PARA ANALISE')
 $clipParts.Add('BRANCH='+$publish)

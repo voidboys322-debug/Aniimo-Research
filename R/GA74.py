@@ -1,0 +1,273 @@
+#!/usr/bin/env python3
+import argparse,csv,hashlib,mmap,re,struct
+from pathlib import Path
+from bisect import bisect_right
+from capstone import Cs,CS_ARCH_X86,CS_MODE_64
+from capstone.x86_const import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP,X86_INS_CALL
+BASE=0x180000000
+DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
+META_SHA="a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
+FOCUS={
+0x17A6460:"FoliageVoxel vector property converter",
+0x17A6860:"FoliageVoxel particle configuration",
+0x17A7AD5:"FoliageVoxel grass and flower particles per voxel",
+0x17A7DA0:"FoliageVoxel count helper",
+0x17A82E0:"FoliageVoxel voxel data builder",
+0x17A8750:"FoliageVoxel voxel sampling and generation",
+0x17A8C10:"FoliageVoxel grow dispatcher",
+0x17A8D70:"FoliageVoxel grow fallback",
+0x17A8E70:"FoliageVoxel growth preparation",
+0x17A9050:"FoliageVoxel zero-count preparation",
+0x17A9120:"FoliageVoxel GrowDensity",
+0x17A93A0:"FoliageVoxel GrowDensity alternate",
+0x1EEC120:"DensityChunkTask storage reference check",
+0x1EEC3C0:"Chunk grid and leaf orchestrator",
+0x1EECCD0:"Chunk density grid producer",
+0x1EED840:"DensityChunkTask instance/count processing",
+0x1EEDB70:"GenerateLeafAABBCompress compute setup",
+0x1EEF880:"DensityMap initializer",
+0x1EF3A40:"Density storage caller",
+0x1EF45A0:"AddDensityStorage",
+0x1EF5FA0:"DensityChunkTask processor",
+0x1F13AC0:"SegmentGrass registration",
+0x1EDAC00:"VegetationMultiDraw builder",
+0x1ECE420:"Vegetation LOD and cull buffer setup",
+0x1ED46D0:"VegetationNew PerCameraCull",
+0x1ED54A0:"VegetationNew Draw",
+0x25E52D0:"XRenderVegetationDensity writer",
+0x2201400:"XRenderVegetationDensity getter"}
+KNOWN={
+0x6FF2520:"_Blossom_GrowRange",0x6FF2558:"_Blossom_GrowGroupCount",
+0x6FF2570:"_GrowGroupCount",0x6FF2578:"_GrowDensity",0x6FF2580:"_GrowRange",
+0x6FF2588:"_FoliageVoxel_GrassParticlesPerVoxel",
+0x6FF2590:"_FoliageVoxel_FlowerParticlesPerVoxel",
+0x6FF2610:"_FoliageVoxel_VoxelCount",
+0x7011AD8:"AddDensityStorage",0x7011F98:"DensityMap",
+0x7011FE8:"DensityChunkTask invalid instance count",
+0x7012080:"GenerateLeafAABBCompress",
+0x7012118:"DensityChunkTask storage ref count",0x7017D48:"SegmentGrass"}
+DLL_RE=re.compile(rb"[\x20-\x7e]{3,160}?\.dll\x00",re.I)
+def sha(path):
+ h=hashlib.sha256()
+ with open(path,"rb") as f:
+  for b in iter(lambda:f.read(1<<20),b""):h.update(b)
+ return h.hexdigest()
+def u16(b,o):return struct.unpack_from("<H",b,o)[0]
+def u32(b,o):return struct.unpack_from("<I",b,o)[0]
+def u64(b,o):return struct.unpack_from("<Q",b,o)[0]
+def csvout(path,fields,rows):
+ with path.open("w",encoding="utf-8-sig",newline="") as f:
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(rows)
+def parse_pe(path):
+ f=open(path,"rb");m=mmap.mmap(f.fileno(),0,access=mmap.ACCESS_READ)
+ if m[:2]!=b"MZ":raise RuntimeError("BAD_MZ")
+ pe=u32(m,0x3c)
+ if m[pe:pe+4]!=b"PE\0\0" or u16(m,pe+4)!=0x8664:raise RuntimeError("BAD_PE_X64")
+ opt=pe+24
+ if u16(m,opt)!=0x20b:raise RuntimeError("NOT_PE32_PLUS")
+ base=u64(m,opt+24);n=u16(m,pe+6);osz=u16(m,pe+20);secs=[]
+ for i in range(n):
+  o=opt+osz+i*40
+  secs.append({"name":bytes(m[o:o+8]).split(b"\0",1)[0].decode("ascii","replace"),
+   "va":u32(m,o+12),"vs":u32(m,o+8),"rs":u32(m,o+16),"raw":u32(m,o+20),"flags":u32(m,o+36)})
+ def off(rv):
+  for s in secs:
+   if s["va"]<=rv<s["va"]+max(s["vs"],s["rs"]):
+    d=rv-s["va"]
+    if d<s["rs"] and s["raw"]+d<len(m):return s["raw"]+d
+  return None
+ def secname(rv):
+  for s in secs:
+   if s["va"]<=rv<s["va"]+max(s["vs"],s["rs"]):return s["name"]
+  return ""
+ return f,m,secs,off,secname,base
+def pdata_functions(m,secs,off):
+ pd=next((s for s in secs if s["name"].lower()==".pdata"),None)
+ if pd is None:raise RuntimeError("PDATA_MISSING")
+ funcs={};limit=min(len(m),pd["raw"]+pd["rs"])
+ execs=[s for s in secs if s["flags"]&0x20000000]
+ for p in range(pd["raw"],limit-11,12):
+  st,en,uw=struct.unpack_from("<III",m,p)
+  if st>=en or en-st>2_000_000:continue
+  if not any(s["va"]<=st and en<=s["va"]+max(s["vs"],s["rs"]) for s in execs):continue
+  fo=off(st)
+  if fo is not None and off(en-1) is not None:funcs[st]=(en,fo)
+ starts=sorted(funcs)
+ return funcs,starts
+def owner(rva,funcs,starts):
+ i=bisect_right(starts,rva)-1
+ if i<0:return None
+ st=starts[i]
+ return st if st<=rva<funcs[st][0] else None
+def modules(m,secs,off,secname):
+ names={}
+ for s in secs:
+  if s["name"] not in (".rdata",".data"):continue
+  block=bytes(m[s["raw"]:min(len(m),s["raw"]+s["rs"])])
+  for mt in DLL_RE.finditer(block):
+   nm=mt.group()[:-1].decode("ascii","replace")
+   names[BASE+s["va"]+mt.start()]=nm
+ rows=[]
+ for s in secs:
+  if s["name"] not in (".rdata",".data"):continue
+  lo=((s["raw"]+7)//8)*8;hi=min(len(m),s["raw"]+s["rs"])-8
+  for p in range(lo,hi+1,8):
+   nv=u64(m,p)
+   if nv not in names:continue
+   dr=s["va"]+(p-s["raw"]);dp=off(dr)
+   if dp is None or dp+0x28>len(m):continue
+   cnt=u64(m,dp+8);ptr=u64(m,dp+0x10);ac=u64(m,dp+0x18);adj=u64(m,dp+0x20)
+   pr=ptr-BASE if BASE<=ptr<BASE+0x80000000 else -1
+   ar=adj-BASE if BASE<=adj<BASE+0x80000000 else -1
+   po=off(pr) if pr>=0 else None
+   end=pr+cnt*8 if po is not None and 0<cnt<1000000 else -1
+   arr_ok=bool(po is not None and end>pr and off(end-8) is not None)
+   good=total=0
+   if arr_ok:
+    for j in list(range(min(12,cnt)))+list(range(max(0,cnt-12),cnt)):
+     v=u64(m,po+j*8);rv=v-BASE if BASE<=v<BASE+0x80000000 else -1
+     if rv>=0 and secname(rv) in ("il2cpp",".text"):good+=1
+     total+=1
+   valid=bool(arr_ok and total and good>=total*.70)
+   rows.append({"module":names[nv],"descriptor_rva":hex(dr),"method_count":cnt,
+    "method_pointers_rva":hex(pr) if pr>=0 else "",
+    "method_end_rva":hex(end) if end>=0 else "",
+    "adjustor_count":ac,"adjustor_rva":hex(ar) if ar>=0 else "",
+    "sample_exec":str(good)+"/"+str(total),"valid":str(valid).lower(),
+    "_array_off":po if valid else None,"_array_rva":pr if valid else None})
+ return rows
+def main():
+ ap=argparse.ArgumentParser()
+ ap.add_argument("--dll",required=True);ap.add_argument("--meta",required=True);ap.add_argument("--out",required=True)
+ a=ap.parse_args();dll=Path(a.dll);meta=Path(a.meta);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+ ds=sha(dll);ms=sha(meta)
+ if ds!=DLL_SHA:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
+ if ms!=META_SHA:raise SystemExit("METADATA_HASH_CHANGED="+ms)
+ f,m,secs,off,secname,base=parse_pe(dll)
+ if base!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
+ funcs,starts=pdata_functions(m,secs,off);md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+ mods=modules(m,secs,off,secname);valid=[x for x in mods if x["valid"]=="true"]
+ method_rows=[]
+ for mod in valid:
+  arr=mod["_array_off"];cnt=mod["method_count"];pr=mod["_array_rva"]
+  for target,label in FOCUS.items():
+   va=BASE+target
+   for j in range(cnt):
+    if u64(m,arr+j*8)==va:
+     method_rows.append({"module":mod["module"],"function_label":label,"function_rva":hex(target),
+      "method_index":j,"method_token":hex(0x06000000|(j+1)),"pointer_slot_rva":hex(pr+j*8)})
+ target_sites={x:[] for x in FOCUS}
+ for s in secs:
+  if not (s["flags"]&0x20000000):continue
+  lo=s["raw"];hi=min(len(m),lo+s["rs"])
+  for p in range(lo,hi-4):
+   if m[p]!=0xE8:continue
+   rel=struct.unpack_from("<i",m,p+1)[0];site=s["va"]+(p-lo);target=site+5+rel
+   if target in target_sites:target_sites[target].append(site)
+ callers=[];caller_functions=set();cache={}
+ for target,ss in target_sites.items():
+  for site in ss:
+   st=owner(site,funcs,starts)
+   if st is None:continue
+   if st not in cache:
+    en,fo=funcs[st]
+    cache[st]={(ins.address-BASE,ins.operands[0].imm-BASE) for ins in md.disasm(m[fo:fo+en-st],BASE+st)
+      if ins.id==X86_INS_CALL and ins.operands and ins.operands[0].type==X86_OP_IMM}
+   if (site,target) in cache[st]:
+    callers.append({"target_rva":hex(target),"target_label":FOCUS[target],"caller_rva":hex(st),
+     "call_site_rva":hex(site),"caller_size":funcs[st][0]-st})
+    caller_functions.add(st)
+ ptr_rows=[]
+ target_vas={BASE+x:x for x in FOCUS}
+ for s in secs:
+  if s["name"] not in (".rdata",".data"):continue
+  lo=((s["raw"]+7)//8)*8;hi=min(len(m),s["raw"]+s["rs"])-8
+  for p in range(lo,hi+1,8):
+   v=u64(m,p)
+   if v in target_vas:
+    ptr_rows.append({"section":s["name"],"cell_rva":hex(s["va"]+p-s["raw"]),
+     "target_rva":hex(target_vas[v]),"target_label":FOCUS[target_vas[v]]})
+ selected={owner(x,funcs,starts) for x in FOCUS}
+ selected.discard(None);selected.update(caller_functions)
+ if len(selected)>500:raise SystemExit("SELECTED_FUNCTION_LIMIT="+str(len(selected)))
+ token_rows=[];field_rows=[];indirect=[];calls_out=[];ptr_code=[];dump=[]
+ ptr_cells={int(x["cell_rva"],16):x for x in ptr_rows}
+ for st in sorted(selected):
+  en,fo=funcs[st];label=FOCUS.get(st,"direct caller");insns=list(md.disasm(m[fo:fo+en-st],BASE+st))
+  dump.append("\n"+"="*88+"\nFUNCTION_RVA="+hex(st)+" LABEL="+label+" SIZE="+str(en-st)+" INSTRUCTIONS="+str(len(insns)))
+  near=[]
+  for ins in insns:
+   dump.append("%08X %-8s %s"%(ins.address-BASE,ins.mnemonic,ins.op_str))
+   if ins.mnemonic=="call":
+    if ins.operands and ins.operands[0].type==X86_OP_IMM:
+     tr=ins.operands[0].imm-BASE
+     calls_out.append({"function_rva":hex(st),"label":label,"site":hex(ins.address-BASE),
+      "target_rva":hex(tr),"target_label":FOCUS.get(tr,"")})
+    else:
+     indirect.append({"function_rva":hex(st),"label":label,"site":hex(ins.address-BASE),
+      "call_operand":ins.op_str,"nearby_cells":";".join(near[-5:])})
+   for oi,op in enumerate(ins.operands):
+    if op.type!=X86_OP_MEM:continue
+    mem=op.mem;bn=ins.reg_name(mem.base) if mem.base else "";ix=ins.reg_name(mem.index) if mem.index else ""
+    if mem.base==X86_REG_RIP:
+     cell=ins.address+ins.size+mem.disp-BASE;co=off(cell)
+     q=u64(m,co) if co is not None and co+8<=len(m) else 0
+     if cell in ptr_cells:
+      p=ptr_cells[cell];ptr_code.append({"target_rva":p["target_rva"],"target_label":p["target_label"],
+       "function_rva":hex(st),"site":hex(ins.address-BASE),"instruction":ins.mnemonic+" "+ins.op_str})
+     if q>>32==0 and ((q&0xE0000000)>>29)==5:
+      lo=q&0xffffffff
+      token_rows.append({"function_rva":hex(st),"label":label,"site":hex(ins.address-BASE),
+       "cell_rva":hex(cell),"known_name":KNOWN.get(cell,""),"qword":hex(q),"token":hex(lo),
+       "token_type":5,"token_index":(lo&0x1FFFFFFE)>>1,"instruction":ins.mnemonic+" "+ins.op_str})
+     if cell in KNOWN:near.append(hex(cell)+":"+KNOWN[cell])
+    elif mem.base not in (X86_REG_RSP,X86_REG_RBP) and mem.disp:
+     field_rows.append({"function_rva":hex(st),"label":label,"site":hex(ins.address-BASE),
+      "instruction":ins.mnemonic+" "+ins.op_str,"operand_index":oi,"base":bn,"index":ix,
+      "scale":mem.scale,"displacement":hex(mem.disp) if mem.disp>=0 else "-"+hex(-mem.disp)})
+ module_out=[{k:v for k,v in x.items() if not k.startswith("_")} for x in mods]
+ csvout(out/"01_modules.csv",["module","descriptor_rva","method_count","method_pointers_rva","method_end_rva","adjustor_count","adjustor_rva","sample_exec","valid"],module_out)
+ csvout(out/"02_method_map.csv",["module","function_label","function_rva","method_index","method_token","pointer_slot_rva"],method_rows)
+ csvout(out/"03_direct_callers.csv",["target_rva","target_label","caller_rva","call_site_rva","caller_size"],callers)
+ csvout(out/"04_function_pointers.csv",["section","cell_rva","target_rva","target_label"],ptr_rows)
+ csvout(out/"05_pointer_code_refs.csv",["target_rva","target_label","function_rva","site","instruction"],ptr_code)
+ csvout(out/"06_static_tokens.csv",["function_rva","label","site","cell_rva","known_name","qword","token","token_type","token_index","instruction"],token_rows)
+ csvout(out/"07_object_fields.csv",["function_rva","label","site","instruction","operand_index","base","index","scale","displacement"],field_rows)
+ csvout(out/"08_indirect_calls.csv",["function_rva","label","site","call_operand","nearby_cells"],indirect)
+ (out/"09_disasm.txt").write_text("\n".join(dump)+"\n",encoding="utf-8")
+ def mset(rva):
+  vals=[x["module"] for x in method_rows if int(x["function_rva"],16)==rva]
+  return ";".join(sorted(set(vals))) if vals else "NOT_MAPPED"
+ def tset(rva):
+  vals=[x["method_token"] for x in method_rows if int(x["function_rva"],16)==rva]
+  return ";".join(sorted(set(vals))) if vals else "NOT_MAPPED"
+ summary=[
+  "ANIIMO GA74 FOLIAGE VOXEL / CHUNK COUNT TRACE (READ ONLY)",
+  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"P_DATA_FUNCTIONS="+str(len(funcs)),
+  "FOCUS_FUNCTIONS="+str(len(FOCUS)),
+  "FOCUS_FUNCTIONS_FOUND="+str(sum(1 for x in FOCUS if owner(x,funcs,starts) is not None)),
+  "CODEGEN_MODULE_CANDIDATES="+str(len(mods)),"VALID_CODEGEN_MODULES="+str(len(valid)),
+  "TARGET_METHOD_MAP_ROWS="+str(len(method_rows)),
+  "FOLIAGE_GROWDENSITY_MODULE="+mset(0x17A9120),"FOLIAGE_GROWDENSITY_TOKEN="+tset(0x17A9120),
+  "FOLIAGE_COUNT_HELPER_MODULE="+mset(0x17A7DA0),"FOLIAGE_COUNT_HELPER_TOKEN="+tset(0x17A7DA0),
+  "FOLIAGE_GRASS_PARTICLES_MODULE="+mset(0x17A7AD5),"FOLIAGE_GRASS_PARTICLES_TOKEN="+tset(0x17A7AD5),
+  "DIRECT_CALL_XREF_ROWS="+str(len(callers)),"DIRECT_CALLER_FUNCTIONS="+str(len(caller_functions)),
+  "STATIC_FUNCTION_POINTER_ROWS="+str(len(ptr_rows)),"STATIC_POINTER_CODE_REF_ROWS="+str(len(ptr_code)),
+  "TYPE5_STATIC_TOKEN_ROWS="+str(len(token_rows)),"OBJECT_FIELD_ROWS="+str(len(field_rows)),
+  "INDIRECT_CALL_ROWS="+str(len(indirect)),"DISASSEMBLED_FUNCTIONS="+str(len(selected)),
+  "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
+  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=11"]
+ (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
+ (out/"10_notes.txt").write_text("\n".join([
+  "GA74 OFFLINE FOLIAGE VOXEL AND CHUNK COUNT INVESTIGATION",
+  "The scan is entirely static and offline; it has no PID option and uses no process-memory API.",
+  "It maps FoliageVoxel GrowDensity, its count helper and GrassParticlesPerVoxel against all validated IL2CPP CodeGenModule method-pointer arrays.",
+  "It also maps the DensityChunkTask/grid producer and downstream vegetation draw/cull functions for cross-pipeline comparison.",
+  "Direct E8 xrefs are validated by Capstone decoding and .pdata function boundaries. Static function-pointer references are listed separately.",
+  "Type-5 static cells are reported as encoded tokens only. This scan does not claim to decrypt the protected global-metadata.dat string-literal table.",
+  "No setting is recommended for modification until the link from chunk generation to the grass instance count is established."
+ ])+"\n",encoding="utf-8")
+ for p in out.iterdir():
+  if p.is_file() and p.stat().st_size>100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)
+ print("\n".join(summary));m.close();f.close()
+if __name__=="__main__":main()

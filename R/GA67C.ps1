@@ -502,7 +502,7 @@ def main():
  ]
  (out/"09_notes.txt").write_text("\n".join(notes)+"\n",encoding="utf-8")
  summary=[
-  "ANIIMO GA67 STRICT CALLBACK-PAIR SCAN (READ ONLY)",
+  "ANIIMO GA67 IL2CPP VIRTUAL FLOAT RETURN SCAN (READ ONLY)",
   "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"IMAGE_BASE=0x%X"%base,
   "PDATA_FUNCTIONS="+str(len(funcs)),
   "PASS1_FUNCTIONS="+str(nf),"PASS1_INSTRUCTIONS="+str(ni),
@@ -584,7 +584,7 @@ if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 & $git -C $repoDir sparse-checkout set --cone R
 & $git -C $repoDir config user.name 'voidboys322-debug'
 & $git -C $repoDir config user.email 'voidboys322@gmail.com'
-$dest=Join-Path $repoDir ('R\O66C_'+$tag)
+$dest=Join-Path $repoDir ('R\O67C_'+$tag)
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
 & $git -C $repoDir add -- R

@@ -834,6 +834,15 @@ $clipParts.Add('')
 $clipParts.Add('===== 00 SUMMARY =====')
 $clipParts.Add((Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw).Trim())
 $clipParts.Add('')
+$clipParts.Add('===== 27 XRENDER SLOT8 FLOAT FAMILY =====')
+$sf=@(Import-Csv -LiteralPath (Join-Path $out '27_xrender_slot8_float_family.csv'))
+if($sf.Count){$clipParts.Add((($sf | Format-Table function,pointer_index,call_site,return_use_site,return_use_operand -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('===== 28 XRENDER ASSEMBLY NAME REFERENCES =====')
+$ar=@(Import-Csv -LiteralPath (Join-Path $out '28_xrender_assembly_refs.csv'))
+if($ar.Count){$clipParts.Add((($ar | Format-Table assembly,string_rva,source_section,source_rva -AutoSize | Out-String -Width 240).Trim()))}
+$clipParts.Add('===== 29 XRENDER ASSEMBLY DATA CONTEXT =====')
+$ax=@(Import-Csv -LiteralPath (Join-Path $out '29_xrender_assembly_context.csv') | Where-Object {$_.points_into_density_code_run -eq 'true' -or $_.points_to_xrender_string -eq 'true' -or $_.function_start -eq 'true'} | Select-Object -First 100)
+if($ax.Count){$clipParts.Add((($ax | Format-Table assembly,reference_source_rva,delta,context_rva,qword,target_rva,target_section -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('===== 01 VEGETATION API TARGETS =====')
 $t=@(Import-Csv -LiteralPath (Join-Path $out '01_target_strings.csv'))
 if($t.Count){$clipParts.Add((($t | Format-Table target_rva,api_label,xref_sites,xref_functions -AutoSize | Out-String -Width 220).Trim()))}
@@ -896,15 +905,6 @@ if($mc.Count){$clipParts.Add((($mc | Format-Table caller,site,target_data_rva,de
 $clipParts.Add('===== 24 GLOBAL METADATA KEYWORD STRINGS =====')
 $ms=@(Import-Csv -LiteralPath (Join-Path $out '24_meta_keyword_strings.csv') | Select-Object -First 150)
 if($ms.Count){$clipParts.Add((($ms | Format-Table file_offset,encoding,text -Wrap -AutoSize | Out-String -Width 240).Trim()))}
-$clipParts.Add('===== 27 XRENDER SLOT8 FLOAT FAMILY =====')
-$sf=@(Import-Csv -LiteralPath (Join-Path $out '27_xrender_slot8_float_family.csv'))
-if($sf.Count){$clipParts.Add((($sf | Format-Table function,pointer_index,call_site,return_use_site,return_use_operand -AutoSize | Out-String -Width 240).Trim()))}
-$clipParts.Add('===== 28 XRENDER ASSEMBLY NAME REFERENCES =====')
-$ar=@(Import-Csv -LiteralPath (Join-Path $out '28_xrender_assembly_refs.csv'))
-if($ar.Count){$clipParts.Add((($ar | Format-Table assembly,string_rva,source_section,source_rva -AutoSize | Out-String -Width 240).Trim()))}
-$clipParts.Add('===== 29 XRENDER ASSEMBLY DATA CONTEXT =====')
-$ax=@(Import-Csv -LiteralPath (Join-Path $out '29_xrender_assembly_context.csv') | Where-Object {$_.points_into_density_code_run -eq 'true' -or $_.points_to_xrender_string -eq 'true' -or $_.function_start -eq 'true'} | Select-Object -First 100)
-if($ax.Count){$clipParts.Add((($ax | Format-Table assembly,reference_source_rva,delta,context_rva,qword,target_rva,target_section -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('===== 26 METADATA HEADER =====')
 $clipParts.Add((Get-Content -LiteralPath (Join-Path $out '26_metadata_header.txt') -Raw).Trim())
 $clipParts.Add('===== 25 IL2CPP LAYOUT MAP =====')

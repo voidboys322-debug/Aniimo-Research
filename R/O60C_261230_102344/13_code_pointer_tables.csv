@@ -1,0 +1,4 @@
+﻿section,data_rva,file_offset,pointer_va,target_rva,target_label
+.data,0x6ed1720,0x6ecf520,0x1817d8590,0x17d8590,Density object mode enum writer
+.data,0x6f46ef0,0x6f44cf0,0x182201400,0x2201400,XRenderVegetationDensity getter
+.data,0x6f59af0,0x6f578f0,0x1825e52d0,0x25e52d0,Density field writer candidate

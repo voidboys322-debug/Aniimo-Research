@@ -557,7 +557,7 @@ if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 & $git -C $repoDir sparse-checkout set --cone R
 & $git -C $repoDir config user.name 'voidboys322-debug'
 & $git -C $repoDir config user.email 'voidboys322@gmail.com'
-$dest=Join-Path $repoDir ('R\O62C_'+$tag)
+$dest=Join-Path $repoDir ('R\O66C_'+$tag)
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}
 & $git -C $repoDir add -- R

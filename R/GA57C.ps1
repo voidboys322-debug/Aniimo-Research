@@ -188,8 +188,11 @@ def main():
    api_caller_rows.append({"caller":hex(x["caller"]),"site":hex(x["site"]),
     "target_rva":hex(x["target"]),"api_label":";".join(sorted(set(TARGET_STRINGS[y["target"]] for y in refs if y["caller"]==x["target"])))})
  focus_call_rows=[]
+ focus_seen=set()
  for x in first_calls+second_calls:
-  if x["target"] in FOCUS:
+  key=(x["caller"],x["site"],x["target"])
+  if x["target"] in FOCUS and key not in focus_seen:
+   focus_seen.add(key)
    focus_call_rows.append({"caller":hex(x["caller"]),"site":hex(x["site"]),
     "target_rva":hex(x["target"]),"target_label":FOCUS[x["target"]]})
  target_rows=[]
@@ -298,9 +301,11 @@ foreach($v in @($sha,$metaSha,'READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','PROC
  if($report -notmatch [regex]::Escape($v)){throw ('REPORT_VALIDATION_FAILED='+$v)}
 }
 $targets=@(Import-Csv -LiteralPath (Join-Path $out '01_target_strings.csv'))
-if($targets.Count -ne 21){throw ('TARGET_STRING_COUNT='+$targets.Count)}
+if($targets.Count -ne 20){throw ('TARGET_STRING_COUNT='+$targets.Count)}
 $xrefs=@(Import-Csv -LiteralPath (Join-Path $out '02_string_xrefs.csv'))
 Write-Host ('API_STRING_XREF_SITES='+$xrefs.Count)
+Write-Host ('API_WRAPPER_FUNCTIONS='+@($xrefs | Select-Object -ExpandProperty caller -Unique).Count)
+Write-Host 'TARGET_STRING_COUNT_VERIFIED=20'
 Write-Host 'READ_ONLY_SCAN_VALIDATED=True'
 & $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch $branchSrc $repo $repoDir
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}

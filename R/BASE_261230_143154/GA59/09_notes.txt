@@ -1,0 +1,8 @@
+GA59 READ-ONLY DENSITY GETTER CALLER DISASSEMBLY
+Searches exact RIP-relative references to Unity vegetation, Terrain grass, and softVegetation API method strings.
+Pass 1 also tracks direct calls to the GA56 density/ComputeShader focus functions.
+Pass 2 finds direct callers of every function that references a target API string, plus the GA56 focus functions.
+Disassembles every direct caller of XRenderVegetationDensity getter/setter, all Unity vegetation API wrappers/callers, and the density/ComputeShader focus functions.
+Density caller index counts memory operands using offsets +0x190,+0x1F0,+0x1E8,+0x1E9 and direct calls into the known vegetation pipeline.
+An API wrapper xref proves a method reference exists; caller chains must be examined before attributing an effect to static grass.
+No process memory access, process writes, game-file writes, or UAB writes are performed.

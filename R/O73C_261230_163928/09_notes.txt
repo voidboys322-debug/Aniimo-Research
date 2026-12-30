@@ -1,0 +1,8 @@
+GA73 READ-ONLY CHUNK-GRID / VEGETATION INSTANCE PIPELINE SCAN
+Scope is the amount of vegetation data generated or retained per chunk, not wind animation, grass sway, or draw distance.
+The chunk-grid producer at 0x1EECCD0 reads an input object field at RBX+0x44, calls XRenderVegetationDensity getter 0x2201400, and reads the returned singleton field +0x190.
+The producer calculates two integer dimensions and multiplies them before a buffer/allocation call. This is a grid/buffer-size dataflow, not yet proof of the final grass-instance count.
+The orchestrator at 0x1EEC3C0 calls the producer and the compute dispatcher. The dispatcher is inspected for resource setup and indirect kernel calls.
+Direct call xrefs are found by E8 rel32 scan and validated by Capstone decoding and .pdata function boundaries.
+XRender.Runtime method tokens are computed only for exact code pointers in the validated full Il2CppCodeGenModule methodPointers array.
+No process memory is accessed or written. GameAssembly.dll and global-metadata.dat are read-only. No game or UAB file is modified.

@@ -1,0 +1,8 @@
+﻿target_rva,label,function_start_rva,function_end_rva,function_size,section,found
+0x1eeccd0,chunk_grid_producer,0x1eeccd0,0x1eed7be,2798,il2cpp,true
+0x1eec3c0,chunk_grid_orchestrator,0x1eec3c0,0x1eeccc8,2312,il2cpp,true
+0x1eedb70,compute_dispatcher,0x1eedb70,0x1eef008,5272,il2cpp,true
+0x1ef98b0,post_dispatch_finalize,0x1ef98b0,0x1ef98d5,37,il2cpp,true
+0x1edac00,vegetation_multidraw_builder,0x1edac00,0x1ede993,15763,il2cpp,true
+0x25e52d0,density_writer,0x25e52d0,0x25e534b,123,il2cpp,true
+0x2201400,density_getter,0x2201400,0x22016d5,725,il2cpp,true

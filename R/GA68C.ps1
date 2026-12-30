@@ -680,7 +680,7 @@ Write-Host 'READ_ONLY_SCAN_VALIDATED=True'
 & $git clone --depth 1 --filter=blob:none --sparse --single-branch --branch $branchSrc $repo $repoDir
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 & $git -C $repoDir config core.longpaths true
-& $git -C $repoDir sparse-checkout set --cone R
+& $git -C $repoDir sparse-checkout set --no-cone /R/GA68C.ps1
 & $git -C $repoDir config user.name 'voidboys322-debug'
 & $git -C $repoDir config user.email 'voidboys322@gmail.com'
 $dest=Join-Path $repoDir ('R\O68C_'+$tag)

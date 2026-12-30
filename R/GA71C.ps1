@@ -954,7 +954,7 @@ $remote=(& $git -C $repoDir rev-parse FETCH_HEAD).Trim()
 if($local -ne $remote){throw 'COMMIT_HASH_MISMATCH'}
 $verified=0
 foreach($f in $files){
- $path='R/O70C_'+$tag+'/'+$f.Name
+ $path='R/O71C_'+$tag+'/'+$f.Name
  $lh=(& $git -C $repoDir rev-parse ('HEAD:'+($path -replace '\\','/'))).Trim()
  $rh=(& $git -C $repoDir rev-parse ('FETCH_HEAD:'+($path -replace '\\','/'))).Trim()
  if(!$lh -or !$rh -or $lh -ne $rh){throw ('REMOTE_BLOB_MISMATCH='+$f.Name)}

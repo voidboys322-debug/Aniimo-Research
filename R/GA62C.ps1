@@ -292,8 +292,8 @@ def main():
  print("PASS2_CALLERS_OF_VEGETATION_APIS_AND_FOCUS_FUNCTIONS",flush=True)
  with ProcessPoolExecutor(max_workers=wk,initializer=init_worker,
   initargs=(str(dll),tuple(call_targets),(),tuple(CODE_TARGETS),tuple(DATA_POINTER_TARGETS))) as pool:
-  for i,(nfun,nins,cr,sr,qr,pr) in enumerate(pool.map(worker,batches,chunksize=1),1):
-   nf2+=nfun;ni2+=nins;second_calls.extend(cr);code_refs.extend(qr);pointer_refs.extend(pr)
+  for i,(nfun,nins,cr,sr,qr,pr,cb) in enumerate(pool.map(worker,batches,chunksize=1),1):
+   nf2+=nfun;ni2+=nins;second_calls.extend(cr);code_refs.extend(qr);pointer_refs.extend(pr);callback_sites.extend(cb)
    if i%20==0 or i==len(batches):
     print("PASS2_PROGRESS",i,"/",len(batches),"INS",ni2,"CALL_REFS",len(second_calls),flush=True)
  api_caller_rows=[]
@@ -609,7 +609,7 @@ if($cc.Count){$clipParts.Add((($cc | Format-Table caller,site,target_rva,target_
 $clipParts.Add('')
 $clipParts.Add('===== 15 POINTER SLOT NEIGHBORHOOD XREFS =====')
 $px=@(Import-Csv -LiteralPath (Join-Path $out '15_pointer_slot_xrefs.csv') | Select-Object -First 60)
-if($px.Count){$clipParts.Add((($px | Format-Table caller,site,target_rva,target_label,mnemonic,operand -AutoSize | Out-String -Width 240).Trim()))}
+if($px.Count){$clipParts.Add((($px | Format-Table caller,site,slot_rva,slot_label,target_rva,delta,mnemonic,operand -AutoSize | Out-String -Width 240).Trim()))}
 $clipParts.Add('')
 $clipParts.Add('===== 16 POINTER NEIGHBORHOODS =====')
 $pn=@(Import-Csv -LiteralPath (Join-Path $out '16_pointer_neighborhoods.csv') | Where-Object {$_.pdata_function_start -eq 'true'} | Select-Object -First 80)

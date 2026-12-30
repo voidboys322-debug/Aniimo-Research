@@ -231,8 +231,12 @@ def main():
    focus_seen.add(key)
    focus_call_rows.append({"caller":hex(x["caller"]),"site":hex(x["site"]),
     "target_rva":hex(x["target"]),"target_label":FOCUS[x["target"]]})
- density_getter_sites=[x for x in first_calls+second_calls if x["target"]==0x2201400]
- density_setter_sites=[x for x in first_calls+second_calls if x["target"]==0x25e52d0]
+ density_unique={}
+ for x in first_calls+second_calls:
+  if x["target"] in (0x2201400,0x25e52d0):
+   density_unique[(x["caller"],x["site"],x["target"])]=x
+ density_getter_sites=[x for x in density_unique.values() if x["target"]==0x2201400]
+ density_setter_sites=[x for x in density_unique.values() if x["target"]==0x25e52d0]
  density_callers=set(x["caller"] for x in density_getter_sites+density_setter_sites)
  density_counts={}
  for x in density_getter_sites:

@@ -400,7 +400,7 @@ def main():
   "Pass 1 also tracks direct calls to the GA56 density/ComputeShader focus functions.",
   "Pass 2 finds direct callers of every function that references a target API string, plus the GA56 focus functions.",
   "Disassembles every direct caller of XRenderVegetationDensity getter/setter, all Unity vegetation API wrappers/callers, and the density/ComputeShader focus functions.",
-  "GA60 searches for direct calls, RIP-relative code references, and aligned .data/.rdata QWORD pointers to density writer/helper RVAs.",
+  "GA61 continues direct-call, RIP-relative code-reference, and aligned .data/.rdata QWORD pointer checks for density writer/helper RVAs.",
   "Getter field tracking follows RAX return aliases through MOV copies, records exact reads/writes at selected singleton offsets, and conservatively drops volatile aliases at calls.",
   "GA61 scans executable RIP-relative operands for references to the .data cells holding exact pointers to the density getter, density writer candidate, and mode enum writer.",
   "The legacy density caller table counts broad memory operands; use 14_getter_field_accesses.csv for precise getter-return-object accesses.",
@@ -409,7 +409,7 @@ def main():
  ]
  (out/"09_notes.txt").write_text("\n".join(notes)+"\n",encoding="utf-8")
  summary=[
-  "ANIIMO GA60 DENSITY GETTER CALLER DISASSEMBLY (READ ONLY)",
+  "ANIIMO GA61 DENSITY POINTER SLOT XREF (READ ONLY)",
   "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"IMAGE_BASE=0x%X"%base,
   "PDATA_FUNCTIONS="+str(len(funcs)),
   "PASS1_FUNCTIONS="+str(nf),"PASS1_INSTRUCTIONS="+str(ni),
@@ -562,6 +562,18 @@ $pt=@(Import-Csv -LiteralPath (Join-Path $out '13_code_pointer_tables.csv'))
 if($pt.Count){$clipParts.Add((($pt | Format-Table section,data_rva,target_rva,target_label -AutoSize | Out-String -Width 220).Trim()))}
 $dis=Get-Content -LiteralPath (Join-Path $out '05_function_disasm.txt') -Raw
 $blocks=[regex]::Split($dis,'(?m)(?=^={20,}\s*$)')
+$clipParts.Add('')
+$clipParts.Add('===== POINTER SLOT CALLER DISASSEMBLY =====')
+$pxFns=@($px | Select-Object -ExpandProperty caller -Unique | Select-Object -First 8)
+foreach($fn in $pxFns){
+ foreach($block in $blocks){
+  if($block -match ('FUNCTION_RVA='+[regex]::Escape($fn)+'(?:\s|$)')){
+   $body=$block.Trim()
+   if($body.Length -gt 1500){$body=$body.Substring(0,1500)+'[TRUNCATED; FULL FUNCTION IN GITHUB]'}
+   $clipParts.Add($body)
+  }
+ }
+}
 $priority=@('0x25e52d0','0x25e51c7','0x25e5382','0x25e30c7','0x25e3282','0x17d8590','0x1ed9fc6','0x1eeccd0','0x1edac00','0x1ecaf7a')
 foreach($block in $blocks){
  foreach($rv in $priority){

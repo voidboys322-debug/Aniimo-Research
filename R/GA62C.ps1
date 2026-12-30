@@ -282,7 +282,7 @@ def main():
  print("PASS1_TARGET_STRING_XREFS_AND_FOCUS_CALLS",flush=True)
  with ProcessPoolExecutor(max_workers=wk,initializer=init_worker,
   initargs=(str(dll),tuple(set(FOCUS)|set(CODE_TARGETS)),tuple(TARGET_STRINGS),tuple(CODE_TARGETS),tuple(DATA_POINTER_TARGETS))) as pool:
-  for i,(nfun,nins,cr,sr,qr,pr,cb) in enumerate(pool.map(worker,batches,chunksize=1),1)
+  for i,(nfun,nins,cr,sr,qr,pr,cb) in enumerate(pool.map(worker,batches,chunksize=1),1):
    nf+=nfun;ni+=nins;first_calls.extend(cr);refs.extend(sr);code_refs.extend(qr);pointer_refs.extend(pr);callback_sites.extend(cb)
    if i%20==0 or i==len(batches):
     print("PASS1_PROGRESS",i,"/",len(batches),"INS",ni,"STRING_XREFS",len(refs),"FOCUS_CALLS",len(first_calls),flush=True)

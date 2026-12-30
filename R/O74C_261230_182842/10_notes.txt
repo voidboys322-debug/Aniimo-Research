@@ -1,0 +1,7 @@
+GA74 OFFLINE FOLIAGE VOXEL AND CHUNK COUNT INVESTIGATION
+The scan is entirely static and offline; it has no PID option and uses no process-memory API.
+It maps FoliageVoxel GrowDensity, its count helper and GrassParticlesPerVoxel against all validated IL2CPP CodeGenModule method-pointer arrays.
+It also maps the DensityChunkTask/grid producer and downstream vegetation draw/cull functions for cross-pipeline comparison.
+Direct E8 xrefs are validated by Capstone decoding and .pdata function boundaries. Static function-pointer references are listed separately.
+Type-5 static cells are reported as encoded tokens only. This scan does not claim to decrypt the protected global-metadata.dat string-literal table.
+No setting is recommended for modification until the link from chunk generation to the grass instance count is established.

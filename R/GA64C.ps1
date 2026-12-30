@@ -254,6 +254,8 @@ def worker(batch):
        if v["base"]==load_base and idx-v["idx"]<=6]
    if load_dest:
     cbregs.pop(load_dest,None);pairs.pop(load_dest,None)
+    for r,v in list(pairs.items()):
+     if v.get("argument_reg")==load_dest:pairs.pop(r,None)
     for r,v in list(cbregs.items()):
      if v["base"]==load_dest:cbregs.pop(r,None)
     if load_kind==0x100:
@@ -261,10 +263,13 @@ def worker(batch):
     elif load_kind==0x108:
      for method_reg,v in matches:
       pairs[method_reg]={"base":load_base,"function_idx":v["idx"],
-       "function_site":v["site"],"argument_idx":idx,"argument_site":ins.address-BASE}
+       "function_site":v["site"],"argument_idx":idx,"argument_site":ins.address-BASE,
+       "argument_reg":load_dest}
    elif ins.operands and ins.operands[0].type==X86_OP_REG and ins.operands[0].access & CS_AC_WRITE:
     wr=ins.reg_name(ins.operands[0].reg)
     cbregs.pop(wr,None);pairs.pop(wr,None)
+    for r,v in list(pairs.items()):
+     if v.get("argument_reg")==wr:pairs.pop(r,None)
     for r,v in list(cbregs.items()):
      if v["base"]==wr:cbregs.pop(r,None)
    if ins.mnemonic=="call":

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-import argparse,csv,struct
+import argparse,csv,struct,mmap,os
+from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 import GA90 as g
 from capstone import Cs,CS_ARCH_X86,CS_MODE_64
@@ -16,6 +17,47 @@ def csvout(path,fields,rows):
     with path.open("w",encoding="utf-8-sig",newline="") as f:
         w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore")
         w.writeheader();w.writerows(rows)
+
+_WF=None
+_WM=None
+_WMD=None
+_WRANGES=()
+_WWATCH=set()
+_WLOOKUP={}
+
+def _worker_init(dll_path,ranges,watch_cells,lookup):
+    global _WF,_WM,_WMD,_WRANGES,_WWATCH,_WLOOKUP
+    _WF=open(dll_path,"rb")
+    _WM=mmap.mmap(_WF.fileno(),0,access=mmap.ACCESS_READ)
+    _WMD=Cs(CS_ARCH_X86,CS_MODE_64)
+    _WMD.detail=True
+    _WRANGES=tuple(ranges)
+    _WWATCH=set(watch_cells)
+    _WLOOKUP=lookup
+
+def _in_ranges(rv):
+    for _,lo,hi in _WRANGES:
+        if lo<=rv<hi:return True
+    return False
+
+def _scan_chunk(chunk):
+    refs=[];count=0
+    for st,en,fo in chunk:
+        mids=",".join(map(str,_WLOOKUP.get(st,[])))
+        for ins in _WMD.disasm(_WM[fo:fo+en-st],BASE+st):
+            count+=1
+            for op in ins.operands:
+                if op.type!=X86_OP_MEM or op.mem.base!=X86_REG_RIP:continue
+                tr=ins.address+ins.size+op.mem.disp-BASE
+                inside=_in_ranges(tr)
+                if not (inside or tr in _WWATCH):continue
+                refs.append({
+                    "function_rva":hex(st),"scripts_method_indices":mids,
+                    "site_rva":hex(ins.address-BASE),"target_data_rva":hex(tr),
+                    "in_table_window":str(inside).lower(),
+                    "instruction":ins.mnemonic+" "+ins.op_str
+                })
+    return count,refs
 
 def main():
     ap=argparse.ArgumentParser()
@@ -97,42 +139,33 @@ def main():
                 })
                 watch_cells.add(cell)
 
-    # Full executable scan for RIP-relative references into either the table windows or
-    # static cells that point into those windows. This is static disassembly only.
-    md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
-    code_refs=[];focus_indirect=[]
-    scans=0
+    # Global scan is parallelized across seven workers. Each worker maps the DLL read-only.
     exec_sections=[s for s in secs if s["flags"]&0x20000000]
     exec_bytes=sum(s["rs"] for s in exec_sections)
-    for st in sorted(funcs):
+    focus_indirect=[]
+    md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+    for st in sorted(focus_functions):
         en,fo=funcs[st]
-        is_focus=st in focus_functions
-        method_ids=",".join(map(str,lookup.get(st,[])))
-        insns=list(md.disasm(m[fo:fo+en-st],BASE+st)) if is_focus else None
-        if is_focus:
-            for i,ins in enumerate(insns):
-                if ins.id==X86_INS_CALL and ins.operands and ins.operands[0].type!=X86_OP_IMM:
-                    prev=" | ".join(f"{z.mnemonic} {z.op_str}" for z in insns[max(0,i-3):i])
-                    focus_indirect.append({
-                        "function_rva":hex(st),"scripts_method_indices":method_ids,
-                        "site_rva":hex(ins.address-BASE),"call_operand":ins.op_str,
-                        "preceding_instructions":prev
-                    })
-        # Avoid materializing instruction lists for the global pass.
-        for ins in (insns if is_focus else md.disasm(m[fo:fo+en-st],BASE+st)):
-            scans+=1
-            for op in ins.operands:
-                if op.type!=X86_OP_MEM or op.mem.base!=X86_REG_RIP:continue
-                tr=ins.address+ins.size+op.mem.disp-BASE
-                if not (in_ranges(tr) or tr in watch_cells):continue
-                code_refs.append({
-                    "function_rva":hex(st),
-                    "scripts_method_indices":method_ids,
-                    "site_rva":hex(ins.address-BASE),
-                    "target_data_rva":hex(tr),
-                    "in_table_window":str(in_ranges(tr)).lower(),
-                    "instruction":ins.mnemonic+" "+ins.op_str
+        insns=list(md.disasm(m[fo:fo+en-st],BASE+st))
+        mids=",".join(map(str,lookup.get(st,[])))
+        for i,ins in enumerate(insns):
+            if ins.id==X86_INS_CALL and ins.operands and ins.operands[0].type!=X86_OP_IMM:
+                prev=" | ".join(f"{z.mnemonic} {z.op_str}" for z in insns[max(0,i-3):i])
+                focus_indirect.append({
+                    "function_rva":hex(st),"scripts_method_indices":mids,
+                    "site_rva":hex(ins.address-BASE),"call_operand":ins.op_str,
+                    "preceding_instructions":prev
                 })
+    items=[(st,funcs[st][0],funcs[st][1]) for st in sorted(funcs)]
+    chunk_size=5000
+    chunks=[items[i:i+chunk_size] for i in range(0,len(items),chunk_size)]
+    workers=min(7,max(1,os.cpu_count() or 1))
+    code_refs=[];scans=0
+    with ProcessPoolExecutor(max_workers=workers,initializer=_worker_init,
+          initargs=(str(dll),ranges,list(watch_cells),lookup)) as pool:
+        for count,refs in pool.map(_scan_chunk,chunks):
+            scans+=count
+            code_refs.extend(refs)
 
     # Entire Script method neighborhood disassembly, now paired with all-code xrefs.
     focus_dis=g.disassemble(m,funcs,focus_functions,lookup,"GA91_FOCUS")
@@ -151,6 +184,7 @@ def main():
         "RAW_TABLE_QWORDS="+str(len(window_rows)),
         "STATIC_DATA_REFS_INTO_TABLE_WINDOWS="+str(len(data_refs)),
         "GLOBAL_FUNCTIONS_SCANNED="+str(len(funcs)),
+        "GLOBAL_SCAN_WORKERS="+str(workers),
         "GLOBAL_INSTRUCTIONS_SCANNED="+str(scans),
         "GLOBAL_RIP_XREF_ROWS="+str(len(code_refs)),
         "FOCUS_INDIRECT_CALLS="+str(len(focus_indirect)),

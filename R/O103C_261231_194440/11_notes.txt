@@ -1,0 +1,9 @@
+GA103 NOTES
+GA103 reuses the 19 strongest GA102 Arg1 writer rows and does not repeat the global field-layout scan.
+The GA102 Capstone access metadata marked MOVUPS memory destinations as reads in at least the generator initializer; GA103 overrides direction for MOV/MOVSS/MOVSD/MOVUPS/MOVAPS/MOVDQA/MOVDQU and related move instructions based on operand position.
+0xAB6C30 writes a BYTE at +0x30, DWORD32 at +0x34, FLOAT32 at +0x38 and DWORD32 at +0x3C. This resembles the generator's mode/budget/scale layout but is not a confirmed type match: the generator reads a DWORD at +0x30.
+0xAB6C30 tail-jumps to 0xAB7330 when its byte flag is true and its +0x34 input is positive; otherwise it calls 0xAB7490 and clears additional fields. Trace these targets before assigning a role.
+A BYTE write at +0x30 could yield a 0/1 DWORD read only if the upper bytes are known zero from allocation/initialization; GA103 checks method pointers and nearby references but cannot prove runtime object identity.
+Zero direct E8 callers do not rule out virtual, delegate, reflection or function-pointer invocation. Static pointer cells and RIP-relative references are checked separately.
+The generator's observed +0x30 mode, +0x34 sampling budget and +0x38 FLOAT32 remain the comparison layout. The sampler's input budget is not yet proven to equal final rendered blade count.
+No process memory is accessed and original game files remain read-only.

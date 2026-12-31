@@ -1,0 +1,35 @@
+﻿target_rva,method_indices,function_size,target_role,direct_calls,direct_jmps,static_pointer_cells
+0xa39250,37538,122,vector/record copy false-positive candidate,0,0,1
+0xab6c30,39380,89,partial mode/budget/scale setter candidate,0,0,1
+0xab7330,39385,61,setter active-path tail target,2,1,1
+0xab7490,39386,19,setter inactive-path cleanup target,3,0,1
+0xada4e0,39821,503,GA102 writer candidate,0,0,1
+0xadbf80,39840,458,GA102 writer candidate,5,0,1
+0xb5e770,41222,601,float-state false-positive candidate,0,0,1
+0xb64120,41273,1904,float-state/interpolation false-positive candidate,0,0,1
+0xc0e590,42847,166,GA102 writer candidate,1,0,1
+0xea0a60,51912,321,GA102 writer candidate,0,0,1
+0xea8a50,51971,343,GA102 writer candidate,2,0,1
+0xea8f50,51975,638,GA102 writer candidate,5,0,1
+0xea91d0,51976,460,GA102 writer candidate,10,0,1
+0x171cb40,18097,1368,GA102 writer candidate,1,0,1
+0x17a7a00,19540,153,generator initializer candidate,0,0,1
+0x17a7da0,19557,23,generator collection helper,13,0,1
+0x17a80b0,19560,248,generation dispatcher,0,0,1
+0x17a8260,19563,123,generation callback,0,0,1
+0x17a82e0,19564,1127,mode-1 position builder,1,1,1
+0x17a8750,19565,1082,spatial sampler,1,1,1
+0x17a8c10,19569,343,generated-position count gate,0,0,1
+0x17a8e70,19571,143,generated-position helper,1,0,1
+0x17a9120,19573,627,GrowDensity route A,0,1,1
+0x17a93a0,19574,448,GrowDensity route B,0,1,1
+0x17ac900,19600,333,neighboring timer/progress state method,0,0,1
+0x17b2e00,19659,313,GA100 unreferenced initializer candidate,0,0,1
+0x17b6710,19710,187,GA100 unreferenced initializer candidate,0,0,1
+0x17f9270,20596,2264,GA101 top-score typed false positive,3,0,1
+0x195d070,23879,903,GA102 writer candidate,1,0,1
+0x19e5a70,25249,200,GA102 writer candidate,1,0,1
+0x19fbd40,25432,475,GA102 writer candidate,0,0,1
+0x1a0c660,25707,145,GA102 writer candidate,0,0,1
+0x1ad6ba0,27817,904,GA102 writer candidate,1,0,1
+0x1c323d0,31113,1121,GA102 writer candidate,1,0,1

@@ -1,0 +1,20 @@
+﻿function_rva,method_indices,base_register,base_origin,w30,w34,w38,w40,w50,types30,types34,types38,types40,types50,arg1_layout_score,typed_generator_layout,target_role,direct_call_refs,direct_jmp_refs
+0xb64120,41273,rbx,ARG1,1,1,3,1,2,FLOAT32,FLOAT32,DWORD32|FLOAT32,FLOAT32,DWORD32|FLOAT32,2,false,float-state/interpolation false-positive candidate,0,0
+0x17f9270,20596,rdi,ARG1,1,2,2,2,1,DWORD32,DWORD32,QWORD64,BYTE,QWORD64,2,false,GA101 top-score typed false positive,3,0
+0xb5e770,41222,rbx,ARG1,2,1,1,1,0,DWORD32|FLOAT32,DWORD32,FLOAT32,FLOAT32,,2,false,float-state false-positive candidate,0,0
+0xa39250,37538,rsi,ARG1,1,1,1,1,0,FLOAT32,FLOAT32,FLOAT32,FLOAT32,,2,false,vector/record copy false-positive candidate,0,0
+0xab6c30,39380,rcx,ARG1,1,1,1,0,0,BYTE,DWORD32,FLOAT32,,,2,false,partial mode/budget/scale setter candidate,0,0
+0xada4e0,39821,rbx,ARG1,1,1,1,1,1,DWORD32,WORD,DWORD32,QWORD64,QWORD64,2,false,ARG1 field writer,0,0
+0xadbf80,39840,rbx,ARG1,1,1,1,1,1,DWORD32,WORD,DWORD32,QWORD64,QWORD64,2,false,ARG1 field writer,5,0
+0xc0e590,42847,rdi,ARG1,1,1,1,0,0,DWORD32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,1,0
+0xea0a60,51912,rdi,ARG1,1,1,1,0,0,FLOAT32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,0,0
+0xea8a50,51971,rdi,ARG1,1,1,1,0,0,FLOAT32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,2,0
+0xea8f50,51975,rdi,ARG1,1,1,1,0,0,DWORD32,DWORD32,FLOAT32,,,2,false,ARG1 field writer,5,0
+0xea91d0,51976,rdi,ARG1,1,1,1,0,0,DWORD32,DWORD32,FLOAT32,,,2,false,ARG1 field writer,10,0
+0x171cb40,18097,rbx,ARG1,1,1,1,0,0,FLOAT32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,1,0
+0x19e5a70,25249,rbx,ARG1,1,1,1,0,0,FLOAT32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,1,0
+0x19fbd40,25432,rbx,ARG1,1,1,1,0,0,FLOAT32,FLOAT32,FLOAT32,,,2,false,ARG1 field writer,0,0
+0x1a0c660,25707,rbx,ARG1,1,1,1,0,0,FLOAT32,DWORD32,FLOAT32,,,2,false,ARG1 field writer,0,0
+0x1ad6ba0,27817,rbx,ARG1,1,1,1,1,0,FLOAT32,FLOAT32,FLOAT32,FLOAT32,,2,false,ARG1 field writer,1,0
+0x195d070,23879,rbx,ARG1,1,1,0,0,1,DWORD32,FLOAT64,,,QWORD64,2,false,ARG1 field writer,1,0
+0x1c323d0,31113,rdi,ARG1,0,0,1,1,0,,,FLOAT32,QWORD64,,2,false,ARG1 field writer,1,0

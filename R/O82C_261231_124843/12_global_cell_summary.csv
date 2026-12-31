@@ -1,0 +1,15 @@
+﻿cell_rva,known_name,reference_rows,unique_functions,mapped_functions
+0x6ff2520,_Blossom_GrowRange,2,1,1
+0x6ff2558,_Blossom_GrowGroupCount,6,3,3
+0x6ff2570,_GrowGroupCount,6,3,3
+0x6ff2578,_GrowDensity,2,1,1
+0x6ff2580,_GrowRange,2,1,1
+0x6ff2588,_FoliageVoxel_GrassParticlesPerVoxel,1,1,0
+0x6ff2590,_FoliageVoxel_FlowerParticlesPerVoxel,1,1,0
+0x6ff2610,_FoliageVoxel_VoxelCount,1,1,0
+0x7011ad8,AddDensityStorage,1,1,1
+0x7011f98,DensityMap,1,1,1
+0x7011fe8,DensityChunkTask invalid instance count,1,1,0
+0x7012080,GenerateLeafAABBCompress,1,1,1
+0x7012118,DensityChunkTask storage ref count,1,1,1
+0x7017d48,SegmentGrass,1,1,1

@@ -1,0 +1,9 @@
+GA93 NOTES
+The +0xC0/+0xC8 and +0xD0/+0xD8 pairs are reported as paired field accesses, not automatically classified as Il2CppClass vtable slots.
+For each focus indirect call, the scan records the call-target definition, the paired field base, and one or two backward register-definition steps to the candidate object pointer.
+Direct-call xrefs identify callers of the focus functions and record the most recent argument-register definitions; these are static heuristics, not full SSA or type recovery.
+Pair-writer candidates are drawn from the already-published GA92 field-pair index, then disassembled individually. GA92's global pair scan is not repeated.
+Static method-pointer/MethodInfo-like pairs are only structural candidates; adjacency alone does not prove vtable ownership or runtime class identity.
+A concrete virtual target cannot be attributed to a specific runtime class unless its class/vtable metadata can be recovered. This scan does not inspect process memory.
+All analysis uses read-only mappings of GameAssembly.dll and global-metadata.dat; no game/UAB files are changed.
+The executable and metadata SHA256 values are checked before analysis.

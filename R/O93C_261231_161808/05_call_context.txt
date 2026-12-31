@@ -1,0 +1,269 @@
+
+VIRTUAL-PAIR CALL function=0x17a6710 site=0x17a6753 methods=19530 pair=0xc0/0xc8 base=r8
+   0x17A671D: xor edx, edx
+   0x17A671F: mov ecx, 0x1117
+   0x17A6724: call 0x1810dbba0
+   0x17A6729: test al, al
+   0x17A672B: jne 0x1817a6828
+   0x17A6731: cmp byte ptr [rbx + 0x28], al
+   0x17A6734: jne 0x1817a6847
+   0x17A673A: mov r8, qword ptr [rbx]
+   0x17A673D: mov edx, 8
+   0x17A6742: mov rcx, rbx
+   0x17A6745: mov rax, qword ptr [r8 + 0xc0]
+   0x17A674C: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A6753: call rax
+   0x17A6755: mov eax, dword ptr [rip + 0x584becd]
+   0x17A675B: mov rsi, qword ptr [rbx + 0x30]
+
+VIRTUAL-PAIR CALL function=0x17a6860 site=0x17a6941 methods=19531 pair=0xc0/0xc8 base=r8
+   0x17A691A: mov edx, eax
+   0x17A691C: jmp 0x1817a6923
+   0x17A691E: mov edx, 8
+   0x17A6923: cmp edx, edi
+   0x17A6925: jge 0x1817a692d
+   0x17A6927: add edx, edx
+   0x17A6929: cmp edx, edi
+   0x17A692B: jl 0x1817a6927
+   0x17A692D: mov r8, qword ptr [rbx]
+   0x17A6930: mov rcx, rbx
+   0x17A6933: mov rax, qword ptr [r8 + 0xc0]
+   0x17A693A: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A6941: call rax
+   0x17A6943: jmp 0x1817a696f
+   0x17A6945: xor edx, edx
+
+VIRTUAL-PAIR CALL function=0x17a7020 site=0x17a7073 methods=19535 pair=0xd0/0xd8 base=rdx
+   0x17A7048: test rax, rax
+   0x17A704B: je 0x1817a70a4
+   0x17A704D: cmp qword ptr [rax + 0x10], 0
+   0x17A7052: je 0x1817a70a4
+   0x17A7054: test rbx, rbx
+   0x17A7057: je 0x1817a70a4
+   0x17A7059: cmp dword ptr [rbx + 0x18], 0
+   0x17A705D: je 0x1817a70a4
+   0x17A705F: mov rdx, qword ptr [rdi]
+   0x17A7062: mov rcx, rdi
+   0x17A7065: mov rax, qword ptr [rdx + 0xd0]
+   0x17A706C: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17A7073: call rax
+   0x17A7075: xor r8d, r8d
+   0x17A7078: mov rdx, rbx
+
+VIRTUAL-PAIR CALL function=0x17a7ce0 site=0x17a7d06 methods=19542,19555,19602,19669,19681,19696 pair=0xc0/0xc8 base=r8
+   0x17A7CE0: push rbx
+   0x17A7CE2: sub rsp, 0x20
+   0x17A7CE6: cmp qword ptr [rcx + 0x20], 0
+   0x17A7CEB: mov rbx, rcx
+   0x17A7CEE: jne 0x1817a7d12
+   0x17A7CF0: mov r8, qword ptr [rcx]
+   0x17A7CF3: mov edx, 8
+   0x17A7CF8: mov rax, qword ptr [r8 + 0xc0]
+   0x17A7CFF: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A7D06: call rax
+   0x17A7D08: mov rax, qword ptr [rbx + 0x20]
+   0x17A7D0C: add rsp, 0x20
+
+VIRTUAL-PAIR CALL function=0x17a80b0 site=0x17a80f9 methods=19560 pair=0xd0/0xd8 base=rdx
+   0x17A80C0: call 0x1810dbba0
+   0x17A80C5: test al, al
+   0x17A80C7: jne 0x1817a8178
+   0x17A80CD: mov rax, qword ptr [rbx + 0x50]
+   0x17A80D1: test rax, rax
+   0x17A80D4: je 0x1817a819c
+   0x17A80DA: cmp qword ptr [rax + 0x10], 0
+   0x17A80DF: je 0x1817a819c
+   0x17A80E5: mov rdx, qword ptr [rbx]
+   0x17A80E8: mov rcx, rbx
+   0x17A80EB: mov rax, qword ptr [rdx + 0xd0]
+   0x17A80F2: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17A80F9: call rax
+   0x17A80FB: xor edx, edx
+   0x17A80FD: mov ecx, 0x1124
+
+VIRTUAL-PAIR CALL function=0x17a8c10 site=0x17a8c99 methods=19569 pair=0xc0/0xc8 base=r8
+   0x17A8C64: add rsp, 0x30
+   0x17A8C68: pop rbx
+   0x17A8C69: jmp 0x1817a93a0
+   0x17A8C6E: mov ecx, 0x112a
+   0x17A8C73: call 0x1810dbba0
+   0x17A8C78: test al, al
+   0x17A8C7A: jne 0x1817a8d2e
+   0x17A8C80: mov r8, qword ptr [rbx]
+   0x17A8C83: mov edx, 8
+   0x17A8C88: mov rcx, rbx
+   0x17A8C8B: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8C92: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8C99: call rax
+   0x17A8C9B: xor edx, edx
+   0x17A8C9D: mov rcx, rbx
+
+VIRTUAL-PAIR CALL function=0x17a8d70 site=0x17a8da6 methods=19570 pair=0xc0/0xc8 base=r8
+   0x17A8D72: sub rsp, 0x30
+   0x17A8D76: mov rbx, rcx
+   0x17A8D79: xor edx, edx
+   0x17A8D7B: mov ecx, 0x112a
+   0x17A8D80: call 0x1810dbba0
+   0x17A8D85: test al, al
+   0x17A8D87: jne 0x1817a8e37
+   0x17A8D8D: mov r8, qword ptr [rbx]
+   0x17A8D90: mov edx, 8
+   0x17A8D95: mov rcx, rbx
+   0x17A8D98: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8D9F: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8DA6: call rax
+   0x17A8DA8: xor edx, edx
+   0x17A8DAA: mov rcx, rbx
+
+VIRTUAL-PAIR CALL function=0x17a8e70 site=0x17a8ec0 methods=19571 pair=0xc0/0xc8 base=r8
+   0x17A8E8E: xor edx, edx
+   0x17A8E90: test al, al
+   0x17A8E92: jne 0x1817a8fb6
+   0x17A8E98: mov rcx, rbx
+   0x17A8E9B: call 0x1817a7da0
+   0x17A8EA0: test rax, rax
+   0x17A8EA3: je 0x1817a903d
+   0x17A8EA9: mov r8, qword ptr [rbx]
+   0x17A8EAC: mov rcx, rbx
+   0x17A8EAF: mov edx, dword ptr [rax + 0x18]
+   0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]
+   0x17A8EB9: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8EC0: call r9
+   0x17A8EC3: cmp qword ptr [rbx + 0x20], 0
+   0x17A8EC8: jne 0x1817a8ee5
+
+VIRTUAL-PAIR CALL function=0x17a8e70 site=0x17a8ee3 methods=19571 pair=0xc0/0xc8 base=r8
+   0x17A8EAC: mov rcx, rbx
+   0x17A8EAF: mov edx, dword ptr [rax + 0x18]
+   0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]
+   0x17A8EB9: mov r8, qword ptr [r8 + 0xc8]
+   0x17A8EC0: call r9
+   0x17A8EC3: cmp qword ptr [rbx + 0x20], 0
+   0x17A8EC8: jne 0x1817a8ee5
+   0x17A8ECA: mov r8, qword ptr [rbx]
+   0x17A8ECD: mov edx, 8
+   0x17A8ED2: mov rcx, rbx
+   0x17A8ED5: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8EDC: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8EE3: call rax
+   0x17A8EE5: mov rbp, qword ptr [rbx + 0x20]
+   0x17A8EE9: xor edx, edx
+
+VIRTUAL-PAIR CALL function=0x17a9050 site=0x17a90b5 methods=19572 pair=0xc0/0xc8 base=r8
+   0x17A9085: call 0x1822d7a20
+   0x17A908A: test al, al
+   0x17A908C: je 0x1817a90fb
+   0x17A908E: cmp qword ptr [rbx + 0x20], 0
+   0x17A9093: mov rdi, qword ptr [rbx + 0x50]
+   0x17A9097: mov esi, dword ptr [rbx + 0x58]
+   0x17A909A: jne 0x1817a90b7
+   0x17A909C: mov r8, qword ptr [rbx]
+   0x17A909F: mov edx, 8
+   0x17A90A4: mov rcx, rbx
+   0x17A90A7: mov rax, qword ptr [r8 + 0xc0]
+   0x17A90AE: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A90B5: call rax
+   0x17A90B7: test rdi, rdi
+   0x17A90BA: je 0x1817a910b
+
+VIRTUAL-PAIR CALL function=0x17acc40 site=0x17acc71 methods=19606 pair=0xd0/0xd8 base=rdx
+   0x17ACC40: push rbx
+   0x17ACC42: sub rsp, 0x20
+   0x17ACC46: mov rbx, rcx
+   0x17ACC49: xor edx, edx
+   0x17ACC4B: mov ecx, 0x113e
+   0x17ACC50: call 0x1810dbba0
+   0x17ACC55: test al, al
+   0x17ACC57: jne 0x1817acce3
+   0x17ACC5D: mov rdx, qword ptr [rbx]
+   0x17ACC60: mov rcx, rbx
+   0x17ACC63: mov rax, qword ptr [rdx + 0xd0]
+   0x17ACC6A: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17ACC71: call rax
+   0x17ACC73: xor eax, eax
+   0x17ACC75: mov dword ptr [rsp + 0x40], eax
+
+VIRTUAL-PAIR CALL function=0x17ad2e0 site=0x17ad328 methods=19610 pair=0xc0/0xc8 base=r8
+   0x17AD2F4: xor edx, edx
+   0x17AD2F6: mov ecx, 0x1142
+   0x17AD2FB: call 0x1810dbba0
+   0x17AD300: test al, al
+   0x17AD302: jne 0x1817ad3fc
+   0x17AD308: cmp qword ptr [rbx + 0x20], 0
+   0x17AD30D: jne 0x1817ad32a
+   0x17AD30F: mov r8, qword ptr [rbx]
+   0x17AD312: mov edx, 8
+   0x17AD317: mov rcx, rbx
+   0x17AD31A: mov rax, qword ptr [r8 + 0xc0]
+   0x17AD321: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AD328: call rax
+   0x17AD32A: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD32E: test rsi, rsi
+
+VIRTUAL-PAIR CALL function=0x17ad2e0 site=0x17ad38c methods=19610 pair=0xc0/0xc8 base=r8
+   0x17AD358: mov qword ptr [rip + 0x5c277e9], rax
+   0x17AD35F: mov rcx, rsi
+   0x17AD362: call rax
+   0x17AD364: cmp edi, eax
+   0x17AD366: jle 0x1817ad41e
+   0x17AD36C: cmp qword ptr [rbx + 0x20], 0
+   0x17AD371: jne 0x1817ad38e
+   0x17AD373: mov r8, qword ptr [rbx]
+   0x17AD376: mov edx, 8
+   0x17AD37B: mov rcx, rbx
+   0x17AD37E: mov rax, qword ptr [r8 + 0xc0]
+   0x17AD385: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AD38C: call rax
+   0x17AD38E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD392: test rsi, rsi
+
+VIRTUAL-PAIR CALL function=0x17adee0 site=0x17adf28 methods=19617 pair=0xc0/0xc8 base=r8
+   0x17ADEF2: xor edx, edx
+   0x17ADEF4: mov ecx, 0x1144
+   0x17ADEF9: call 0x1810dbba0
+   0x17ADEFE: test al, al
+   0x17ADF00: jne 0x1817ae024
+   0x17ADF06: cmp byte ptr [rdi + 0x28], al
+   0x17ADF09: jne 0x1817ae043
+   0x17ADF0F: mov r8, qword ptr [rdi]
+   0x17ADF12: mov edx, 8
+   0x17ADF17: mov rcx, rdi
+   0x17ADF1A: mov rax, qword ptr [r8 + 0xc0]
+   0x17ADF21: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17ADF28: call rax
+   0x17ADF2A: mov eax, dword ptr [rip + 0x588e8a8]
+   0x17ADF30: mov esi, 1
+
+VIRTUAL-PAIR CALL function=0x17ae2b0 site=0x17ae2f8 methods=19619 pair=0xc0/0xc8 base=r8
+   0x17AE2C4: xor edx, edx
+   0x17AE2C6: mov ecx, 0x1146
+   0x17AE2CB: call 0x1810dbba0
+   0x17AE2D0: test al, al
+   0x17AE2D2: jne 0x1817ae3cc
+   0x17AE2D8: cmp qword ptr [rbx + 0x20], 0
+   0x17AE2DD: jne 0x1817ae2fa
+   0x17AE2DF: mov r8, qword ptr [rbx]
+   0x17AE2E2: mov edx, 8
+   0x17AE2E7: mov rcx, rbx
+   0x17AE2EA: mov rax, qword ptr [r8 + 0xc0]
+   0x17AE2F1: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AE2F8: call rax
+   0x17AE2FA: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE2FE: test rsi, rsi
+
+VIRTUAL-PAIR CALL function=0x17ae2b0 site=0x17ae35c methods=19619 pair=0xc0/0xc8 base=r8
+   0x17AE328: mov qword ptr [rip + 0x5c26819], rax
+   0x17AE32F: mov rcx, rsi
+   0x17AE332: call rax
+   0x17AE334: cmp edi, eax
+   0x17AE336: jle 0x1817ae3ee
+   0x17AE33C: cmp qword ptr [rbx + 0x20], 0
+   0x17AE341: jne 0x1817ae35e
+   0x17AE343: mov r8, qword ptr [rbx]
+   0x17AE346: mov edx, 8
+   0x17AE34B: mov rcx, rbx
+   0x17AE34E: mov rax, qword ptr [r8 + 0xc0]
+   0x17AE355: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AE35C: call rax
+   0x17AE35E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE362: test rsi, rsi

@@ -1,0 +1,9 @@
+﻿section,cell_rva,method_ptr_rva,method_owner_rva,scripts_method_indices,methodinfo_ptr_rva,methodinfo_section,pair_stride
+.rdata,0x5681188,0x5b2c8c,0x5b2c8c,,0x668b500,.rdata,16-byte candidate
+.rdata,0x5682280,0x504460,0x504460,,0x668bae0,.rdata,16-byte candidate
+.rdata,0x56822c8,0x505550,0x505550,,0x668bb70,.rdata,16-byte candidate
+.rdata,0x5682490,0x4fd2e0,0x4fd2e0,,0x668bdf0,.rdata,16-byte candidate
+.rdata,0x56826d8,0x5b2870,0x5b2870,,0x5682df0,.rdata,16-byte candidate
+.rdata,0x5683b50,0x5c8224,0x5c8224,,0x5683be0,.rdata,16-byte candidate
+.rdata,0x5683b68,0x5d2104,0x5d2104,,0x5683bf8,.rdata,16-byte candidate
+.rdata,0x5683b80,0x5d268c,0x5d268c,,0x5683c10,.rdata,16-byte candidate

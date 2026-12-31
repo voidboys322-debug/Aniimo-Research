@@ -1,0 +1,1442 @@
+
+CALL 0x17a610d FUNCTION 0x17a5f90 METHODS 19520
+   0x17A60D8: mov rcx, rax
+   0x17A60DB: call 0x180f725e0
+   0x17A60E0: mov rcx, qword ptr [rbx + 0x40]
+   0x17A60E4: test rcx, rcx
+   0x17A60E7: je 0x1817a6182
+   0x17A60ED: mov rcx, qword ptr [rcx + 0x40]
+   0x17A60F1: test rcx, rcx
+   0x17A60F4: je 0x1817a6182
+   0x17A60FA: mov r8, qword ptr [rcx]
+   0x17A60FD: mov dl, 1
+   0x17A60FF: mov rax, qword ptr [r8 + 0xe0]
+   0x17A6106: mov r8, qword ptr [r8 + 0xe8]
+>> 0x17A610D: call rax
+   0x17A610F: mov rcx, qword ptr [rbx + 0x40]
+   0x17A6113: test rcx, rcx
+
+CALL 0x17a6135 FUNCTION 0x17a5f90 METHODS 19520
+   0x17A6106: mov r8, qword ptr [r8 + 0xe8]
+   0x17A610D: call rax
+   0x17A610F: mov rcx, qword ptr [rbx + 0x40]
+   0x17A6113: test rcx, rcx
+   0x17A6116: je 0x1817a6182
+   0x17A6118: mov rcx, qword ptr [rcx + 0x40]
+   0x17A611C: test rcx, rcx
+   0x17A611F: je 0x1817a6182
+   0x17A6121: mov r8, qword ptr [rcx]
+   0x17A6124: xorps xmm1, xmm1
+   0x17A6127: mov rax, qword ptr [r8 + 0x170]
+   0x17A612E: mov r8, qword ptr [r8 + 0x178]
+>> 0x17A6135: call rax
+   0x17A6137: xor r8d, r8d
+   0x17A613A: xorps xmm1, xmm1
+
+CALL 0x17a6753 FUNCTION 0x17a6710 METHODS 19530
+   0x17A671D: xor edx, edx
+   0x17A671F: mov ecx, 0x1117
+   0x17A6724: call 0x1810dbba0
+   0x17A6729: test al, al
+   0x17A672B: jne 0x1817a6828
+   0x17A6731: cmp byte ptr [rbx + 0x28], al
+   0x17A6734: jne 0x1817a6847
+   0x17A673A: mov r8, qword ptr [rbx]
+   0x17A673D: mov edx, 8
+   0x17A6742: mov rcx, rbx
+   0x17A6745: mov rax, qword ptr [r8 + 0xc0]
+   0x17A674C: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A6753: call rax
+   0x17A6755: mov eax, dword ptr [rip + 0x584becd]
+   0x17A675B: mov rsi, qword ptr [rbx + 0x30]
+
+CALL 0x17a68fe FUNCTION 0x17a6860 METHODS 19531
+   0x17A68C8: cmp qword ptr [rbx + 0x20], 0
+   0x17A68CD: je 0x1817a691e
+   0x17A68CF: mov rax, qword ptr [rip + 0x5c2e272]
+   0x17A68D6: mov rsi, qword ptr [rbx + 0x20]
+   0x17A68DA: test rax, rax
+   0x17A68DD: jne 0x1817a68fb
+   0x17A68DF: lea rcx, [rip + 0x41fafb2]
+   0x17A68E6: call 0x180586a40
+   0x17A68EB: test rax, rax
+   0x17A68EE: je 0x1817a6dca
+   0x17A68F4: mov qword ptr [rip + 0x5c2e24d], rax
+   0x17A68FB: mov rcx, rsi
+>> 0x17A68FE: call rax
+   0x17A6900: cmp eax, edi
+   0x17A6902: jge 0x1817a69c7
+
+CALL 0x17a6941 FUNCTION 0x17a6860 METHODS 19531
+   0x17A691A: mov edx, eax
+   0x17A691C: jmp 0x1817a6923
+   0x17A691E: mov edx, 8
+   0x17A6923: cmp edx, edi
+   0x17A6925: jge 0x1817a692d
+   0x17A6927: add edx, edx
+   0x17A6929: cmp edx, edi
+   0x17A692B: jl 0x1817a6927
+   0x17A692D: mov r8, qword ptr [rbx]
+   0x17A6930: mov rcx, rbx
+   0x17A6933: mov rax, qword ptr [r8 + 0xc0]
+   0x17A693A: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A6941: call rax
+   0x17A6943: jmp 0x1817a696f
+   0x17A6945: xor edx, edx
+
+CALL 0x17a7073 FUNCTION 0x17a7020 METHODS 19535
+   0x17A7048: test rax, rax
+   0x17A704B: je 0x1817a70a4
+   0x17A704D: cmp qword ptr [rax + 0x10], 0
+   0x17A7052: je 0x1817a70a4
+   0x17A7054: test rbx, rbx
+   0x17A7057: je 0x1817a70a4
+   0x17A7059: cmp dword ptr [rbx + 0x18], 0
+   0x17A705D: je 0x1817a70a4
+   0x17A705F: mov rdx, qword ptr [rdi]
+   0x17A7062: mov rcx, rdi
+   0x17A7065: mov rax, qword ptr [rdx + 0xd0]
+   0x17A706C: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17A7073: call rax
+   0x17A7075: xor r8d, r8d
+   0x17A7078: mov rdx, rbx
+
+CALL 0x17a76e4 FUNCTION 0x17a7250 METHODS 19538
+   0x17A76AB: mov qword ptr [rsp + 0x58], rax
+   0x17A76B0: mov dword ptr [rsp + 0x60], eax
+   0x17A76B4: mov rax, qword ptr [rip + 0x5c2f82d]
+   0x17A76BB: test rax, rax
+   0x17A76BE: jne 0x1817a76dc
+   0x17A76C0: lea rcx, [rip + 0x420e719]
+   0x17A76C7: call 0x180586a40
+   0x17A76CC: test rax, rax
+   0x17A76CF: je 0x1817a78c4
+   0x17A76D5: mov qword ptr [rip + 0x5c2f80c], rax
+   0x17A76DC: lea rdx, [rsp + 0x58]
+   0x17A76E1: mov rcx, rdi
+>> 0x17A76E4: call rax
+   0x17A76E6: movss xmm0, dword ptr [rsp + 0x58]
+   0x17A76EC: movss xmm1, dword ptr [rsp + 0x5c]
+
+CALL 0x17a7d06 FUNCTION 0x17a7ce0 METHODS 19542,19555,19602,19669,19681,19696
+   0x17A7CE0: push rbx
+   0x17A7CE2: sub rsp, 0x20
+   0x17A7CE6: cmp qword ptr [rcx + 0x20], 0
+   0x17A7CEB: mov rbx, rcx
+   0x17A7CEE: jne 0x1817a7d12
+   0x17A7CF0: mov r8, qword ptr [rcx]
+   0x17A7CF3: mov edx, 8
+   0x17A7CF8: mov rax, qword ptr [r8 + 0xc0]
+   0x17A7CFF: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A7D06: call rax
+   0x17A7D08: mov rax, qword ptr [rbx + 0x20]
+   0x17A7D0C: add rsp, 0x20
+
+CALL 0x17a80f9 FUNCTION 0x17a80b0 METHODS 19560
+   0x17A80C0: call 0x1810dbba0
+   0x17A80C5: test al, al
+   0x17A80C7: jne 0x1817a8178
+   0x17A80CD: mov rax, qword ptr [rbx + 0x50]
+   0x17A80D1: test rax, rax
+   0x17A80D4: je 0x1817a819c
+   0x17A80DA: cmp qword ptr [rax + 0x10], 0
+   0x17A80DF: je 0x1817a819c
+   0x17A80E5: mov rdx, qword ptr [rbx]
+   0x17A80E8: mov rcx, rbx
+   0x17A80EB: mov rax, qword ptr [rdx + 0xd0]
+   0x17A80F2: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17A80F9: call rax
+   0x17A80FB: xor edx, edx
+   0x17A80FD: mov ecx, 0x1124
+
+CALL 0x17a836f FUNCTION 0x17a82e0 METHODS 19564
+   0x17A833B: inc dword ptr [rax + 0x1c]
+   0x17A833E: mov dword ptr [rax + 0x18], edi
+   0x17A8341: mov rax, qword ptr [rip + 0x5c2ddb8]
+   0x17A8348: mov dword ptr [rsi + 0x5c], edi
+   0x17A834B: test rax, rax
+   0x17A834E: jne 0x1817a836c
+   0x17A8350: lea rcx, [rip + 0x4205d11]
+   0x17A8357: call 0x180586a40
+   0x17A835C: test rax, rax
+   0x17A835F: je 0x1817a86f6
+   0x17A8365: mov qword ptr [rip + 0x5c2dd94], rax
+   0x17A836C: mov rcx, rsi
+>> 0x17A836F: call rax
+   0x17A8371: test rbx, rbx
+   0x17A8374: je 0x1817a86ca
+
+CALL 0x17a8463 FUNCTION 0x17a82e0 METHODS 19564
+   0x17A8428: je 0x1817a86ca
+   0x17A842E: cmp qword ptr [rbp + 0x10], rdi
+   0x17A8432: je 0x1817a86ca
+   0x17A8438: mov rax, qword ptr [rip + 0x5c2dcc1]
+   0x17A843F: test rax, rax
+   0x17A8442: jne 0x1817a8460
+   0x17A8444: lea rcx, [rip + 0x4205c1d]
+   0x17A844B: call 0x180586a40
+   0x17A8450: test rax, rax
+   0x17A8453: je 0x1817a870d
+   0x17A8459: mov qword ptr [rip + 0x5c2dca0], rax
+   0x17A8460: mov rcx, rsi
+>> 0x17A8463: call rax
+   0x17A8465: mov rbx, rax
+   0x17A8468: test rax, rax
+
+CALL 0x17a84ac FUNCTION 0x17a82e0 METHODS 19564
+   0x17A8473: mov qword ptr [rsp + 0x30], rax
+   0x17A8478: mov dword ptr [rsp + 0x38], eax
+   0x17A847C: mov rax, qword ptr [rip + 0x5c2ea65]
+   0x17A8483: test rax, rax
+   0x17A8486: jne 0x1817a84a4
+   0x17A8488: lea rcx, [rip + 0x420d951]
+   0x17A848F: call 0x180586a40
+   0x17A8494: test rax, rax
+   0x17A8497: je 0x1817a8724
+   0x17A849D: mov qword ptr [rip + 0x5c2ea44], rax
+   0x17A84A4: lea rdx, [rsp + 0x30]
+   0x17A84A9: mov rcx, rbx
+>> 0x17A84AC: call rax
+   0x17A84AE: mov rbx, qword ptr [rip + 0x58e0ba3]
+   0x17A84B5: cmp qword ptr [rbx + 0x38], rdi
+
+CALL 0x17a890a FUNCTION 0x17a8750 METHODS 19565
+   0x17A88D1: mov qword ptr [rsp + 0x48], rax
+   0x17A88D6: mov dword ptr [rsp + 0x50], eax
+   0x17A88DA: mov rax, qword ptr [rip + 0x5c2e607]
+   0x17A88E1: test rax, rax
+   0x17A88E4: jne 0x1817a8902
+   0x17A88E6: lea rcx, [rip + 0x420d4f3]
+   0x17A88ED: call 0x180586a40
+   0x17A88F2: test rax, rax
+   0x17A88F5: je 0x1817a8b6d
+   0x17A88FB: mov qword ptr [rip + 0x5c2e5e6], rax
+   0x17A8902: lea rdx, [rsp + 0x48]
+   0x17A8907: mov rcx, rbx
+>> 0x17A890A: call rax
+   0x17A890C: mov rcx, qword ptr [rip + 0x58b26dd]
+   0x17A8913: mov rax, qword ptr [rcx + 0x20]
+
+CALL 0x17a8c99 FUNCTION 0x17a8c10 METHODS 19569
+   0x17A8C64: add rsp, 0x30
+   0x17A8C68: pop rbx
+   0x17A8C69: jmp 0x1817a93a0
+   0x17A8C6E: mov ecx, 0x112a
+   0x17A8C73: call 0x1810dbba0
+   0x17A8C78: test al, al
+   0x17A8C7A: jne 0x1817a8d2e
+   0x17A8C80: mov r8, qword ptr [rbx]
+   0x17A8C83: mov edx, 8
+   0x17A8C88: mov rcx, rbx
+   0x17A8C8B: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8C92: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8C99: call rax
+   0x17A8C9B: xor edx, edx
+   0x17A8C9D: mov rcx, rbx
+
+CALL 0x17a8da6 FUNCTION 0x17a8d70 METHODS 19570
+   0x17A8D72: sub rsp, 0x30
+   0x17A8D76: mov rbx, rcx
+   0x17A8D79: xor edx, edx
+   0x17A8D7B: mov ecx, 0x112a
+   0x17A8D80: call 0x1810dbba0
+   0x17A8D85: test al, al
+   0x17A8D87: jne 0x1817a8e37
+   0x17A8D8D: mov r8, qword ptr [rbx]
+   0x17A8D90: mov edx, 8
+   0x17A8D95: mov rcx, rbx
+   0x17A8D98: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8D9F: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8DA6: call rax
+   0x17A8DA8: xor edx, edx
+   0x17A8DAA: mov rcx, rbx
+
+CALL 0x17a8ec0 FUNCTION 0x17a8e70 METHODS 19571
+   0x17A8E8E: xor edx, edx
+   0x17A8E90: test al, al
+   0x17A8E92: jne 0x1817a8fb6
+   0x17A8E98: mov rcx, rbx
+   0x17A8E9B: call 0x1817a7da0
+   0x17A8EA0: test rax, rax
+   0x17A8EA3: je 0x1817a903d
+   0x17A8EA9: mov r8, qword ptr [rbx]
+   0x17A8EAC: mov rcx, rbx
+   0x17A8EAF: mov edx, dword ptr [rax + 0x18]
+   0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]
+   0x17A8EB9: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8EC0: call r9
+   0x17A8EC3: cmp qword ptr [rbx + 0x20], 0
+   0x17A8EC8: jne 0x1817a8ee5
+
+CALL 0x17a8ee3 FUNCTION 0x17a8e70 METHODS 19571
+   0x17A8EAC: mov rcx, rbx
+   0x17A8EAF: mov edx, dword ptr [rax + 0x18]
+   0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]
+   0x17A8EB9: mov r8, qword ptr [r8 + 0xc8]
+   0x17A8EC0: call r9
+   0x17A8EC3: cmp qword ptr [rbx + 0x20], 0
+   0x17A8EC8: jne 0x1817a8ee5
+   0x17A8ECA: mov r8, qword ptr [rbx]
+   0x17A8ECD: mov edx, 8
+   0x17A8ED2: mov rcx, rbx
+   0x17A8ED5: mov rax, qword ptr [r8 + 0xc0]
+   0x17A8EDC: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A8EE3: call rax
+   0x17A8EE5: mov rbp, qword ptr [rbx + 0x20]
+   0x17A8EE9: xor edx, edx
+
+CALL 0x17a90b5 FUNCTION 0x17a9050 METHODS 19572
+   0x17A9085: call 0x1822d7a20
+   0x17A908A: test al, al
+   0x17A908C: je 0x1817a90fb
+   0x17A908E: cmp qword ptr [rbx + 0x20], 0
+   0x17A9093: mov rdi, qword ptr [rbx + 0x50]
+   0x17A9097: mov esi, dword ptr [rbx + 0x58]
+   0x17A909A: jne 0x1817a90b7
+   0x17A909C: mov r8, qword ptr [rbx]
+   0x17A909F: mov edx, 8
+   0x17A90A4: mov rcx, rbx
+   0x17A90A7: mov rax, qword ptr [r8 + 0xc0]
+   0x17A90AE: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17A90B5: call rax
+   0x17A90B7: test rdi, rdi
+   0x17A90BA: je 0x1817a910b
+
+CALL 0x17a97e9 FUNCTION 0x17a97a0 METHODS 19576
+   0x17A97B1: mov rbx, rcx
+   0x17A97B4: mov dword ptr [rcx + 0x3c], 0x41200000
+   0x17A97BB: mov dword ptr [rcx + 0x48], 0x41200000
+   0x17A97C2: mov rdi, qword ptr [rip + 0x5848d77]
+   0x17A97C9: test rax, rax
+   0x17A97CC: jne 0x1817a97e6
+   0x17A97CE: lea rcx, [rip + 0x41f550b]
+   0x17A97D5: call 0x180586a40
+   0x17A97DA: test rax, rax
+   0x17A97DD: je 0x1817a97f9
+   0x17A97DF: mov qword ptr [rip + 0x5c2ae82], rax
+   0x17A97E6: mov rcx, rdi
+>> 0x17A97E9: call rax
+   0x17A97EB: mov dword ptr [rbx + 0x58], eax
+   0x17A97EE: mov rbx, qword ptr [rsp + 0x30]
+
+CALL 0x17a9a0a FUNCTION 0x17a98f0 METHODS 19581
+   0x17A99D2: je 0x1817aa35a
+   0x17A99D8: mov rax, qword ptr [rip + 0x5c2eb19]
+   0x17A99DF: test rax, rax
+   0x17A99E2: jne 0x1817a9a00
+   0x17A99E4: lea rcx, [rip + 0x421cd5d]
+   0x17A99EB: call 0x180586a40
+   0x17A99F0: test rax, rax
+   0x17A99F3: je 0x1817aa257
+   0x17A99F9: mov qword ptr [rip + 0x5c2eaf8], rax
+   0x17A9A00: xorps xmm1, xmm1
+   0x17A9A03: mov rcx, rsi
+   0x17A9A06: xorps xmm11, xmm11
+>> 0x17A9A0A: call rax
+   0x17A9A0C: movss xmm0, dword ptr [rip + 0x4ed6e84]
+   0x17A9A14: xor r12d, r12d
+
+CALL 0x17a9a8b FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9A54: jmp 0x1817a9a5a
+   0x17A9A56: movaps xmm14, xmm10
+   0x17A9A5A: mov rax, qword ptr [rip + 0x5c2eccf]
+   0x17A9A61: test rax, rax
+   0x17A9A64: jne 0x1817a9a82
+   0x17A9A66: lea rcx, [rip + 0x421e433]
+   0x17A9A6D: call 0x180586a40
+   0x17A9A72: test rax, rax
+   0x17A9A75: je 0x1817aa26e
+   0x17A9A7B: mov qword ptr [rip + 0x5c2ecae], rax
+   0x17A9A82: movzx edx, dil
+   0x17A9A86: lea rcx, [rsp + 0x60]
+>> 0x17A9A8B: call rax
+   0x17A9A8D: xor r8d, r8d
+   0x17A9A90: lea rcx, [rsp + 0x70]
+
+CALL 0x17a9ade FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9AA5: mov rax, qword ptr [rip + 0x5c2ec44]
+   0x17A9AAC: movaps xmmword ptr [rbp - 0x70], xmm0
+   0x17A9AB0: movaps xmmword ptr [rbp - 0x60], xmm1
+   0x17A9AB4: test rax, rax
+   0x17A9AB7: jne 0x1817a9ad5
+   0x17A9AB9: lea rcx, [rip + 0x421e820]
+   0x17A9AC0: call 0x180586a40
+   0x17A9AC5: test rax, rax
+   0x17A9AC8: je 0x1817aa285
+   0x17A9ACE: mov qword ptr [rip + 0x5c2ec1b], rax
+   0x17A9AD5: lea rdx, [rbp - 0x70]
+   0x17A9AD9: lea rcx, [rsp + 0x60]
+>> 0x17A9ADE: call rax
+   0x17A9AE0: mov rax, qword ptr [rip + 0x5c2ebc9]
+   0x17A9AE7: test rax, rax
+
+CALL 0x17a9b11 FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9AD9: lea rcx, [rsp + 0x60]
+   0x17A9ADE: call rax
+   0x17A9AE0: mov rax, qword ptr [rip + 0x5c2ebc9]
+   0x17A9AE7: test rax, rax
+   0x17A9AEA: jne 0x1817a9b08
+   0x17A9AEC: lea rcx, [rip + 0x421ceed]
+   0x17A9AF3: call 0x180586a40
+   0x17A9AF8: test rax, rax
+   0x17A9AFB: je 0x1817aa29c
+   0x17A9B01: mov qword ptr [rip + 0x5c2eba8], rax
+   0x17A9B08: movaps xmm1, xmm12
+   0x17A9B0C: lea rcx, [rsp + 0x60]
+>> 0x17A9B11: call rax
+   0x17A9B13: xor edx, edx
+   0x17A9B15: mov rcx, rbx
+
+CALL 0x17a9bac FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9B74: unpcklps xmm3, xmm4
+   0x17A9B77: movss dword ptr [rsp + 0x78], xmm2
+   0x17A9B7D: movsd qword ptr [rsp + 0x70], xmm3
+   0x17A9B83: test rax, rax
+   0x17A9B86: jne 0x1817a9ba4
+   0x17A9B88: lea rcx, [rip + 0x42216b1]
+   0x17A9B8F: call 0x180586a40
+   0x17A9B94: test rax, rax
+   0x17A9B97: je 0x1817aa2b9
+   0x17A9B9D: mov qword ptr [rip + 0x5c2ef64], rax
+   0x17A9BA4: lea rdx, [rsp + 0x70]
+   0x17A9BA9: mov rcx, rsi
+>> 0x17A9BAC: call rax
+   0x17A9BAE: movss xmm7, dword ptr [rip + 0x4ed5ffe]
+   0x17A9BB6: movd xmm0, r13d
+
+CALL 0x17a9c25 FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9BEC: mov rax, qword ptr [rip + 0x5c2eb25]
+   0x17A9BF3: movaps xmmword ptr [rbp - 0x70], xmm0
+   0x17A9BF7: movaps xmmword ptr [rbp - 0x60], xmm1
+   0x17A9BFB: test rax, rax
+   0x17A9BFE: jne 0x1817a9c1c
+   0x17A9C00: lea rcx, [rip + 0x421e119]
+   0x17A9C07: call 0x180586a40
+   0x17A9C0C: test rax, rax
+   0x17A9C0F: je 0x1817aa2d0
+   0x17A9C15: mov qword ptr [rip + 0x5c2eafc], rax
+   0x17A9C1C: lea rdx, [rbp - 0x70]
+   0x17A9C20: lea rcx, [rsp + 0x60]
+>> 0x17A9C25: call rax
+   0x17A9C27: comiss xmm10, xmm8
+   0x17A9C2B: jbe 0x1817a9c33
+
+CALL 0x17a9c7f FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9C44: xorps xmm8, xmm8
+   0x17A9C48: mov rcx, qword ptr [rip + 0x58e7521]
+   0x17A9C4F: call 0x18056dd20
+   0x17A9C54: mov rsi, rax
+   0x17A9C57: mov rax, qword ptr [rip + 0x5c2a5ba]
+   0x17A9C5E: test rax, rax
+   0x17A9C61: jne 0x1817a9c7f
+   0x17A9C63: lea rcx, [rip + 0x41f3146]
+   0x17A9C6A: call 0x180586a40
+   0x17A9C6F: test rax, rax
+   0x17A9C72: je 0x1817aa2e7
+   0x17A9C78: mov qword ptr [rip + 0x5c2a599], rax
+>> 0x17A9C7F: call rax
+   0x17A9C81: mov r9, qword ptr [rip + 0x5c25c50]
+   0x17A9C88: lea rcx, [rbx + 0x30]
+
+CALL 0x17a9d03 FUNCTION 0x17a98f0 METHODS 19581
+   0x17A9CCC: test rax, rax
+   0x17A9CCF: je 0x1817aa35a
+   0x17A9CD5: mov rax, qword ptr [rip + 0x5c2a5e4]
+   0x17A9CDC: test rax, rax
+   0x17A9CDF: jne 0x1817a9cfd
+   0x17A9CE1: lea rcx, [rip + 0x41f28a8]
+   0x17A9CE8: call 0x180586a40
+   0x17A9CED: test rax, rax
+   0x17A9CF0: je 0x1817aa2fe
+   0x17A9CF6: mov qword ptr [rip + 0x5c2a5c3], rax
+   0x17A9CFD: mov rdx, r14
+   0x17A9D00: mov rcx, rsi
+>> 0x17A9D03: call rax
+   0x17A9D05: mov eax, dword ptr [rip + 0x595328d]
+   0x17A9D0B: mov r14, qword ptr [rbx + 0x30]
+
+CALL 0x17aa0d0 FUNCTION 0x17a98f0 METHODS 19581
+   0x17AA099: mov rax, qword ptr [rip + 0x5c2a1b0]
+   0x17AA0A0: movaps xmmword ptr [rsp + 0x70], xmm0
+   0x17AA0A5: test rax, rax
+   0x17AA0A8: jne 0x1817aa0c6
+   0x17AA0AA: lea rcx, [rip + 0x41f2a0f]
+   0x17AA0B1: call 0x180586a40
+   0x17AA0B6: test rax, rax
+   0x17AA0B9: je 0x1817aa315
+   0x17AA0BF: mov qword ptr [rip + 0x5c2a18a], rax
+   0x17AA0C6: lea r8, [rsp + 0x70]
+   0x17AA0CB: mov edx, edi
+   0x17AA0CD: mov rcx, r14
+>> 0x17AA0D0: call rax
+   0x17AA0D2: xor edx, edx
+   0x17AA0D4: mov rcx, rbx
+
+CALL 0x17aa11a FUNCTION 0x17a98f0 METHODS 19581
+   0x17AA0E3: test rax, rax
+   0x17AA0E6: je 0x1817aa35a
+   0x17AA0EC: mov rax, qword ptr [rip + 0x5c2a1c5]
+   0x17AA0F3: test rax, rax
+   0x17AA0F6: jne 0x1817aa114
+   0x17AA0F8: lea rcx, [rip + 0x41f2431]
+   0x17AA0FF: call 0x180586a40
+   0x17AA104: test rax, rax
+   0x17AA107: je 0x1817aa32c
+   0x17AA10D: mov qword ptr [rip + 0x5c2a1a4], rax
+   0x17AA114: mov rdx, rsi
+   0x17AA117: mov rcx, rdi
+>> 0x17AA11A: call rax
+   0x17AA11C: xor edx, edx
+   0x17AA11E: mov rcx, rbx
+
+CALL 0x17aa15f FUNCTION 0x17a98f0 METHODS 19581
+   0x17AA129: test rax, rax
+   0x17AA12C: je 0x1817aa35a
+   0x17AA132: mov rax, qword ptr [rip + 0x5c2e457]
+   0x17AA139: test rax, rax
+   0x17AA13C: jne 0x1817aa15a
+   0x17AA13E: lea rcx, [rip + 0x421bd2b]
+   0x17AA145: call 0x180586a40
+   0x17AA14A: test rax, rax
+   0x17AA14D: je 0x1817aa343
+   0x17AA153: mov qword ptr [rip + 0x5c2e436], rax
+   0x17AA15A: mov dl, 1
+   0x17AA15C: mov rcx, rbx
+>> 0x17AA15F: call rax
+   0x17AA161: jmp 0x1817aa206
+   0x17AA166: mov ecx, 0x1130
+
+CALL 0x17aa3eb FUNCTION 0x17aa360 METHODS 19582
+   0x17AA3B2: jne 0x1817aa427
+   0x17AA3B4: mov rcx, qword ptr [rip + 0x58e6db5]
+   0x17AA3BB: call 0x18056dd20
+   0x17AA3C0: mov rdi, rax
+   0x17AA3C3: mov rax, qword ptr [rip + 0x5c29e4e]
+   0x17AA3CA: test rax, rax
+   0x17AA3CD: jne 0x1817aa3eb
+   0x17AA3CF: lea rcx, [rip + 0x41f29da]
+   0x17AA3D6: call 0x180586a40
+   0x17AA3DB: test rax, rax
+   0x17AA3DE: je 0x1817aa5d4
+   0x17AA3E4: mov qword ptr [rip + 0x5c29e2d], rax
+>> 0x17AA3EB: call rax
+   0x17AA3ED: mov r8, qword ptr [rip + 0x5c254e4]
+   0x17AA3F4: lea rcx, [rbx + 0x30]
+
+CALL 0x17aa46f FUNCTION 0x17aa360 METHODS 19582
+   0x17AA438: test rax, rax
+   0x17AA43B: je 0x1817aa630
+   0x17AA441: mov rax, qword ptr [rip + 0x5c29e78]
+   0x17AA448: test rax, rax
+   0x17AA44B: jne 0x1817aa469
+   0x17AA44D: lea rcx, [rip + 0x41f213c]
+   0x17AA454: call 0x180586a40
+   0x17AA459: test rax, rax
+   0x17AA45C: je 0x1817aa5eb
+   0x17AA462: mov qword ptr [rip + 0x5c29e57], rax
+   0x17AA469: mov rdx, rbp
+   0x17AA46C: mov rcx, rdi
+>> 0x17AA46F: call rax
+   0x17AA471: mov eax, dword ptr [rip + 0x5952b21]
+   0x17AA477: mov rbp, qword ptr [rbx + 0x30]
+
+CALL 0x17aa519 FUNCTION 0x17aa360 METHODS 19582
+   0x17AA4E3: movaps xmmword ptr [rsp + 0x40], xmm6
+   0x17AA4E8: movdqa xmmword ptr [rsp + 0x40], xmm6
+   0x17AA4EE: test rax, rax
+   0x17AA4F1: jne 0x1817aa50f
+   0x17AA4F3: lea rcx, [rip + 0x41f25c6]
+   0x17AA4FA: call 0x180586a40
+   0x17AA4FF: test rax, rax
+   0x17AA502: je 0x1817aa602
+   0x17AA508: mov qword ptr [rip + 0x5c29d41], rax
+   0x17AA50F: lea r8, [rsp + 0x40]
+   0x17AA514: mov edx, edi
+   0x17AA516: mov rcx, rbp
+>> 0x17AA519: call rax
+   0x17AA51B: xor edx, edx
+   0x17AA51D: mov rcx, rbx
+
+CALL 0x17aa563 FUNCTION 0x17aa360 METHODS 19582
+   0x17AA52C: test rax, rax
+   0x17AA52F: je 0x1817aa630
+   0x17AA535: mov rax, qword ptr [rip + 0x5c29d7c]
+   0x17AA53C: test rax, rax
+   0x17AA53F: jne 0x1817aa55d
+   0x17AA541: lea rcx, [rip + 0x41f1fe8]
+   0x17AA548: call 0x180586a40
+   0x17AA54D: test rax, rax
+   0x17AA550: je 0x1817aa619
+   0x17AA556: mov qword ptr [rip + 0x5c29d5b], rax
+   0x17AA55D: mov rdx, rbx
+   0x17AA560: mov rcx, rdi
+>> 0x17AA563: call rax
+   0x17AA565: jmp 0x1817aa5ac
+   0x17AA567: xor edx, edx
+
+CALL 0x17aa6f8 FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA6C0: push rbx
+   0x17AA6C2: sub rsp, 0x20
+   0x17AA6C6: mov rax, qword ptr [rip + 0x5c29f9b]
+   0x17AA6CD: mov rbx, qword ptr [rip + 0x5847e0c]
+   0x17AA6D4: test rax, rax
+   0x17AA6D7: jne 0x1817aa6f5
+   0x17AA6D9: lea rcx, [rip + 0x41f4600]
+   0x17AA6E0: call 0x180586a40
+   0x17AA6E5: test rax, rax
+   0x17AA6E8: je 0x1817aa8f2
+   0x17AA6EE: mov qword ptr [rip + 0x5c29f73], rax
+   0x17AA6F5: mov rcx, rbx
+>> 0x17AA6F8: call rax
+   0x17AA6FA: mov rcx, qword ptr [rip + 0x595288f]
+   0x17AA701: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa739 FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA701: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA705: mov dword ptr [rdx], eax
+   0x17AA707: mov rax, qword ptr [rip + 0x5c29f5a]
+   0x17AA70E: mov rbx, qword ptr [rip + 0x5847ddb]
+   0x17AA715: test rax, rax
+   0x17AA718: jne 0x1817aa736
+   0x17AA71A: lea rcx, [rip + 0x41f45bf]
+   0x17AA721: call 0x180586a40
+   0x17AA726: test rax, rax
+   0x17AA729: je 0x1817aa909
+   0x17AA72F: mov qword ptr [rip + 0x5c29f32], rax
+   0x17AA736: mov rcx, rbx
+>> 0x17AA739: call rax
+   0x17AA73B: mov rcx, qword ptr [rip + 0x595284e]
+   0x17AA742: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa77b FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA742: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA746: mov dword ptr [rdx + 4], eax
+   0x17AA749: mov rax, qword ptr [rip + 0x5c29f18]
+   0x17AA750: mov rbx, qword ptr [rip + 0x5847d91]
+   0x17AA757: test rax, rax
+   0x17AA75A: jne 0x1817aa778
+   0x17AA75C: lea rcx, [rip + 0x41f457d]
+   0x17AA763: call 0x180586a40
+   0x17AA768: test rax, rax
+   0x17AA76B: je 0x1817aa920
+   0x17AA771: mov qword ptr [rip + 0x5c29ef0], rax
+   0x17AA778: mov rcx, rbx
+>> 0x17AA77B: call rax
+   0x17AA77D: mov rcx, qword ptr [rip + 0x595280c]
+   0x17AA784: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa7bd FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA784: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA788: mov dword ptr [rdx + 8], eax
+   0x17AA78B: mov rax, qword ptr [rip + 0x5c29ed6]
+   0x17AA792: mov rbx, qword ptr [rip + 0x5847d67]
+   0x17AA799: test rax, rax
+   0x17AA79C: jne 0x1817aa7ba
+   0x17AA79E: lea rcx, [rip + 0x41f453b]
+   0x17AA7A5: call 0x180586a40
+   0x17AA7AA: test rax, rax
+   0x17AA7AD: je 0x1817aa937
+   0x17AA7B3: mov qword ptr [rip + 0x5c29eae], rax
+   0x17AA7BA: mov rcx, rbx
+>> 0x17AA7BD: call rax
+   0x17AA7BF: mov rcx, qword ptr [rip + 0x59527ca]
+   0x17AA7C6: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa7ff FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA7C6: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA7CA: mov dword ptr [rdx + 0xc], eax
+   0x17AA7CD: mov rax, qword ptr [rip + 0x5c29e94]
+   0x17AA7D4: mov rbx, qword ptr [rip + 0x5847d1d]
+   0x17AA7DB: test rax, rax
+   0x17AA7DE: jne 0x1817aa7fc
+   0x17AA7E0: lea rcx, [rip + 0x41f44f9]
+   0x17AA7E7: call 0x180586a40
+   0x17AA7EC: test rax, rax
+   0x17AA7EF: je 0x1817aa94e
+   0x17AA7F5: mov qword ptr [rip + 0x5c29e6c], rax
+   0x17AA7FC: mov rcx, rbx
+>> 0x17AA7FF: call rax
+   0x17AA801: mov rcx, qword ptr [rip + 0x5952788]
+   0x17AA808: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa841 FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA808: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA80C: mov dword ptr [rdx + 0x10], eax
+   0x17AA80F: mov rax, qword ptr [rip + 0x5c29e52]
+   0x17AA816: mov rbx, qword ptr [rip + 0x5847cf3]
+   0x17AA81D: test rax, rax
+   0x17AA820: jne 0x1817aa83e
+   0x17AA822: lea rcx, [rip + 0x41f44b7]
+   0x17AA829: call 0x180586a40
+   0x17AA82E: test rax, rax
+   0x17AA831: je 0x1817aa965
+   0x17AA837: mov qword ptr [rip + 0x5c29e2a], rax
+   0x17AA83E: mov rcx, rbx
+>> 0x17AA841: call rax
+   0x17AA843: mov rcx, qword ptr [rip + 0x5952746]
+   0x17AA84A: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa883 FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA84A: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA84E: mov dword ptr [rdx + 0x14], eax
+   0x17AA851: mov rax, qword ptr [rip + 0x5c29e10]
+   0x17AA858: mov rbx, qword ptr [rip + 0x5847ca9]
+   0x17AA85F: test rax, rax
+   0x17AA862: jne 0x1817aa880
+   0x17AA864: lea rcx, [rip + 0x41f4475]
+   0x17AA86B: call 0x180586a40
+   0x17AA870: test rax, rax
+   0x17AA873: je 0x1817aa97c
+   0x17AA879: mov qword ptr [rip + 0x5c29de8], rax
+   0x17AA880: mov rcx, rbx
+>> 0x17AA883: call rax
+   0x17AA885: mov rcx, qword ptr [rip + 0x5952704]
+   0x17AA88C: mov rdx, qword ptr [rcx + 0x20]
+
+CALL 0x17aa8c5 FUNCTION 0x17aa6c0 METHODS 19585
+   0x17AA88C: mov rdx, qword ptr [rcx + 0x20]
+   0x17AA890: mov dword ptr [rdx + 0x18], eax
+   0x17AA893: mov rax, qword ptr [rip + 0x5c29dce]
+   0x17AA89A: mov rbx, qword ptr [rip + 0x5847c07]
+   0x17AA8A1: test rax, rax
+   0x17AA8A4: jne 0x1817aa8c2
+   0x17AA8A6: lea rcx, [rip + 0x41f4433]
+   0x17AA8AD: call 0x180586a40
+   0x17AA8B2: test rax, rax
+   0x17AA8B5: je 0x1817aa993
+   0x17AA8BB: mov qword ptr [rip + 0x5c29da6], rax
+   0x17AA8C2: mov rcx, rbx
+>> 0x17AA8C5: call rax
+   0x17AA8C7: mov rcx, qword ptr [rip + 0x59526c2]
+   0x17AA8CE: movdqa xmm0, xmmword ptr [rip + 0x4ed703a]
+
+CALL 0x17aa9eb FUNCTION 0x17aa9b0 METHODS 19586
+   0x17AA9B6: sub rsp, 0x40
+   0x17AA9BA: mov rax, qword ptr [rip + 0x5c2b73f]
+   0x17AA9C1: mov rdi, rdx
+   0x17AA9C4: mov rbx, rcx
+   0x17AA9C7: test rax, rax
+   0x17AA9CA: jne 0x1817aa9e8
+   0x17AA9CC: lea rcx, [rip + 0x4203695]
+   0x17AA9D3: call 0x180586a40
+   0x17AA9D8: test rax, rax
+   0x17AA9DB: je 0x1817aaa73
+   0x17AA9E1: mov qword ptr [rip + 0x5c2b718], rax
+   0x17AA9E8: mov rcx, rdi
+>> 0x17AA9EB: call rax
+   0x17AA9ED: mov rcx, qword ptr [rip + 0x58b05fc]
+   0x17AA9F4: mov rdi, rax
+
+CALL 0x17aaa52 FUNCTION 0x17aa9b0 METHODS 19586
+   0x17AAA1B: mov rax, qword ptr [rip + 0x5c2c57e]
+   0x17AAA22: movsd qword ptr [rsp + 0x30], xmm0
+   0x17AAA28: test rax, rax
+   0x17AAA2B: jne 0x1817aaa45
+   0x17AAA2D: lea rcx, [rip + 0x420bd5c]
+   0x17AAA34: call 0x180586a40
+   0x17AAA39: test rax, rax
+   0x17AAA3C: je 0x1817aaa90
+   0x17AAA3E: mov qword ptr [rip + 0x5c2c55b], rax
+   0x17AAA45: lea r8, [rsp + 0x20]
+   0x17AAA4A: mov rcx, rdi
+   0x17AAA4D: lea rdx, [rsp + 0x30]
+>> 0x17AAA52: call rax
+   0x17AAA54: mov eax, dword ptr [rsp + 0x28]
+   0x17AAA58: movsd xmm0, qword ptr [rsp + 0x20]
+
+CALL 0x17aaae7 FUNCTION 0x17aaab0 METHODS 19587
+   0x17AAAB6: sub rsp, 0x30
+   0x17AAABA: mov rax, qword ptr [rip + 0x5c2b63f]
+   0x17AAAC1: mov rbx, rcx
+   0x17AAAC4: mov edi, dword ptr [rcx + 0x34]
+   0x17AAAC7: test rax, rax
+   0x17AAACA: jne 0x1817aaae4
+   0x17AAACC: lea rcx, [rip + 0x4203595]
+   0x17AAAD3: call 0x180586a40
+   0x17AAAD8: test rax, rax
+   0x17AAADB: je 0x1817aab4e
+   0x17AAADD: mov qword ptr [rip + 0x5c2b61c], rax
+   0x17AAAE4: mov rcx, rbx
+>> 0x17AAAE7: call rax
+   0x17AAAE9: mov rbx, rax
+   0x17AAAEC: test rax, rax
+
+CALL 0x17aab28 FUNCTION 0x17aaab0 METHODS 19587
+   0x17AAAF3: mov qword ptr [rsp + 0x20], rax
+   0x17AAAF8: mov dword ptr [rsp + 0x28], eax
+   0x17AAAFC: mov rax, qword ptr [rip + 0x5c2c43d]
+   0x17AAB03: test rax, rax
+   0x17AAB06: jne 0x1817aab20
+   0x17AAB08: lea rcx, [rip + 0x420b181]
+   0x17AAB0F: call 0x180586a40
+   0x17AAB14: test rax, rax
+   0x17AAB17: je 0x1817aab6b
+   0x17AAB19: mov qword ptr [rip + 0x5c2c420], rax
+   0x17AAB20: lea rdx, [rsp + 0x20]
+   0x17AAB25: mov rcx, rbx
+>> 0x17AAB28: call rax
+   0x17AAB2A: mov rbx, qword ptr [rsp + 0x40]
+   0x17AAB2F: movd xmm0, edi
+
+CALL 0x17aaceb FUNCTION 0x17aac00 METHODS 19589
+   0x17AACB2: mov qword ptr [rsp + 0x20], rax
+   0x17AACB7: mov dword ptr [rsp + 0x28], eax
+   0x17AACBB: mov rax, qword ptr [rip + 0x5c2c27e]
+   0x17AACC2: test rax, rax
+   0x17AACC5: jne 0x1817aace3
+   0x17AACC7: lea rcx, [rip + 0x420afc2]
+   0x17AACCE: call 0x180586a40
+   0x17AACD3: test rax, rax
+   0x17AACD6: je 0x1817ab622
+   0x17AACDC: mov qword ptr [rip + 0x5c2c25d], rax
+   0x17AACE3: lea rdx, [rsp + 0x20]
+   0x17AACE8: mov rcx, rdi
+>> 0x17AACEB: call rax
+   0x17AACED: mov eax, dword ptr [rip + 0x58b02ed]
+   0x17AACF3: mov r13d, 1
+
+CALL 0x17aadc2 FUNCTION 0x17aac00 METHODS 19589
+   0x17AAD89: mov qword ptr [rsp + 0x20], rax
+   0x17AAD8E: mov dword ptr [rsp + 0x28], eax
+   0x17AAD92: mov rax, qword ptr [rip + 0x5c2c1a7]
+   0x17AAD99: test rax, rax
+   0x17AAD9C: jne 0x1817aadba
+   0x17AAD9E: lea rcx, [rip + 0x420aeeb]
+   0x17AADA5: call 0x180586a40
+   0x17AADAA: test rax, rax
+   0x17AADAD: je 0x1817ab639
+   0x17AADB3: mov qword ptr [rip + 0x5c2c186], rax
+   0x17AADBA: lea rdx, [rsp + 0x20]
+   0x17AADBF: mov rcx, rdi
+>> 0x17AADC2: call rax
+   0x17AADC4: movss xmm0, dword ptr [rsp + 0x28]
+   0x17AADCA: movss dword ptr [rbx + 0x84], xmm0
+
+CALL 0x17aaee0 FUNCTION 0x17aac00 METHODS 19589
+   0x17AAEA8: test rsi, rsi
+   0x17AAEAB: je 0x1817ab789
+   0x17AAEB1: mov rax, qword ptr [rip + 0x5c28128]
+   0x17AAEB8: test rax, rax
+   0x17AAEBB: jne 0x1817aaed9
+   0x17AAEBD: lea rcx, [rip + 0x41e700c]
+   0x17AAEC4: call 0x180586a40
+   0x17AAEC9: test rax, rax
+   0x17AAECC: je 0x1817ab650
+   0x17AAED2: mov qword ptr [rip + 0x5c28107], rax
+   0x17AAED9: movaps xmm1, xmm12
+   0x17AAEDD: mov rcx, rsi
+>> 0x17AAEE0: call rax
+   0x17AAEE2: mulss xmm0, dword ptr [rbx + 0x50]
+   0x17AAEE7: movss xmm1, dword ptr [rbx + 0x5c]
+
+CALL 0x17aaf58 FUNCTION 0x17aac00 METHODS 19589
+   0x17AAF1C: mov rax, qword ptr [rip + 0x5c2b03d]
+   0x17AAF23: movaps xmm8, xmm0
+   0x17AAF27: addss xmm8, dword ptr [rip + 0x4ed49d4]
+   0x17AAF30: test rax, rax
+   0x17AAF33: jne 0x1817aaf51
+   0x17AAF35: lea rcx, [rip + 0x42020e4]
+   0x17AAF3C: call 0x180586a40
+   0x17AAF41: test rax, rax
+   0x17AAF44: je 0x1817ab667
+   0x17AAF4A: mov qword ptr [rip + 0x5c2b00f], rax
+   0x17AAF51: movaps xmm1, xmm8
+   0x17AAF55: movaps xmm0, xmm6
+>> 0x17AAF58: call rax
+   0x17AAF5A: movaps xmm14, xmm0
+   0x17AAF5E: movss xmm0, dword ptr [rbx + 0x80]
+
+CALL 0x17aafec FUNCTION 0x17aac00 METHODS 19589
+   0x17AAFB3: test rax, rax
+   0x17AAFB6: je 0x1817ab67e
+   0x17AAFBC: mov qword ptr [rip + 0x5c2af9d], rax
+   0x17AAFC3: xor ecx, ecx
+   0x17AAFC5: movsd qword ptr [rsp + 0x40], xmm10
+   0x17AAFCC: movaps xmm1, xmm8
+   0x17AAFD0: mov qword ptr [rsp + 0x30], rcx
+   0x17AAFD5: movaps xmm0, xmm6
+   0x17AAFD8: mov dword ptr [rsp + 0x38], ecx
+   0x17AAFDC: mov dword ptr [rsp + 0x48], r15d
+   0x17AAFE1: movsd qword ptr [rsp + 0x50], xmm9
+   0x17AAFE8: mov dword ptr [rsp + 0x58], esi
+>> 0x17AAFEC: call rax
+   0x17AAFEE: movss xmm10, dword ptr [rip + 0x4ed5009]
+   0x17AAFF7: movaps xmm6, xmm0
+
+CALL 0x17ab041 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB006: subss xmm6, dword ptr [rip + 0x4ed4a3a]
+   0x17AB00E: test rax, rax
+   0x17AB011: jne 0x1817ab02f
+   0x17AB013: lea rcx, [rip + 0x4201b46]
+   0x17AB01A: call 0x180586a40
+   0x17AB01F: test rax, rax
+   0x17AB022: je 0x1817ab695
+   0x17AB028: mov qword ptr [rip + 0x5c2ae91], rax
+   0x17AB02F: lea r9, [rsp + 0x30]
+   0x17AB034: movaps xmm2, xmm6
+   0x17AB037: lea rdx, [rsp + 0x40]
+   0x17AB03C: lea rcx, [rsp + 0x50]
+>> 0x17AB041: call rax
+   0x17AB043: mov rsi, qword ptr [rbx + 0x40]
+   0x17AB047: movss xmm6, dword ptr [rbx + 0x58]
+
+CALL 0x17ab084 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB04C: test rsi, rsi
+   0x17AB04F: je 0x1817ab789
+   0x17AB055: mov rax, qword ptr [rip + 0x5c27f84]
+   0x17AB05C: test rax, rax
+   0x17AB05F: jne 0x1817ab07d
+   0x17AB061: lea rcx, [rip + 0x41e6e68]
+   0x17AB068: call 0x180586a40
+   0x17AB06D: test rax, rax
+   0x17AB070: je 0x1817ab6ac
+   0x17AB076: mov qword ptr [rip + 0x5c27f63], rax
+   0x17AB07D: movaps xmm1, xmm13
+   0x17AB081: mov rcx, rsi
+>> 0x17AB084: call rax
+   0x17AB086: mulss xmm6, xmm14
+   0x17AB08B: movaps xmm1, xmm12
+
+CALL 0x17ab0fe FUNCTION 0x17aac00 METHODS 19589
+   0x17AB0C3: shufps xmm11, xmm11, 0xff
+   0x17AB0C8: addss xmm9, dword ptr [rbp - 0x6c]
+   0x17AB0CE: addss xmm6, xmm11
+   0x17AB0D3: mov rax, qword ptr [rip + 0x5c2b026]
+   0x17AB0DA: test rax, rax
+   0x17AB0DD: jne 0x1817ab0fb
+   0x17AB0DF: lea rcx, [rip + 0x4202f82]
+   0x17AB0E6: call 0x180586a40
+   0x17AB0EB: test rax, rax
+   0x17AB0EE: je 0x1817ab6c3
+   0x17AB0F4: mov qword ptr [rip + 0x5c2b005], rax
+   0x17AB0FB: mov rcx, rbx
+>> 0x17AB0FE: call rax
+   0x17AB100: mov rsi, rax
+   0x17AB103: test rax, rax
+
+CALL 0x17ab147 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB10E: mov qword ptr [rsp + 0x20], rax
+   0x17AB113: mov dword ptr [rsp + 0x28], eax
+   0x17AB117: mov rax, qword ptr [rip + 0x5c2bdca]
+   0x17AB11E: test rax, rax
+   0x17AB121: jne 0x1817ab13f
+   0x17AB123: lea rcx, [rip + 0x420acb6]
+   0x17AB12A: call 0x180586a40
+   0x17AB12F: test rax, rax
+   0x17AB132: je 0x1817ab6da
+   0x17AB138: mov qword ptr [rip + 0x5c2bda9], rax
+   0x17AB13F: lea rdx, [rsp + 0x20]
+   0x17AB144: mov rcx, rsi
+>> 0x17AB147: call rax
+   0x17AB149: movaps xmm0, xmm7
+   0x17AB14C: movaps xmm1, xmm10
+
+CALL 0x17ab2e9 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB2A9: jne 0x1817aae56
+   0x17AB2AF: jmp 0x1817ab789
+   0x17AB2B4: mov rax, qword ptr [rip + 0x5c2b935]
+   0x17AB2BB: movss xmm6, dword ptr [rbx + 0x80]
+   0x17AB2C3: movss xmm7, dword ptr [rbx + 0x7c]
+   0x17AB2C8: test rax, rax
+   0x17AB2CB: jne 0x1817ab2e9
+   0x17AB2CD: lea rcx, [rip + 0x4208f84]
+   0x17AB2D4: call 0x180586a40
+   0x17AB2D9: test rax, rax
+   0x17AB2DC: je 0x1817ab6ff
+   0x17AB2E2: mov qword ptr [rip + 0x5c2b907], rax
+>> 0x17AB2E9: call rax
+   0x17AB2EB: mov rax, qword ptr [rbx + 0x70]
+   0x17AB2EF: mulss xmm0, xmm7
+
+CALL 0x17ab39f FUNCTION 0x17aac00 METHODS 19589
+   0x17AB368: test rsi, rsi
+   0x17AB36B: je 0x1817ab789
+   0x17AB371: mov rax, qword ptr [rip + 0x5c28db0]
+   0x17AB378: test rax, rax
+   0x17AB37B: jne 0x1817ab399
+   0x17AB37D: lea rcx, [rip + 0x41f1134]
+   0x17AB384: call 0x180586a40
+   0x17AB389: test rax, rax
+   0x17AB38C: je 0x1817ab716
+   0x17AB392: mov qword ptr [rip + 0x5c28d8f], rax
+   0x17AB399: mov rdx, rdi
+   0x17AB39C: mov rcx, rsi
+>> 0x17AB39F: call rax
+   0x17AB3A1: cmp qword ptr [rbx + 0x68], 0
+   0x17AB3A6: jne 0x1817ab41b
+
+CALL 0x17ab3df FUNCTION 0x17aac00 METHODS 19589
+   0x17AB3A6: jne 0x1817ab41b
+   0x17AB3A8: mov rcx, qword ptr [rip + 0x58e5dc1]
+   0x17AB3AF: call 0x18056dd20
+   0x17AB3B4: mov rdi, rax
+   0x17AB3B7: mov rax, qword ptr [rip + 0x5c28e5a]
+   0x17AB3BE: test rax, rax
+   0x17AB3C1: jne 0x1817ab3df
+   0x17AB3C3: lea rcx, [rip + 0x41f19e6]
+   0x17AB3CA: call 0x180586a40
+   0x17AB3CF: test rax, rax
+   0x17AB3D2: je 0x1817ab72d
+   0x17AB3D8: mov qword ptr [rip + 0x5c28e39], rax
+>> 0x17AB3DF: call rax
+   0x17AB3E1: mov r9, qword ptr [rip + 0x5c244f0]
+   0x17AB3E8: lea rcx, [rbx + 0x68]
+
+CALL 0x17ab4af FUNCTION 0x17aac00 METHODS 19589
+   0x17AB478: test rdi, rdi
+   0x17AB47B: je 0x1817ab789
+   0x17AB481: mov rax, qword ptr [rip + 0x5c28e38]
+   0x17AB488: test rax, rax
+   0x17AB48B: jne 0x1817ab4a9
+   0x17AB48D: lea rcx, [rip + 0x41f10fc]
+   0x17AB494: call 0x180586a40
+   0x17AB499: test rax, rax
+   0x17AB49C: je 0x1817ab744
+   0x17AB4A2: mov qword ptr [rip + 0x5c28e17], rax
+   0x17AB4A9: mov rdx, rsi
+   0x17AB4AC: mov rcx, rdi
+>> 0x17AB4AF: call rax
+   0x17AB4B1: mov rsi, qword ptr [rbx + 0x60]
+   0x17AB4B5: mov rdi, qword ptr [rbx + 0x68]
+
+CALL 0x17ab4f1 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB4B9: test rsi, rsi
+   0x17AB4BC: je 0x1817ab789
+   0x17AB4C2: mov rax, qword ptr [rip + 0x5c27b17]
+   0x17AB4C9: test rax, rax
+   0x17AB4CC: jne 0x1817ab4ea
+   0x17AB4CE: lea rcx, [rip + 0x41e69fb]
+   0x17AB4D5: call 0x180586a40
+   0x17AB4DA: test rax, rax
+   0x17AB4DD: je 0x1817ab75b
+   0x17AB4E3: mov qword ptr [rip + 0x5c27af6], rax
+   0x17AB4EA: movaps xmm1, xmm12
+   0x17AB4EE: mov rcx, rsi
+>> 0x17AB4F1: call rax
+   0x17AB4F3: test rdi, rdi
+   0x17AB4F6: je 0x1817ab789
+
+CALL 0x17ab5a2 FUNCTION 0x17aac00 METHODS 19589
+   0x17AB56B: test rdi, rdi
+   0x17AB56E: je 0x1817ab789
+   0x17AB574: mov rax, qword ptr [rip + 0x5c28d3d]
+   0x17AB57B: test rax, rax
+   0x17AB57E: jne 0x1817ab59c
+   0x17AB580: lea rcx, [rip + 0x41f0fa9]
+   0x17AB587: call 0x180586a40
+   0x17AB58C: test rax, rax
+   0x17AB58F: je 0x1817ab772
+   0x17AB595: mov qword ptr [rip + 0x5c28d1c], rax
+   0x17AB59C: mov rdx, rbx
+   0x17AB59F: mov rcx, rdi
+>> 0x17AB5A2: call rax
+   0x17AB5A4: jmp 0x1817ab5c9
+   0x17AB5A6: xor edx, edx
+
+CALL 0x17ab81b FUNCTION 0x17ab790 METHODS 19590
+   0x17AB7E5: test rbx, rbx
+   0x17AB7E8: je 0x1817abd3e
+   0x17AB7EE: mov rax, qword ptr [rip + 0x5c288a3]
+   0x17AB7F5: test rax, rax
+   0x17AB7F8: jne 0x1817ab816
+   0x17AB7FA: lea rcx, [rip + 0x41efe07]
+   0x17AB801: call 0x180586a40
+   0x17AB806: test rax, rax
+   0x17AB809: je 0x1817abc8f
+   0x17AB80F: mov qword ptr [rip + 0x5c28882], rax
+   0x17AB816: mov edx, edi
+   0x17AB818: mov rcx, rbx
+>> 0x17AB81B: call rax
+   0x17AB81D: xor edx, edx
+   0x17AB81F: mov rcx, rsi
+
+CALL 0x17ab860 FUNCTION 0x17ab790 METHODS 19590
+   0x17AB82A: test rax, rax
+   0x17AB82D: je 0x1817abd3e
+   0x17AB833: mov rax, qword ptr [rip + 0x5c2883e]
+   0x17AB83A: test rax, rax
+   0x17AB83D: jne 0x1817ab85b
+   0x17AB83F: lea rcx, [rip + 0x41efcf2]
+   0x17AB846: call 0x180586a40
+   0x17AB84B: test rax, rax
+   0x17AB84E: je 0x1817abca6
+   0x17AB854: mov qword ptr [rip + 0x5c2881d], rax
+   0x17AB85B: mov dl, 1
+   0x17AB85D: mov rcx, rbx
+>> 0x17AB860: call rax
+   0x17AB862: xor edx, edx
+   0x17AB864: mov rcx, rsi
+
+CALL 0x17aba24 FUNCTION 0x17ab790 METHODS 19590
+   0x17AB9ED: test rdi, rdi
+   0x17AB9F0: je 0x1817abd3e
+   0x17AB9F6: mov rax, qword ptr [rip + 0x5c2872b]
+   0x17AB9FD: test rax, rax
+   0x17ABA00: jne 0x1817aba1e
+   0x17ABA02: lea rcx, [rip + 0x41f0aaf]
+   0x17ABA09: call 0x180586a40
+   0x17ABA0E: test rax, rax
+   0x17ABA11: je 0x1817abcbd
+   0x17ABA17: mov qword ptr [rip + 0x5c2870a], rax
+   0x17ABA1E: mov rdx, rbx
+   0x17ABA21: mov rcx, rdi
+>> 0x17ABA24: call rax
+   0x17ABA26: mov rax, qword ptr [rip + 0x5c2a6d3]
+   0x17ABA2D: test rax, rax
+
+CALL 0x17aba51 FUNCTION 0x17ab790 METHODS 19590
+   0x17ABA1E: mov rdx, rbx
+   0x17ABA21: mov rcx, rdi
+   0x17ABA24: call rax
+   0x17ABA26: mov rax, qword ptr [rip + 0x5c2a6d3]
+   0x17ABA2D: test rax, rax
+   0x17ABA30: jne 0x1817aba4e
+   0x17ABA32: lea rcx, [rip + 0x420262f]
+   0x17ABA39: call 0x180586a40
+   0x17ABA3E: test rax, rax
+   0x17ABA41: je 0x1817abce2
+   0x17ABA47: mov qword ptr [rip + 0x5c2a6b2], rax
+   0x17ABA4E: mov rcx, rsi
+>> 0x17ABA51: call rax
+   0x17ABA53: mov rbx, rax
+   0x17ABA56: test rax, rax
+
+CALL 0x17abe67 FUNCTION 0x17abd50 METHODS 19591
+   0x17ABE31: movd xmm0, eax
+   0x17ABE35: mov rax, qword ptr [rip + 0x5c2a2c4]
+   0x17ABE3C: cvtdq2ps xmm0, xmm0
+   0x17ABE3F: divss xmm7, xmm0
+   0x17ABE43: test rax, rax
+   0x17ABE46: jne 0x1817abe64
+   0x17ABE48: lea rcx, [rip + 0x4202219]
+   0x17ABE4F: call 0x180586a40
+   0x17ABE54: test rax, rax
+   0x17ABE57: je 0x1817ac071
+   0x17ABE5D: mov qword ptr [rip + 0x5c2a29c], rax
+   0x17ABE64: mov rcx, rdi
+>> 0x17ABE67: call rax
+   0x17ABE69: mov rbx, rax
+   0x17ABE6C: test rax, rax
+
+CALL 0x17abeb0 FUNCTION 0x17abd50 METHODS 19591
+   0x17ABE77: mov qword ptr [rsp + 0x20], rax
+   0x17ABE7C: mov dword ptr [rsp + 0x28], eax
+   0x17ABE80: mov rax, qword ptr [rip + 0x5c2b061]
+   0x17ABE87: test rax, rax
+   0x17ABE8A: jne 0x1817abea8
+   0x17ABE8C: lea rcx, [rip + 0x4209f4d]
+   0x17ABE93: call 0x180586a40
+   0x17ABE98: test rax, rax
+   0x17ABE9B: je 0x1817ac088
+   0x17ABEA1: mov qword ptr [rip + 0x5c2b040], rax
+   0x17ABEA8: lea rdx, [rsp + 0x20]
+   0x17ABEAD: mov rcx, rbx
+>> 0x17ABEB0: call rax
+   0x17ABEB2: xor r8d, r8d
+   0x17ABEB5: lea rcx, [rsp + 0x40]
+
+CALL 0x17ac94f FUNCTION 0x17ac900 METHODS 19600
+   0x17AC915: call 0x1810dbba0
+   0x17AC91A: test al, al
+   0x17AC91C: jne 0x1817aca06
+   0x17AC922: mov rax, qword ptr [rip + 0x5c2a2c7]
+   0x17AC929: movss xmm6, dword ptr [rbx + 0x30]
+   0x17AC92E: test rax, rax
+   0x17AC931: jne 0x1817ac94f
+   0x17AC933: lea rcx, [rip + 0x420791e]
+   0x17AC93A: call 0x180586a40
+   0x17AC93F: test rax, rax
+   0x17AC942: je 0x1817aca30
+   0x17AC948: mov qword ptr [rip + 0x5c2a2a1], rax
+>> 0x17AC94F: call rax
+   0x17AC951: cmp byte ptr [rbx + 0x34], 0
+   0x17AC955: addss xmm0, xmm6
+
+CALL 0x17ac9d0 FUNCTION 0x17ac900 METHODS 19600
+   0x17AC999: call 0x1843e44c0
+   0x17AC99E: mov rcx, qword ptr [rbx + 0x40]
+   0x17AC9A2: test rcx, rcx
+   0x17AC9A5: je 0x1817aca47
+   0x17AC9AB: mov rcx, qword ptr [rcx + 0x40]
+   0x17AC9AF: test rcx, rcx
+   0x17AC9B2: je 0x1817aca47
+   0x17AC9B8: mov r8, qword ptr [rcx]
+   0x17AC9BB: subss xmm6, xmm0
+   0x17AC9BF: mov rax, qword ptr [r8 + 0x170]
+   0x17AC9C6: mov r8, qword ptr [r8 + 0x178]
+   0x17AC9CD: movaps xmm1, xmm6
+>> 0x17AC9D0: call rax
+   0x17AC9D2: movss xmm0, dword ptr [rbx + 0x30]
+   0x17AC9D7: comiss xmm0, dword ptr [rbx + 0x20]
+
+CALL 0x17acc71 FUNCTION 0x17acc40 METHODS 19606
+   0x17ACC40: push rbx
+   0x17ACC42: sub rsp, 0x20
+   0x17ACC46: mov rbx, rcx
+   0x17ACC49: xor edx, edx
+   0x17ACC4B: mov ecx, 0x113e
+   0x17ACC50: call 0x1810dbba0
+   0x17ACC55: test al, al
+   0x17ACC57: jne 0x1817acce3
+   0x17ACC5D: mov rdx, qword ptr [rbx]
+   0x17ACC60: mov rcx, rbx
+   0x17ACC63: mov rax, qword ptr [rdx + 0xd0]
+   0x17ACC6A: mov rdx, qword ptr [rdx + 0xd8]
+>> 0x17ACC71: call rax
+   0x17ACC73: xor eax, eax
+   0x17ACC75: mov dword ptr [rsp + 0x40], eax
+
+CALL 0x17accd7 FUNCTION 0x17acc40 METHODS 19606
+   0x17ACCA7: je 0x1817accc3
+   0x17ACCA9: cmp qword ptr [rax + 0x10], 0
+   0x17ACCAE: je 0x1817accc3
+   0x17ACCB0: xor r9d, r9d
+   0x17ACCB3: lea r8, [rsp + 0x48]
+   0x17ACCB8: mov rdx, rax
+   0x17ACCBB: mov rcx, rbx
+   0x17ACCBE: call 0x1817acd10
+   0x17ACCC3: mov rdx, qword ptr [rbx]
+   0x17ACCC6: mov rcx, rbx
+   0x17ACCC9: mov rax, qword ptr [rdx + 0xe0]
+   0x17ACCD0: mov rdx, qword ptr [rdx + 0xe8]
+>> 0x17ACCD7: call rax
+   0x17ACCD9: mov byte ptr [rbx + 0x28], 0
+   0x17ACCDD: add rsp, 0x20
+
+CALL 0x17ace7e FUNCTION 0x17acd10 METHODS 19607
+   0x17ACE49: mov dword ptr [rsp + 0x48], eax
+   0x17ACE4D: mov rax, qword ptr [rip + 0x5c292ac]
+   0x17ACE54: mov dword ptr [r14], ecx
+   0x17ACE57: mov dword ptr [rdi + 0x68], ebx
+   0x17ACE5A: test rax, rax
+   0x17ACE5D: jne 0x1817ace7b
+   0x17ACE5F: lea rcx, [rip + 0x4201202]
+   0x17ACE66: call 0x180586a40
+   0x17ACE6B: test rax, rax
+   0x17ACE6E: je 0x1817ad0c4
+   0x17ACE74: mov qword ptr [rip + 0x5c29285], rax
+   0x17ACE7B: mov rcx, rdi
+>> 0x17ACE7E: call rax
+   0x17ACE80: mov rsi, rax
+   0x17ACE83: test rax, rax
+
+CALL 0x17acec7 FUNCTION 0x17acd10 METHODS 19607
+   0x17ACE8E: mov qword ptr [rsp + 0x38], rax
+   0x17ACE93: mov dword ptr [rsp + 0x40], eax
+   0x17ACE97: mov rax, qword ptr [rip + 0x5c2a04a]
+   0x17ACE9E: test rax, rax
+   0x17ACEA1: jne 0x1817acebf
+   0x17ACEA3: lea rcx, [rip + 0x4208f36]
+   0x17ACEAA: call 0x180586a40
+   0x17ACEAF: test rax, rax
+   0x17ACEB2: je 0x1817ad0db
+   0x17ACEB8: mov qword ptr [rip + 0x5c2a029], rax
+   0x17ACEBF: lea rdx, [rsp + 0x38]
+   0x17ACEC4: mov rcx, rsi
+>> 0x17ACEC7: call rax
+   0x17ACEC9: movsd xmm0, qword ptr [rsp + 0x38]
+   0x17ACECF: lea rdx, [r15 + 0x18]
+
+CALL 0x17ad328 FUNCTION 0x17ad2e0 METHODS 19610
+   0x17AD2F4: xor edx, edx
+   0x17AD2F6: mov ecx, 0x1142
+   0x17AD2FB: call 0x1810dbba0
+   0x17AD300: test al, al
+   0x17AD302: jne 0x1817ad3fc
+   0x17AD308: cmp qword ptr [rbx + 0x20], 0
+   0x17AD30D: jne 0x1817ad32a
+   0x17AD30F: mov r8, qword ptr [rbx]
+   0x17AD312: mov edx, 8
+   0x17AD317: mov rcx, rbx
+   0x17AD31A: mov rax, qword ptr [r8 + 0xc0]
+   0x17AD321: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AD328: call rax
+   0x17AD32A: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD32E: test rsi, rsi
+
+CALL 0x17ad362 FUNCTION 0x17ad2e0 METHODS 19610
+   0x17AD32A: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD32E: test rsi, rsi
+   0x17AD331: je 0x1817ad45c
+   0x17AD337: mov rax, qword ptr [rip + 0x5c2780a]
+   0x17AD33E: test rax, rax
+   0x17AD341: jne 0x1817ad35f
+   0x17AD343: lea rcx, [rip + 0x41f454e]
+   0x17AD34A: call 0x180586a40
+   0x17AD34F: test rax, rax
+   0x17AD352: je 0x1817ad42e
+   0x17AD358: mov qword ptr [rip + 0x5c277e9], rax
+   0x17AD35F: mov rcx, rsi
+>> 0x17AD362: call rax
+   0x17AD364: cmp edi, eax
+   0x17AD366: jle 0x1817ad41e
+
+CALL 0x17ad38c FUNCTION 0x17ad2e0 METHODS 19610
+   0x17AD358: mov qword ptr [rip + 0x5c277e9], rax
+   0x17AD35F: mov rcx, rsi
+   0x17AD362: call rax
+   0x17AD364: cmp edi, eax
+   0x17AD366: jle 0x1817ad41e
+   0x17AD36C: cmp qword ptr [rbx + 0x20], 0
+   0x17AD371: jne 0x1817ad38e
+   0x17AD373: mov r8, qword ptr [rbx]
+   0x17AD376: mov edx, 8
+   0x17AD37B: mov rcx, rbx
+   0x17AD37E: mov rax, qword ptr [r8 + 0xc0]
+   0x17AD385: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AD38C: call rax
+   0x17AD38E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD392: test rsi, rsi
+
+CALL 0x17ad3c6 FUNCTION 0x17ad2e0 METHODS 19610
+   0x17AD38E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AD392: test rsi, rsi
+   0x17AD395: je 0x1817ad45c
+   0x17AD39B: mov rax, qword ptr [rip + 0x5c277a6]
+   0x17AD3A2: test rax, rax
+   0x17AD3A5: jne 0x1817ad3c3
+   0x17AD3A7: lea rcx, [rip + 0x41f44ea]
+   0x17AD3AE: call 0x180586a40
+   0x17AD3B3: test rax, rax
+   0x17AD3B6: je 0x1817ad445
+   0x17AD3BC: mov qword ptr [rip + 0x5c27785], rax
+   0x17AD3C3: mov rcx, rsi
+>> 0x17AD3C6: call rax
+   0x17AD3C8: mov edx, eax
+   0x17AD3CA: cmp eax, edi
+
+CALL 0x17ad6fe FUNCTION 0x17ad6b0 METHODS 19612
+   0x17AD6C4: mov byte ptr [rcx + 0x50], 1
+   0x17AD6C8: mov dword ptr [rcx + 0x54], 0x40000000
+   0x17AD6CF: mov byte ptr [rcx + 0x58], 1
+   0x17AD6D3: mov rbx, qword ptr [rip + 0x5844d1e]
+   0x17AD6DA: test rax, rax
+   0x17AD6DD: jne 0x1817ad6fb
+   0x17AD6DF: lea rcx, [rip + 0x41f15fa]
+   0x17AD6E6: call 0x180586a40
+   0x17AD6EB: test rax, rax
+   0x17AD6EE: je 0x1817adb4f
+   0x17AD6F4: mov qword ptr [rip + 0x5c26f6d], rax
+   0x17AD6FB: mov rcx, rbx
+>> 0x17AD6FE: call rax
+   0x17AD700: mov r8, qword ptr [rip + 0x5c221d1]
+   0x17AD707: lea rcx, [rdi + 0x70]
+
+CALL 0x17adf28 FUNCTION 0x17adee0 METHODS 19617
+   0x17ADEF2: xor edx, edx
+   0x17ADEF4: mov ecx, 0x1144
+   0x17ADEF9: call 0x1810dbba0
+   0x17ADEFE: test al, al
+   0x17ADF00: jne 0x1817ae024
+   0x17ADF06: cmp byte ptr [rdi + 0x28], al
+   0x17ADF09: jne 0x1817ae043
+   0x17ADF0F: mov r8, qword ptr [rdi]
+   0x17ADF12: mov edx, 8
+   0x17ADF17: mov rcx, rdi
+   0x17ADF1A: mov rax, qword ptr [r8 + 0xc0]
+   0x17ADF21: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17ADF28: call rax
+   0x17ADF2A: mov eax, dword ptr [rip + 0x588e8a8]
+   0x17ADF30: mov esi, 1
+
+CALL 0x17adf97 FUNCTION 0x17adee0 METHODS 19617
+   0x17ADF60: mov rbx, rax
+   0x17ADF63: test rax, rax
+   0x17ADF66: je 0x1817ae06a
+   0x17ADF6C: mov rax, qword ptr [rip + 0x5c281ed]
+   0x17ADF73: test rax, rax
+   0x17ADF76: jne 0x1817adf94
+   0x17ADF78: lea rcx, [rip + 0x41ffb79]
+   0x17ADF7F: call 0x180586a40
+   0x17ADF84: test rax, rax
+   0x17ADF87: je 0x1817ae053
+   0x17ADF8D: mov qword ptr [rip + 0x5c281cc], rax
+   0x17ADF94: mov rcx, rbx
+>> 0x17ADF97: call rax
+   0x17ADF99: test rax, rax
+   0x17ADF9C: je 0x1817ae06a
+
+CALL 0x17ae2f8 FUNCTION 0x17ae2b0 METHODS 19619
+   0x17AE2C4: xor edx, edx
+   0x17AE2C6: mov ecx, 0x1146
+   0x17AE2CB: call 0x1810dbba0
+   0x17AE2D0: test al, al
+   0x17AE2D2: jne 0x1817ae3cc
+   0x17AE2D8: cmp qword ptr [rbx + 0x20], 0
+   0x17AE2DD: jne 0x1817ae2fa
+   0x17AE2DF: mov r8, qword ptr [rbx]
+   0x17AE2E2: mov edx, 8
+   0x17AE2E7: mov rcx, rbx
+   0x17AE2EA: mov rax, qword ptr [r8 + 0xc0]
+   0x17AE2F1: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AE2F8: call rax
+   0x17AE2FA: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE2FE: test rsi, rsi
+
+CALL 0x17ae332 FUNCTION 0x17ae2b0 METHODS 19619
+   0x17AE2FA: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE2FE: test rsi, rsi
+   0x17AE301: je 0x1817ae42c
+   0x17AE307: mov rax, qword ptr [rip + 0x5c2683a]
+   0x17AE30E: test rax, rax
+   0x17AE311: jne 0x1817ae32f
+   0x17AE313: lea rcx, [rip + 0x41f357e]
+   0x17AE31A: call 0x180586a40
+   0x17AE31F: test rax, rax
+   0x17AE322: je 0x1817ae3fe
+   0x17AE328: mov qword ptr [rip + 0x5c26819], rax
+   0x17AE32F: mov rcx, rsi
+>> 0x17AE332: call rax
+   0x17AE334: cmp edi, eax
+   0x17AE336: jle 0x1817ae3ee
+
+CALL 0x17ae35c FUNCTION 0x17ae2b0 METHODS 19619
+   0x17AE328: mov qword ptr [rip + 0x5c26819], rax
+   0x17AE32F: mov rcx, rsi
+   0x17AE332: call rax
+   0x17AE334: cmp edi, eax
+   0x17AE336: jle 0x1817ae3ee
+   0x17AE33C: cmp qword ptr [rbx + 0x20], 0
+   0x17AE341: jne 0x1817ae35e
+   0x17AE343: mov r8, qword ptr [rbx]
+   0x17AE346: mov edx, 8
+   0x17AE34B: mov rcx, rbx
+   0x17AE34E: mov rax, qword ptr [r8 + 0xc0]
+   0x17AE355: mov r8, qword ptr [r8 + 0xc8]
+>> 0x17AE35C: call rax
+   0x17AE35E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE362: test rsi, rsi
+
+CALL 0x17ae396 FUNCTION 0x17ae2b0 METHODS 19619
+   0x17AE35E: mov rsi, qword ptr [rbx + 0x20]
+   0x17AE362: test rsi, rsi
+   0x17AE365: je 0x1817ae42c
+   0x17AE36B: mov rax, qword ptr [rip + 0x5c267d6]
+   0x17AE372: test rax, rax
+   0x17AE375: jne 0x1817ae393
+   0x17AE377: lea rcx, [rip + 0x41f351a]
+   0x17AE37E: call 0x180586a40
+   0x17AE383: test rax, rax
+   0x17AE386: je 0x1817ae415
+   0x17AE38C: mov qword ptr [rip + 0x5c267b5], rax
+   0x17AE393: mov rcx, rsi
+>> 0x17AE396: call rax
+   0x17AE398: mov edx, eax
+   0x17AE39A: cmp eax, edi
+
+CALL 0x17ae68d FUNCTION 0x17ae440 METHODS 19620
+   0x17AE65C: xchg dword ptr [rip + 0x58a157e], eax
+   0x17AE662: xor edx, edx
+   0x17AE664: mov rcx, r14
+   0x17AE667: call 0x1843f05e0
+   0x17AE66C: inc ebx
+   0x17AE66E: add rbp, 0xc
+   0x17AE672: mov eax, ebx
+   0x17AE674: jmp 0x1817ae4b0
+   0x17AE679: mov rdx, qword ptr [r15]
+   0x17AE67C: mov rcx, r15
+   0x17AE67F: mov rax, qword ptr [rdx + 0xe0]
+   0x17AE686: mov rdx, qword ptr [rdx + 0xe8]
+>> 0x17AE68D: call rax
+   0x17AE68F: jmp 0x1817ae6df
+   0x17AE691: mov rcx, qword ptr [rip + 0x5843d48]

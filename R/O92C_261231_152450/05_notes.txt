@@ -1,0 +1,8 @@
+GA92 NOTES
+The call trace is a bounded linear backward-definition heuristic, not full control-flow or SSA analysis. A reported definition is the nearest preceding instruction that writes the call-target register.
+target_source_base/disp describe the memory operand in that nearest definition when present. target_base_definition is the nearest earlier write to that base register.
+Argument-register definitions are nearest preceding writes to RCX/RDX/R8/R9; they are context clues, not proof of ABI meaning at that call.
+The global scan groups accesses to +0xC0/+0xC8 or +0xD0/+0xD8 when one base register is used for both offsets in one function. This does not by itself prove the two fields belong to one object or have the same semantic type.
+A candidate with write_rows greater than zero is worth prioritizing for constructor/initializer analysis, but base-register reuse can create false pairings.
+The scan covers all .pdata functions and uses read-only file mappings. No process memory is accessed and no game or UAB files are modified.
+Input SHA256 values are checked before the scan.

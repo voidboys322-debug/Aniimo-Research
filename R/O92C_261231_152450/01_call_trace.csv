@@ -1,0 +1,86 @@
+﻿function_rva,scripts_method_indices,site_rva,call_kind,call_operand,target_definition,target_source_base,target_source_disp,target_base_definition,arg_rcx_definition,arg_rdx_definition,arg_r8_definition,arg_r9_definition
+0x17a5f90,19520,0x17a610d,register,rax,"0x17A60FF: mov rax, qword ptr [r8 + 0xe0]",r8,0xe0,"0x17A60FA: mov r8, qword ptr [rcx]","0x17A60ED: mov rcx, qword ptr [rcx + 0x40]","0x17A60FD: mov dl, 1","0x17A6106: mov r8, qword ptr [r8 + 0xe8]",
+0x17a5f90,19520,0x17a6135,register,rax,"0x17A6127: mov rax, qword ptr [r8 + 0x170]",r8,0x170,"0x17A6121: mov r8, qword ptr [rcx]","0x17A6118: mov rcx, qword ptr [rcx + 0x40]","0x17A60FD: mov dl, 1","0x17A612E: mov r8, qword ptr [r8 + 0x178]",
+0x17a6710,19530,0x17a6753,register,rax,"0x17A6745: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A673A: mov r8, qword ptr [rbx]","0x17A6742: mov rcx, rbx","0x17A673D: mov edx, 8","0x17A674C: mov r8, qword ptr [r8 + 0xc8]",
+0x17a6860,19531,0x17a68fe,register,rax,"0x17A68CF: mov rax, qword ptr [rip + 0x5c2e272]",rip,0x5c2e272,,"0x17A68FB: mov rcx, rsi","0x17A68B8: xor edx, edx",,
+0x17a6860,19531,0x17a6941,register,rax,"0x17A6933: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A692D: mov r8, qword ptr [rbx]","0x17A6930: mov rcx, rbx","0x17A6927: add edx, edx","0x17A693A: mov r8, qword ptr [r8 + 0xc8]",
+0x17a7020,19535,0x17a7073,register,rax,"0x17A7065: mov rax, qword ptr [rdx + 0xd0]",rdx,0xd0,"0x17A705F: mov rdx, qword ptr [rdi]","0x17A7062: mov rcx, rdi","0x17A706C: mov rdx, qword ptr [rdx + 0xd8]",,
+0x17a7250,19538,0x17a76e4,register,rax,"0x17A76B4: mov rax, qword ptr [rip + 0x5c2f82d]",rip,0x5c2f82d,,"0x17A76E1: mov rcx, rdi","0x17A76DC: lea rdx, [rsp + 0x58]","0x17A763A: mov r8, qword ptr [rbp + 0x70]",
+0x17a7ce0,"19542,19555,19602,19669,19681,19696",0x17a7d06,register,rax,"0x17A7CF8: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A7CF0: mov r8, qword ptr [rcx]",,"0x17A7CF3: mov edx, 8","0x17A7CFF: mov r8, qword ptr [r8 + 0xc8]",
+0x17a80b0,19560,0x17a80f9,register,rax,"0x17A80EB: mov rax, qword ptr [rdx + 0xd0]",rdx,0xd0,"0x17A80E5: mov rdx, qword ptr [rbx]","0x17A80E8: mov rcx, rbx","0x17A80F2: mov rdx, qword ptr [rdx + 0xd8]",,
+0x17a82e0,19564,0x17a836f,register,rax,"0x17A8341: mov rax, qword ptr [rip + 0x5c2ddb8]",rip,0x5c2ddb8,,"0x17A836C: mov rcx, rsi","0x17A8320: xor edx, edx",,
+0x17a82e0,19564,0x17a8463,register,rax,"0x17A8438: mov rax, qword ptr [rip + 0x5c2dcc1]",rip,0x5c2dcc1,,"0x17A8460: mov rcx, rsi","0x17A841E: xor edx, edx","0x17A83C4: mov r8, qword ptr [rip + 0x584a185]",
+0x17a82e0,19564,0x17a84ac,register,rax,"0x17A847C: mov rax, qword ptr [rip + 0x5c2ea65]",rip,0x5c2ea65,,"0x17A84A9: mov rcx, rbx","0x17A84A4: lea rdx, [rsp + 0x30]",,
+0x17a8750,19565,0x17a890a,register,rax,"0x17A88DA: mov rax, qword ptr [rip + 0x5c2e607]",rip,0x5c2e607,,"0x17A8907: mov rcx, rbx","0x17A8902: lea rdx, [rsp + 0x48]",,
+0x17a8c10,19569,0x17a8c99,register,rax,"0x17A8C8B: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A8C80: mov r8, qword ptr [rbx]","0x17A8C88: mov rcx, rbx","0x17A8C83: mov edx, 8","0x17A8C92: mov r8, qword ptr [r8 + 0xc8]",
+0x17a8d70,19570,0x17a8da6,register,rax,"0x17A8D98: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A8D8D: mov r8, qword ptr [rbx]","0x17A8D95: mov rcx, rbx","0x17A8D90: mov edx, 8","0x17A8D9F: mov r8, qword ptr [r8 + 0xc8]",
+0x17a8e70,19571,0x17a8ec0,register,r9,"0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A8EA9: mov r8, qword ptr [rbx]","0x17A8EAC: mov rcx, rbx","0x17A8EAF: mov edx, dword ptr [rax + 0x18]","0x17A8EB9: mov r8, qword ptr [r8 + 0xc8]","0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]"
+0x17a8e70,19571,0x17a8ee3,register,rax,"0x17A8ED5: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A8ECA: mov r8, qword ptr [rbx]","0x17A8ED2: mov rcx, rbx","0x17A8ECD: mov edx, 8","0x17A8EDC: mov r8, qword ptr [r8 + 0xc8]","0x17A8EB2: mov r9, qword ptr [r8 + 0xc0]"
+0x17a9050,19572,0x17a90b5,register,rax,"0x17A90A7: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17A909C: mov r8, qword ptr [rbx]","0x17A90A4: mov rcx, rbx","0x17A909F: mov edx, 8","0x17A90AE: mov r8, qword ptr [r8 + 0xc8]",
+0x17a97a0,19576,0x17a97e9,register,rax,"0x17A97AA: mov rax, qword ptr [rip + 0x5c2aeb7]",rip,0x5c2aeb7,,"0x17A97E6: mov rcx, rdi",,,
+0x17a98f0,19581,0x17a9a0a,register,rax,"0x17A99D8: mov rax, qword ptr [rip + 0x5c2eb19]",rip,0x5c2eb19,,"0x17A9A03: mov rcx, rsi","0x17A99BD: xor edx, edx","0x17A99A7: shl r8, cl","0x17A997B: mov r9, qword ptr [rip + 0x5c25f56]"
+0x17a98f0,19581,0x17a9a8b,register,rax,"0x17A9A5A: mov rax, qword ptr [rip + 0x5c2eccf]",rip,0x5c2eccf,,"0x17A9A86: lea rcx, [rsp + 0x60]","0x17A9A82: movzx edx, dil",,
+0x17a98f0,19581,0x17a9ade,register,rax,"0x17A9AA5: mov rax, qword ptr [rip + 0x5c2ec44]",rip,0x5c2ec44,,"0x17A9AD9: lea rcx, [rsp + 0x60]","0x17A9AD5: lea rdx, [rbp - 0x70]","0x17A9A8D: xor r8d, r8d",
+0x17a98f0,19581,0x17a9b11,register,rax,"0x17A9AE0: mov rax, qword ptr [rip + 0x5c2ebc9]",rip,0x5c2ebc9,,"0x17A9B0C: lea rcx, [rsp + 0x60]","0x17A9AD5: lea rdx, [rbp - 0x70]","0x17A9A8D: xor r8d, r8d",
+0x17a98f0,19581,0x17a9bac,register,rax,"0x17A9B6D: mov rax, qword ptr [rip + 0x5c2ef94]",rip,0x5c2ef94,,"0x17A9BA9: mov rcx, rsi","0x17A9BA4: lea rdx, [rsp + 0x70]",,
+0x17a98f0,19581,0x17a9c25,register,rax,"0x17A9BEC: mov rax, qword ptr [rip + 0x5c2eb25]",rip,0x5c2eb25,,"0x17A9C20: lea rcx, [rsp + 0x60]","0x17A9C1C: lea rdx, [rbp - 0x70]","0x17A9BDD: xor r8d, r8d",
+0x17a98f0,19581,0x17a9c7f,register,rax,"0x17A9C57: mov rax, qword ptr [rip + 0x5c2a5ba]",rip,0x5c2a5ba,,"0x17A9C63: lea rcx, [rip + 0x41f3146]","0x17A9C1C: lea rdx, [rbp - 0x70]","0x17A9BDD: xor r8d, r8d",
+0x17a98f0,19581,0x17a9d03,register,rax,"0x17A9CD5: mov rax, qword ptr [rip + 0x5c2a5e4]",rip,0x5c2a5e4,,"0x17A9D00: mov rcx, rsi","0x17A9CFD: mov rdx, r14","0x17A9CAA: shl r8, cl","0x17A9C81: mov r9, qword ptr [rip + 0x5c25c50]"
+0x17a98f0,19581,0x17aa0d0,register,rax,"0x17AA099: mov rax, qword ptr [rip + 0x5c2a1b0]",rip,0x5c2a1b0,,"0x17AA0CD: mov rcx, r14","0x17AA0CB: mov edx, edi","0x17AA0C6: lea r8, [rsp + 0x70]",
+0x17a98f0,19581,0x17aa11a,register,rax,"0x17AA0EC: mov rax, qword ptr [rip + 0x5c2a1c5]",rip,0x5c2a1c5,,"0x17AA117: mov rcx, rdi","0x17AA114: mov rdx, rsi","0x17AA0C6: lea r8, [rsp + 0x70]",
+0x17a98f0,19581,0x17aa15f,register,rax,"0x17AA132: mov rax, qword ptr [rip + 0x5c2e457]",rip,0x5c2e457,,"0x17AA15C: mov rcx, rbx","0x17AA15A: mov dl, 1","0x17AA0C6: lea r8, [rsp + 0x70]",
+0x17aa360,19582,0x17aa3eb,register,rax,"0x17AA3C3: mov rax, qword ptr [rip + 0x5c29e4e]",rip,0x5c29e4e,,"0x17AA3CF: lea rcx, [rip + 0x41f29da]","0x17AA384: xor edx, edx",,
+0x17aa360,19582,0x17aa46f,register,rax,"0x17AA441: mov rax, qword ptr [rip + 0x5c29e78]",rip,0x5c29e78,,"0x17AA46C: mov rcx, rdi","0x17AA469: mov rdx, rbp","0x17AA3ED: mov r8, qword ptr [rip + 0x5c254e4]","0x17AA416: shl r9, cl"
+0x17aa360,19582,0x17aa519,register,rax,"0x17AA4BF: mov rax, qword ptr [rip + 0x5c29d8a]",rip,0x5c29d8a,,"0x17AA516: mov rcx, rbp","0x17AA514: mov edx, edi","0x17AA50F: lea r8, [rsp + 0x40]",
+0x17aa360,19582,0x17aa563,register,rax,"0x17AA535: mov rax, qword ptr [rip + 0x5c29d7c]",rip,0x5c29d7c,,"0x17AA560: mov rcx, rdi","0x17AA55D: mov rdx, rbx","0x17AA50F: lea r8, [rsp + 0x40]",
+0x17aa6c0,19585,0x17aa6f8,register,rax,"0x17AA6C6: mov rax, qword ptr [rip + 0x5c29f9b]",rip,0x5c29f9b,,"0x17AA6F5: mov rcx, rbx",,,
+0x17aa6c0,19585,0x17aa739,register,rax,"0x17AA707: mov rax, qword ptr [rip + 0x5c29f5a]",rip,0x5c29f5a,,"0x17AA736: mov rcx, rbx","0x17AA701: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa77b,register,rax,"0x17AA749: mov rax, qword ptr [rip + 0x5c29f18]",rip,0x5c29f18,,"0x17AA778: mov rcx, rbx","0x17AA742: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa7bd,register,rax,"0x17AA78B: mov rax, qword ptr [rip + 0x5c29ed6]",rip,0x5c29ed6,,"0x17AA7BA: mov rcx, rbx","0x17AA784: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa7ff,register,rax,"0x17AA7CD: mov rax, qword ptr [rip + 0x5c29e94]",rip,0x5c29e94,,"0x17AA7FC: mov rcx, rbx","0x17AA7C6: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa841,register,rax,"0x17AA80F: mov rax, qword ptr [rip + 0x5c29e52]",rip,0x5c29e52,,"0x17AA83E: mov rcx, rbx","0x17AA808: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa883,register,rax,"0x17AA851: mov rax, qword ptr [rip + 0x5c29e10]",rip,0x5c29e10,,"0x17AA880: mov rcx, rbx","0x17AA84A: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa6c0,19585,0x17aa8c5,register,rax,"0x17AA893: mov rax, qword ptr [rip + 0x5c29dce]",rip,0x5c29dce,,"0x17AA8C2: mov rcx, rbx","0x17AA88C: mov rdx, qword ptr [rcx + 0x20]",,
+0x17aa9b0,19586,0x17aa9eb,register,rax,"0x17AA9BA: mov rax, qword ptr [rip + 0x5c2b73f]",rip,0x5c2b73f,,"0x17AA9E8: mov rcx, rdi",,,
+0x17aa9b0,19586,0x17aaa52,register,rax,"0x17AAA1B: mov rax, qword ptr [rip + 0x5c2c57e]",rip,0x5c2c57e,,"0x17AAA4A: mov rcx, rdi","0x17AAA4D: lea rdx, [rsp + 0x30]","0x17AAA45: lea r8, [rsp + 0x20]",
+0x17aaab0,19587,0x17aaae7,register,rax,"0x17AAABA: mov rax, qword ptr [rip + 0x5c2b63f]",rip,0x5c2b63f,,"0x17AAAE4: mov rcx, rbx",,,
+0x17aaab0,19587,0x17aab28,register,rax,"0x17AAAFC: mov rax, qword ptr [rip + 0x5c2c43d]",rip,0x5c2c43d,,"0x17AAB25: mov rcx, rbx","0x17AAB20: lea rdx, [rsp + 0x20]",,
+0x17aac00,19589,0x17aaceb,register,rax,"0x17AACBB: mov rax, qword ptr [rip + 0x5c2c27e]",rip,0x5c2c27e,,"0x17AACE8: mov rcx, rdi","0x17AACE3: lea rdx, [rsp + 0x20]",,
+0x17aac00,19589,0x17aadc2,register,rax,"0x17AAD92: mov rax, qword ptr [rip + 0x5c2c1a7]",rip,0x5c2c1a7,,"0x17AADBF: mov rcx, rdi","0x17AADBA: lea rdx, [rsp + 0x20]","0x17AAD5A: xor r8d, r8d",
+0x17aac00,19589,0x17aaee0,register,rax,"0x17AAEB1: mov rax, qword ptr [rip + 0x5c28128]",rip,0x5c28128,,"0x17AAEDD: mov rcx, rsi",,,
+0x17aac00,19589,0x17aaf58,register,rax,"0x17AAF1C: mov rax, qword ptr [rip + 0x5c2b03d]",rip,0x5c2b03d,,"0x17AAF35: lea rcx, [rip + 0x42020e4]",,,
+0x17aac00,19589,0x17aafec,register,rax,"0x17AAF8E: mov rax, qword ptr [rip + 0x5c2afcb]",rip,0x5c2afcb,,"0x17AAFC3: xor ecx, ecx",,,
+0x17aac00,19589,0x17ab041,register,rax,"0x17AAFFA: mov rax, qword ptr [rip + 0x5c2aebf]",rip,0x5c2aebf,,"0x17AB03C: lea rcx, [rsp + 0x50]","0x17AB037: lea rdx, [rsp + 0x40]",,"0x17AB02F: lea r9, [rsp + 0x30]"
+0x17aac00,19589,0x17ab084,register,rax,"0x17AB055: mov rax, qword ptr [rip + 0x5c27f84]",rip,0x5c27f84,,"0x17AB081: mov rcx, rsi","0x17AB037: lea rdx, [rsp + 0x40]",,"0x17AB02F: lea r9, [rsp + 0x30]"
+0x17aac00,19589,0x17ab0fe,register,rax,"0x17AB0D3: mov rax, qword ptr [rip + 0x5c2b026]",rip,0x5c2b026,,"0x17AB0FB: mov rcx, rbx","0x17AB037: lea rdx, [rsp + 0x40]",,"0x17AB02F: lea r9, [rsp + 0x30]"
+0x17aac00,19589,0x17ab147,register,rax,"0x17AB117: mov rax, qword ptr [rip + 0x5c2bdca]",rip,0x5c2bdca,,"0x17AB144: mov rcx, rsi","0x17AB13F: lea rdx, [rsp + 0x20]",,
+0x17aac00,19589,0x17ab2e9,register,rax,"0x17AB2B4: mov rax, qword ptr [rip + 0x5c2b935]",rip,0x5c2b935,,"0x17AB2CD: lea rcx, [rip + 0x4208f84]","0x17AB250: lea rdx, [rsp + 0x70]","0x17AB26B: mov r8, qword ptr [r8 + 0x70]",
+0x17aac00,19589,0x17ab39f,register,rax,"0x17AB371: mov rax, qword ptr [rip + 0x5c28db0]",rip,0x5c28db0,,"0x17AB39C: mov rcx, rsi","0x17AB399: mov rdx, rdi","0x17AB33F: shl r8, cl","0x17AB31A: mov r9, qword ptr [rip + 0x5c245b7]"
+0x17aac00,19589,0x17ab3df,register,rax,"0x17AB3B7: mov rax, qword ptr [rip + 0x5c28e5a]",rip,0x5c28e5a,,"0x17AB3C3: lea rcx, [rip + 0x41f19e6]","0x17AB399: mov rdx, rdi","0x17AB33F: shl r8, cl","0x17AB31A: mov r9, qword ptr [rip + 0x5c245b7]"
+0x17aac00,19589,0x17ab4af,register,rax,"0x17AB481: mov rax, qword ptr [rip + 0x5c28e38]",rip,0x5c28e38,,"0x17AB4AC: mov rcx, rdi","0x17AB4A9: mov rdx, rsi","0x17AB45F: shl r8, cl","0x17AB43A: mov r9, qword ptr [rip + 0x5c24497]"
+0x17aac00,19589,0x17ab4f1,register,rax,"0x17AB4C2: mov rax, qword ptr [rip + 0x5c27b17]",rip,0x5c27b17,,"0x17AB4EE: mov rcx, rsi","0x17AB4A9: mov rdx, rsi","0x17AB45F: shl r8, cl","0x17AB43A: mov r9, qword ptr [rip + 0x5c24497]"
+0x17aac00,19589,0x17ab5a2,register,rax,"0x17AB574: mov rax, qword ptr [rip + 0x5c28d3d]",rip,0x5c28d3d,,"0x17AB59F: mov rcx, rdi","0x17AB59C: mov rdx, rbx","0x17AB530: mov r8, qword ptr [rip + 0x5c243a1]","0x17AB503: xor r9d, r9d"
+0x17ab790,19590,0x17ab81b,register,rax,"0x17AB7EE: mov rax, qword ptr [rip + 0x5c288a3]",rip,0x5c288a3,,"0x17AB818: mov rcx, rbx","0x17AB816: mov edx, edi",,
+0x17ab790,19590,0x17ab860,register,rax,"0x17AB833: mov rax, qword ptr [rip + 0x5c2883e]",rip,0x5c2883e,,"0x17AB85D: mov rcx, rbx","0x17AB85B: mov dl, 1",,
+0x17ab790,19590,0x17aba24,register,rax,"0x17AB9F6: mov rax, qword ptr [rip + 0x5c2872b]",rip,0x5c2872b,,"0x17ABA21: mov rcx, rdi","0x17ABA1E: mov rdx, rbx","0x17AB9C4: shl r8, cl","0x17AB99C: mov r9, qword ptr [rip + 0x5c23f35]"
+0x17ab790,19590,0x17aba51,register,rax,"0x17ABA26: mov rax, qword ptr [rip + 0x5c2a6d3]",rip,0x5c2a6d3,,"0x17ABA4E: mov rcx, rsi","0x17ABA1E: mov rdx, rbx","0x17AB9C4: shl r8, cl","0x17AB99C: mov r9, qword ptr [rip + 0x5c23f35]"
+0x17abd50,19591,0x17abe67,register,rax,"0x17ABE35: mov rax, qword ptr [rip + 0x5c2a2c4]",rip,0x5c2a2c4,,"0x17ABE64: mov rcx, rdi","0x17ABE24: xor edx, edx","0x17ABDBF: mov r8, qword ptr [rip + 0x5c23b12]","0x17ABDE7: shl r9, cl"
+0x17abd50,19591,0x17abeb0,register,rax,"0x17ABE80: mov rax, qword ptr [rip + 0x5c2b061]",rip,0x5c2b061,,"0x17ABEAD: mov rcx, rbx","0x17ABEA8: lea rdx, [rsp + 0x20]",,"0x17ABDE7: shl r9, cl"
+0x17ac900,19600,0x17ac94f,register,rax,"0x17AC922: mov rax, qword ptr [rip + 0x5c2a2c7]",rip,0x5c2a2c7,,"0x17AC933: lea rcx, [rip + 0x420791e]","0x17AC913: xor edx, edx",,
+0x17ac900,19600,0x17ac9d0,register,rax,"0x17AC9BF: mov rax, qword ptr [r8 + 0x170]",r8,0x170,"0x17AC9B8: mov r8, qword ptr [rcx]","0x17AC9AB: mov rcx, qword ptr [rcx + 0x40]","0x17AC913: xor edx, edx","0x17AC9C6: mov r8, qword ptr [r8 + 0x178]",
+0x17acc40,19606,0x17acc71,register,rax,"0x17ACC63: mov rax, qword ptr [rdx + 0xd0]",rdx,0xd0,"0x17ACC5D: mov rdx, qword ptr [rbx]","0x17ACC60: mov rcx, rbx","0x17ACC6A: mov rdx, qword ptr [rdx + 0xd8]",,
+0x17acc40,19606,0x17accd7,register,rax,"0x17ACCC9: mov rax, qword ptr [rdx + 0xe0]",rdx,0xe0,"0x17ACCC3: mov rdx, qword ptr [rbx]","0x17ACCC6: mov rcx, rbx","0x17ACCD0: mov rdx, qword ptr [rdx + 0xe8]","0x17ACCB3: lea r8, [rsp + 0x48]","0x17ACCB0: xor r9d, r9d"
+0x17acd10,19607,0x17ace7e,register,rax,"0x17ACE4D: mov rax, qword ptr [rip + 0x5c292ac]",rip,0x5c292ac,,"0x17ACE7B: mov rcx, rdi","0x17ACE07: mov edx, 3","0x17ACE04: xor r8d, r8d","0x17ACDFE: mov r9d, 4"
+0x17acd10,19607,0x17acec7,register,rax,"0x17ACE97: mov rax, qword ptr [rip + 0x5c2a04a]",rip,0x5c2a04a,,"0x17ACEC4: mov rcx, rsi","0x17ACEBF: lea rdx, [rsp + 0x38]","0x17ACE04: xor r8d, r8d","0x17ACDFE: mov r9d, 4"
+0x17ad2e0,19610,0x17ad328,register,rax,"0x17AD31A: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17AD30F: mov r8, qword ptr [rbx]","0x17AD317: mov rcx, rbx","0x17AD312: mov edx, 8","0x17AD321: mov r8, qword ptr [r8 + 0xc8]",
+0x17ad2e0,19610,0x17ad362,register,rax,"0x17AD337: mov rax, qword ptr [rip + 0x5c2780a]",rip,0x5c2780a,,"0x17AD35F: mov rcx, rsi","0x17AD312: mov edx, 8","0x17AD321: mov r8, qword ptr [r8 + 0xc8]",
+0x17ad2e0,19610,0x17ad38c,register,rax,"0x17AD37E: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17AD373: mov r8, qword ptr [rbx]","0x17AD37B: mov rcx, rbx","0x17AD376: mov edx, 8","0x17AD385: mov r8, qword ptr [r8 + 0xc8]",
+0x17ad2e0,19610,0x17ad3c6,register,rax,"0x17AD39B: mov rax, qword ptr [rip + 0x5c277a6]",rip,0x5c277a6,,"0x17AD3C3: mov rcx, rsi","0x17AD376: mov edx, 8","0x17AD385: mov r8, qword ptr [r8 + 0xc8]",
+0x17ad6b0,19612,0x17ad6fe,register,rax,"0x17AD6BA: mov rax, qword ptr [rip + 0x5c26fa7]",rip,0x5c26fa7,,"0x17AD6FB: mov rcx, rbx",,,
+0x17adee0,19617,0x17adf28,register,rax,"0x17ADF1A: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17ADF0F: mov r8, qword ptr [rdi]","0x17ADF17: mov rcx, rdi","0x17ADF12: mov edx, 8","0x17ADF21: mov r8, qword ptr [r8 + 0xc8]",
+0x17adee0,19617,0x17adf97,register,rax,"0x17ADF6C: mov rax, qword ptr [rip + 0x5c281ed]",rip,0x5c281ed,,"0x17ADF94: mov rcx, rbx","0x17ADF12: mov edx, 8","0x17ADF21: mov r8, qword ptr [r8 + 0xc8]",
+0x17ae2b0,19619,0x17ae2f8,register,rax,"0x17AE2EA: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17AE2DF: mov r8, qword ptr [rbx]","0x17AE2E7: mov rcx, rbx","0x17AE2E2: mov edx, 8","0x17AE2F1: mov r8, qword ptr [r8 + 0xc8]",
+0x17ae2b0,19619,0x17ae332,register,rax,"0x17AE307: mov rax, qword ptr [rip + 0x5c2683a]",rip,0x5c2683a,,"0x17AE32F: mov rcx, rsi","0x17AE2E2: mov edx, 8","0x17AE2F1: mov r8, qword ptr [r8 + 0xc8]",
+0x17ae2b0,19619,0x17ae35c,register,rax,"0x17AE34E: mov rax, qword ptr [r8 + 0xc0]",r8,0xc0,"0x17AE343: mov r8, qword ptr [rbx]","0x17AE34B: mov rcx, rbx","0x17AE346: mov edx, 8","0x17AE355: mov r8, qword ptr [r8 + 0xc8]",
+0x17ae2b0,19619,0x17ae396,register,rax,"0x17AE36B: mov rax, qword ptr [rip + 0x5c267d6]",rip,0x5c267d6,,"0x17AE393: mov rcx, rsi","0x17AE346: mov edx, 8","0x17AE355: mov r8, qword ptr [r8 + 0xc8]",
+0x17ae440,19620,0x17ae68d,register,rax,"0x17AE67F: mov rax, qword ptr [rdx + 0xe0]",rdx,0xe0,"0x17AE679: mov rdx, qword ptr [r15]","0x17AE67C: mov rcx, r15","0x17AE686: mov rdx, qword ptr [rdx + 0xe8]",,

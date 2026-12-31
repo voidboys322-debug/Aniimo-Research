@@ -225,7 +225,7 @@ def main():
  funcs,starts=g.pdata_functions(m,secs,off)
  sm=g.scripts_module(m,secs,off,secname)
  lookup,byidx,method_rows=g.method_map(m,sm,funcs,starts)
- xrefs=readcsv(px);static=readcsv(ps);prior_edges=readcsv(p96/"06_control_flow_edges.csv")
+ xrefs=readcsv(px);static=readcsv(ps);prior_edges=readcsv(prior_edge_file)
  targets=dict(CORE)
  missing=[hex(x) for x in CORE if x not in funcs]
  if missing:raise SystemExit("CORE_FUNCTIONS_MISSING="+",".join(missing))

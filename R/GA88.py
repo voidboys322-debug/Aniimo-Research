@@ -240,7 +240,7 @@ def main():
   "CONTEXT_FUNCTIONS="+str(ctx_count),"DIRECT_CALL_XREF_ROWS="+str(len(xrefs)),
   "STATIC_FUNCTION_POINTER_ROWS="+str(len(ptrs)),"RIP_REFERENCE_ROWS="+str(len(rips)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE",
-  "UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=10","GLOBAL_FIELD34_TRACE_COMPLETE=True"]
+  "UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=11","GLOBAL_FIELD34_TRACE_COMPLETE=True"]
  csvout(out/"01_methods.csv",["method_index","method_token","pointer_rva","owner_rva","exact_function_start"],method_rows)
  csvout(out/"02_field_clusters.csv",["function_rva","scripts_method_indices","base_register","offsets","offset_count","has_34","writes_34","candidate_signature","related_signature"],clusters)
  csvout(out/"03_34_writers.csv",["function_rva","scripts_method_indices","site_rva","field_offset","base_register","access","instruction"],writers)

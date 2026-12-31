@@ -1,0 +1,7 @@
+GA77 traces values passed to late-bound Unity accessors within selected vegetation/FoliageVoxel methods.
+The first Windows x64 argument registers are recorded as provenance; RIP-relative qwords are read from the on-disk GameAssembly image.
+A managed string is decoded only when a static qword points to a valid in-image IL2CPP string object with a bounded UTF-16 length.
+Type-5 metadata values are reported as encoded token indices only. No protected metadata decryption is attempted.
+PropertyToID results are shader property identifiers, not scalar density values. ComputeShader FindKernel/SetInt/SetVector/Dispatch arguments are captured for pipeline correlation.
+Static/offline analysis only. No process handle, process-memory API, runtime patch, or game/UAB file modification is used.
+No setting should be changed until the configuration value is linked through generated counts/buffers to visible grass draw.

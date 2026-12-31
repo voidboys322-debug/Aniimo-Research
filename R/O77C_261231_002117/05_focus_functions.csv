@@ -1,0 +1,28 @@
+﻿function_owner_rva,focus_addresses,focus_labels,module,method_tokens,function_size,instruction_count
+0x17a6860,0x17a6860,FoliageVoxel particle configuration,FunPlus.WorldX.Scripts.dll,0x6004c4c,1415,361
+0x17a7ad5,0x17a7ad5,FoliageVoxel particle settings loader,,,494,122
+0x17a7da0,0x17a7da0,FoliageVoxel count helper,FunPlus.WorldX.Scripts.dll,0x6004c66,23,6
+0x17a82e0,0x17a82e0,FoliageVoxel voxel data builder,FunPlus.WorldX.Scripts.dll,0x6004c6d,1127,272
+0x17a8750,0x17a8750,FoliageVoxel voxel sampling and generation,FunPlus.WorldX.Scripts.dll,0x6004c6e,1082,255
+0x17a8c10,0x17a8c10,FoliageVoxel grow dispatcher,FunPlus.WorldX.Scripts.dll,0x6004c72,343,92
+0x17a8d70,0x17a8d70,FoliageVoxel grow fallback,FunPlus.WorldX.Scripts.dll,0x6004c73,241,64
+0x17a8e70,0x17a8e70,FoliageVoxel growth preparation,FunPlus.WorldX.Scripts.dll,0x6004c74,143,36
+0x17a9050,0x17a9050,FoliageVoxel zero-count preparation,FunPlus.WorldX.Scripts.dll,0x6004c75,193,55
+0x17a9120,0x17a9120,FoliageVoxel GrowDensity,FunPlus.WorldX.Scripts.dll,0x6004c76,627,154
+0x17a93a0,0x17a93a0,FoliageVoxel GrowDensity alternate,FunPlus.WorldX.Scripts.dll,0x6004c77,448,111
+0x1ece420,0x1ece420,Vegetation LOD and cull buffer setup,FunPlus.WorldX.XRender.Runtime.dll,0x60026d9,4766,1045
+0x1ed46d0,0x1ed46d0,VegetationNew PerCameraCull,FunPlus.WorldX.XRender.Runtime.dll,0x600270f,2034,466
+0x1ed54a0,0x1ed54a0,VegetationNew Draw,FunPlus.WorldX.XRender.Runtime.dll,0x6002712,2094,495
+0x1edac00,0x1edac00,VegetationMultiDraw builder,FunPlus.WorldX.XRender.Runtime.dll,0x600274f,15763,3682
+0x1eec120,0x1eec120,DensityChunkTask storage reference check,FunPlus.WorldX.XRender.Runtime.dll,0x60027c1,540,129
+0x1eec3c0,0x1eec3c0,Chunk grid and leaf orchestrator,FunPlus.WorldX.XRender.Runtime.dll,0x60027c4,2312,551
+0x1eeccd0,0x1eeccd0,Chunk density grid producer,FunPlus.WorldX.XRender.Runtime.dll,0x60027c5,2798,653
+0x1eed840,0x1eed840,DensityChunkTask instance/count processing,,,712,174
+0x1eedb70,0x1eedb70,GenerateLeafAABBCompress compute setup,FunPlus.WorldX.XRender.Runtime.dll,0x60027c7,5272,1223
+0x1eef880,0x1eef880,DensityMap initializer,FunPlus.WorldX.XRender.Runtime.dll,0x60027cc,1629,365
+0x1ef3a40,0x1ef3a40,Density storage caller,FunPlus.WorldX.XRender.Runtime.dll,0x60027e1,1862,442
+0x1ef45a0,0x1ef45a0,AddDensityStorage,FunPlus.WorldX.XRender.Runtime.dll,0x60027e4,858,213
+0x1ef5fa0,0x1ef5fa0,DensityChunkTask processor,FunPlus.WorldX.XRender.Runtime.dll,0x60027ea,1251,287
+0x1f13ac0,0x1f13ac0,SegmentGrass registration,FunPlus.WorldX.XRender.Runtime.dll,0x6002957,1524,345
+0x2201400,0x2201400,XRenderVegetationDensity getter,FunPlus.WorldX.XRender.Runtime.dll,0x6004ba5,725,186
+0x25e52d0,0x25e52d0,XRenderVegetationDensity writer,FunPlus.WorldX.XRender.Runtime.dll,0x6007125,123,33

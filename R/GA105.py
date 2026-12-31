@@ -8,7 +8,7 @@ from capstone.x86_const import (
 )
 
 BASE=0x180000000
-DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54cfce21a7c53cf52c936"
+DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
 META_SHA="a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
 SLOTS=(0xD0,0xD8,0xE0,0xE8)
 GEN={
@@ -165,21 +165,23 @@ def main():
   if n%20000==0:print("SCANNED_PDATA_FUNCTIONS="+str(n),flush=True)
  writer_starts={hx(x["function_rva"]) for x in all_writers}
  writer_starts.discard(None)
- # Direct CALL xrefs to slot writers plus established generator functions.
+ # One additional full PDATA pass collects direct CALL and JMP xrefs to discovered writers.
  targets=writer_starts|set(GEN)
- calls=g.direct_calls(m,secs,off,funcs,starts,targets)
- jmp_rows=[]
+ calls=[];jmp_rows=[]
  for n,st in enumerate(starts,1):
   en,fo=funcs[st]
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
-   if ins.id!=X86_INS_JMP or not ins.operands or ins.operands[0].type!=X86_OP_IMM:continue
+   if ins.id not in (X86_INS_CALL,X86_INS_JMP) or not ins.operands or ins.operands[0].type!=X86_OP_IMM:continue
    tr=ins.operands[0].imm-BASE
-   if tr in targets:
-    jmp_rows.append({"target_rva":hex(tr),"caller_rva":hex(st),
-     "site_rva":hex(ins.address-BASE),"method_indices":",".join(map(str,lookup.get(st,[])))})
-  if n%50000==0:print("SCANNED_PDATA_JUMPS="+str(n),flush=True)
+   if tr not in targets:continue
+   row={"target_rva":hex(tr),"caller_rva":hex(st),"site_rva":hex(ins.address-BASE),
+    "method_indices":",".join(map(str,lookup.get(st,[])))}
+   if ins.id==X86_INS_CALL:
+    row["call_site_rva"]=row["site_rva"];row["caller_size"]=str(funcs[st][0]-st);calls.append(row)
+   else:jmp_rows.append(row)
+  if n%50000==0:print("SCANNED_PDATA_BRANCHES="+str(n),flush=True)
  call_rows=[{"target_rva":x["target_rva"],"caller_rva":x["caller_rva"],
-  "call_site_rva":x["call_site_rva"],"caller_size":str(x.get("caller_size","")),
+  "call_site_rva":x["call_site_rva"],"caller_size":x["caller_size"],
   "target_role":GEN.get(hx(x["target_rva"]),"slot-writer candidate")} for x in calls]
  by_target={}
  for r in all_access:

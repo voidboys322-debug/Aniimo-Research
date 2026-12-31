@@ -1,0 +1,9 @@
+GA88 STATIC ANALYSIS NOTES
+The scan covers all functions mapped from the current Scripts codegen module, not only the GA87 method window.
+The known generation dispatcher reads receiver +0x34 as an integer and +0x38 as a float; +0x30 selects the mode.
+The defaults initializer writes +0x38=0.5, +0x3c=1, +0x64=2. The related method reads those fields in grid processing.
+Clusters group memory operands by function and base register only. This is a candidate-generation heuristic, not proof of object identity.
+All +0x34 writes are listed separately. A writer is only a strong match when it also accesses the observed config signature on the same base register.
+Direct E8 references and static pointer cells do not prove virtual/interface dispatch targets.
+RIP-relative data references remain raw; no Type-5 token names are inferred from older builds.
+No process memory is accessed and no game/UAB files are modified.

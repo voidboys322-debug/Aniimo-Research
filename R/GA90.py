@@ -309,7 +309,7 @@ def main():
  print("\n".join(summary),flush=True)
  # Compact, high-signal details are emitted separately for the runner clipboard.
  print("===== KEY METHODS 19530-19600 =====",flush=True)
- for x in key_methods:print(",".join([x["method_index"],x["pointer_rva"],x["owner_rva"]]),flush=True)
+ for x in key_methods:print(",".join([str(x["method_index"]),x["pointer_rva"],x["owner_rva"]]),flush=True)
  print("===== NEIGHBORHOOD CANDIDATE CLUSTERS =====",flush=True)
  for x in near_candidates:print(",".join([x["function_rva"],x["scripts_method_indices"],x["base_register"],x["offsets"],x["w30"],x["w34"],x["w38"],x["layout_signature"],x["generation_signature"]]),flush=True)
  m.close();f.close()

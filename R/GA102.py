@@ -168,7 +168,7 @@ def main():
    if rv<0 or rv not in funcs:continue
    cluster.append({"cell_rva":hex(cell),"target_rva":hex(rv),"method_indices":",".join(map(str,rev.get(rv,[]))),
     "target_role":GEN_CORE.get(rv,"same .data method-pointer window"),"function_size":funcs[rv][0]-rv})
-cluster.sort(key=lambda x:parse_int(x["cell_rva"]))
+ cluster.sort(key=lambda x:parse_int(x["cell_rva"]))
  cluster_targets={parse_int(x["target_rva"]) for x in cluster}
  core_targets=set(GEN_CORE)|cluster_targets
  candidate_targets={parse_int(x["function_rva"]) for x in candidates if parse_int(x["function_rva"]) in funcs}

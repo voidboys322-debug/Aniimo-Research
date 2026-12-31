@@ -1,0 +1,22 @@
+﻿target_rva,target_label,owner_rva,scripts_method_indices,scripts_method_tokens,exact_function_start
+0x17a31c0,candidate writer near FoliageVoxel method range,0x17a31c0,19500,0x6004c2d,true
+0x17a33d0,candidate writer near FoliageVoxel method range,0x17a33d0,19506,0x6004c33,true
+0x17a5de0,FoliageVoxel-adjacent vector transform candidate,0x17a5de0,19517,0x6004c3e,true
+0x17a5f90,FoliageVoxel-adjacent object setup candidate,0x17a5f90,19520,0x6004c41,true
+0x17a7a00,FoliageVoxel defaults initializer,0x17a7a00,19540,0x6004c55,true
+0x17a80b0,FoliageVoxel generation dispatcher,0x17a80b0,19560,0x6004c69,true
+0x17a8260,FoliageVoxel generation callback,0x17a8260,19563,0x6004c6c,true
+0x17a82e0,FoliageVoxel voxel data builder,0x17a82e0,19564,0x6004c6d,true
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8750,19565,0x6004c6e,true
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8c10,19569,0x6004c72,true
+0x17a8d70,FoliageVoxel grow fallback,0x17a8d70,19570,0x6004c73,true
+0x17a9120,FoliageVoxel GrowDensity,0x17a9120,19573,0x6004c76,true
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a93a0,19574,0x6004c77,true
+0x17a97a0,FoliageVoxel-adjacent method candidate,0x17a97a0,19576,0x6004c79,true
+0x17a98f0,FoliageVoxel-adjacent large method candidate,0x17a98f0,19581,0x6004c7e,true
+0x17aa360,FoliageVoxel-adjacent method candidate,0x17aa360,19582,0x6004c7f,true
+0x17ac5f0,FoliageVoxel-adjacent initializer candidate,0x17ac5f0,19598,0x6004c8f,true
+0x17ac7a0,FoliageVoxel-adjacent method candidate,0x17ac7a0,19599,0x6004c90,true
+0x17ac900,FoliageVoxel-adjacent method candidate,0x17ac900,19600,0x6004c91,true
+0x17ad6b0,FoliageVoxel-adjacent method candidate,0x17ad6b0,19612,0x6004c9d,true
+0x17af510,FoliageVoxel-adjacent method candidate,0x17af510,19630,0x6004caf,true

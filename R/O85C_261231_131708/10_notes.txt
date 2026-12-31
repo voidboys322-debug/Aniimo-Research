@@ -1,0 +1,10 @@
+GA85 STATIC ANALYSIS NOTES
+The scan reads only GameAssembly.dll and global-metadata.dat, validates fixed SHA256 values, and performs no process-memory access.
+The Script method-pointer window is expanded to indices 19480-19639 to inspect methods preceding and following the FoliageVoxel cluster.
+Field offsets are compared across methods as structural clues only. Equal offsets do not establish equal object types.
+The two GA84 candidates at RVAs 0x17A31C0 and 0x17A33D0 are explicitly included so their callers and neighboring field operations can be compared with FoliageVoxel methods.
+Direct E8 references are validated by Capstone. Virtual/interface dispatch and reflection-based calls may not appear in the direct caller table.
+Static .data/.rdata function-pointer cells are listed separately and are not treated as proof of active callers.
+The access grouping is per base register within each function. Register reuse can refer to different objects at different points; inspect instruction order and caller context.
+No encrypted metadata strings are decoded. Method tokens are calculated from validated method-table indices.
+No game files, UAB bundles, textures, assets, or process memory are modified. No change is proposed before the FoliageVoxel object can be linked to generated buffers and visible grass instances.

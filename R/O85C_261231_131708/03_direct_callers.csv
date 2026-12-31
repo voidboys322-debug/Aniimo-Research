@@ -1,0 +1,12 @@
+﻿target_rva,target_label,caller_rva,call_site_rva,caller_size
+0x17a82e0,FoliageVoxel voxel data builder,0x17a80b0,0x17a8121,248
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a80b0,0x17a8136,248
+0x17a98f0,FoliageVoxel-adjacent large method candidate,0x12e0a70,0x12e0dcc,2092
+0x17a98f0,FoliageVoxel-adjacent large method candidate,0x12e0a70,0x12e0fe3,2092
+0x17a98f0,FoliageVoxel-adjacent large method candidate,0x12e0a70,0x12e11cc,2092
+0x17a98f0,FoliageVoxel-adjacent large method candidate,0x18e4e10,0x18e4f71,876
+0x17aa360,FoliageVoxel-adjacent method candidate,0x10ddc10,0x10dddbc,658
+0x17aa360,FoliageVoxel-adjacent method candidate,0x10ddeb0,0x10de015,572
+0x17aa360,FoliageVoxel-adjacent method candidate,0x17aa640,0x17aa684,127
+0x17aa360,FoliageVoxel-adjacent method candidate,0x18e5180,0x18e51f5,217
+0x17aa360,FoliageVoxel-adjacent method candidate,0x18e5260,0x18e52d8,196

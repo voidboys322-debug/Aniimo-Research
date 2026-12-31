@@ -33,6 +33,8 @@ if(!(Test-Path $scan)){throw 'SCANNER_MISSING'}
 if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'}
 & $py -u $scan --dll $dll --meta $meta --out $out
 if($LASTEXITCODE -ne 0){throw 'SCAN_FAILED'}
+if((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $sha){throw 'GAMEASSEMBLY_CHANGED_DURING_SCAN'}
+if((Get-FileHash -LiteralPath $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $metaSha){throw 'METADATA_CHANGED_DURING_SCAN'}
 $names=@('00.txt','01_modules.csv','02_method_map.csv','03_direct_callers.csv','04_function_pointers.csv','05_pointer_code_refs.csv','06_static_tokens.csv','07_object_fields.csv','08_indirect_calls.csv','09_disasm.txt','10_notes.txt','11_global_cell_refs.csv','12_global_cell_summary.csv','13_indirect_call_targets.csv')
 $files=@(Get-ChildItem -LiteralPath $out -File | Sort-Object Name)
 if($files.Count -ne 14){throw ('REPORT_COUNT='+$files.Count)}

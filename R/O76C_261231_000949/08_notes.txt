@@ -1,0 +1,7 @@
+ANIIMO GA76 FOCUSED LATE-BOUND RESOLVER / FOLIAGE CONFIG TRACE
+Static offline analysis only. No process handle, process-memory API, runtime patch, or game/UAB file modification is used.
+This revision avoids broad E8-byte candidate ownership. Every focus caller is accepted only after Capstone confirms an actual CALL instruction at the candidate site and validates its relative target.
+Indirect resolver calls are inspected only in the focused methods and their validated direct callers; this deliberately avoids interpreting unrelated engine-wide resolver calls.
+Resolver literal names, cache cells, accessor call sites and nearby result-field stores are structural evidence, not proof by themselves that a property controls visible grass density.
+Type-5 metadata values remain encoded. No decryption of global-metadata.dat is attempted.
+Do not modify any setting until a property-to-generated-count-to-visible-draw data path is demonstrated.

@@ -1,0 +1,27 @@
+﻿function_label,function_rva,module,method_index,method_token
+FoliageVoxel vector property converter,0x17a6460,FunPlus.WorldX.Scripts.dll,19526,0x6004c47
+FoliageVoxel particle configuration,0x17a6860,FunPlus.WorldX.Scripts.dll,19531,0x6004c4c
+FoliageVoxel count helper,0x17a7da0,FunPlus.WorldX.Scripts.dll,19557,0x6004c66
+FoliageVoxel voxel data builder,0x17a82e0,FunPlus.WorldX.Scripts.dll,19564,0x6004c6d
+FoliageVoxel voxel sampling and generation,0x17a8750,FunPlus.WorldX.Scripts.dll,19565,0x6004c6e
+FoliageVoxel grow dispatcher,0x17a8c10,FunPlus.WorldX.Scripts.dll,19569,0x6004c72
+FoliageVoxel grow fallback,0x17a8d70,FunPlus.WorldX.Scripts.dll,19570,0x6004c73
+FoliageVoxel growth preparation,0x17a8e70,FunPlus.WorldX.Scripts.dll,19571,0x6004c74
+FoliageVoxel zero-count preparation,0x17a9050,FunPlus.WorldX.Scripts.dll,19572,0x6004c75
+FoliageVoxel GrowDensity,0x17a9120,FunPlus.WorldX.Scripts.dll,19573,0x6004c76
+FoliageVoxel GrowDensity alternate,0x17a93a0,FunPlus.WorldX.Scripts.dll,19574,0x6004c77
+DensityChunkTask storage reference check,0x1eec120,FunPlus.WorldX.XRender.Runtime.dll,10176,0x60027c1
+Chunk grid and leaf orchestrator,0x1eec3c0,FunPlus.WorldX.XRender.Runtime.dll,10179,0x60027c4
+Chunk density grid producer,0x1eeccd0,FunPlus.WorldX.XRender.Runtime.dll,10180,0x60027c5
+GenerateLeafAABBCompress compute setup,0x1eedb70,FunPlus.WorldX.XRender.Runtime.dll,10182,0x60027c7
+DensityMap initializer,0x1eef880,FunPlus.WorldX.XRender.Runtime.dll,10187,0x60027cc
+Density storage caller,0x1ef3a40,FunPlus.WorldX.XRender.Runtime.dll,10208,0x60027e1
+AddDensityStorage,0x1ef45a0,FunPlus.WorldX.XRender.Runtime.dll,10211,0x60027e4
+DensityChunkTask processor,0x1ef5fa0,FunPlus.WorldX.XRender.Runtime.dll,10217,0x60027ea
+SegmentGrass registration,0x1f13ac0,FunPlus.WorldX.XRender.Runtime.dll,10582,0x6002957
+VegetationMultiDraw builder,0x1edac00,FunPlus.WorldX.XRender.Runtime.dll,10062,0x600274f
+Vegetation LOD and cull buffer setup,0x1ece420,FunPlus.WorldX.XRender.Runtime.dll,9944,0x60026d9
+VegetationNew PerCameraCull,0x1ed46d0,FunPlus.WorldX.XRender.Runtime.dll,9998,0x600270f
+VegetationNew Draw,0x1ed54a0,FunPlus.WorldX.XRender.Runtime.dll,10001,0x6002712
+XRenderVegetationDensity writer,0x25e52d0,FunPlus.WorldX.XRender.Runtime.dll,28964,0x6007125
+XRenderVegetationDensity getter,0x2201400,FunPlus.WorldX.XRender.Runtime.dll,19364,0x6004ba5

@@ -288,7 +288,7 @@ def main():
   "METHOD_NEIGHBOR_ROWS="+str(len(method_neigh)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "REPORT_FILES=9","FULL_FIELD_SCAN_COMPLETE=True"]
+  "REPORT_FILES=10","FULL_FIELD_SCAN_COMPLETE=True"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"09_notes.txt").write_text("\n".join([
   "GA84 STATIC ANALYSIS NOTES",

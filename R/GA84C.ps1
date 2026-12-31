@@ -41,7 +41,7 @@ if($files.Count -ne $names.Count){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
 if(@($files | Where-Object {$_.Length -gt 100000000}).Count){throw 'FILE_OVER_100MB'}
 $summary=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw
-foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','UAB_FILES_MODIFIED=FALSE','FULL_FIELD_SCAN_COMPLETE=True','REPORT_FILES=9')){
+foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','UAB_FILES_MODIFIED=FALSE','FULL_FIELD_SCAN_COMPLETE=True','REPORT_FILES=10')){
  if($summary -notmatch [regex]::Escape($v)){throw ('SUMMARY_VALIDATION_FAILED='+$v)}
 }
 & $git -C $rd config core.longpaths true

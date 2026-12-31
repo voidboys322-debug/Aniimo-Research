@@ -1,0 +1,27 @@
+﻿section,cell_rva,target_rva,target_role
+.data,0x6eb0b20,0xdc4020,global signature score 8
+.data,0x6eb8ef8,0x12e1510,global signature score 8
+.data,0x6ecc000,0x16d6020,global signature score 8
+.data,0x6ecc010,0x16d61b0,global signature score 8
+.data,0x6ed0720,0x17a7a00,generator-area initializer candidate
+.data,0x6ed07c0,0x17a80b0,generation dispatcher
+.data,0x6ed07d8,0x17a8260,generation callback
+.data,0x6ed07e0,0x17a82e0,mode-1 position builder
+.data,0x6ed07e8,0x17a8750,spatial sampler
+.data,0x6ed0808,0x17a8c10,generated-position count gate
+.data,0x6ed0828,0x17a9120,GrowDensity route A
+.data,0x6ed0830,0x17a93a0,GrowDensity route B
+.data,0x6ed0ad8,0x17b2e00,GA99 candidate initializer
+.data,0x6ed0c70,0x17b6710,GA99 candidate initializer
+.data,0x6ed2820,0x17f9270,global signature score 12
+.data,0x6ed6760,0x18e3680,global signature score 7
+.data,0x6ede5c8,0x1a5f250,global signature score 7
+.data,0x6ee8370,0x80be90,global signature score 8
+.data,0x6ef2b98,0x9f77d0,global signature score 8
+.data,0x6ef42f0,0xa4e6b0,global signature score 8
+.data,0x6ef7a08,0xacbc90,global signature score 10
+.data,0x6ef80e8,0xada4e0,global signature score 8
+.data,0x6ef8180,0xadbf80,global signature score 7
+.data,0x6ef8fa0,0xb07ad0,global signature score 7
+.data,0x6efae48,0xb64120,global signature score 9
+.data,0x6f12348,0xef5ad0,global signature score 9

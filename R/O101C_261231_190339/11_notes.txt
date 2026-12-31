@@ -1,0 +1,9 @@
+GA101 NOTES
+This phase reuses GA90's complete field-cluster scan and does not repeat the global field scan.
+Candidates are selected by writes to +0x30, +0x34 and +0x38 on one base register, then ranked by additional writes to +0x3c/+0x40/+0x50/+0x64/+0x68.
+Method index 31710 / RVA 0x80BE90 is one candidate, but its writes use RDX while the known generator dispatcher receiver is RCX. This is not evidence that they are the same object.
+Offsets are not types. A field-layout match alone does not prove shared receiver identity, vegetation semantics, or control over blade generation.
+Direct E8 callers, direct callees, code references to static method-pointer cells, and nearby method-index functions are recorded separately. Indirect virtual, delegate, reflection and generic calls may remain unresolved.
+The GA100 candidates 0x17B2E00 and 0x17B6710 remain in the comparison set and are not presumed to be generator constructors.
+The generator's +0x34 remains an apparent spatial-sampling budget and +0x38 an apparent spacing/scale. Collection Count is a generated-position count, not a proven visible-blade count.
+No game process memory is accessed. GameAssembly.dll, global-metadata.dat and the prior CSV are read-only.

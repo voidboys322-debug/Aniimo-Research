@@ -275,7 +275,7 @@ def main():
   "FUNCTION_BASE_MULTI_OFFSET_CLUSTERS="+str(len(cluster_rows)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "REPORT_FILES=10","METHOD_WINDOW_TRACE_COMPLETE=True"]
+  "REPORT_FILES=11","METHOD_WINDOW_TRACE_COMPLETE=True"]
  csvout(out/"01_method_window.csv",["method_index","method_token","pointer_rva","owner_rva","pointer_offset_in_owner","exact_function_start"],method_rows)
  csvout(out/"02_target_methods.csv",["target_rva","target_label","owner_rva","scripts_method_indices","scripts_method_tokens","exact_function_start"],target_rows)
  csvout(out/"03_direct_callers.csv",["target_rva","target_label","caller_rva","call_site_rva","caller_size"],xrefs)

@@ -2,7 +2,7 @@
 import argparse,csv,hashlib
 from pathlib import Path
 import GA90 as g
-from capstone.x86_const import X86_OP_REG,X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP,X86_INS_CALL,X86_INS_JMP
+from capstone.x86_const import X86_OP_REG,X86_OP_MEM,X86_OP_IMM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP,X86_INS_CALL,X86_INS_JMP
 
 BASE=0x180000000
 DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
@@ -79,7 +79,7 @@ def scan_one(md,m,funcs,st,lookup):
    if me.base in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) or me.index:continue
    br=canon(ins.reg_name(me.base));origin=aliases.get(br,"UNKNOWN")
    ac=mem_access(ins,oi);kind=typ(ins,op);disp=me.disp
-   if disp in WATCH and origin.startswith("ARG1"):
+   if disp in WATCH and origin=="ARG1":
     row={"function_rva":hex(st),"method_indices":",".join(map(str,lookup.get(st,[]))),
      "site_rva":hex(ins.address-BASE),"base_register":br,"offset":hex(disp),"access":ac,
      "operand_type":kind,"operand_size":str(getattr(op,"size",0)),"base_origin":origin,
@@ -177,7 +177,7 @@ def main():
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
    if ins.id==X86_INS_JMP and ins.operands and ins.operands[0].type==X86_OP_REG:continue
    if ins.id==X86_INS_JMP and ins.operands and ins.operands[0].type==X86_OP_MEM:continue
-   if ins.id==X86_INS_JMP and ins.operands and ins.operands[0].type==2:
+   if ins.id==X86_INS_JMP and ins.operands and ins.operands[0].type==X86_OP_IMM:
     tr=ins.operands[0].imm-BASE
     if tr in call_targets:
      jmp_rows.append({"target_rva":hex(tr),"caller_rva":hex(st),"site_rva":hex(ins.address-BASE),

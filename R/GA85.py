@@ -245,7 +245,8 @@ def main():
  if byte_count>64000000:raise SystemExit("SELECTED_CODE_BYTES_LIMIT="+str(byte_count))
  print("PHASE=METHOD_WINDOW_DISASSEMBLY UNIQUE_OWNERS="+str(len(selected))+" CODE_BYTES="+str(byte_count),flush=True)
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
- field_rows,cluster_rows,window_disasm=field_accesses_for(m,selected,method_lookup,md)
+ selected_funcs={st:funcs[st] for st in selected}
+ field_rows,cluster_rows,window_disasm=field_accesses_for(m,selected_funcs,method_lookup,md)
  print("PHASE=FIELD_ACCESS_MAP ROWS="+str(len(field_rows)),flush=True)
  xrefs,caller_owners=direct_xrefs(m,secs,off,funcs,starts,TARGETS)
  pointer_rows=pointer_cells(m,secs,TARGETS)

@@ -1,0 +1,7 @@
+GA99 NOTES
+This phase expands beyond GA98's 19480..19640 writer filter and inspects script methods 19635..19730.
+Priority candidates are 0x17B2E00 (method index 19659: writes +0x34=1.0, +0x38=1.0, +0x3c=35.0, +0x40=1.0, +0x50=1.0) and 0x17B6710 (method index 19710: writes +0x30=5 and +0x34=5). These are candidates only; receiver lineage must be proven.
+The known generation dispatcher reads [this+0x30] as mode, [this+0x34] as the integer sampler budget, and [this+0x38] as spatial scale only on its non-mode-1 path. Do not assume every method writing the same offset addresses this receiver type.
+The GA97 collection count is a generated-position count, not proven final blade count. GrowDensity consumes that count and writes a scaled float to a nested object field +0x30.
+Narrow direct-call xrefs were scanned only for the selected core/candidate targets; the global method or field scans were not repeated.
+No process memory is accessed. No game or UAB file is modified. Inputs are static and SHA-256 checked.

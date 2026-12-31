@@ -1,0 +1,8 @@
+GA100 NOTES
+The method tokens are generated from the Scripts codegen method-pointer indices. 0x17B2E00 maps to method index 19659 / token 0x06004CCC; 0x17B6710 maps to method index 19710 / token 0x06004CFF.
+This phase locates static pointer cells that contain exact function pointers to the selected methods, then looks for Script functions with RIP-relative references to those cells. It separately records direct E8 callers. Calls through vtables, generic sharing, reflection or runtime-built delegates may not produce direct caller rows.
+A pointer cell that contains a function address is not automatically a vtable entry or a direct invocation path. Use the pointer-window and code-reference reports together; require a dataflow chain before assigning constructor/receiver identity.
+Field offsets are grouped by base register within each native function. Equal offsets across functions do not prove that the receiver objects share a type.
+The raw metadata-token scan is diagnostic only. The current global-metadata.dat has a nonstandard/protected header; token-byte misses do not disprove the MethodDef tokens.
+The generator sampler's +0x34 remains an apparent sampling budget and +0x38 an apparent spacing/scale. The resulting collection Count is a generated-position count, not a proven final blade count.
+No game process memory is accessed. GameAssembly.dll and global-metadata.dat are opened read-only. No UAB or game file is modified.

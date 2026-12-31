@@ -244,7 +244,7 @@ def main():
   "FOCUS_FUNCTIONS_MAPPED="+str(len(set(x["function_rva"] for x in focus_rows))),
   "STATIC_CELL_REF_ROWS="+str(len(global_rows)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
-  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=8"]
+  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=9"]
  (out/"00.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  for p in out.iterdir():
   if p.is_file() and p.stat().st_size>100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)

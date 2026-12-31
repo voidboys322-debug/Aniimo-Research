@@ -50,10 +50,10 @@ def last_write(insns,at,family,md,limit=48):
         if family in names:return (j,fmt_ins(insns[j],BASE))
     return (-1,"")
 
-def source_memory(ins):
+def source_memory(ins,md):
     for op in ins.operands:
         if op.type==X86_OP_MEM:
-            b=ins._cs.reg_name(op.mem.base) if getattr(ins,"_cs",None) and op.mem.base else ""
+            b=md.reg_name(op.mem.base) if op.mem.base else ""
             return b,op.mem.disp
     return "",""
 
@@ -75,7 +75,7 @@ def focus_call_trace(m,funcs,focus_functions,lookup):
             def_idx,def_text=last_write(insns,i,target_family,md) if target_family else (-1,"")
             src_base="";src_disp="";base_def=""
             if def_idx>=0:
-                src_base,src_disp=source_memory(insns[def_idx])
+                src_base,src_disp=source_memory(insns[def_idx],md)
                 if src_base:
                     base_idx,base_def=last_write(insns,def_idx,reg_family(src_base),md)
             elif op.type==X86_OP_MEM:

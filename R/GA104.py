@@ -168,7 +168,6 @@ def main():
  for ix,st in byidx.items():
   if GEN_START<=ix<=GEN_END:family.setdefault(st,[]).append(ix)
  family_starts=sorted(family)
- gen_targets=set(GEN)|family_starts
  call_targets=set(GEN)|top
  calls=g.direct_calls(m,secs,off,funcs,starts,call_targets)
  jmp_rows=[]

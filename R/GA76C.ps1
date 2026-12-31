@@ -27,7 +27,7 @@ if($LASTEXITCODE -ne 0){throw 'CAPSTONE_MISSING'}
 New-Item -ItemType Directory -Force -Path $work,$out,(Join-Path $work 'pycache') | Out-Null
 $oldCache=$env:PYTHONPYCACHEPREFIX
 try{$env:PYTHONPYCACHEPREFIX=Join-Path $work 'pycache';& $py -m py_compile $scan;if($LASTEXITCODE -ne 0){throw 'SCANNER_SYNTAX'};& $py $scan --dll $dll --meta $meta --out $out;if($LASTEXITCODE -ne 0){throw 'SCAN_FAILED'}}finally{$env:PYTHONPYCACHEPREFIX=$oldCache}
-$names=@('00.txt','01_resolver_calls.csv','02_resolver_functions.csv','03_focus_method_map.csv','04_static_cell_refs.csv','05_focus_disasm.txt','06_resolver_strings.csv','07_notes.txt')
+$names=@('00.txt','01_resolver_calls.csv','02_resolver_functions.csv','03_focus_method_map.csv','04_validated_focus_callers.csv','05_static_cell_refs.csv','06_focus_disasm.txt','07_resolver_strings.csv','08_notes.txt')
 $files=@(Get-ChildItem -LiteralPath $out -File | Sort-Object Name)
 if($files.Count -ne 8){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}

@@ -204,7 +204,7 @@ def main():
  # Receiver-like setter candidates: +30/+34 writes on Arg1-derived object, and typed float at +38 or pointer-like slot.
  strong=[]
  for q in arg_groups.values():
-  types={o:set(filter(None,q["types"+format(o,"x")].split("|")) for o in EXPECTED}
+  types={o:set(filter(None,q["types"+format(o,"x")].split("|"))) for o in EXPECTED}
   core=(q["w30"]>0 and q["w34"]>0)
   typed=(types[0x38] and "FLOAT32" in types[0x38])
   pointer=(types[0x40] and any(t in types[0x40] for t in ("QWORD64","XMM128"))) or (types[0x50] and any(t in types[0x50] for t in ("QWORD64","XMM128")))

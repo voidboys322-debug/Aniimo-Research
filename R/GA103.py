@@ -170,8 +170,7 @@ def main():
  md=g.Cs(g.CS_ARCH_X86,g.CS_MODE_64);md.detail=True
  branch_rows=[];code_rows=[]
  ref_by_cell={c:[] for c in cells}
- for st in sorted(lookup):
-  if st not in funcs:continue
+ for st in sorted(funcs):
   en,fo=funcs[st]
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
    if ins.id==X86_INS_JMP and ins.operands and ins.operands[0].type==X86_OP_IMM:
@@ -247,6 +246,7 @@ def main():
  "EXACT_STATIC_POINTER_CELLS="+str(len(ptr_rows)),
  "DIRECT_CALL_XREFS="+str(len(calls)),"DIRECT_JMP_TAIL_XREFS="+str(len(branch_rows)),
  "CODE_REFERENCES_TO_STATIC_POINTER_CELLS="+str(len(code_rows)),
+ "ALL_PDATA_FUNCTIONS_SCANNED_FOR_JMP_AND_POINTER_REFS="+str(len(funcs)),
  "UNIQUE_CODE_REFERENCER_FUNCTIONS="+str(len(set(hx(x["function_rva"]) for x in code_rows))),
  "FOCUS_FUNCTIONS="+str(len(selected)),"FOCUS_FIELD_ACCESS_ROWS_CORRECTED="+str(len(field_rows)),
  "ARG1_FIELD_WRITES_CORRECTED="+str(len(arg_rows)),

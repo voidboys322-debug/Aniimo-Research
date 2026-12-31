@@ -1,0 +1,10 @@
+GA95 NOTES
+This is an integrated focused phase. It reuses GA93's published global direct-call xrefs and GA94's static pointer report; neither global scan is repeated.
+The return tracker follows RAX aliases through register copies, selected stack spills, and ABI caller/callee-saved register behavior. It tracks helper return field accesses and local value provenance.
+The observed 0x17A8C10 path checks helper_result+0x18 > 0, calls 0x17A8E70 and tail-routes to 0x17A9120 or 0x17A93A0 depending on mode.
+Both GrowDensity routes convert helper_result+0x18 to an integer-derived float and combine it with scale/factor values. The routes write the scaled result to destination+0x30.
+This proves a data dependency from helper_result+0x18 to destination+0x30, not the user-facing semantic name of either field and not visible blade count.
+The builder/sampler writes to +0x18 and increments +0x1c are reported as object-field events; equal offsets do not by themselves prove equal object type.
+Adjacent functions 0x17A9560, 0x17A97A0 and 0x17A9810 are exploratory pointer-neighborhood candidates only.
+Method indices/tokens are numeric identifiers; names and concrete virtual implementations are not guessed.
+No process memory is accessed. No original game or UAB file is changed. Analysis is static and hash-checked.

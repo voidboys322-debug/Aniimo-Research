@@ -193,10 +193,10 @@ def main():
   if all_rows:field_rows.extend(all_rows)
   if aw:
    arg1_rows.extend(aw)
-   key=(st,aw[0]["base_origin"])
-   q=arg_groups.setdefault(key,{"function_rva":hex(st),"method_indices":",".join(map(str,lookup.get(st,[]))),
-    "base_origin":aw[0]["base_origin"],"w30":0,"w34":0,"w38":0,"w40":0,"w50":0,"types30":"","types34":"","types38":"","types40":"","types50":""})
    for z in aw:
+    key=(st,z["base_register"],z["base_origin"])
+    q=arg_groups.setdefault(key,{"function_rva":hex(st),"method_indices":",".join(map(str,lookup.get(st,[]))),
+     "base_register":z["base_register"],"base_origin":z["base_origin"],"w30":0,"w34":0,"w38":0,"w40":0,"w50":0,"types30":"","types34":"","types38":"","types40":"","types50":""})
     k="w"+z["offset"][2:]
     if k in q:q[k]+=1
     t="types"+z["offset"][2:]

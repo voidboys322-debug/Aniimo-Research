@@ -84,8 +84,11 @@ $ca=@(Import-Csv -LiteralPath (Join-Path $out '02_direct_callers.csv'))
 $clip+=("===== DIRECT CALLERS (FIRST 80) =====")
 if($ca.Count){$clip+=($ca | Select-Object -First 80 | Format-Table target_rva,caller_rva,call_site_rva,caller_size -AutoSize | Out-String -Width 220).Trim()}
 $fw=@(Import-Csv -LiteralPath (Join-Path $out '04_field_writers.csv'))
-$clip+=("===== FIELD WRITES (FIRST 140) =====")
-if($fw.Count){$clip+=($fw | Select-Object -First 140 | Format-Table function_rva,scripts_method_indices,site_rva,field_offset,base_register,instruction -AutoSize | Out-String -Width 240).Trim()}
+$clip+=("===== FIELD WRITES BY OFFSET =====")
+foreach($o in @('0x34','0x38','0x48','0x30','0x5c','0x64')){
+ $part=@($fw | Where-Object {$_.field_offset -eq $o} | Select-Object -First 24)
+ if($part.Count){$clip+=("OFFSET="+$o);$clip+=($part | Format-Table function_rva,scripts_method_indices,site_rva,base_register,instruction -AutoSize | Out-String -Width 240).Trim()}
+}
 $fs=@(Import-Csv -LiteralPath (Join-Path $out '05_field_writer_summary.csv'))
 $clip+=("===== FIELD WRITE SUMMARY =====")
 if($fs.Count){$clip+=($fs | Format-Table field_offset,field_name,write_rows,unique_functions,scripts_mapped_rows -AutoSize | Out-String -Width 220).Trim()}

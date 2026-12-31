@@ -1,0 +1,10 @@
+﻿target_rva,target_label,owner_rva,owner_size,exact_function_start
+0x22d7750,Foliage configuration call A,0x22d7750,276,true
+0x22d34b0,Foliage configuration call B,0x22d34b0,84,true
+0x22d45b0,Foliage configuration float-argument call,0x22d45b0,597,true
+0x22d8810,Foliage configuration vector-argument call A,0x22d8810,474,true
+0x22d85f0,Foliage configuration vector-argument call B,0x22d85f0,536,true
+0x22d25f0,Foliage configuration cleanup call A,0x22d25f0,28,true
+0x22f29e0,Foliage configuration cleanup call B,0x22f29e0,573,true
+0x22d2580,Foliage configuration cleanup call C,0x22d2580,112,true
+0x22d21d0,Foliage configuration cleanup call D,0x22d21d0,108,true

@@ -1,0 +1,57 @@
+﻿source_function_rva,source_label,site,target_kind,target_rva,owner_rva,owner_size,exact_function_start,module,method_index,method_token
+0x22d21d0,Foliage configuration cleanup call D,0x22d21db,CALL,0x22d2730,0x22d2730,73,true,FunPlus.WorldX.XRender.Runtime.dll,21068,0x600524d
+0x22d21d0,Foliage configuration cleanup call D,0x22d21eb,CALL,0x22d1510,0x22d1510,64,true,FunPlus.WorldX.XRender.Runtime.dll,21028,0x6005225
+0x22d21d0,Foliage configuration cleanup call D,0x22d2237,BRANCH,0x22d2580,0x22d2580,112,true,FunPlus.WorldX.XRender.Runtime.dll,21066,0x600524b
+0x22d2580,Foliage configuration cleanup call C,0x22d25b6,CALL,0x586a40,0x586a40,1220,true,,,
+0x22d2580,Foliage configuration cleanup call C,0x22d25e0,CALL,0x586640,,,false,,,
+0x22d2580,Foliage configuration cleanup call C,0x22d25ea,CALL,0x584680,0x584680,45,true,,,
+0x22d25f0,Foliage configuration cleanup call A,0x22d260a,BRANCH,0x22d2638,0x22d2630,244,false,,,
+0x22d34b0,Foliage configuration call B,0x22d34c2,CALL,0x22d6e70,0x22d6e70,33,true,FunPlus.WorldX.XRender.Runtime.dll,21136,0x6005291
+0x22d34b0,Foliage configuration call B,0x22d34e9,CALL,0x2d5b30,0x2d5b30,28,true,,,
+0x22d34b0,Foliage configuration call B,0x22d34fe,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d461d,CALL,0x22d4260,0x22d4260,496,true,FunPlus.WorldX.XRender.Runtime.dll,21117,0x600527e
+0x22d45b0,Foliage configuration float-argument call,0x22d469a,CALL,0x329fda0,0x329fda0,38,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d46eb,CALL,0x1c0a70,0x1c0a70,199,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47d8,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47de,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47e3,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47e8,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47ed,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47f2,CALL,0x4fa7e0,0x4fa7e0,10,true,,,
+0x22d45b0,Foliage configuration float-argument call,0x22d47f9,CALL,0x3838890,0x3838890,40,true,mscorlib.dll,3236,0x6000ca5
+0x22d45b0,Foliage configuration float-argument call,0x22d47ff,CALL,0x4fa7b0,0x4fa7b0,10,true,,,
+0x22d7750,Foliage configuration call A,0x22d777c,CALL,0x18e6f0,0x18e6f0,123,true,,,
+0x22d7750,Foliage configuration call A,0x22d780b,CALL,0x32e24d0,0x32e24d0,205,true,,,
+0x22d7750,Foliage configuration call A,0x22d785e,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d85f0,Foliage configuration vector-argument call B,0x22d8633,CALL,0x22d7cd0,0x22d7cd0,83,true,FunPlus.WorldX.XRender.Runtime.dll,21151,0x60052a0
+0x22d85f0,Foliage configuration vector-argument call B,0x22d86da,CALL,0x2c55060,0x2c55060,182,true,,,
+0x22d85f0,Foliage configuration vector-argument call B,0x22d87cd,CALL,0x32e5af0,0x32e5af0,469,true,,,
+0x22d85f0,Foliage configuration vector-argument call B,0x22d87f4,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d85f0,Foliage configuration vector-argument call B,0x22d87fa,CALL,0x4fa7e0,0x4fa7e0,10,true,,,
+0x22d85f0,Foliage configuration vector-argument call B,0x22d8802,CALL,0x3838890,0x3838890,40,true,mscorlib.dll,3236,0x6000ca5
+0x22d8810,Foliage configuration vector-argument call A,0x22d8846,CALL,0x22d7cd0,0x22d7cd0,83,true,FunPlus.WorldX.XRender.Runtime.dll,21151,0x60052a0
+0x22d8810,Foliage configuration vector-argument call A,0x22d88e1,CALL,0x2c55060,0x2c55060,182,true,,,
+0x22d8810,Foliage configuration vector-argument call A,0x22d89bc,CALL,0x32e5af0,0x32e5af0,469,true,,,
+0x22d8810,Foliage configuration vector-argument call A,0x22d89d6,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22d8810,Foliage configuration vector-argument call A,0x22d89dc,CALL,0x4fa7e0,0x4fa7e0,10,true,,,
+0x22d8810,Foliage configuration vector-argument call A,0x22d89e4,CALL,0x3838890,0x3838890,40,true,mscorlib.dll,3236,0x6000ca5
+0x22f29e0,Foliage configuration cleanup call B,0x22f2a2a,CALL,0x22fbc00,0x22fbc00,1385,true,FunPlus.WorldX.XRender.Runtime.dll,21304,0x6005339
+0x22f29e0,Foliage configuration cleanup call B,0x22f2a7d,CALL,0x34ab6a0,0x34ab6a0,23,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2aca,CALL,0x34ac410,0x34ac410,29,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2aed,CALL,0x2c87350,0x2c87350,120,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2b48,CALL,0x2ffd8a0,0x2ffd8a0,115,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2b93,CALL,0x2d6fa0,0x2d6fa0,302,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bad,CALL,0x32cae20,0x32cae20,146,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bd9,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bdf,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2be4,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2be9,CALL,0x4fa7e0,0x4fa7e0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bee,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bf3,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bf8,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2bfd,CALL,0x4fa7e0,0x4fa7e0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2c02,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2c07,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2c0c,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2c11,CALL,0x4fa7d0,0x4fa7d0,10,true,,,
+0x22f29e0,Foliage configuration cleanup call B,0x22f2c17,CALL,0x4fa7b0,0x4fa7b0,10,true,,,

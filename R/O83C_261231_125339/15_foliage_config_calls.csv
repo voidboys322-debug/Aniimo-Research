@@ -1,0 +1,19 @@
+﻿function_rva,site,target_rva,target_label,instruction
+0x17a6860,0x17a69c2,0x22d7750,Foliage configuration call A,call 0x1822d7750
+0x17a6860,0x17a6a2e,0x22d34b0,Foliage configuration call B,call 0x1822d34b0
+0x17a6860,0x17a6a9b,0x22d45b0,Foliage configuration float-argument call,call 0x1822d45b0
+0x17a6860,0x17a6b12,0x22d8810,Foliage configuration vector-argument call A,call 0x1822d8810
+0x17a6860,0x17a6b2c,0x22d85f0,Foliage configuration vector-argument call B,call 0x1822d85f0
+0x17a6860,0x17a6b54,0x22d8810,Foliage configuration vector-argument call A,call 0x1822d8810
+0x17a6860,0x17a6b71,0x22d85f0,Foliage configuration vector-argument call B,call 0x1822d85f0
+0x17a6860,0x17a6bc7,0x22d34b0,Foliage configuration call B,call 0x1822d34b0
+0x17a6860,0x17a6c31,0x22d45b0,Foliage configuration float-argument call,call 0x1822d45b0
+0x17a6860,0x17a6c87,0x22d34b0,Foliage configuration call B,call 0x1822d34b0
+0x17a6860,0x17a6cf1,0x22d45b0,Foliage configuration float-argument call,call 0x1822d45b0
+0x17a6860,0x17a6d12,0x22d25f0,Foliage configuration cleanup call A,call 0x1822d25f0
+0x17a6860,0x17a6d25,0x22f29e0,Foliage configuration cleanup call B,call 0x1822f29e0
+0x17a6860,0x17a6d2f,0x22d2580,Foliage configuration cleanup call C,call 0x1822d2580
+0x17a6860,0x17a6d50,0x22d25f0,Foliage configuration cleanup call A,call 0x1822d25f0
+0x17a6860,0x17a6d63,0x22f29e0,Foliage configuration cleanup call B,call 0x1822f29e0
+0x17a6860,0x17a6d6d,0x22d2580,Foliage configuration cleanup call C,call 0x1822d2580
+0x17a6860,0x17a6d77,0x22d21d0,Foliage configuration cleanup call D,call 0x1822d21d0

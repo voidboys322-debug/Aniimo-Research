@@ -1,0 +1,10 @@
+﻿module,target_label,target_rva,method_index,method_token,pointer_slot_rva
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration cleanup call D,0x22d21d0,21058,0x6005243,0x6f4a3e0
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration cleanup call C,0x22d2580,21066,0x600524b,0x6f4a420
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration cleanup call A,0x22d25f0,21067,0x600524c,0x6f4a428
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration call B,0x22d34b0,21081,0x600525a,0x6f4a498
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration float-argument call,0x22d45b0,21119,0x6005280,0x6f4a5c8
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration call A,0x22d7750,21142,0x6005297,0x6f4a680
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration vector-argument call B,0x22d85f0,21163,0x60052ac,0x6f4a728
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration vector-argument call A,0x22d8810,21164,0x60052ad,0x6f4a730
+FunPlus.WorldX.XRender.Runtime.dll,Foliage configuration cleanup call B,0x22f29e0,21221,0x60052e6,0x6f4a8f8

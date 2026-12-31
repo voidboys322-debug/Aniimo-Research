@@ -1,0 +1,393 @@
+﻿function_rva,label,site,mnemonic,instruction,operand_index,base,index,displacement,operand_access
+0x6c4090,Scripts.dll method index 19549,0x6c40a7,mov,"mov qword ptr [rcx + 0x20], rdx",0,rcx,,0x20,2
+0x6c4090,Scripts.dll method index 19549,0x6c40b4,mov,"mov qword ptr [rcx + 0x28], r8",0,rcx,,0x28,2
+0x6c4090,Scripts.dll method index 19549,0x6c40e6,mov,"mov qword ptr [r9 + 0x40], r9",0,r9,,0x40,2
+0x6c4090,Scripts.dll method index 19549,0x6c4103,mov,"mov rax, qword ptr [r9 + 0x20]",1,r9,,0x20,1
+0x6c4090,Scripts.dll method index 19549,0x6c4107,mov,"mov qword ptr [r9 + 0x40], rax",0,r9,,0x40,2
+0x6c4090,Scripts.dll method index 19549,0x6c411a,mov,"mov qword ptr [r9 + 0x38], rax",0,r9,,0x38,2
+0x17a37c0,Scripts.dll method index 19511,0x17a37c7,mov,"mov qword ptr [rax + 0x20], r9",0,rax,,0x20,2
+0x17a37c0,Scripts.dll method index 19511,0x17a385c,lea,"lea rcx, [rsi + 0x40]",1,rsi,,0x40,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3870,mov,"mov qword ptr [rsi + 0x40], rbx",0,rsi,,0x40,2
+0x17a37c0,Scripts.dll method index 19511,0x17a388e,lea,"lea rbx, [rsi + 0x20]",1,rsi,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3a0b,mov,"mov rcx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3a78,mov,"mov rax, qword ptr [r8 + 0x30]",1,r8,,0x30,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3aea,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3bdf,lea,"lea rbx, [rsi + 0x20]",1,rsi,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3c06,mov,"mov rax, qword ptr [r8 + 0x30]",1,r8,,0x30,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3d74,mov,"mov rax, qword ptr [r8 + 0x30]",1,r8,,0x30,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3daa,mov,"mov rax, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3eb1,lea,"lea rbx, [rsi + 0x20]",1,rsi,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3f0b,mov,"mov rcx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a37c0,Scripts.dll method index 19511,0x17a3ffb,mov,"mov rbx, qword ptr [r11 + 0x40]",1,r11,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a40fb,mov,"mov qword ptr [rax + 0x20], rdi",0,rax,,0x20,2
+0x17a40f0,Scripts.dll method index 19512,0x17a4346,mov,"mov rdi, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a43ed,mov,"mov rax, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4520,mov,"mov rax, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a40f0,Scripts.dll method index 19512,0x17a45bd,mov,"mov rdi, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4664,mov,"mov rax, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4a74,mov,"mov rdi, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4b1b,mov,"mov rax, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4d11,mov,"mov rdi, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4db8,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4ffa,mov,"mov rbx, qword ptr [r11 + 0x30]",1,r11,,0x30,1
+0x17a40f0,Scripts.dll method index 19512,0x17a4ffe,mov,"mov rsi, qword ptr [r11 + 0x40]",1,r11,,0x40,1
+0x17a40f0,Scripts.dll method index 19512,0x17a5002,mov,"mov rdi, qword ptr [r11 + 0x48]",1,r11,,0x48,1
+0x17a5510,Scripts.dll method index 19514,0x17a55c2,lea,"lea r14, [rbx + 0x20]",1,rbx,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a5664,cmp,"cmp qword ptr [rdi + 0x38], r15",0,rdi,,0x38,1
+0x17a5510,Scripts.dll method index 19514,0x17a56da,lea,"lea rsi, [r13 + 0x20]",1,r13,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a572e,movzx,"movzx eax, word ptr [rbx + rax*2 + 0x20]",1,rbx,rax,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a5733,movzx,"movzx r9d, word ptr [rbx + r9*2 + 0x20]",1,rbx,r9,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a574e,movzx,"movzx eax, word ptr [rbx + rcx*2 + 0x20]",1,rbx,rcx,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a5758,movzx,"movzx r8d, word ptr [rbx + r8*2 + 0x20]",1,rbx,r8,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a57e4,cmp,"cmp qword ptr [rdi + 0x20], 0",0,rdi,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a57f5,movsd,"movsd xmm0, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a580a,mov,"mov rdx, qword ptr [rdi + 0x20]",1,rdi,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a5873,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a5510,Scripts.dll method index 19514,0x17a587a,cmp,"cmp qword ptr [rdi + 0x20], r8",0,rdi,,0x20,1
+0x17a5de0,Scripts.dll method index 19517,0x17a5df3,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a5de0,Scripts.dll method index 19517,0x17a5e15,movsd,"movsd qword ptr [rcx + 0x30], xmm4",0,rcx,,0x30,2
+0x17a5de0,Scripts.dll method index 19517,0x17a5e1a,movss,"movss dword ptr [rcx + 0x38], xmm2",0,rcx,,0x38,2
+0x17a5f90,Scripts.dll method index 19520,0x17a5fbc,mov,"mov dword ptr [rbx + 0x48], 0",0,rbx,,0x48,2
+0x17a5f90,Scripts.dll method index 19520,0x17a5fd6,lea,"lea rcx, [rbx + 0x38]",1,rbx,,0x38,1
+0x17a5f90,Scripts.dll method index 19520,0x17a5fe9,mov,"mov qword ptr [rbx + 0x38], rax",0,rbx,,0x38,2
+0x17a5f90,Scripts.dll method index 19520,0x17a6011,mov,"mov rcx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a5f90,Scripts.dll method index 19520,0x17a6015,mov,"mov rdi, qword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a5f90,Scripts.dll method index 19520,0x17a602e,lea,"lea rcx, [rdi + 0x48]",1,rdi,,0x48,1
+0x17a5f90,Scripts.dll method index 19520,0x17a603c,mov,"mov qword ptr [rdi + 0x48], rax",0,rdi,,0x48,2
+0x17a5f90,Scripts.dll method index 19520,0x17a6064,mov,"mov rcx, qword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a5f90,Scripts.dll method index 19520,0x17a6088,lea,"lea rdx, [rbx + 0x40]",1,rbx,,0x40,1
+0x17a5f90,Scripts.dll method index 19520,0x17a60a4,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a5f90,Scripts.dll method index 19520,0x17a60e0,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a5f90,Scripts.dll method index 19520,0x17a60ed,mov,"mov rcx, qword ptr [rcx + 0x40]",1,rcx,,0x40,1
+0x17a5f90,Scripts.dll method index 19520,0x17a610f,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a5f90,Scripts.dll method index 19520,0x17a6118,mov,"mov rcx, qword ptr [rcx + 0x40]",1,rcx,,0x40,1
+0x17a6190,Scripts.dll method index 19521,0x17a61b1,divss,"divss xmm6, dword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a6190,Scripts.dll method index 19521,0x17a61b6,mov,"mov rcx, qword ptr [rbx + 0x28]",1,rbx,,0x28,1
+0x17a6190,Scripts.dll method index 19521,0x17a61e7,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a6190,Scripts.dll method index 19521,0x17a61f0,mov,"mov rcx, qword ptr [rcx + 0x40]",1,rcx,,0x40,1
+0x17a6250,Scripts.dll method index 19522,0x17a6269,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a62b0,Scripts.dll method index 19523,0x17a62c9,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a63e0,Scripts.dll method index 19525,0x17a63ff,mov,"mov dword ptr [rcx + 0x20], 0x3f800000",0,rcx,,0x20,2
+0x17a63e0,Scripts.dll method index 19525,0x17a641b,lea,"lea rcx, [rbx + 0x28]",1,rbx,,0x28,1
+0x17a63e0,Scripts.dll method index 19525,0x17a642f,mov,"mov qword ptr [rbx + 0x28], rax",0,rbx,,0x28,2
+0x17a6460,FoliageVoxel vector property converter,0x17a64b9,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6510,Scripts.dll method index 19527,0x17a6529,mov,"mov rax, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6710,Scripts.dll method index 19530,0x17a6731,cmp,"cmp byte ptr [rbx + 0x28], al",0,rbx,,0x28,1
+0x17a6710,Scripts.dll method index 19530,0x17a675b,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a68a0,mov,"mov rdi, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17a6860,FoliageVoxel particle configuration,0x17a68c8,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a68d6,mov,"mov rsi, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6908,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a690f,mov,"mov rcx, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6975,mov,"mov rbp, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a69a9,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a69b6,mov,"mov r8, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a69c7,mov,"mov rcx, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a69d4,mov,"mov rdx, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17a6860,FoliageVoxel particle configuration,0x17a69e3,mov,"mov rbp, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6a17,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6a3d,mov,"mov rbp, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6a71,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6aa0,movups,"movups xmm0, xmmword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6ab9,movups,"movups xmm1, xmmword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6ae5,mov,"mov rdi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6b17,mov,"mov rcx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6b31,mov,"mov rdi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6b59,mov,"mov rcx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6b7c,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6bb0,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6bd6,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6c0a,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6c3c,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6c70,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6c96,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6cca,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6cf6,mov,"mov rdi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6d34,mov,"mov rbx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a6860,FoliageVoxel particle configuration,0x17a6db2,mov,"mov rsi, qword ptr [r11 + 0x20]",1,r11,,0x20,1
+0x17a6f90,Scripts.dll method index 19534,0x17a6fa9,mov,"mov rbx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a7020,Scripts.dll method index 19535,0x17a7044,mov,"mov rax, qword ptr [rdi + 0x30]",1,rdi,,0x30,1
+0x17a7120,Scripts.dll method index 19536,0x17a7140,cmp,"cmp qword ptr [rdi + 0x20], 0",0,rdi,,0x20,1
+0x17a7120,Scripts.dll method index 19536,0x17a7160,mov,"mov rcx, qword ptr [rdi + 0x20]",1,rdi,,0x20,1
+0x17a7120,Scripts.dll method index 19536,0x17a7169,mov,"mov rdx, qword ptr [rdi + 0x68]",1,rdi,,0x68,1
+0x17a71b0,Scripts.dll method index 19537,0x17a71d0,cmp,"cmp rdi, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17a71b0,Scripts.dll method index 19537,0x17a71d6,mov,"mov rcx, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17a71b0,Scripts.dll method index 19537,0x17a71e9,mov,"mov rcx, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17a71b0,Scripts.dll method index 19537,0x17a71fc,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a72aa,divss,"divss xmm0, dword ptr [rsi + 0x38]",1,rsi,,0x38,1
+0x17a7250,Scripts.dll method index 19538,0x17a7367,mulss,"mulss xmm1, dword ptr [rsi + 0x38]",1,rsi,,0x38,1
+0x17a7250,Scripts.dll method index 19538,0x17a7377,mulss,"mulss xmm0, dword ptr [rsi + 0x38]",1,rsi,,0x38,1
+0x17a7250,Scripts.dll method index 19538,0x17a73b0,mov,"mov byte ptr [rax + r14 + 0x20], cl",0,rax,r14,0x20,2
+0x17a7250,Scripts.dll method index 19538,0x17a7484,cmp,"cmp byte ptr [rax + r14 + 0x20], r12b",0,rax,r14,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a74bc,cmp,"cmp byte ptr [rax + rbx + 0x20], r12b",0,rax,rbx,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a7544,cmp,"cmp byte ptr [rax + r14 + 0x20], r12b",0,rax,r14,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a756b,cmp,"cmp byte ptr [rcx + rbx + 0x20], r12b",0,rcx,rbx,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a761f,mov,"mov byte ptr [rcx + rbx + 0x20], 1",0,rcx,rbx,0x20,2
+0x17a7250,Scripts.dll method index 19538,0x17a7688,mulss,"mulss xmm6, dword ptr [r8 + 0x38]",1,r8,,0x38,1
+0x17a7250,Scripts.dll method index 19538,0x17a7692,mulss,"mulss xmm7, dword ptr [r8 + 0x38]",1,r8,,0x38,1
+0x17a7250,Scripts.dll method index 19538,0x17a771a,movss,"movss xmm1, dword ptr [rax + 0x60]",1,rax,,0x60,1
+0x17a7250,Scripts.dll method index 19538,0x17a77c2,mov,"mov rbx, qword ptr [r11 + 0x48]",1,r11,,0x48,1
+0x17a7250,Scripts.dll method index 19538,0x17a780c,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a781c,movsd,"movsd xmm0, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a782c,mov,"mov rdx, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a785f,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a7250,Scripts.dll method index 19538,0x17a7866,cmp,"cmp qword ptr [rbx + 0x20], r8",0,rbx,,0x20,1
+0x17a7a00,Scripts.dll method index 19540,0x17a7a1a,movups,"movups xmmword ptr [rcx + 0x40], xmm0",0,rcx,,0x40,1
+0x17a7a00,Scripts.dll method index 19540,0x17a7a1e,mov,"mov dword ptr [rcx + 0x38], 0x3f000000",0,rcx,,0x38,2
+0x17a7a00,Scripts.dll method index 19540,0x17a7a2d,movups,"movups xmmword ptr [rcx + 0x50], xmm0",0,rcx,,0x50,1
+0x17a7a00,Scripts.dll method index 19540,0x17a7a5d,lea,"lea rcx, [rdi + 0x68]",1,rdi,,0x68,1
+0x17a7a00,Scripts.dll method index 19540,0x17a7a6b,mov,"mov qword ptr [rdi + 0x68], rbx",0,rdi,,0x68,2
+0x17a7ce0,"Scripts.dll method index 19542,19555",0x17a7ce6,cmp,"cmp qword ptr [rcx + 0x20], 0",0,rcx,,0x20,1
+0x17a7ce0,"Scripts.dll method index 19542,19555",0x17a7d08,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a7ce0,"Scripts.dll method index 19542,19555",0x17a7d12,mov,"mov rax, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a7d20,Scripts.dll method index 19544,0x17a7d39,mov,"mov rcx, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a7da0,FoliageVoxel count helper,0x17a7da6,cmp,"cmp qword ptr [rcx + 0x60], 0",0,rcx,,0x60,1
+0x17a7e30,Scripts.dll method index 19558,0x17a7e36,cmp,"cmp qword ptr [rcx + 0x60], 0",0,rcx,,0x60,1
+0x17a7f00,Scripts.dll method index 19559,0x17a7f26,cmp,"cmp byte ptr [rdi + 0x28], al",0,rdi,,0x28,1
+0x17a80b0,Scripts.dll method index 19560,0x17a80cd,mov,"mov rax, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a80b0,Scripts.dll method index 19560,0x17a810b,mov,"mov eax, dword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a80b0,Scripts.dll method index 19560,0x17a8117,mov,"mov rdx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a80b0,Scripts.dll method index 19560,0x17a8128,movss,"movss xmm2, dword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a81b0,Scripts.dll method index 19561,0x17a81c9,mov,"mov byte ptr [rbx + 0x28], al",0,rbx,,0x28,2
+0x17a8200,Scripts.dll method index 19562,0x17a8219,mov,"mov rcx, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a8260,Scripts.dll method index 19563,0x17a8279,mov,"mov eax, dword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a8260,Scripts.dll method index 19563,0x17a8285,mov,"mov rdx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17a8260,Scripts.dll method index 19563,0x17a8299,movss,"movss xmm2, dword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8312,mov,"mov qword ptr [rax + 0x20], rdi",0,rax,,0x20,2
+0x17a82e0,FoliageVoxel voxel data builder,0x17a84b5,cmp,"cmp qword ptr [rbx + 0x38], rdi",0,rbx,,0x38,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a84c3,mov,"mov rax, qword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a84f0,lea,"lea rbp, [rax + 0x20]",1,rax,,0x20,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8508,cmp,"cmp qword ptr [rsi + 0x60], 0",0,rsi,,0x60,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8543,lea,"lea rcx, [rsi + 0x60]",1,rsi,,0x60,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8557,mov,"mov qword ptr [rsi + 0x60], rbx",0,rsi,,0x60,2
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8575,mov,"mov rcx, qword ptr [rsi + 0x60]",1,rsi,,0x60,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a85c2,mov,"mov rax, qword ptr [r10 + 0x20]",1,r10,,0x20,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a85e1,mov,"mov r8, qword ptr [r8 + 0x70]",1,r8,,0x70,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8612,movsd,"movsd qword ptr [rdx + rcx*4 + 0x20], xmm0",0,rdx,rcx,0x20,2
+0x17a82e0,FoliageVoxel voxel data builder,0x17a8618,movss,"movss dword ptr [rdx + rcx*4 + 0x28], xmm6",0,rdx,rcx,0x28,2
+0x17a82e0,FoliageVoxel voxel data builder,0x17a86d2,mov,"mov rbx, qword ptr [r11 + 0x20]",1,r11,,0x20,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a86d6,mov,"mov rbp, qword ptr [r11 + 0x28]",1,r11,,0x28,1
+0x17a82e0,FoliageVoxel voxel data builder,0x17a86da,mov,"mov rsi, qword ptr [r11 + 0x30]",1,r11,,0x30,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a888a,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8913,mov,"mov rax, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8958,movss,"movss xmm0, dword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8b1c,mov,"mov rbx, qword ptr [r11 + 0x30]",1,r11,,0x30,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8b20,mov,"mov rsi, qword ptr [r11 + 0x38]",1,r11,,0x38,1
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a8b24,mov,"mov rdi, qword ptr [r11 + 0x40]",1,r11,,0x40,1
+0x17a8b90,Scripts.dll method index 19566,0x17a8b94,movss,"movss xmm0, dword ptr [rcx + 0x48]",1,rcx,,0x48,1
+0x17a8bb0,Scripts.dll method index 19567,0x17a8bb4,cmp,"cmp dword ptr [rcx + 0x30], 1",0,rcx,,0x30,1
+0x17a8bb0,Scripts.dll method index 19567,0x17a8bba,movss,"movss xmm0, dword ptr [rcx + 0x48]",1,rcx,,0x48,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8c54,cmp,"cmp dword ptr [rbx + 0x30], 1",0,rbx,,0x30,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8ca5,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8cb5,cmp,"cmp dword ptr [rbx + 0x30], 1",0,rbx,,0x30,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8ccb,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8cf1,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8d18,mov,"mov rax, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8c10,FoliageVoxel grow dispatcher,0x17a8d21,mov,"mov dword ptr [rax + 0x30], 0",0,rax,,0x30,2
+0x17a8d70,FoliageVoxel grow fallback,0x17a8db2,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8d70,FoliageVoxel grow fallback,0x17a8dc2,cmp,"cmp dword ptr [rbx + 0x30], 1",0,rbx,,0x30,1
+0x17a8d70,FoliageVoxel grow fallback,0x17a8dd8,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8d70,FoliageVoxel grow fallback,0x17a8dfa,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8d70,FoliageVoxel grow fallback,0x17a8e21,mov,"mov rax, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a8d70,FoliageVoxel grow fallback,0x17a8e2a,mov,"mov dword ptr [rax + 0x30], 0",0,rax,,0x30,2
+0x17a8e70,FoliageVoxel growth preparation,0x17a8ec3,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17a8e70,FoliageVoxel growth preparation,0x17a8ee5,mov,"mov rbp, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a9072,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a907f,mov,"mov edx, dword ptr [rbx + 0x58]",1,rbx,,0x58,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a908e,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a9093,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a9097,mov,"mov esi, dword ptr [rbx + 0x58]",1,rbx,,0x58,1
+0x17a9050,FoliageVoxel zero-count preparation,0x17a90bc,mov,"mov r8, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9150,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9188,mov,"mov r8, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9190,mov,"mov r8, qword ptr [r8 + 0x40]",1,r8,,0x40,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a91a2,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a91a6,cmp,"cmp dword ptr [rbx + 0x30], ebp",0,rbx,,0x30,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a91ba,movss,"movss xmm3, dword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a91e0,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9218,mov,"mov r8, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9220,mov,"mov r8, qword ptr [r8 + 0x40]",1,r8,,0x40,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a922d,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9270,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a92a8,mov,"mov r8, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a92b0,mov,"mov r8, qword ptr [r8 + 0x40]",1,r8,,0x40,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a92bd,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a92c1,cmp,"cmp dword ptr [rbx + 0x30], ebp",0,rbx,,0x30,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a92c6,movss,"movss xmm0, dword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9307,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a930b,cmp,"cmp dword ptr [rbx + 0x30], ebp",0,rbx,,0x30,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a9310,movss,"movss xmm0, dword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17a9120,FoliageVoxel GrowDensity,0x17a934d,movss,"movss dword ptr [rdi + 0x30], xmm0",0,rdi,,0x30,2
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a93cb,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a9403,mov,"mov r8, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a940b,mov,"mov r8, qword ptr [r8 + 0x40]",1,r8,,0x40,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a941d,mov,"mov rcx, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a9421,cmp,"cmp dword ptr [rbx + 0x30], ebp",0,rbx,,0x30,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a9435,movss,"movss xmm3, dword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a945b,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a9493,mov,"mov r8, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a949b,mov,"mov r8, qword ptr [r8 + 0x40]",1,r8,,0x40,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a94a8,mov,"mov rdi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a94eb,movss,"movss xmm0, dword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a94f0,mov,"mov rsi, qword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17a93a0,FoliageVoxel GrowDensity alternate,0x17a951f,movss,"movss dword ptr [rsi + 0x30], xmm0",0,rsi,,0x30,2
+0x17a97a0,Scripts.dll method index 19576,0x17a97bb,mov,"mov dword ptr [rcx + 0x48], 0x41200000",0,rcx,,0x48,2
+0x17a97a0,Scripts.dll method index 19576,0x17a97eb,mov,"mov dword ptr [rbx + 0x58], eax",0,rbx,,0x58,2
+0x17a9810,Scripts.dll method index 19578,0x17a9816,mov,"mov rax, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a9810,Scripts.dll method index 19578,0x17a983c,lea,"lea rcx, [rbx + 0x20]",1,rbx,,0x20,1
+0x17a9810,Scripts.dll method index 19578,0x17a9850,mov,"mov qword ptr [rbx + 0x20], rax",0,rbx,,0x20,2
+0x17a9810,Scripts.dll method index 19578,0x17a986e,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17a9880,Scripts.dll method index 19580,0x17a9886,mov,"mov rax, qword ptr [rcx + 0x28]",1,rcx,,0x28,1
+0x17a9880,Scripts.dll method index 19580,0x17a98ac,lea,"lea rcx, [rbx + 0x28]",1,rbx,,0x28,1
+0x17a9880,Scripts.dll method index 19580,0x17a98c0,mov,"mov qword ptr [rbx + 0x28], rax",0,rbx,,0x28,2
+0x17a9880,Scripts.dll method index 19580,0x17a98de,mov,"mov rax, qword ptr [rbx + 0x28]",1,rbx,,0x28,1
+0x17a98f0,Scripts.dll method index 19581,0x17a98ff,mov,"mov qword ptr [rax + 0x20], r12",0,rax,,0x20,2
+0x17a98f0,Scripts.dll method index 19581,0x17a9b37,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9c88,lea,"lea rcx, [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9c9f,mov,"mov qword ptr [rbx + 0x30], rsi",0,rbx,,0x30,2
+0x17a98f0,Scripts.dll method index 19581,0x17a9cc5,mov,"mov r14, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9d0b,mov,"mov r14, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9d4e,mov,"mov rax, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9d6f,mov,"mov r14, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9da1,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9dcf,mov,"mov r8, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9dd3,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9e1e,mov,"mov r8, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9e22,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9e5f,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9ea0,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9ee3,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9f17,mov,"mov r14, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9f49,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9f74,mov,"mov rcx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17a9f78,mov,"mov rdx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa040,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa044,movups,"movups xmm0, xmmword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa048,movups,"movups xmmword ptr [rbx + 0x38], xmm0",0,rbx,,0x38,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa04c,mov,"mov r14, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa050,mov,"mov byte ptr [rbx + 0x48], dil",0,rbx,,0x48,2
+0x17a98f0,Scripts.dll method index 19581,0x17aa085,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa095,movups,"movups xmm0, xmmword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa0dc,mov,"mov rsi, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa20e,mov,"mov rbx, qword ptr [r11 + 0x20]",1,r11,,0x20,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa212,mov,"mov rsi, qword ptr [r11 + 0x28]",1,r11,,0x28,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa216,mov,"mov rdi, qword ptr [r11 + 0x30]",1,r11,,0x30,1
+0x17a98f0,Scripts.dll method index 19581,0x17aa21a,mov,"mov r12, qword ptr [r11 + 0x38]",1,r11,,0x38,1
+0x17aa360,Scripts.dll method index 19582,0x17aa3a8,cmp,"cmp qword ptr [rbx + 0x30], 0",0,rbx,,0x30,1
+0x17aa360,Scripts.dll method index 19582,0x17aa3f4,lea,"lea rcx, [rbx + 0x30]",1,rbx,,0x30,1
+0x17aa360,Scripts.dll method index 19582,0x17aa40b,mov,"mov qword ptr [rbx + 0x30], rdi",0,rbx,,0x30,2
+0x17aa360,Scripts.dll method index 19582,0x17aa431,mov,"mov rbp, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17aa360,Scripts.dll method index 19582,0x17aa477,mov,"mov rbp, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17aa360,Scripts.dll method index 19582,0x17aa4a6,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17aa360,Scripts.dll method index 19582,0x17aa525,mov,"mov rbx, qword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17aa360,Scripts.dll method index 19582,0x17aa5c1,mov,"mov rsi, qword ptr [r11 + 0x20]",1,r11,,0x20,1
+0x17aa640,Scripts.dll method index 19583,0x17aa659,cmp,"cmp byte ptr [rbx + 0x48], al",0,rbx,,0x48,1
+0x17aa640,Scripts.dll method index 19583,0x17aa666,movss,"movss xmm3, dword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17aa640,Scripts.dll method index 19583,0x17aa670,movss,"movss xmm1, dword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa701,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa742,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa784,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa7c6,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa808,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa84a,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa88c,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa8d6,mov,"mov rdx, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa8e4,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17aa6c0,Scripts.dll method index 19585,0x17aa8e8,movups,"movups xmmword ptr [rcx + 0x20], xmm0",0,rcx,,0x20,1
+0x17aa9b0,Scripts.dll method index 19586,0x17aa9f7,mov,"mov rax, qword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aa9b0,Scripts.dll method index 19586,0x17aaa04,movsd,"movsd xmm0, qword ptr [rax + 0x48]",1,rax,,0x48,1
+0x17aa9b0,Scripts.dll method index 19586,0x17aaa09,mov,"mov eax, dword ptr [rax + 0x50]",1,rax,,0x50,1
+0x17aab90,Scripts.dll method index 19588,0x17aab96,mov,"mov rax, qword ptr [rcx + 0x70]",1,rcx,,0x70,1
+0x17aab90,Scripts.dll method index 19588,0x17aabbc,lea,"lea rcx, [rbx + 0x70]",1,rbx,,0x70,1
+0x17aab90,Scripts.dll method index 19588,0x17aabd0,mov,"mov qword ptr [rbx + 0x70], rax",0,rbx,,0x70,2
+0x17aab90,Scripts.dll method index 19588,0x17aabee,mov,"mov rax, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17aac79,cmp,"cmp qword ptr [rbx + 0x20], 0",0,rbx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aac84,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aadfc,cmp,"cmp byte ptr [rbx + 0x38], 0",0,rbx,,0x38,1
+0x17aac00,Scripts.dll method index 19589,0x17aae09,divss,"divss xmm12, dword ptr [rbx + 0x78]",1,rbx,,0x78,1
+0x17aac00,Scripts.dll method index 19589,0x17aae19,divss,"divss xmm0, dword ptr [rbx + 0x78]",1,rbx,,0x78,1
+0x17aac00,Scripts.dll method index 19589,0x17aae40,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aae5f,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aae8d,mov,"mov rsi, qword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17aac00,Scripts.dll method index 19589,0x17aae91,movsd,"movsd xmm0, qword ptr [r12 + rax + 0x30]",1,r12,rax,0x30,1
+0x17aac00,Scripts.dll method index 19589,0x17aae98,mov,"mov r15d, dword ptr [r12 + rax + 0x38]",1,r12,rax,0x38,1
+0x17aac00,Scripts.dll method index 19589,0x17aaea2,movups,"movups xmm11, xmmword ptr [r12 + rax + 0x20]",1,r12,rax,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aaee2,mulss,"mulss xmm0, dword ptr [rbx + 0x50]",1,rbx,,0x50,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf12,divss,"divss xmm0, dword ptr [rbx + 0x78]",1,rbx,,0x78,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf6d,divss,"divss xmm0, dword ptr [rbx + 0x78]",1,rbx,,0x78,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf72,mov,"mov r15d, dword ptr [rbx + 0x30]",1,rbx,,0x30,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf76,mov,"mov rcx, qword ptr [rax + 0x20]",1,rax,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf7a,mov,"mov esi, dword ptr [rcx + 0x20]",1,rcx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17aaf83,movsd,"movsd xmm10, qword ptr [rbx + 0x28]",1,rbx,,0x28,1
+0x17aac00,Scripts.dll method index 19589,0x17ab043,mov,"mov rsi, qword ptr [rbx + 0x40]",1,rbx,,0x40,1
+0x17aac00,Scripts.dll method index 19589,0x17ab047,movss,"movss xmm6, dword ptr [rbx + 0x58]",1,rbx,,0x58,1
+0x17aac00,Scripts.dll method index 19589,0x17ab24c,mov,"mov rax, qword ptr [r8 + 0x20]",1,r8,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17ab26b,mov,"mov r8, qword ptr [r8 + 0x70]",1,r8,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab28c,movsd,"movsd qword ptr [rdx + rcx*4 + 0x20], xmm0",0,rdx,rcx,0x20,2
+0x17aac00,Scripts.dll method index 19589,0x17ab292,movss,"movss dword ptr [rdx + rcx*4 + 0x28], xmm2",0,rdx,rcx,0x28,2
+0x17aac00,Scripts.dll method index 19589,0x17ab298,mov,"mov rax, qword ptr [rbx + 0x20]",1,rbx,,0x20,1
+0x17aac00,Scripts.dll method index 19589,0x17ab2eb,mov,"mov rax, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab321,lea,"lea rcx, [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab332,mov,"mov qword ptr [rbx + 0x70], rax",0,rbx,,0x70,2
+0x17aac00,Scripts.dll method index 19589,0x17ab350,mov,"mov rsi, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab3a1,cmp,"cmp qword ptr [rbx + 0x68], 0",0,rbx,,0x68,1
+0x17aac00,Scripts.dll method index 19589,0x17ab3e8,lea,"lea rcx, [rbx + 0x68]",1,rbx,,0x68,1
+0x17aac00,Scripts.dll method index 19589,0x17ab3ff,mov,"mov qword ptr [rbx + 0x68], rdi",0,rbx,,0x68,2
+0x17aac00,Scripts.dll method index 19589,0x17ab41b,mov,"mov rax, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab441,lea,"lea rcx, [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab452,mov,"mov qword ptr [rbx + 0x70], rax",0,rbx,,0x70,2
+0x17aac00,Scripts.dll method index 19589,0x17ab470,mov,"mov rdi, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab474,mov,"mov rsi, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17aac00,Scripts.dll method index 19589,0x17ab4b1,mov,"mov rsi, qword ptr [rbx + 0x60]",1,rbx,,0x60,1
+0x17aac00,Scripts.dll method index 19589,0x17ab4b5,mov,"mov rdi, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17aac00,Scripts.dll method index 19589,0x17ab511,mov,"mov rax, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab537,lea,"lea rcx, [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab545,mov,"mov qword ptr [rbx + 0x70], rax",0,rbx,,0x70,2
+0x17aac00,Scripts.dll method index 19589,0x17ab563,mov,"mov rdi, qword ptr [rbx + 0x70]",1,rbx,,0x70,1
+0x17aac00,Scripts.dll method index 19589,0x17ab567,mov,"mov rbx, qword ptr [rbx + 0x68]",1,rbx,,0x68,1
+0x17aac00,Scripts.dll method index 19589,0x17ab5d1,mov,"mov rbx, qword ptr [r11 + 0x30]",1,r11,,0x30,1
+0x17aac00,Scripts.dll method index 19589,0x17ab5d5,mov,"mov rsi, qword ptr [r11 + 0x38]",1,r11,,0x38,1
+0x17aac00,Scripts.dll method index 19589,0x17ab5d9,mov,"mov rdi, qword ptr [r11 + 0x40]",1,r11,,0x40,1
+0x17ab790,Scripts.dll method index 19590,0x17ab88a,mov,"mov rax, qword ptr [rsi + 0x20]",1,rsi,,0x20,1
+0x17ab790,Scripts.dll method index 19590,0x17ab8b0,mov,"mov rax, qword ptr [rsi + 0x20]",1,rsi,,0x20,1
+0x17ab790,Scripts.dll method index 19590,0x17ab8de,movsd,"movsd xmm1, qword ptr [rdi + rax + 0x30]",1,rdi,rax,0x30,1
+0x17ab790,Scripts.dll method index 19590,0x17ab8e9,movups,"movups xmm0, xmmword ptr [rdi + rax + 0x20]",1,rdi,rax,0x20,1
+0x17ab790,Scripts.dll method index 19590,0x17ab92d,mov,"mov rax, qword ptr [r8 + 0x20]",1,r8,,0x20,1
+0x17ab790,Scripts.dll method index 19590,0x17ab93a,mov,"mov r8, qword ptr [r8 + 0x70]",1,r8,,0x70,1
+0x17ab790,Scripts.dll method index 19590,0x17ab960,movsd,"movsd qword ptr [rdx + rcx*4 + 0x20], xmm0",0,rdx,rcx,0x20,2
+0x17ab790,Scripts.dll method index 19590,0x17ab966,mov,"mov dword ptr [rdx + rcx*4 + 0x28], eax",0,rdx,rcx,0x28,2
+0x17ab790,Scripts.dll method index 19590,0x17ab97d,mov,"mov rax, qword ptr [rsi + 0x70]",1,rsi,,0x70,1
+0x17ab790,Scripts.dll method index 19590,0x17ab9a3,lea,"lea rcx, [rsi + 0x70]",1,rsi,,0x70,1
+0x17ab790,Scripts.dll method index 19590,0x17ab9b7,mov,"mov qword ptr [rsi + 0x70], rax",0,rsi,,0x70,2
+0x17ab790,Scripts.dll method index 19590,0x17ab9d5,mov,"mov rdi, qword ptr [rsi + 0x70]",1,rsi,,0x70,1
+0x17abd50,Scripts.dll method index 19591,0x17abd8c,mov,"mov rcx, qword ptr [rdi + 0x20]",1,rdi,,0x20,1
+0x17abd50,Scripts.dll method index 19591,0x17abdc6,lea,"lea rcx, [rdi + 0x20]",1,rdi,,0x20,1
+0x17abd50,Scripts.dll method index 19591,0x17abdda,mov,"mov qword ptr [rdi + 0x20], rbx",0,rdi,,0x20,2
+0x17abd50,Scripts.dll method index 19591,0x17abf41,mov,"mov rcx, qword ptr [rdi + 0x20]",1,rdi,,0x20,1
+0x17abd50,Scripts.dll method index 19591,0x17abf6f,mov,"mov rax, qword ptr [r9 + 0x20]",1,r9,,0x20,1
+0x17abd50,Scripts.dll method index 19591,0x17abfa6,mov,"mov r8, qword ptr [r8 + 0x70]",1,r8,,0x70,1
+0x17abd50,Scripts.dll method index 19591,0x17ac002,movups,"movups xmmword ptr [rcx + rdx + 0x20], xmm0",0,rcx,rdx,0x20,1
+0x17abd50,Scripts.dll method index 19591,0x17ac007,movsd,"movsd qword ptr [rcx + rdx + 0x30], xmm1",0,rcx,rdx,0x30,2
+0x17abd50,Scripts.dll method index 19591,0x17ac00d,movss,"movss dword ptr [rcx + rdx + 0x38], xmm7",0,rcx,rdx,0x38,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac627,lea,"lea rcx, [rdi + 0x20]",1,rdi,,0x20,1
+0x17ac5f0,Scripts.dll method index 19598,0x17ac635,mov,"mov qword ptr [rdi + 0x20], rbx",0,rdi,,0x20,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac673,mov,"mov byte ptr [rdi + 0x38], bl",0,rdi,,0x38,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac68e,lea,"lea rcx, [rdi + 0x40]",1,rdi,,0x40,1
+0x17ac5f0,Scripts.dll method index 19598,0x17ac69f,mov,"mov qword ptr [rdi + 0x40], rax",0,rdi,,0x40,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac6de,lea,"lea rcx, [rdi + 0x48]",1,rdi,,0x48,1
+0x17ac5f0,Scripts.dll method index 19598,0x17ac6ef,mov,"mov qword ptr [rdi + 0x48], rax",0,rdi,,0x48,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac710,mov,"mov dword ptr [rdi + 0x50], 0x3f800000",0,rdi,,0x50,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac724,mov,"mov dword ptr [rdi + 0x58], 0x3f800000",0,rdi,,0x58,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac74a,lea,"lea rcx, [rdi + 0x60]",1,rdi,,0x60,1
+0x17ac5f0,Scripts.dll method index 19598,0x17ac758,mov,"mov qword ptr [rdi + 0x60], rax",0,rdi,,0x60,2
+0x17ac5f0,Scripts.dll method index 19598,0x17ac780,mov,"mov dword ptr [rdi + 0x78], 0x3f800000",0,rdi,,0x78,2
+0x17ac7a0,Scripts.dll method index 19599,0x17ac7c6,mov,"mov dword ptr [rbx + 0x30], 0",0,rbx,,0x30,2
+0x17ac7a0,Scripts.dll method index 19599,0x17ac7e6,lea,"lea rcx, [rbx + 0x48]",1,rbx,,0x48,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac7f9,mov,"mov qword ptr [rbx + 0x48], rax",0,rbx,,0x48,2
+0x17ac7a0,Scripts.dll method index 19599,0x17ac821,mov,"mov rcx, qword ptr [rbx + 0x38]",1,rbx,,0x38,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac825,mov,"mov rdi, qword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac83e,lea,"lea rcx, [rdi + 0x48]",1,rdi,,0x48,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac84c,mov,"mov qword ptr [rdi + 0x48], rax",0,rdi,,0x48,2
+0x17ac7a0,Scripts.dll method index 19599,0x17ac874,mov,"mov rcx, qword ptr [rbx + 0x48]",1,rbx,,0x48,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac890,lea,"lea rdx, [rbx + 0x40]",1,rbx,,0x40,1
+0x17ac7a0,Scripts.dll method index 19599,0x17ac89c,mov,"mov rcx, qword ptr [rbx + 0x40]",1,rbx,,0x40,1

@@ -1,0 +1,16 @@
+GA83 FOLIAGE CONFIG METHOD WINDOW TRACE
+The scan is entirely static and offline; it has no PID option and uses no process-memory API.
+It scans only the focus-function owners and validated direct callers for RIP-relative references to the known FoliageVoxel, GrowDensity, DensityMap, GenerateLeafAABBCompress and SegmentGrass static cells. It deliberately does not disassemble every .pdata function.
+It also resolves register-indirect calls when a code pointer is loaded from a RIP-relative cell, then maps resolved targets to CodeGenModule methods where possible.
+It maps FoliageVoxel GrowDensity, its count helper and GrassParticlesPerVoxel against all validated IL2CPP CodeGenModule method-pointer arrays.
+It also maps the DensityChunkTask/grid producer and downstream vegetation draw/cull functions for cross-pipeline comparison.
+Direct E8 candidates are found with a byte-search fast path, then individually validated by Capstone decoding and .pdata function boundaries. Static function-pointer references are listed separately.
+Type-5 static cells are reported as encoded tokens only. This scan does not claim to decrypt the protected global-metadata.dat string-literal table.
+Selected-function static-cell references identify property/metadata users in the traced call neighborhood, not a complete module-wide census or necessarily live values.
+GA82 adds only the direct call targets and out-of-function branch continuations of the nine GA81 wrapper methods, resolves their .pdata owners, disassembles those owners, and records their outgoing calls and RIP-relative references.
+Helper tracing remains bounded to one level from the nine wrappers. GA83 additionally scans only Scripts.dll method-table indices 19510 through 19599, maps pointer aliases to .pdata owners, and records only those functions. No complete .pdata or complete module disassembly sweep is performed.
+The method window covers the known FoliageVoxel methods around tokens 0x6004c47 through 0x6004c77. It reports reads/writes to common object field offsets including +0x40 and +0x50 for source-value tracing.
+The nine target bodies are added as a bounded set to the existing focus/caller scan; no full .pdata disassembly sweep is performed.
+The target labels remain neutral call-site descriptions, not assumed Unity API method names. Protected metadata names are not guessed or decrypted.
+RIP-relative cells inside FoliageVoxel particle configuration are reported as raw image qwords and Type-5 token candidates; no encrypted metadata is guessed or decrypted.
+No setting is recommended for modification until the per-voxel grass count is linked through generated buffers to visible grass draw instances.

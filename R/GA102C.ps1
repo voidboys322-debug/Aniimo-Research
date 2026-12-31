@@ -39,7 +39,7 @@ $sourceCommit=(& $git -C $rd rev-parse HEAD).Trim()
 $scan=Join-Path $rd 'R\GA102.py';$ga=Join-Path $rd 'R\GA90.py'
 $scanBlob=(& $git -C $rd rev-parse 'HEAD:R/GA102.py').Trim()
 $gaBlob=(& $git -C $rd rev-parse 'HEAD:R/GA90.py').Trim()
-if($scanBlob -ne '868db4c9521acc44e3fb4263173819e5326506cc'){throw ('GA102_SOURCE_BLOB_MISMATCH='+$scanBlob)}
+if($scanBlob -ne '762edcd971551c3fbf893d4742d061f18f490f3f'){throw ('GA102_SOURCE_BLOB_MISMATCH='+$scanBlob)}
 if($gaBlob -ne '4c97975e9664afb129395a85292a43b632875c9d'){throw ('GA90_SOURCE_BLOB_MISMATCH='+$gaBlob)}
 foreach($q in @($scan,$ga)){if(!(Test-Path -LiteralPath $q -PathType Leaf)){throw ('SOURCE_FILE_MISSING='+$q)}}
 if((& $git -C $rd hash-object $scan).Trim() -ne $scanBlob){throw 'GA102_DISK_BLOB_MISMATCH'}

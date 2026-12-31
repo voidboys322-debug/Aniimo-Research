@@ -1,0 +1,8 @@
+GA89 STATIC ANALYSIS NOTES
+Local disassembly includes every Scripts method owner in indices 19380-19749, including functions immediately before and after the GA87 generation methods.
+All methods that write offset +0x34 are disassembled separately; candidate rows require +0x34 writes and co-access to +0x38 plus +0x30 or +0x3c on the same register base within a function.
+Same-register clustering remains a heuristic. Object identity must be proven by dataflow, constructor flow, or confirmed callers; register reuse and multiple objects in one function remain possible.
+The target generation dispatcher remains 0x17A80B0 -> 0x17A8750, with receiver +0x34 passed as integer and +0x38 as float.
+Direct E8 xrefs are incomplete for virtual/interface dispatch and must not be interpreted as complete caller graphs.
+RIP references are raw; no Type-5 strings or old-build token names are inferred.
+No process memory is accessed. No game or UAB files are modified.

@@ -1,0 +1,5 @@
+GA104 re-runs the receiver-field writer scan across every unique Scripts method owner using corrected MOV-family operand direction; it does not reuse GA102 candidate ranking.
+A generator receiver candidate requires a typed ARG1 write signature at +0x30 DWORD32, +0x34 DWORD32 and +0x38 FLOAT32. Extra fields +0x3C/+0x40/+0x50/+0x60/+0x64/+0x68 help rank candidates but are not mandatory.
+The generator family is selected from native method indices 19530-19590, including known dispatcher, callback, sampler and initializer owners. Neighbors are context, not assumed type members.
+Virtual slot memory accesses are reported separately. They identify possible vtable dispatch patterns but do not prove the target method without object/type lineage.
+No process memory is accessed or modified. Original GameAssembly.dll, metadata and UAB bundles remain read-only.

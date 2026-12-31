@@ -1,0 +1,7 @@
+GA98 NOTES
+This phase reuses GA90's complete global field-write and field-cluster reports. It does not repeat the global call-xref scan, global field scan, or paired-pointer scan.
+The focused candidates are writes to +0x34 and +0x38 among script method indices 19480..19640, plus explicitly relevant generation methods.
+A matching offset alone does not establish matching receiver type. Use instruction context, object-base register provenance, method tokens, and pointer-window membership before assigning a field meaning.
+The generation dispatcher reads +0x34 into EDX and +0x38 into XMM2 for the spatial sampler when mode != 1. It uses the builder path when mode == 1.
+The sampler's +0x34 value is treated as a target sample budget; +0x38 is a spatial scale/spacing input. These are not yet proven to equal final visible blade count.
+No process memory is accessed. No game or UAB file is modified. All inputs are static and hash-checked.

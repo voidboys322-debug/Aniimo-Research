@@ -1,0 +1,187 @@
+﻿site_rva,role_candidate,instruction
+0x17a8774,spatial_sample_flow,"movaps xmmword ptr [rax - 0x38], xmm6"
+0x17a8778,spatial_sample_flow,"xorps xmm0, xmm0"
+0x17a877b,spatial_sample_flow,"movaps xmmword ptr [rax - 0x48], xmm7"
+0x17a877f,input_budget_or_spacing,"mov r12d, edx"
+0x17a8782,spatial_sample_flow,"movaps xmmword ptr [rax - 0x58], xmm8"
+0x17a8787,spatial_sample_flow,"mov rdi, rcx"
+0x17a878a,spatial_sample_flow,"movaps xmmword ptr [rax - 0x68], xmm9"
+0x17a878f,spatial_sample_flow,"xor edx, edx"
+0x17a8791,spatial_sample_flow,"movaps xmmword ptr [rax - 0x78], xmm10"
+0x17a8796,spatial_sample_flow,"mov ecx, 0x1126"
+0x17a879b,spatial_sample_flow,"movaps xmmword ptr [rax - 0x88], xmm11"
+0x17a87a3,input_budget_or_spacing,"movaps xmm10, xmm2"
+0x17a87a7,spatial_sample_flow,"movaps xmmword ptr [rax - 0x98], xmm12"
+0x17a87af,spatial_sample_flow,"movaps xmmword ptr [rax - 0xa8], xmm13"
+0x17a87b7,spatial_sample_flow,"movaps xmmword ptr [rax - 0xb8], xmm14"
+0x17a87bf,spatial_sample_flow,"movaps xmmword ptr [rax - 0xc8], xmm15"
+0x17a87c7,spatial_sample_flow,"xor eax, eax"
+0x17a87c9,spatial_sample_flow,"mov dword ptr [rbp - 0x40], eax"
+0x17a87cc,spatial_sample_flow,"movups xmmword ptr [rbp - 0x70], xmm0"
+0x17a87d0,spatial_sample_flow,"movups xmmword ptr [rbp - 0x60], xmm0"
+0x17a87d4,spatial_sample_flow,"movups xmmword ptr [rbp - 0x50], xmm0"
+0x17a87d8,spatial_sample_flow,call 0x1810dbba0
+0x17a87dd,spatial_sample_flow,"xor edx, edx"
+0x17a87df,spatial_sample_flow,"test al, al"
+0x17a87e1,spatial_sample_flow,jne 0x1817a8ae7
+0x17a87e7,spatial_sample_flow,"mov rcx, rdi"
+0x17a87ea,spatial_sample_flow,call 0x1817a7da0
+0x17a87ef,spatial_sample_flow,"test rax, rax"
+0x17a87f2,spatial_sample_flow,je 0x1817a8b84
+0x17a87f8,spatial_sample_flow,inc dword ptr [rax + 0x1c]
+0x17a87fb,spatial_sample_flow,"xor r13d, r13d"
+0x17a87fe,spatial_sample_flow,"mov dword ptr [rax + 0x18], r13d"
+0x17a8802,input_budget_or_spacing,"movd xmm1, r12d"
+0x17a8807,spatial_sample_flow,"xorps xmm0, xmm0"
+0x17a880a,input_budget_or_spacing,"cvtdq2ps xmm1, xmm1"
+0x17a880d,spatial_sample_flow,"ucomiss xmm0, xmm1"
+0x17a8810,spatial_sample_flow,ja 0x1817a881b
+0x17a8812,spatial_sample_flow,"xorps xmm0, xmm0"
+0x17a8815,input_budget_or_spacing,"sqrtss xmm0, xmm1"
+0x17a8819,spatial_sample_flow,jmp 0x1817a8823
+0x17a881b,spatial_sample_flow,"movaps xmm0, xmm1"
+0x17a881e,spatial_sample_flow,call 0x1805dffc0
+0x17a8823,spatial_sample_flow,call 0x1805db890
+0x17a8828,spatial_sample_flow,"movaps xmm12, xmm0"
+0x17a882c,spatial_sample_flow,"mov dword ptr [rsp + 0x40], r13d"
+0x17a8831,spatial_sample_flow,"xorps xmm15, xmm15"
+0x17a8835,spatial_sample_flow,"movaps xmm13, xmm10"
+0x17a8839,spatial_sample_flow,"comiss xmm12, xmm15"
+0x17a883d,spatial_sample_flow,"mov r14d, 1"
+0x17a8843,spatial_sample_flow,"divss xmm13, xmm12"
+0x17a8848,spatial_sample_flow,jbe 0x1817a8a81
+0x17a884e,spatial_sample_flow,"mulss xmm10, dword ptr [rip + 0x4ed71f1]"
+0x17a8857,spatial_sample_flow,"xorps xmm11, xmm11"
+0x17a885b,spatial_sample_flow,"movss xmm14, dword ptr [rip + 0x4ed78a0]"
+0x17a8864,spatial_sample_flow,"mov esi, r13d"
+0x17a8867,spatial_sample_flow,"mulss xmm11, xmm13"
+0x17a886c,spatial_sample_flow,"movaps xmm6, xmm15"
+0x17a8870,spatial_sample_flow,"mulss xmm6, xmm13"
+0x17a8875,spatial_sample_flow,"movaps xmm7, xmm11"
+0x17a8879,spatial_sample_flow,"subss xmm7, xmm10"
+0x17a887e,spatial_sample_flow,"subss xmm6, xmm10"
+0x17a8883,spatial_sample_flow,"mov rax, qword ptr [rip + 0x58b63d6]"
+0x17a888a,spatial_sample_flow,"mov rcx, qword ptr [rax + 0x20]"
+0x17a888e,spatial_sample_flow,"movss xmm1, dword ptr [rcx + 4]"
+0x17a8893,spatial_sample_flow,"movss xmm0, dword ptr [rcx]"
+0x17a8897,spatial_sample_flow,"unpcklps xmm0, xmm1"
+0x17a889a,spatial_sample_flow,"movaps xmm1, xmm7"
+0x17a889d,spatial_sample_flow,"unpcklps xmm1, xmm6"
+0x17a88a0,spatial_sample_flow,"movq rdx, xmm0"
+0x17a88a5,spatial_sample_flow,"movq rcx, xmm1"
+0x17a88aa,spatial_sample_flow,call 0x1806c2bf0
+0x17a88af,spatial_sample_flow,"comiss xmm0, xmm10"
+0x17a88b3,spatial_sample_flow,jae 0x1817a8a38
+0x17a88b9,spatial_sample_flow,"xor edx, edx"
+0x17a88bb,spatial_sample_flow,"mov rcx, rdi"
+0x17a88be,spatial_sample_flow,call 0x18068fd30
+0x17a88c3,spatial_sample_flow,"mov rbx, rax"
+0x17a88c6,spatial_sample_flow,"test rax, rax"
+0x17a88c9,spatial_sample_flow,je 0x1817a8b84
+0x17a88cf,spatial_sample_flow,"xor eax, eax"
+0x17a88d1,spatial_sample_flow,"mov qword ptr [rsp + 0x48], rax"
+0x17a88d6,spatial_sample_flow,"mov dword ptr [rsp + 0x50], eax"
+0x17a88da,spatial_sample_flow,"mov rax, qword ptr [rip + 0x5c2e607]"
+0x17a88e1,spatial_sample_flow,"test rax, rax"
+0x17a88e4,spatial_sample_flow,jne 0x1817a8902
+0x17a88e6,spatial_sample_flow,"lea rcx, [rip + 0x420d4f3]"
+0x17a88ed,spatial_sample_flow,call 0x180586a40
+0x17a88f2,spatial_sample_flow,"test rax, rax"
+0x17a88f5,spatial_sample_flow,je 0x1817a8b6d
+0x17a88fb,spatial_sample_flow,"mov qword ptr [rip + 0x5c2e5e6], rax"
+0x17a8902,spatial_sample_flow,"lea rdx, [rsp + 0x48]"
+0x17a8907,spatial_sample_flow,"mov rcx, rbx"
+0x17a890a,spatial_sample_flow,call rax
+0x17a890c,spatial_sample_flow,"mov rcx, qword ptr [rip + 0x58b26dd]"
+0x17a8913,spatial_sample_flow,"mov rax, qword ptr [rcx + 0x20]"
+0x17a8917,spatial_sample_flow,"movsd xmm0, qword ptr [rax + 0x18]"
+0x17a891c,spatial_sample_flow,"mulss xmm0, dword ptr [rip + 0x4ed74d8]"
+0x17a8924,spatial_sample_flow,"addss xmm7, dword ptr [rsp + 0x48]"
+0x17a892a,spatial_sample_flow,"movss xmm8, dword ptr [rax + 0x1c]"
+0x17a8930,spatial_sample_flow,"movss xmm9, dword ptr [rsp + 0x50]"
+0x17a8937,spatial_sample_flow,"addss xmm8, xmm8"
+0x17a893c,spatial_sample_flow,"addss xmm9, xmm6"
+0x17a8941,spatial_sample_flow,"addss xmm7, xmm0"
+0x17a8945,spatial_sample_flow,"movss xmm0, dword ptr [rsp + 0x4c]"
+0x17a894b,spatial_sample_flow,"addss xmm0, dword ptr [rip + 0x4ed6e8d]"
+0x17a8953,spatial_sample_flow,"addss xmm8, xmm0"
+0x17a8958,spatial_sample_flow,"movss xmm0, dword ptr [rax + 0x20]"
+0x17a895d,spatial_sample_flow,"addss xmm0, xmm0"
+0x17a8961,spatial_sample_flow,"addss xmm9, xmm0"
+0x17a8966,spatial_sample_flow,"movsd xmm6, qword ptr [rax + 0x24]"
+0x17a896b,spatial_sample_flow,"mov r15d, dword ptr [rax + 0x2c]"
+0x17a896f,spatial_sample_flow,"mov eax, dword ptr [rip + 0x586477b]"
+0x17a8975,spatial_sample_flow,"test eax, eax"
+0x17a8977,spatial_sample_flow,jne 0x1817a899d
+0x17a8979,spatial_sample_flow,"mov rbx, qword ptr [rip + 0x5864768]"
+0x17a8980,spatial_sample_flow,"cmp dword ptr [rbx + 0x5c], r13d"
+0x17a8984,spatial_sample_flow,jne 0x1817a8994
+0x17a8986,spatial_sample_flow,"mov rcx, rbx"
+0x17a8989,spatial_sample_flow,call 0x18051dbb0
+0x17a898e,spatial_sample_flow,"cmp dword ptr [rbx + 0x5c], r13d"
+0x17a8992,spatial_sample_flow,je 0x1817a899d
+0x17a8994,spatial_sample_flow,"mov eax, r14d"
+0x17a8997,spatial_sample_flow,"xchg dword ptr [rip + 0x5864753], eax"
+0x17a899d,spatial_sample_flow,"movaps xmm0, xmm7"
+0x17a89a0,spatial_sample_flow,"mov qword ptr [rsp + 0x30], r13"
+0x17a89a5,spatial_sample_flow,"unpcklps xmm0, xmm8"
+0x17a89a9,spatial_sample_flow,"lea r8, [rbp - 0x70]"
+0x17a89ad,spatial_sample_flow,"mov dword ptr [rsp + 0x28], r14d"
+0x17a89b2,spatial_sample_flow,"lea rdx, [rsp + 0x60]"
+0x17a89b7,spatial_sample_flow,"movaps xmm3, xmm14"
+0x17a89bb,spatial_sample_flow,"movsd qword ptr [rsp + 0x70], xmm0"
+0x17a89c1,spatial_sample_flow,"lea rcx, [rsp + 0x70]"
+0x17a89c6,spatial_sample_flow,"movss dword ptr [rsp + 0x78], xmm9"
+0x17a89cd,spatial_sample_flow,"movsd qword ptr [rsp + 0x60], xmm6"
+0x17a89d3,spatial_sample_flow,"mov dword ptr [rsp + 0x68], r15d"
+0x17a89d8,spatial_sample_flow,"mov dword ptr [rsp + 0x20], 0x2019"
+0x17a89e0,spatial_sample_flow,call 0x18170a570
+0x17a89e5,spatial_sample_flow,"test al, al"
+0x17a89e7,spatial_sample_flow,je 0x1817a8a1f
+0x17a89e9,spatial_sample_flow,"xor edx, edx"
+0x17a89eb,spatial_sample_flow,"mov rcx, rdi"
+0x17a89ee,spatial_sample_flow,call 0x1817a7da0
+0x17a89f3,spatial_sample_flow,"test rax, rax"
+0x17a89f6,spatial_sample_flow,je 0x1817a8b84
+0x17a89fc,spatial_sample_flow,"mov ecx, dword ptr [rbp - 0x68]"
+0x17a89ff,spatial_sample_flow,"lea rdx, [rbp - 0x80]"
+0x17a8a03,spatial_sample_flow,"movsd xmm0, qword ptr [rbp - 0x70]"
+0x17a8a08,spatial_sample_flow,"mov r8, qword ptr [rip + 0x5849b39]"
+0x17a8a0f,spatial_sample_flow,"mov dword ptr [rbp - 0x78], ecx"
+0x17a8a12,spatial_sample_flow,"mov rcx, rax"
+0x17a8a15,spatial_sample_flow,"movsd qword ptr [rbp - 0x80], xmm0"
+0x17a8a1a,spatial_sample_flow,call 0x180004430
+0x17a8a1f,spatial_sample_flow,"xor edx, edx"
+0x17a8a21,spatial_sample_flow,"mov rcx, rdi"
+0x17a8a24,spatial_sample_flow,call 0x1817a7da0
+0x17a8a29,spatial_sample_flow,"test rax, rax"
+0x17a8a2c,spatial_sample_flow,je 0x1817a8b84
+0x17a8a32,collection_count_or_loop_control,"cmp dword ptr [rax + 0x18], r12d"
+0x17a8a36,spatial_sample_flow,jge 0x1817a8a4b
+0x17a8a38,spatial_sample_flow,inc esi
+0x17a8a3a,spatial_sample_flow,"movd xmm6, esi"
+0x17a8a3e,spatial_sample_flow,"cvtdq2ps xmm6, xmm6"
+0x17a8a41,spatial_sample_flow,"comiss xmm12, xmm6"
+0x17a8a45,spatial_sample_flow,ja 0x1817a8870
+0x17a8a4b,spatial_sample_flow,"xor edx, edx"
+0x17a8a4d,spatial_sample_flow,"mov rcx, rdi"
+0x17a8a50,spatial_sample_flow,call 0x1817a7da0
+0x17a8a55,spatial_sample_flow,"test rax, rax"
+0x17a8a58,spatial_sample_flow,je 0x1817a8b84
+0x17a8a5e,collection_count_or_loop_control,"cmp dword ptr [rax + 0x18], r12d"
+0x17a8a62,spatial_sample_flow,jge 0x1817a8a81
+0x17a8a64,spatial_sample_flow,"mov eax, dword ptr [rsp + 0x40]"
+0x17a8a68,spatial_sample_flow,inc eax
+0x17a8a6a,spatial_sample_flow,"mov dword ptr [rsp + 0x40], eax"
+0x17a8a6e,spatial_sample_flow,"movd xmm11, eax"
+0x17a8a73,spatial_sample_flow,"cvtdq2ps xmm11, xmm11"
+0x17a8a77,spatial_sample_flow,"comiss xmm12, xmm11"
+0x17a8a7b,spatial_sample_flow,ja 0x1817a8864
+0x17a8a81,spatial_sample_flow,"xor edx, edx"
+0x17a8a83,spatial_sample_flow,"mov rcx, rdi"
+0x17a8a86,spatial_sample_flow,call 0x1817a7da0
+0x17a8a8b,spatial_sample_flow,"test rax, rax"
+0x17a8a8e,spatial_sample_flow,je 0x1817a8b84
+0x17a8a94,collection_count_or_loop_control,"mov eax, dword ptr [rax + 0x18]"
+0x17a8a97,spatial_sample_flow,"lea rdx, [rsp + 0x40]"
+0x17a8a9c,spatial_sample_flow,"mov rcx, qword ptr [rip + 0x58b27a5]"

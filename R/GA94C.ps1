@@ -22,8 +22,7 @@ $env:PYTHONUNBUFFERED='1'
 New-Item -ItemType Directory -Force -Path $work,$out|Out-Null
 & $git clone --depth 1 --single-branch --branch $src $repo $rd
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
-& $git -C $rd sparse-checkout set R/GA90.py R/GA94.py $prior
-if($LASTEXITCODE -ne 0){throw 'SPARSE_CHECKOUT_FAILED'}
+# Clone depth-1 ja traz a arvore completa; sparse-checkout nao e necessario para arquivos individuais.
 $scan=Join-Path $rd 'R\GA94.py'
 $priorPath=Join-Path $rd ($prior -replace '/','\')
 if(!(Test-Path $scan -PathType Leaf) -or !(Test-Path $priorPath -PathType Leaf)){throw 'SOURCE_FILE_MISSING'}
@@ -45,7 +44,7 @@ foreach($n in $names){Copy-Item -LiteralPath (Join-Path $out $n) -Destination (J
 & $git -C $rd config core.longpaths true
 & $git -C $rd config user.name 'voidboys322-debug'
 & $git -C $rd config user.email 'voidboys322@gmail.com'
-& $git -C $rd add --sparse -f -- $folder
+& $git -C $rd add -f -- $folder
 if($LASTEXITCODE -ne 0){throw 'GIT_ADD_FAILED'}
 $staged=@(& $git -C $rd diff --cached --name-only)
 if($staged.Count -ne $names.Count){$staged;throw 'STAGED_COUNT_MISMATCH'}

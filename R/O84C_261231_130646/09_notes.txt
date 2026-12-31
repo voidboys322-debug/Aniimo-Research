@@ -1,0 +1,10 @@
+GA84 STATIC ANALYSIS NOTES
+GameAssembly.dll and global-metadata.dat are opened read-only and checked against fixed SHA256 values before analysis.
+The full .pdata function map is disassembled to find writes to selected object offsets. No game process is opened, queried, or modified.
+Field offsets are structural observations only; names such as integer_sampling_limit and growth_float are hypotheses based on how the known target methods consume those offsets.
+A field writer with the same displacement is not automatically a writer for the FoliageVoxel object. Validate candidates by caller context, Scripts.dll method table neighborhood, and object provenance.
+Direct E8 call sites are byte-searched then validated with Capstone. Virtual/interface calls may not appear in the direct caller table; static function-pointer cells are reported separately.
+Type-5 metadata tokens are not decoded or decrypted. Method tokens are derived from validated IL2CPP method pointer table indices only.
+The target method disassembly and caller context show register setup near direct calls, not complete interprocedural data-flow proof.
+No original game file, metadata file, UAB bundle, texture, asset, or process memory is modified.
+No vegetation parameter or asset is recommended for modification until a field writer is tied to generated particle buffers and visible grass instances.

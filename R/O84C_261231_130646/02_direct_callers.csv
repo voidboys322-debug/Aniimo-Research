@@ -1,0 +1,3 @@
+﻿target_rva,target_label,caller_rva,call_site_rva,caller_size
+0x17a82e0,FoliageVoxel voxel data builder,0x17a80b0,0x17a8121,248
+0x17a8750,FoliageVoxel voxel sampling and generation,0x17a80b0,0x17a8136,248

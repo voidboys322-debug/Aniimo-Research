@@ -1,0 +1,50 @@
+
+CALLER=0x17a80b0 TARGET=0x17a82e0 SITE=0x17a8121
+   017A80EB mov      rax, qword ptr [rdx + 0xd0]
+   017A80F2 mov      rdx, qword ptr [rdx + 0xd8]
+   017A80F9 call     rax
+   017A80FB xor      edx, edx
+   017A80FD mov      ecx, 0x1124
+   017A8102 call     0x1810dbba0
+   017A8107 test     al, al
+   017A8109 jne      0x1817a813d
+   017A810B mov      eax, dword ptr [rbx + 0x30]
+   017A810E test     eax, eax
+   017A8110 je       0x1817a8128
+   017A8112 cmp      eax, 1
+   017A8115 jne      0x1817a8128
+   017A8117 mov      rdx, qword ptr [rbx + 0x40]
+   017A811B xor      r8d, r8d
+   017A811E mov      rcx, rbx
+>> 017A8121 call     0x1817a82e0
+   017A8126 jmp      0x1817a815c
+   017A8128 movss    xmm2, dword ptr [rbx + 0x38]
+   017A812D xor      r9d, r9d
+   017A8130 mov      edx, dword ptr [rbx + 0x34]
+   017A8133 mov      rcx, rbx
+   017A8136 call     0x1817a8750
+
+CALLER=0x17a80b0 TARGET=0x17a8750 SITE=0x17a8136
+   017A8107 test     al, al
+   017A8109 jne      0x1817a813d
+   017A810B mov      eax, dword ptr [rbx + 0x30]
+   017A810E test     eax, eax
+   017A8110 je       0x1817a8128
+   017A8112 cmp      eax, 1
+   017A8115 jne      0x1817a8128
+   017A8117 mov      rdx, qword ptr [rbx + 0x40]
+   017A811B xor      r8d, r8d
+   017A811E mov      rcx, rbx
+   017A8121 call     0x1817a82e0
+   017A8126 jmp      0x1817a815c
+   017A8128 movss    xmm2, dword ptr [rbx + 0x38]
+   017A812D xor      r9d, r9d
+   017A8130 mov      edx, dword ptr [rbx + 0x34]
+   017A8133 mov      rcx, rbx
+>> 017A8136 call     0x1817a8750
+   017A813B jmp      0x1817a815c
+   017A813D xor      edx, edx
+   017A813F mov      ecx, 0x1124
+   017A8144 call     0x1810dbb20
+   017A8149 test     rax, rax
+   017A814C je       0x1817a81a2

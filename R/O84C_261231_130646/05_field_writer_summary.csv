@@ -1,0 +1,7 @@
+﻿field_offset,field_name,write_rows,unique_functions,scripts_mapped_rows,scripts_mapped_functions
+0x30,result_or_mode,21354,14437,2844,2044
+0x34,integer_sampling_limit,2496,2137,489,430
+0x38,sampling_float,12678,10302,2229,1713
+0x48,growth_float,6510,5286,1057,894
+0x5c,sample_distance_accumulator,1348,1086,289,256
+0x64,initializer_constant,1098,943,266,245

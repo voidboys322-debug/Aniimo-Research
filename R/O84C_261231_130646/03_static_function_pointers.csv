@@ -1,0 +1,10 @@
+﻿section,cell_rva,target_rva,target_label
+.data,0x6ed0720,0x17a7a00,FoliageVoxel object defaults initializer
+.data,0x6ed07c0,0x17a80b0,FoliageVoxel generation dispatcher
+.data,0x6ed07d8,0x17a8260,FoliageVoxel generation callback
+.data,0x6ed07e0,0x17a82e0,FoliageVoxel voxel data builder
+.data,0x6ed07e8,0x17a8750,FoliageVoxel voxel sampling and generation
+.data,0x6ed0808,0x17a8c10,FoliageVoxel grow dispatcher
+.data,0x6ed0810,0x17a8d70,FoliageVoxel grow fallback
+.data,0x6ed0828,0x17a9120,FoliageVoxel GrowDensity
+.data,0x6ed0830,0x17a93a0,FoliageVoxel GrowDensity alternate

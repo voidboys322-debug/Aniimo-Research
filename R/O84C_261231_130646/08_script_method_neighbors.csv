@@ -1,0 +1,60 @@
+﻿target_rva,target_label,method_index,method_token,pointer_rva,owner_rva,pointer_offset_in_owner,exact_function_start
+0x17a7a00,FoliageVoxel object defaults initializer,19528,0x6004c49,0x17a6590,0x17a6590,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19529,0x6004c4a,0x17a6620,0x17a6620,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19530,0x6004c4b,0x17a6710,0x17a6710,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19531,0x6004c4c,0x17a6860,0x17a6860,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19532,0x6004c4d,0x17a6df0,0x17a6df0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19533,0x6004c4e,0x17a6f30,0x17a6f30,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19534,0x6004c4f,0x17a6f90,0x17a6f90,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19535,0x6004c50,0x17a7020,0x17a7020,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19536,0x6004c51,0x17a7120,0x17a7120,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19537,0x6004c52,0x17a71b0,0x17a71b0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19538,0x6004c53,0x17a7250,0x17a7250,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19539,0x6004c54,0x17a78f0,0x17a78f0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19540,0x6004c55,0x17a7a00,0x17a7a00,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19541,0x6004c56,0x17a7aa0,0x17a7aa0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19542,0x6004c57,0x17a7ce0,0x17a7ce0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19543,0x6004c58,0x603290,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19544,0x6004c59,0x17a7d20,0x17a7d20,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19545,0x6004c5a,,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19546,0x6004c5b,,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19547,0x6004c5c,,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19548,0x6004c5d,0x5efbc0,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19549,0x6004c5e,0x6c4090,0x6c4090,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19550,0x6004c5f,0x60e3c0,,,false
+0x17a7a00,FoliageVoxel object defaults initializer,19551,0x6004c60,0x1667ab0,0x1667ab0,0x0,true
+0x17a7a00,FoliageVoxel object defaults initializer,19552,0x6004c61,0x829990,0x829990,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19553,0x6004c62,0x17a7d80,,,false
+0x17a80b0,FoliageVoxel generation dispatcher,19554,0x6004c63,0x17a7d90,,,false
+0x17a80b0,FoliageVoxel generation dispatcher,19555,0x6004c64,0x17a7ce0,0x17a7ce0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19556,0x6004c65,0x603290,,,false
+0x17a80b0,FoliageVoxel generation dispatcher,19557,0x6004c66,0x17a7da0,0x17a7da0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19558,0x6004c67,0x17a7e30,0x17a7e30,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19559,0x6004c68,0x17a7f00,0x17a7f00,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19560,0x6004c69,0x17a80b0,0x17a80b0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19561,0x6004c6a,0x17a81b0,0x17a81b0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19562,0x6004c6b,0x17a8200,0x17a8200,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19563,0x6004c6c,0x17a8260,0x17a8260,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19564,0x6004c6d,0x17a82e0,0x17a82e0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19565,0x6004c6e,0x17a8750,0x17a8750,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19566,0x6004c6f,0x17a8b90,0x17a8b90,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19567,0x6004c70,0x17a8bb0,0x17a8bb0,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19568,0x6004c71,0x17a8bf0,,,false
+0x17a80b0,FoliageVoxel generation dispatcher,19569,0x6004c72,0x17a8c10,0x17a8c10,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19570,0x6004c73,0x17a8d70,0x17a8d70,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19571,0x6004c74,0x17a8e70,0x17a8e70,0x0,true
+0x17a80b0,FoliageVoxel generation dispatcher,19572,0x6004c75,0x17a9050,0x17a9050,0x0,true
+0x17a8260,FoliageVoxel generation callback,19573,0x6004c76,0x17a9120,0x17a9120,0x0,true
+0x17a8260,FoliageVoxel generation callback,19574,0x6004c77,0x17a93a0,0x17a93a0,0x0,true
+0x17a8260,FoliageVoxel generation callback,19575,0x6004c78,0x17a9560,0x17a9560,0x0,true
+0x17a82e0,FoliageVoxel voxel data builder,19576,0x6004c79,0x17a97a0,0x17a97a0,0x0,true
+0x17a8750,FoliageVoxel voxel sampling and generation,19577,0x6004c7a,0x603290,,,false
+0x17a8c10,FoliageVoxel grow dispatcher,19578,0x6004c7b,0x17a9810,0x17a9810,0x0,true
+0x17a8c10,FoliageVoxel grow dispatcher,19579,0x6004c7c,0x60c9e0,,,false
+0x17a8c10,FoliageVoxel grow dispatcher,19580,0x6004c7d,0x17a9880,0x17a9880,0x0,true
+0x17a8c10,FoliageVoxel grow dispatcher,19581,0x6004c7e,0x17a98f0,0x17a98f0,0x0,true
+0x17a8d70,FoliageVoxel grow fallback,19582,0x6004c7f,0x17aa360,0x17aa360,0x0,true
+0x17a9120,FoliageVoxel GrowDensity,19583,0x6004c80,0x17aa640,0x17aa640,0x0,true
+0x17a9120,FoliageVoxel GrowDensity,19584,0x6004c81,0x5efbc0,,,false
+0x17a9120,FoliageVoxel GrowDensity,19585,0x6004c82,0x17aa6c0,0x17aa6c0,0x0,true
+0x17a93a0,FoliageVoxel GrowDensity alternate,19586,0x6004c83,0x17aa9b0,0x17aa9b0,0x0,true

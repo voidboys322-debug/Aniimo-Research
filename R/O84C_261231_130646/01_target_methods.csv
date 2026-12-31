@@ -1,0 +1,10 @@
+﻿target_rva,target_label,script_method_indices,script_method_tokens
+0x17a7a00,FoliageVoxel object defaults initializer,19540,0x6004c55
+0x17a80b0,FoliageVoxel generation dispatcher,19560,0x6004c69
+0x17a8260,FoliageVoxel generation callback,19563,0x6004c6c
+0x17a82e0,FoliageVoxel voxel data builder,19564,0x6004c6d
+0x17a8750,FoliageVoxel voxel sampling and generation,19565,0x6004c6e
+0x17a8c10,FoliageVoxel grow dispatcher,19569,0x6004c72
+0x17a8d70,FoliageVoxel grow fallback,19570,0x6004c73
+0x17a9120,FoliageVoxel GrowDensity,19573,0x6004c76
+0x17a93a0,FoliageVoxel GrowDensity alternate,19574,0x6004c77

@@ -82,7 +82,7 @@ def main():
 
  # Find direct callers of the focused methods, but validate every E8 candidate
  # by decoding the containing .pdata function before accepting it.
- candidate_sites={x:[] for x in FOCUS}
+ candidate_sites={x:[] for x in FOCUS if x != RESOLVER}
  for sec in secs:
   if not (sec["flags"]&0x20000000):continue
   lo=sec["raw"];hi=min(len(m),lo+sec["rs"])

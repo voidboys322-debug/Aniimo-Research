@@ -39,7 +39,7 @@ if($LASTEXITCODE -ne 0){throw 'SOURCE_REFRESH_FAILED'}
 if($LASTEXITCODE -ne 0){throw 'SOURCE_RESET_FAILED'}
 $sourceCommit=(& $git -C $rd rev-parse HEAD).Trim()
 $sourceBlob=(& $git -C $rd rev-parse 'HEAD:R/GA99.py').Trim()
-if($sourceBlob -ne 'bd7b68a9fe697c96d87a10f92ddba82fc776a1be'){throw ('GA99_SOURCE_BLOB_MISMATCH='+$sourceBlob)}
+if($sourceBlob -ne 'e9f1255c7daf453f9ab02ba5d8ff4d1b4d4c9b7e'){throw ('GA99_SOURCE_BLOB_MISMATCH='+$sourceBlob)}
 $scan=Join-Path $rd 'R\GA99.py';$ga=Join-Path $rd 'R\GA90.py'
 $inputRoot=Join-Path $work 'INPUT'
 $ga90dir=Join-Path $inputRoot 'O90C_261231_135318'

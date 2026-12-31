@@ -25,7 +25,7 @@ TARGETS={
  0x17A9120:"GrowDensity route A",
  0x17A93A0:"GrowDensity route B",
  0x17A97A0:"growth factor defaults initializer",
- 0x1806594E0:"float-to-integer conversion helper",
+ 0x1806594E0:"float-to-int conversion helper candidate",
  0x1802D5B30:"resource/property lookup helper",
  0x1822D45B0:"growth output/property wrapper candidate",
  0x1822D6E70:"growth object helper",
@@ -200,7 +200,7 @@ def rip_references(m,off,secname,funcs,method_lookup,selected,md):
 def context_text(m,off,funcs,starts,caller_rows):
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;out=[]
  seen=set()
- for row in caller_rows:
+ for row in caller_rows[:300]:
   st=int(row["caller_rva"],16);site=int(row["call_site_rva"],16)
   if st in seen or st not in funcs:continue
   seen.add(st);en,fo=funcs[st];ins=list(md.disasm(m[fo:fo+en-st],BASE+st))

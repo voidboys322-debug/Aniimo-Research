@@ -1,0 +1,9 @@
+GA75 OFFLINE FOLIAGE / SEGMENT GRASS STATIC-CELL AND INDIRECT-CALL TRACE
+The scan is entirely static and offline; it has no PID option and uses no process-memory API.
+It scans every .pdata function for RIP-relative references to the known FoliageVoxel, GrowDensity, DensityMap, GenerateLeafAABBCompress and SegmentGrass static cells.
+It also resolves register-indirect calls when a code pointer is loaded from a RIP-relative cell, then maps resolved targets to CodeGenModule methods where possible.
+It maps FoliageVoxel GrowDensity, its count helper and GrassParticlesPerVoxel against all validated IL2CPP CodeGenModule method-pointer arrays.
+It also maps the DensityChunkTask/grid producer and downstream vegetation draw/cull functions for cross-pipeline comparison.
+Direct E8 xrefs are validated by Capstone decoding and .pdata function boundaries. Static function-pointer references are listed separately.
+Type-5 static cells are reported as encoded tokens only. This scan does not claim to decrypt the protected global-metadata.dat string-literal table.
+Global static-cell references identify property/metadata users, not necessarily live values. A resolved indirect function target is stronger evidence but still requires downstream data-flow confirmation. No setting is recommended for modification until the link to visible grass instances is established.

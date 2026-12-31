@@ -1,0 +1,27 @@
+﻿section,cell_rva,target_rva,target_label
+.data,0x6ed06b0,0x17a6460,FoliageVoxel vector property converter
+.data,0x6ed06d8,0x17a6860,FoliageVoxel particle configuration
+.data,0x6ed07a8,0x17a7da0,FoliageVoxel count helper
+.data,0x6ed07e0,0x17a82e0,FoliageVoxel voxel data builder
+.data,0x6ed07e8,0x17a8750,FoliageVoxel voxel sampling and generation
+.data,0x6ed0808,0x17a8c10,FoliageVoxel grow dispatcher
+.data,0x6ed0810,0x17a8d70,FoliageVoxel grow fallback
+.data,0x6ed0818,0x17a8e70,FoliageVoxel growth preparation
+.data,0x6ed0820,0x17a9050,FoliageVoxel zero-count preparation
+.data,0x6ed0828,0x17a9120,FoliageVoxel GrowDensity
+.data,0x6ed0830,0x17a93a0,FoliageVoxel GrowDensity alternate
+.data,0x6f34890,0x1ece420,Vegetation LOD and cull buffer setup
+.data,0x6f34a40,0x1ed46d0,VegetationNew PerCameraCull
+.data,0x6f34a58,0x1ed54a0,VegetationNew Draw
+.data,0x6f34c40,0x1edac00,VegetationMultiDraw builder
+.data,0x6f34fd0,0x1eec120,DensityChunkTask storage reference check
+.data,0x6f34fe8,0x1eec3c0,Chunk grid and leaf orchestrator
+.data,0x6f34ff0,0x1eeccd0,Chunk density grid producer
+.data,0x6f35000,0x1eedb70,GenerateLeafAABBCompress compute setup
+.data,0x6f35028,0x1eef880,DensityMap initializer
+.data,0x6f350d0,0x1ef3a40,Density storage caller
+.data,0x6f350e8,0x1ef45a0,AddDensityStorage
+.data,0x6f35118,0x1ef5fa0,DensityChunkTask processor
+.data,0x6f35c80,0x1f13ac0,SegmentGrass registration
+.data,0x6f46ef0,0x2201400,XRenderVegetationDensity getter
+.data,0x6f59af0,0x25e52d0,XRenderVegetationDensity writer

@@ -214,6 +214,7 @@ def main():
   q["typed_generator_layout"]=str(bool(core and typed and pointer)).lower()
   if q["arg1_layout_score"]>=2:strong.append(q)
  strong.sort(key=lambda x:(int(x["arg1_layout_score"]),int(x["w30"])+int(x["w34"])+int(x["w38"])),reverse=True)
+ receiver_rows=sorted(arg_groups.values(),key=lambda x:(int(x["arg1_layout_score"]),int(x["w30"])+int(x["w34"])+int(x["w38"])),reverse=True)
  strong_targets={parse_int(x["function_rva"]) for x in strong}
  selected|=strong_targets
  # Re-run direct xref scan only if newly found writer targets extend the first target set.
@@ -305,7 +306,7 @@ def main():
  write_csv(out/names[1],list(ctyped[0].keys()) if ctyped else [],ctyped)
  write_csv(out/names[2],["cell_rva","target_rva","method_indices","target_role","function_size"],cluster)
  write_csv(out/names[3],["function_rva","method_indices","site_rva","base_register","offset","access","operand_type","operand_size","base_origin","instruction"],field_rows)
- write_csv(out/names[4],["function_rva","method_indices","base_origin","w30","w34","w38","w40","w50","types30","types34","types38","types40","types50","arg1_layout_score","typed_generator_layout"],strong)
+ write_csv(out/names[4],["function_rva","method_indices","base_register","base_origin","w30","w34","w38","w40","w50","types30","types34","types38","types40","types50","arg1_layout_score","typed_generator_layout"],receiver_rows)
  write_csv(out/names[5],["target_rva","caller_rva","call_site_rva","caller_size"],calls)
  write_csv(out/names[6],["caller_rva","call_site_rva","target_rva","target_owner_rva","target_role"],callee_rows)
  (out/names[0]).write_text("\n".join(summary)+"\n",encoding="utf-8-sig")

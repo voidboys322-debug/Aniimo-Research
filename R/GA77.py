@@ -291,9 +291,9 @@ def main():
  print("\n".join(summary))
  print("\n===== SHADER PROPERTY ARGUMENTS =====")
  for x in prop:
-  print(x["function_rva"],x["accessor_call_rva"],"CELL="+x["arg_rcx_cell"],
-   "QWORD="+x["arg_rcx_qword"],"STRING="+x["arg_rcx_string"],"TOKEN="+x["arg_rcx_token_index"],
-   "FIELD="+x["result_store_offset"])
+  print(str(x.get("function_rva","")),str(x.get("accessor_call_rva","")),"CELL="+str(x.get("arg_rcx_cell","")),
+   "QWORD="+str(x.get("arg_rcx_qword","")),"STRING="+str(x.get("arg_rcx_string","")),"TOKEN="+str(x.get("arg_rcx_token_index","")),
+   "FIELD="+str(x.get("result_store_offset","")))
  print("\n===== COMPUTE ARGUMENTS =====")
  for x in comp:
   print(x["function_rva"],x["accessor_call_rva"],x["accessor_method"],

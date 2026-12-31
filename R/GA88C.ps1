@@ -31,7 +31,7 @@ if($files.Count -ne $names.Count){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
 if(@($files|Where-Object{$_.Length -gt 100000000}).Count){throw 'FILE_OVER_100MB'}
 $summary=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw
-foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','UAB_FILES_MODIFIED=FALSE','GLOBAL_FIELD34_TRACE_COMPLETE=True','REPORT_FILES=10')){if($summary -notmatch [regex]::Escape($v)){throw ('SUMMARY_VALIDATION_FAILED='+$v)}}
+foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','UAB_FILES_MODIFIED=FALSE','GLOBAL_FIELD34_TRACE_COMPLETE=True','REPORT_FILES=11')){if($summary -notmatch [regex]::Escape($v)){throw ('SUMMARY_VALIDATION_FAILED='+$v)}}
 & $git -C $rd config core.longpaths true;& $git -C $rd config user.name 'voidboys322-debug';& $git -C $rd config user.email 'voidboys322@gmail.com'
 $folder='R/O88C_'+$tag;$dest=Join-Path $rd ($folder -replace '/','\');New-Item -ItemType Directory -Force -Path $dest|Out-Null
 foreach($f in $files){Copy-Item -LiteralPath $f.FullName -Destination $dest}

@@ -1,0 +1,3 @@
+﻿function_rva,helper_call_rva,site_rva,base_register,base_provenance,field_offset,source_taint,instruction,destination_path
+0x17a8750,0x17a8a86,0x17a8aa3,rsp,,0x40,helper_return@0x17a8a86+0x18,"mov dword ptr [rsp + 0x40], eax",rsp->0x40
+0x17a93a0,0x17a9505,0x17a951f,rsi,this->0x50,0x30,helper_return@0x17a9505+0x18,"movss dword ptr [rsi + 0x30], xmm0",this->0x50->0x30

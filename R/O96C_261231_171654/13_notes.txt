@@ -1,0 +1,10 @@
+GA96 NOTES
+This phase fixes GA95's provenance tracker: it now invalidates a register only when Capstone marks its operand as written. TEST/CMP read-only operands preserve the tracked RAX object.
+The tracker follows return-object aliases, memory reads, integer/float conversions, arithmetic values, call arguments, tainted stores, Win64 volatile clobbers, and direct condition-flag dependencies.
+GA95's empty provenance files are treated as a scanner defect, not as evidence that no data flow exists.
+The known 0x17A8C10 path checks [helper_result+0x18] and routes to 0x17A9120 or 0x17A93A0 depending on mode.
+Both GrowDensity routes contain helper_result+0x18 reads; the routes convert or multiply the count-like integer with a scale and store a float at destination+0x30. The corrected tracker tests whether the value provenance links those instructions in the same call path.
+The +0x18 / +0x1c accesses in builder and sampler are recorded separately; offsets are not assumed to identify identical object types.
+The short helper entry at 0x17A7DA0 branches to a continuation; its destination owner and method indices are included for inspection.
+Static call xrefs and pointer windows from GA93/GA94 are reused. No global scans are repeated and method names are not guessed.
+No process memory is accessed. No original game or UAB file is modified. Reads are static and input hashes are checked.

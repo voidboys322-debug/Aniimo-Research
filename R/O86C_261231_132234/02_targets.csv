@@ -1,0 +1,19 @@
+﻿target_rva,target_label,owner_rva,scripts_method_indices,scripts_method_tokens,exact_function_start
+0x17a7da0,FoliageVoxel count/data helper,0x17a7da0,19557,0x6004c66,true
+0x17a80b0,FoliageVoxel generation dispatcher,0x17a80b0,19560,0x6004c69,true
+0x17a8260,FoliageVoxel generation callback,0x17a8260,19563,0x6004c6c,true
+0x17a82e0,FoliageVoxel voxel data builder,0x17a82e0,19564,0x6004c6d,true
+0x17a8750,FoliageVoxel spatial sampling/generation,0x17a8750,19565,0x6004c6e,true
+0x17a8bb0,mode-dependent growth factor accessor,0x17a8bb0,19567,0x6004c70,true
+0x17a8c10,growth mode dispatcher,0x17a8c10,19569,0x6004c72,true
+0x17a8e70,growth collection helper,0x17a8e70,19571,0x6004c74,true
+0x17a9050,growth child/buffer helper,0x17a9050,19572,0x6004c75,true
+0x17a9120,GrowDensity route A,0x17a9120,19573,0x6004c76,true
+0x17a93a0,GrowDensity route B,0x17a93a0,19574,0x6004c77,true
+0x17a97a0,growth factor defaults initializer,0x17a97a0,19576,0x6004c79,true
+0x6594e0,float-to-int conversion helper candidate,0x6594e0,,,true
+0x2d5b30,resource/property lookup helper candidate,0x2d5b30,,,true
+0x22d45b0,growth output/property wrapper candidate,0x22d45b0,,,true
+0x22d6e70,growth object helper candidate,0x22d6e70,,,true
+0x22d7a20,growth child validation helper candidate,0x22d7a20,,,true
+0x22d7750,growth child operation helper candidate,0x22d7750,,,true

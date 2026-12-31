@@ -1,0 +1,18 @@
+﻿section,cell_rva,target_rva,target_label
+.data,0x6ed07a8,0x17a7da0,FoliageVoxel count/data helper
+.data,0x6ed07c0,0x17a80b0,FoliageVoxel generation dispatcher
+.data,0x6ed07d8,0x17a8260,FoliageVoxel generation callback
+.data,0x6ed07e0,0x17a82e0,FoliageVoxel voxel data builder
+.data,0x6ed07e8,0x17a8750,FoliageVoxel spatial sampling/generation
+.data,0x6ed07f8,0x17a8bb0,mode-dependent growth factor accessor
+.data,0x6ed0808,0x17a8c10,growth mode dispatcher
+.data,0x6ed0818,0x17a8e70,growth collection helper
+.data,0x6ed0820,0x17a9050,growth child/buffer helper
+.data,0x6ed0828,0x17a9120,GrowDensity route A
+.data,0x6ed0830,0x17a93a0,GrowDensity route B
+.data,0x6ed0840,0x17a97a0,growth factor defaults initializer
+.data,0x6f4a5c8,0x22d45b0,growth output/property wrapper candidate
+.data,0x6f4a650,0x22d6e70,growth object helper candidate
+.data,0x6f4a680,0x22d7750,growth child operation helper candidate
+.data,0x6f4a6a8,0x22d7a20,growth child validation helper candidate
+.data,0x72fbc40,0x6594e0,float-to-int conversion helper candidate

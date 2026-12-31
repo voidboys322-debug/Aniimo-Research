@@ -1,0 +1,9 @@
+GA86 STATIC ANALYSIS NOTES
+Focuses on the contiguous Scripts method region 19555-19585 and the exact GrowDensity/generation/helper RVAs listed in 02_targets.csv.
+The +0x3C and +0x48 fields are read by the mode-dependent accessor and GrowDensity routes; the defaults initializer writes 10.0 to both fields.
+The two GrowDensity routes write a computed float to offset +0x30 of the child object referenced at parent +0x50. This does not alone prove the child value is a visible particle count.
+The generation route separately passes parent +0x34 as an integer and +0x38 as a float into spatial sampling. Do not merge these controls without object/dataflow proof.
+RIP-relative references are recorded as static data cells and pointer/string probes; they do not automatically identify Unity property names or active runtime values.
+Direct E8 references and static function-pointer cells are evidence only for those reference forms. Virtual/interface calls may not appear.
+Equal field offsets in different methods do not establish equal object types. Method-window adjacency is a clue, not proof of class identity.
+No process memory is accessed. No files, UAB bundles, assets, textures, or game data are modified.

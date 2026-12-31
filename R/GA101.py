@@ -35,6 +35,11 @@ def parse_indices(s):
 def read_csv(p):
  with p.open("r",encoding="utf-8-sig",newline="") as f:return list(csv.DictReader(f))
 
+def git_blob_sha1(p):
+ data=p.read_bytes()
+ head=b"blob "+str(len(data)).encode("ascii")+b"\0"
+ return hashlib.sha1(head+data).hexdigest()
+
 def write_csv(p,fields,rows):
  with p.open("w",encoding="utf-8-sig",newline="") as f:
   w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore")
@@ -65,7 +70,7 @@ def main():
  a=ap.parse_args()
  dll=Path(a.dll);meta=Path(a.meta);clusters_path=Path(a.clusters);out=Path(a.out)
  out.mkdir(parents=True,exist_ok=True)
- ds=g.sha(dll);ms=g.sha(meta);cs=g.sha(clusters_path)
+ ds=g.sha(dll);ms=g.sha(meta);cs=git_blob_sha1(clusters_path)
  if ds!=DLL_SHA:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
  if ms!=META_SHA:raise SystemExit("METADATA_HASH_CHANGED="+ms)
  if cs!=CLUSTER_SHA:raise SystemExit("GA90_CLUSTER_BLOB_MISMATCH="+cs)
@@ -184,7 +189,7 @@ def main():
 
  summary=[
   "ANIIMO GA101 GLOBAL FIELD-LAYOUT CANDIDATES AND GENERATOR CROSS-CHECK (STATIC READ ONLY)",
-  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"GA90_CLUSTERS_SHA256="+cs,
+  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,"GA90_CLUSTERS_GIT_BLOB_SHA1="+cs,
   "P_DATA_FUNCTIONS="+str(len(funcs)),"SCRIPTS_METHOD_COUNT="+str(sm["count"]),
   "GLOBAL_FIELD_CLUSTERS_REUSED="+str(len(prior)),
   "GLOBAL_GENERATION_WRITE_SIGNATURES="+str(len(eligible)),

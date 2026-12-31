@@ -1,0 +1,14 @@
+﻿caller_function_rva,caller_methods,call_site_rva,post_call_alias_uses,uses_18,use_sites
+0x17a82e0,19564,0x17a832d,2,1,"0x17a833b:inc dword ptr [rax + 0x1c] | 0x17a833e:mov dword ptr [rax + 0x18], edi"
+0x17a8750,19565,0x17a87ea,2,1,"0x17a87f8:inc dword ptr [rax + 0x1c] | 0x17a87fe:mov dword ptr [rax + 0x18], r13d"
+0x17a8750,19565,0x17a89ee,0,0,
+0x17a8750,19565,0x17a8a24,1,1,"0x17a8a32:cmp dword ptr [rax + 0x18], r12d"
+0x17a8750,19565,0x17a8a50,1,1,"0x17a8a5e:cmp dword ptr [rax + 0x18], r12d"
+0x17a8750,19565,0x17a8a86,1,1,"0x17a8a94:mov eax, dword ptr [rax + 0x18]"
+0x17a8c10,19569,0x17a8c32,1,1,"0x17a8c42:cmp dword ptr [rax + 0x18], edx"
+0x17a8e70,19571,0x17a8e9b,1,1,"0x17a8eaf:mov edx, dword ptr [rax + 0x18]"
+0x17a8e70,19571,0x17a8eee,0,0,
+0x17a9120,19573,0x17a9236,1,1,"0x17a924d:movd xmm3, dword ptr [rax + 0x18]"
+0x17a9120,19573,0x17a9332,1,1,"0x17a9341:movd xmm0, dword ptr [rax + 0x18]"
+0x17a93a0,19574,0x17a94b1,1,1,"0x17a94c8:movd xmm3, dword ptr [rax + 0x18]"
+0x17a93a0,19574,0x17a9505,1,1,"0x17a9514:imul edi, dword ptr [rax + 0x18]"

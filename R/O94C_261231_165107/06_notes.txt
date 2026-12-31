@@ -1,0 +1,8 @@
+GA94 NOTES
+This phase reuses GA93's published direct-call xref table and does not repeat its global direct-call scan.
+The helper-return tracker begins with RAX immediately after a direct call to 0x17A7DA0 and follows register copies until the next call or loss of the alias.
+A read at [returned_object+0x18] is an observed field use. Its semantic meaning (count, length, capacity, or other value) is not assigned without further corroboration.
+Field accesses are limited to the focused generation methods and the 13 GA93 helper callers.
+Static target references are raw pointer matches in .rdata/.data with neighboring qwords; they do not prove runtime class ownership or vtable identity.
+Method indices are codegen table indices/tokens from the validated Scripts module; this phase does not invent method names from indices.
+All input hashes are checked. Files are memory-mapped read-only. No process memory, game files, or UAB files are modified.

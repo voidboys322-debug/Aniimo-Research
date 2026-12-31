@@ -45,8 +45,12 @@ foreach($q in @($scan,$ga)){if(!(Test-Path -LiteralPath $q -PathType Leaf)){thro
 if((& $git -C $rd hash-object $scan).Trim() -ne $scanBlob){throw 'GA101_DISK_BLOB_MISMATCH'}
 if((& $git -C $rd hash-object $ga).Trim() -ne $gaBlob){throw 'GA90_DISK_BLOB_MISMATCH'}
 $clusters=Join-Path $inDir '02_field_clusters.csv'
-$cu='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga90Commit+'/R/O90C_261231_135318/02_field_clusters.csv'
-Invoke-WebRequest -UseBasicParsing -Uri $cu -OutFile $clusters
+$clusterApi='https://api.github.com/repos/voidboys322-debug/Aniimo-Research/git/blobs/'+$clusterSha
+$clusterResp=Invoke-RestMethod -Method Get -Uri $clusterApi -Headers @{'Accept'='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28'}
+if([string]$clusterResp.sha -ne $clusterSha){throw ('GA90_API_BLOB_ID_MISMATCH='+[string]$clusterResp.sha)}
+if([string]$clusterResp.encoding -ne 'base64'){throw ('GA90_API_ENCODING='+[string]$clusterResp.encoding)}
+$clusterBytes=[Convert]::FromBase64String(([string]$clusterResp.content -replace '\s',''))
+[IO.File]::WriteAllBytes($clusters,$clusterBytes)
 $clusterActual=(& $git -C $rd hash-object $clusters).Trim()
 if($clusterActual -ne $clusterSha){throw ('GA90_CLUSTER_BLOB_MISMATCH='+$clusterActual)}
 Write-Host ('SOURCE_COMMIT='+$sourceCommit)

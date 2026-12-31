@@ -45,12 +45,13 @@ foreach($q in @($scan,$ga)){if(!(Test-Path -LiteralPath $q -PathType Leaf)){thro
 if((& $git -C $rd hash-object $scan).Trim() -ne $scanBlob){throw 'GA101_DISK_BLOB_MISMATCH'}
 if((& $git -C $rd hash-object $ga).Trim() -ne $gaBlob){throw 'GA90_DISK_BLOB_MISMATCH'}
 $clusters=Join-Path $inDir '02_field_clusters.csv'
-$clusterApi='https://api.github.com/repos/voidboys322-debug/Aniimo-Research/git/blobs/'+$clusterSha
-$clusterResp=Invoke-RestMethod -Method Get -Uri $clusterApi -Headers @{'Accept'='application/vnd.github+json';'X-GitHub-Api-Version'='2022-11-28'}
-if([string]$clusterResp.sha -ne $clusterSha){throw ('GA90_API_BLOB_ID_MISMATCH='+[string]$clusterResp.sha)}
-if([string]$clusterResp.encoding -ne 'base64'){throw ('GA90_API_ENCODING='+[string]$clusterResp.encoding)}
-$clusterBytes=[Convert]::FromBase64String(([string]$clusterResp.content -replace '\s',''))
-[IO.File]::WriteAllBytes($clusters,$clusterBytes)
+& $git -C $rd fetch --quiet --depth=1 origin $ga90Commit
+if($LASTEXITCODE -ne 0){throw 'GA90_COMMIT_FETCH_FAILED'}
+$fetchedGa90=(& $git -C $rd rev-parse FETCH_HEAD).Trim()
+if($fetchedGa90 -ne $ga90Commit){throw ('GA90_COMMIT_MISMATCH='+$fetchedGa90)}
+$extract="import subprocess,sys; spec=sys.argv[2]+':R/O90C_261231_135318/02_field_clusters.csv'; data=subprocess.check_output(['git','-C',sys.argv[1],'cat-file','blob',spec]); open(sys.argv[3],'wb').write(data); print('GA90_CLUSTER_BYTES='+str(len(data)))"
+& $py -B -c $extract $rd $ga90Commit $clusters
+if($LASTEXITCODE -ne 0){throw 'GA90_CLUSTER_EXTRACTION_FAILED'}
 $clusterActual=(& $git -C $rd hash-object $clusters).Trim()
 if($clusterActual -ne $clusterSha){throw ('GA90_CLUSTER_BLOB_MISMATCH='+$clusterActual)}
 Write-Host ('SOURCE_COMMIT='+$sourceCommit)

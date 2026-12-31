@@ -21,10 +21,14 @@ $env:PYTHONDONTWRITEBYTECODE='1';$env:PYTHONUNBUFFERED='1'
 New-Item -ItemType Directory -Force -Path $work,$out|Out-Null
 & $git clone --depth 1 --filter=blob:none --no-checkout --single-branch --branch $src $repo $rd
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
+$sparse=$true
 & $git -C $rd sparse-checkout init --no-cone
-if($LASTEXITCODE -ne 0){throw 'SPARSE_INIT_FAILED'}
-& $git -C $rd sparse-checkout set --no-cone '/R/GA90.py' '/R/GA96.py' ('/'+$prior93) ('/'+$prior94)
-if($LASTEXITCODE -ne 0){throw 'SPARSE_SET_FAILED'}
+if($LASTEXITCODE -ne 0){$sparse=$false}
+if($sparse){
+ & $git -C $rd sparse-checkout set --no-cone '/R/GA90.py' '/R/GA96.py' ('/'+$prior93) ('/'+$prior94)
+ if($LASTEXITCODE -ne 0){$sparse=$false}
+}
+if(!$sparse){try{& $git -C $rd sparse-checkout disable 2>$null|Out-Null}catch{}}
 & $git -C $rd checkout -f $src
 if($LASTEXITCODE -ne 0){throw 'CHECKOUT_FAILED'}
 $scan=Join-Path $rd 'R\GA96.py';$ga90=Join-Path $rd 'R\GA90.py'

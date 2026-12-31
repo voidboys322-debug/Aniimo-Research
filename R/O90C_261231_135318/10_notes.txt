@@ -1,0 +1,9 @@
+GA90 STATIC ANALYSIS NOTES
+The dispatch receiver is passed in RCX and saved in RBX by 0x17A80B0. It reads +0x30 as mode; mode 1 routes to 0x17A82E0 with +0x40 as an argument; other modes route to 0x17A8750 with +0x34 as EDX and +0x38 as XMM2.
+The generation callback 0x17A8260 repeats the same mode/+0x34/+0x38 routing.
+The candidate initializer 0x17A7A00 writes +0x38=0.5, +0x3c=1, clears +0x40/+0x50, writes +0x64=2, and creates a reference at +0x68. This layout overlap is evidence of a related object shape, not by itself proof that its instance is the dispatcher receiver.
+The scan maps the Scripts codegen method table and inspects all Script-owner functions for field offsets. It exports direct E8 callers, static code-pointer cells, adjacent pointer windows, and Script methods with RIP references to those cells.
+Static pointer scans and direct calls cannot prove virtual/interface call targets. Absence of a direct call is not proof of absence of a caller.
+Same-register field grouping is a heuristic. Constructor, property, callback and receiver identity must be distinguished using dataflow and object-flow evidence.
+The integer +0x34 has not been assigned a semantic name. It may be a spatial sampling budget/loop bound; it is not proven to equal visible blade count.
+No process memory is accessed. No game or UAB files are modified. Input files are SHA-256 checked before analysis.

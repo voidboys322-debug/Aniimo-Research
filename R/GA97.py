@@ -216,8 +216,10 @@ def main():
  ds=g.sha(dll);ms=g.sha(meta)
  if ds!=DLL_SHA:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
  if ms!=META_SHA:raise SystemExit("METADATA_HASH_CHANGED="+ms)
- for q in (px,ps,p96):
+ for q in (px,ps):
   if not q.is_file():raise SystemExit("PRIOR_REPORT_MISSING="+str(q))
+ prior_edge_file=p96/"06_control_flow_edges.csv"
+ if not prior_edge_file.is_file():raise SystemExit("PRIOR_REPORT_MISSING="+str(prior_edge_file))
  f,m,secs,off,secname,base=g.parse_pe(dll)
  if base!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
  funcs,starts=g.pdata_functions(m,secs,off)

@@ -136,7 +136,7 @@ def main():
   if st is not None:owners.setdefault(st,[]).append((addr,label))
  selected=set(owners)
  mods=base.modules(m,secs,off,secname)
- method_lookup=map_methods(mods,m,set(FOCUS))
+ method_lookup=map_methods(mods,m,selected)
  accessor_rows=[];arg_rows=[];disasm=[];function_rows=[]
  for st in sorted(selected):
   en,fo=funcs[st]

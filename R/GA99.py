@@ -74,8 +74,11 @@ def main():
  if ds!=DLL_SHA:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
  if ms!=META_SHA:raise SystemExit("METADATA_HASH_CHANGED="+ms)
  pw=Path(a.prior_writes);pc=Path(a.prior_clusters);pwin=Path(a.prior_windows);p98=Path(a.prior_ga98)
- for p in (pw,pc,pwin,p98):
-  if not p.is_file():raise SystemExit("PRIOR_REPORT_MISSING="+str(p))
+ for p in (pw,pc,pwin):
+  if not p.is_file():raise SystemExit("PRIOR_REPORT_FILE_MISSING="+str(p))
+ if not p98.is_dir():raise SystemExit("PRIOR_REPORT_DIR_MISSING="+str(p98))
+ if not (p98/"01_writer_candidates.csv").is_file():
+  raise SystemExit("PRIOR_REPORT_FILE_MISSING="+str(p98/"01_writer_candidates.csv"))
  f,m,secs,off,secname,base=g.parse_pe(dll)
  if base!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
  funcs,starts=g.pdata_functions(m,secs,off)

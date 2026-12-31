@@ -193,7 +193,7 @@ def main():
     accessor_rows.append(row)
     for reg in ("rcx","rdx","r8","r9"):
      z=args[reg]
-     if z.get("source_cell_rva") or z.get("managed_string") or z.get("token_index")!="":
+     if z.get("source_cell_rva") or z.get("direct_rva") or z.get("managed_string") or z.get("token_index")!="":
       arg_rows.append({"function_rva":hex(st),"function_label":label,
        "accessor_method":pending["name"],"accessor_call_rva":hex(ins.address-BASE),
        "argument_register":reg,"source_kind":z.get("source_kind",""),

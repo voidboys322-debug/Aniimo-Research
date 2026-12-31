@@ -53,10 +53,13 @@ def writes(op):
 def reads(op):
  try:return bool(int(op.access)&1)
  except:return False
-def target(ins):
- if ins.mnemonic not in ("call","jmp") or not ins.operands or ins.operands[0].type!=X86_OP_IMM:return None
+def imm_target(ins):
+ if not ins.operands or ins.operands[0].type!=X86_OP_IMM:return None
  x=ins.operands[0].imm-BASE
  return x if 0<=x<0x80000000 else None
+def target(ins):
+ if ins.mnemonic not in ("call","jmp"):return None
+ return imm_target(ins)
 def iv(x):
  try:return int(x,16)
  except:return -1
@@ -156,7 +159,7 @@ def trace_return(st,k,insns,lookup):
   if mn in COND and flags:
    branches.append({"function_rva":hex(st),"helper_call_rva":hex(insns[k].address-BASE),
     "branch_rva":hex(ins.address-BASE),"condition":mn,"source":";".join(sorted(flags)),
-    "target_rva":hex(target(ins)) if target(ins) is not None else "",
+    "target_rva":hex(imm_target(ins)) if imm_target(ins) is not None else "",
     "fallthrough_rva":hex(ins.address+ins.size-BASE)})
    flow.append({"function_rva":hex(st),"helper_call_rva":hex(insns[k].address-BASE),
     "site_rva":hex(ins.address-BASE),"kind":"tainted_conditional_branch",

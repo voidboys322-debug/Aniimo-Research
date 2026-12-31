@@ -248,7 +248,7 @@ def main():
  for st in sorted(selected):
   if st not in funcs:continue
   en,fo=funcs[st]
-  focus_text.append("\\n"+"="*88+"\\nGA102_FOCUS_RVA="+hex(st)+" METHODS="+",".join(map(str,lookup.get(st,[])))+" SIZE="+str(en-st))
+  focus_text.append("\n"+"="*88+"\nGA102_FOCUS_RVA="+hex(st)+" METHODS="+",".join(map(str,lookup.get(st,[])))+" SIZE="+str(en-st))
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
    focus_text.append("%08X %-8s %s"%(ins.address-BASE,ins.mnemonic,ins.op_str))
    if ins.id==X86_INS_CALL and ins.operands and ins.operands[0].type==X86_OP_IMM:
@@ -306,10 +306,10 @@ def main():
  write_csv(out/names[4],["function_rva","method_indices","base_origin","w30","w34","w38","w40","w50","types30","types34","types38","types40","types50","arg1_layout_score","typed_generator_layout"],strong)
  write_csv(out/names[5],["target_rva","caller_rva","call_site_rva","caller_size"],calls)
  write_csv(out/names[6],["caller_rva","call_site_rva","target_rva","target_owner_rva","target_role"],callee_rows)
- (out/names[0]).write_text("\\n".join(summary)+"\\n",encoding="utf-8-sig")
- (out/names[7]).write_text("\\n".join(focus_text)+"\\n",encoding="utf-8")
+ (out/names[0]).write_text("\n".join(summary)+"\n",encoding="utf-8-sig")
+ (out/names[7]).write_text("\n".join(focus_text)+"\n",encoding="utf-8")
  (out/names[8]).write_text(store_text,encoding="utf-8")
- (out/names[9]).write_text("\\n".join(["GA102 NOTES"]+notes)+"\\n",encoding="utf-8")
+ (out/names[9]).write_text("\n".join(["GA102 NOTES"]+notes)+"\n",encoding="utf-8")
  for n in names:
   p=out/n
   if not p.is_file():raise SystemExit("REPORT_MISSING="+n)
@@ -317,7 +317,7 @@ def main():
  if len([p for p in out.iterdir() if p.is_file()])!=len(names):raise SystemExit("REPORT_COUNT_MISMATCH")
  if g.sha(dll)!=ds:raise SystemExit("DLL_CHANGED_DURING_SCAN")
  if g.sha(meta)!=ms:raise SystemExit("META_CHANGED_DURING_SCAN")
- print("\\n".join(summary))
+ print("\n".join(summary))
  print("REPORT_FILES="+str(len(names)))
  print("REPORT_BYTES="+str(sum((out/n).stat().st_size for n in names)))
  print("TYPED_MATCHES_TOP="+",".join(x["function_rva"] for x in typed_matches[:12]))

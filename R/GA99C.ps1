@@ -9,6 +9,8 @@ $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga99-mode-budget-constructors'
 $ga90='R/O90C_261231_135318'
 $ga98='R/O98C_261231_174159'
+$ga90Commit='4493490508d45c5ab6223a41e8d107d92a1930c0'
+$ga98Commit='c11008ea7a3c6d983ce591c0394437eecf1c3d59'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G99_'+$tag)
 $rd=Join-Path $work 'R';$out=Join-Path $work 'OUT'
@@ -25,7 +27,7 @@ $sparse=$true
 & $git -C $rd sparse-checkout init --no-cone
 if($LASTEXITCODE -ne 0){$sparse=$false}
 if($sparse){
- & $git -C $rd sparse-checkout set --no-cone '/R/GA90.py' '/R/GA99.py' ('/'+$ga90+'/03_field_writes.csv') ('/'+$ga90+'/02_field_clusters.csv') ('/'+$ga90+'/08_ptr_windows.csv') ('/'+$ga98+'/01_writer_candidates.csv')
+ & $git -C $rd sparse-checkout set --no-cone '/R/GA90.py' '/R/GA99.py'
  if($LASTEXITCODE -ne 0){$sparse=$false}
 }
 if(!$sparse){try{& $git -C $rd sparse-checkout disable 2>$null|Out-Null}catch{}}
@@ -39,11 +41,31 @@ $sourceCommit=(& $git -C $rd rev-parse HEAD).Trim()
 $sourceBlob=(& $git -C $rd rev-parse 'HEAD:R/GA99.py').Trim()
 if($sourceBlob -ne 'bd7b68a9fe697c96d87a10f92ddba82fc776a1be'){throw ('GA99_SOURCE_BLOB_MISMATCH='+$sourceBlob)}
 $scan=Join-Path $rd 'R\GA99.py';$ga=Join-Path $rd 'R\GA90.py'
-$w=Join-Path $rd ($ga90+'\03_field_writes.csv')
-$c=Join-Path $rd ($ga90+'\02_field_clusters.csv')
-$win=Join-Path $rd ($ga90+'\08_ptr_windows.csv')
-$p98=Join-Path $rd ($ga98+'\01_writer_candidates.csv')
+$inputRoot=Join-Path $work 'INPUT'
+$ga90dir=Join-Path $inputRoot 'O90C_261231_135318'
+$ga98dir=Join-Path $inputRoot 'O98C_261231_174159'
+New-Item -ItemType Directory -Force -Path $ga90dir,$ga98dir|Out-Null
+$w=Join-Path $ga90dir '03_field_writes.csv'
+$c=Join-Path $ga90dir '02_field_clusters.csv'
+$win=Join-Path $ga90dir '08_ptr_windows.csv'
+$p98=Join-Path $ga98dir '01_writer_candidates.csv'
+$downloads=@(
+ @{url='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga90Commit+'/R/O90C_261231_135318/03_field_writes.csv';path=$w;blob='38b0ba33396431e85dda9b8dfd7324a9037dd67d'},
+ @{url='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga90Commit+'/R/O90C_261231_135318/02_field_clusters.csv';path=$c;blob='12b7949a87e635a88aefa31dd6b43fcf245dddbf'},
+ @{url='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga90Commit+'/R/O90C_261231_135318/08_ptr_windows.csv';path=$win;blob='a8290344d454692ebb71e6140aea42e7962b59a6'},
+ @{url='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga98Commit+'/R/O98C_261231_174159/01_writer_candidates.csv';path=$p98;blob='0c77e6289c221a11ea78117c9e45452978a00843'}
+)
+$verified=0
+foreach($d in $downloads){
+ Invoke-WebRequest -UseBasicParsing -Uri $d.url -OutFile $d.path
+ $actual=(& $git -C $rd hash-object $d.path).Trim()
+ if($actual -ne $d.blob){throw ('INPUT_BLOB_MISMATCH='+$d.path+' EXPECTED='+$d.blob+' ACTUAL='+$actual)}
+ $verified++
+}
 foreach($q in @($scan,$ga,$w,$c,$win,$p98)){if(!(Test-Path -LiteralPath $q -PathType Leaf)){throw ('SOURCE_FILE_MISSING='+$q)}}
+Write-Host ('GA90_INPUT_COMMIT='+$ga90Commit)
+Write-Host ('GA98_INPUT_COMMIT='+$ga98Commit)
+Write-Host ('INPUT_BLOBS_VERIFIED='+$verified)
 $diskBlob=(& $git -C $rd hash-object $scan).Trim()
 if($diskBlob -ne $sourceBlob){throw ('GA99_DISK_BLOB_MISMATCH='+$diskBlob)}
 Write-Host ('SOURCE_COMMIT='+$sourceCommit)

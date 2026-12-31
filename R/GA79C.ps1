@@ -39,7 +39,7 @@ if($files.Count -ne 14){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
 if(@($files | Where-Object {$_.Length -gt 100000000}).Count){throw 'FILE_OVER_100MB'}
 $summary=Get-Content -LiteralPath (Join-Path $out '00.txt') -Raw
-foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','REPORT_FILES=14')){
+foreach($v in @($sha,$metaSha,'PROCESS_MEMORY_ACCESSED=FALSE','PROCESS_MEMORY_WRITTEN=FALSE','READ_ONLY=True','GAME_FILES_MODIFIED=FALSE','UAB_FILES_MODIFIED=FALSE','REPORT_FILES=14')){
  if($summary -notmatch [regex]::Escape($v)){throw ('SUMMARY_VALIDATION_FAILED='+$v)}
 }
 & $git -C $rd config core.longpaths true
@@ -55,7 +55,7 @@ if($LASTEXITCODE -ne 0){throw 'ADD_FAILED'}
 if($LASTEXITCODE -ne 0){throw 'COMMIT_FAILED'}
 $local=(& $git -C $rd rev-parse HEAD).Trim()
 if(@(& $git -C $rd status --porcelain).Count){throw 'WORKTREE_DIRTY'}
-$publish='ga75c-'+$tag
+$publish='ga79c-'+$tag
 for($i=1;$i -le 3;$i++){
  & $git -C $rd -c http.version=HTTP/1.1 -c http.postBuffer=524288000 -c core.compression=0 push origin ('HEAD:refs/heads/'+$publish)
  if($LASTEXITCODE -eq 0){break}
@@ -94,5 +94,6 @@ Write-Host 'UAB_FILES_MODIFIED=FALSE'
 Write-Host 'READ_ONLY=True'
 Write-Host ('CLIPBOARD_CHARS='+$clipText.Length)
 Write-Host ('CLIPBOARD_READY='+$clipOK.ToString().ToUpperInvariant())
+Write-Host ('CLIPBOARD_VERIFY='+$clipOK.ToString().ToUpperInvariant())
 Write-Host 'GA79C_COMPLETE=True'
-if(!$clipOK){Write-Warning 'Clipboard copy failed; full report remains in GitHub.'}
+if(!$clipOK){throw 'CLIPBOARD_VERIFY_FAILED'}

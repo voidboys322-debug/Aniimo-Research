@@ -1,0 +1,32 @@
+﻿cell_rva,target_rva,method_indices,target_role,function_size
+0x6ed0700,0x17a7120,19536,same .data method-pointer window,143
+0x6ed0708,0x17a71b0,19537,same .data method-pointer window,160
+0x6ed0710,0x17a7250,19538,same .data method-pointer window,1681
+0x6ed0718,0x17a78f0,19539,same .data method-pointer window,35
+0x6ed0720,0x17a7a00,19540,generator-area initializer candidate,153
+0x6ed0728,0x17a7aa0,19541,generator-area helper,53
+0x6ed0730,0x17a7ce0,"19542,19555,19602,19669,19681,19696",generator-area helper,60
+0x6ed0740,0x17a7d20,19544,same .data method-pointer window,94
+0x6ed0768,0x6c4090,"15175,19549,26341,27207",same .data method-pointer window,173
+0x6ed0778,0x1667ab0,"15177,19551,21504,26343,27209",same .data method-pointer window,34
+0x6ed0780,0x829990,"15178,15232,15300,15318,16667,17605,17609,17613,17617,17621,19552,20313,21505,22133,24244,26275,26340,26344,27206,27210,28631,28635,32057,32061,32065,32069,32073,39653",same .data method-pointer window,43
+0x6ed0798,0x17a7ce0,"19542,19555,19602,19669,19681,19696",generator-area helper,60
+0x6ed07a8,0x17a7da0,19557,collection helper,23
+0x6ed07b0,0x17a7e30,19558,generator-area helper,16
+0x6ed07b8,0x17a7f00,19559,generator-area helper,47
+0x6ed07c0,0x17a80b0,19560,generation dispatcher,248
+0x6ed07c8,0x17a81b0,19561,dispatcher-neighbor helper,76
+0x6ed07d0,0x17a8200,19562,dispatcher-neighbor helper,94
+0x6ed07d8,0x17a8260,19563,generation callback,123
+0x6ed07e0,0x17a82e0,19564,mode-1 position builder,1127
+0x6ed07e8,0x17a8750,19565,spatial sampler,1082
+0x6ed07f0,0x17a8b90,19566,sampler-neighbor helper,29
+0x6ed07f8,0x17a8bb0,19567,sampler-neighbor helper,52
+0x6ed0808,0x17a8c10,19569,generated-position count gate,343
+0x6ed0810,0x17a8d70,19570,generation-neighbor helper,241
+0x6ed0818,0x17a8e70,19571,generated-position helper,143
+0x6ed0820,0x17a9050,19572,generation-neighbor helper,193
+0x6ed0828,0x17a9120,19573,GrowDensity route A,627
+0x6ed0830,0x17a93a0,19574,GrowDensity route B,448
+0x6ed0838,0x17a9560,19575,GrowDensity-neighbor helper,45
+0x6ed0840,0x17a97a0,19576,GrowDensity-neighbor helper,112

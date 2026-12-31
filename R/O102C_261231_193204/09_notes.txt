@@ -1,0 +1,9 @@
+GA102 NOTES
+GA102 reuses GA90's global field-cluster CSV; it does not repeat the broad field cluster pass.
+This phase checks operand width / scalar type and simple register provenance from the first Windows x64 argument (RCX), rather than ranking offsets alone.
+The generator dispatcher's observed receiver layout is +0x30 mode DWORD, +0x34 sampling-budget DWORD, +0x38 FLOAT32 spacing/scale, with pointer-like or inline-zero slots at +0x40 and +0x50.
+The nearby initializer at 0x17A7A00 writes +0x38=0.5f, +0x3C=1, zeroes 16-byte blocks at +0x40 and +0x50, writes +0x64=2.0f, and stores a pointer at +0x68. Its association with the generator receiver is plausible from the same .data method-pointer cluster, not yet proven by a direct constructor call.
+The GA101 top scorer 0x17F9270 is a typed false positive: +0x38 is written as QWORD pointer and +0x40 as BYTE, not the generator's FLOAT32 / pointer layout.
+Other high-scoring candidates include per-record geometry/state, float interpolation, config initialization, or a nested +0x20 receiver; offsets alone do not imply same object.
+A candidate Arg1 typed layout match is still static evidence only; it does not prove the value controls grass count or final rendered blade count.
+No game process memory is accessed. Original GameAssembly.dll, global-metadata.dat and UAB assets remain read-only.

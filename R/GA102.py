@@ -156,18 +156,18 @@ def main():
  # Map every function pointer in the small .data window around the known generator core.
  cluster=[]
  lo,hi=GEN_WINDOW
-  for s in secs:
-   if s["name"]!=".data":continue
-   cell_start=max(lo,s["va"]);cell_end=min(hi+1,s["va"]+s["rs"])
-   if cell_start>=cell_end:continue
-   p0=s["raw"]+(cell_start-s["va"]);p0=((p0+7)//8)*8
-   pend=s["raw"]+(cell_end-s["va"])
-   for p in range(p0,min(len(m),pend)-7,8):
-    cell=s["va"]+(p-s["raw"])
-    v=g.u64(m,p);rv=v-BASE if BASE<=v<BASE+0x80000000 else -1
-    if rv<0 or rv not in funcs:continue
-    cluster.append({"cell_rva":hex(cell),"target_rva":hex(rv),"method_indices":",".join(map(str,rev.get(rv,[]))),
-     "target_role":GEN_CORE.get(rv,"same .data method-pointer window"),"function_size":funcs[rv][0]-rv})
+ for s in secs:
+  if s["name"]!=".data":continue
+  cell_start=max(lo,s["va"]);cell_end=min(hi+1,s["va"]+s["rs"])
+  if cell_start>=cell_end:continue
+  p0=s["raw"]+(cell_start-s["va"]);p0=((p0+7)//8)*8
+  pend=s["raw"]+(cell_end-s["va"])
+  for p in range(p0,min(len(m),pend)-7,8):
+   cell=s["va"]+(p-s["raw"])
+   v=g.u64(m,p);rv=v-BASE if BASE<=v<BASE+0x80000000 else -1
+   if rv<0 or rv not in funcs:continue
+   cluster.append({"cell_rva":hex(cell),"target_rva":hex(rv),"method_indices":",".join(map(str,rev.get(rv,[]))),
+    "target_role":GEN_CORE.get(rv,"same .data method-pointer window"),"function_size":funcs[rv][0]-rv})
 cluster.sort(key=lambda x:parse_int(x["cell_rva"]))
  cluster_targets={parse_int(x["target_rva"]) for x in cluster}
  core_targets=set(GEN_CORE)|cluster_targets

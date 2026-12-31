@@ -75,7 +75,7 @@ def main():
  f,m,secs,off,secname,imagebase=base.parse_pe(dll)
  if imagebase!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
  funcs,starts=base.pdata_functions(m,secs,off);md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
- raw_sites=[];resolver_va=BASE+RESOLVER
+ raw_sites=[];resolver_va=RESOLVER
  for sec in secs:
   if not (sec["flags"]&0x20000000):continue
   lo=sec["raw"];hi=min(len(m),lo+sec["rs"])

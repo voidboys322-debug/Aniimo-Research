@@ -261,7 +261,7 @@ def main():
      if own is not None:call_target_rvas.add(own)
      indirect_targets.append({"function_rva":hex(st),"label":FOCUS.get(st,"direct caller"),
       "site":hex(ins.address-BASE),"call_operand":ins.op_str,
-      "source_cell_rva":hex(p["cell"]) if "cell" in p else "",
+      "source_cell_rva":hex(p["cell"]) if p.get("cell") is not None else "",
       "source_qword":hex(q),"target_rva":hex(tr) if tr>=0 else "",
       "target_owner_rva":hex(own) if own is not None else "",
       "target_label":FOCUS.get(own,"") if own is not None else ""})

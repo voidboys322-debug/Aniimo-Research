@@ -25,12 +25,12 @@ TARGETS={
  0x17A9120:"GrowDensity route A",
  0x17A93A0:"GrowDensity route B",
  0x17A97A0:"growth factor defaults initializer",
- 0x1806594E0:"float-to-int conversion helper candidate",
- 0x1802D5B30:"resource/property lookup helper",
- 0x1822D45B0:"growth output/property wrapper candidate",
- 0x1822D6E70:"growth object helper",
- 0x1822D7A20:"growth child validation helper",
- 0x1822D7750:"growth child operation helper"
+ 0x6594E0:"float-to-int conversion helper candidate",
+ 0x2D5B30:"resource/property lookup helper candidate",
+ 0x22D45B0:"growth output/property wrapper candidate",
+ 0x22D6E70:"growth object helper candidate",
+ 0x22D7A20:"growth child validation helper candidate",
+ 0x22D7750:"growth child operation helper candidate"
 }
 DLL_RE=re.compile(rb"[\x20-\x7e]{3,160}?\.dll\x00",re.I)
 def sha(path):

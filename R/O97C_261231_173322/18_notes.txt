@@ -1,0 +1,11 @@
+GA97 NOTES
+This phase reuses GA93's direct-call xrefs, GA94's static pointer windows and GA96's focused control-flow report. It does not repeat global call or paired-field scans.
+The +0x10/+0x18/+0x1c pattern is strongly compatible with a managed List<T>-style collection: backing-array pointer, element count, and version counter. It is not yet a formally recovered C# type name.
+The builder shows the collection's +0x18 size being read, compared with the backing array's +0x18 length, incremented, and used to address a new element. Each element is stored at a 12-byte stride with 8 bytes plus 4 bytes, compatible with a Vector3-like 3-float element.
+The builder and spatial sampler clear a collection by incrementing +0x1c and writing zero to +0x18. These operations further support the collection interpretation.
+The spatial sampler receives EDX from dispatcher field +0x34 and XMM2 from field +0x38. It converts the integer input through sqrt and uses the returned collection Count for loop/termination decisions. +0x34 is therefore a spatial sampling budget/input, not a proven final blade count.
+GrowDensity route A and route B read helper-return Count (+0x18), convert or multiply it by a scale/factor, and store a float into this+0x50+0x30. The numeric value is tied to the generated collection Count but is not itself proven to equal visible grass instances.
+The route-A and route-B call/store chains are reported independently. A taint trace is heuristic and is not full path-sensitive SSA.
+The helper 0x17A7DA0 tests this+0x60 and branches to a conditional target. Its target owner and raw disassembly are included; missing owner metadata does not imply no code.
+Adjacent methods 0x17A9560, 0x17A97A0, 0x17A9810 and 0x17A98F0 are exploratory. Similar receiver offsets are not assumed to prove identical object types.
+No process memory is accessed. No game or UAB file is modified. All files are static and hash-checked.

@@ -1,0 +1,5 @@
+﻿chain,function_rva,helper_call_rva,count_read_rva,final_call_or_store_rva,description
+route_A_initial_count,0x17a9120,0x17a9236,0x17a924d,0x17a926b,helper Count -> float conversion -> runtime property call
+route_A_scaled_count,0x17a9120,0x17a9332,0x17a9341,0x17a934d,helper Count -> float conversion -> multiply by scale -> this+0x50+0x30
+route_B_initial_count,0x17a93a0,0x17a94b1,0x17a94c8,0x17a94e6,helper Count -> float conversion -> runtime property call
+route_B_scaled_count,0x17a93a0,0x17a9505,0x17a9514,0x17a951f,integer factor * helper Count -> float -> this+0x50+0x30

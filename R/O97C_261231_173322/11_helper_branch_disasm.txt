@@ -1,0 +1,14 @@
+
+===== HELPER CONDITIONAL/TAIL TARGETS =====
+
+FUNCTION_RVA=0x17a7e0c METHODS= SIZE=25
+017A7E0C lock or   qword ptr [r9 + rdx*8], r8
+017A7E11 mov       rax, qword ptr [rdi + 0x60]
+017A7E15 add       rsp, 0x20
+017A7E19 pop       rdi
+017A7E1A ret       
+017A7E1B mov       rax, qword ptr [rcx + 0x60]
+017A7E1F add       rsp, 0x20
+017A7E23 pop       rdi
+017A7E24 ret       
+

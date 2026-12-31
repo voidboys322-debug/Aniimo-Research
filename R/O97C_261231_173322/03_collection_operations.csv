@@ -1,0 +1,23 @@
+﻿function_rva,methods,site_rva,base_register,offset,access,role_candidate,instruction
+0x17a82e0,19564,0x17a858e,rcx,0x1c,RW,version_increment_candidate,inc dword ptr [rcx + 0x1c]
+0x17a82e0,19564,0x17a8591,rcx,0x10,R,backing_array_pointer_candidate,"mov rdx, qword ptr [rcx + 0x10]"
+0x17a82e0,19564,0x17a85b8,rcx,0x18,R,element_count_or_array_length,"movsxd r8, dword ptr [rcx + 0x18]"
+0x17a82e0,19564,0x17a85bc,rdx,0x18,R,element_count_or_array_length,"cmp r8d, dword ptr [rdx + 0x18]"
+0x17a82e0,19564,0x17a85c2,r10,0x20,R,sync_or_first_element_field_candidate,"mov rax, qword ptr [r10 + 0x20]"
+0x17a82e0,19564,0x17a85dd,rax,0x18,R,element_count_or_array_length,"mov r8, qword ptr [rax + 0x18]"
+0x17a82e0,19564,0x17a85f6,rcx,0x18,W,count_write_or_clear,"mov dword ptr [rcx + 0x18], eax"
+0x17a82e0,19564,0x17a85fe,rdx,0x18,R,element_count_or_array_length,"cmp r8d, dword ptr [rdx + 0x18]"
+0x17a82e0,19564,0x17a8612,rdx,0x20,W,sync_or_first_element_field_candidate,"movsd qword ptr [rdx + rcx*4 + 0x20], xmm0"
+0x17a82e0,19564,0x17a8618,rdx,0x28,W,third_component_or_adjacent_field_candidate,"movss dword ptr [rdx + rcx*4 + 0x28], xmm6"
+0x17a8750,19565,0x17a87f8,rax,0x1c,RW,version_increment_candidate,inc dword ptr [rax + 0x1c]
+0x17a8750,19565,0x17a87fe,rax,0x18,W,count_write_or_clear,"mov dword ptr [rax + 0x18], r13d"
+0x17a8750,19565,0x17a888a,rax,0x20,R,sync_or_first_element_field_candidate,"mov rcx, qword ptr [rax + 0x20]"
+0x17a8750,19565,0x17a8913,rcx,0x20,R,sync_or_first_element_field_candidate,"mov rax, qword ptr [rcx + 0x20]"
+0x17a8750,19565,0x17a8917,rax,0x18,R,element_count_or_array_length,"movsd xmm0, qword ptr [rax + 0x18]"
+0x17a8750,19565,0x17a892a,rax,0x1c,R,,"movss xmm8, dword ptr [rax + 0x1c]"
+0x17a8750,19565,0x17a8958,rax,0x20,R,sync_or_first_element_field_candidate,"movss xmm0, dword ptr [rax + 0x20]"
+0x17a8750,19565,0x17a89ad,rsp,0x28,W,third_component_or_adjacent_field_candidate,"mov dword ptr [rsp + 0x28], r14d"
+0x17a8750,19565,0x17a89d8,rsp,0x20,W,sync_or_first_element_field_candidate,"mov dword ptr [rsp + 0x20], 0x2019"
+0x17a8750,19565,0x17a8a32,rax,0x18,R,element_count_or_array_length,"cmp dword ptr [rax + 0x18], r12d"
+0x17a8750,19565,0x17a8a5e,rax,0x18,R,element_count_or_array_length,"cmp dword ptr [rax + 0x18], r12d"
+0x17a8750,19565,0x17a8a94,rax,0x18,R,element_count_or_array_length,"mov eax, dword ptr [rax + 0x18]"

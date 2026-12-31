@@ -1,0 +1,6 @@
+GA105 scans every PDATA function, not only Scripts method owners, for accesses to +0xD0/+0xD8/+0xE0/+0xE8 through ARG1 and pointer chains derived from ARG1.
+Writes through ARG1->DEREF are stronger candidates for initializing the dispatch structure read by the generation dispatcher. Direct field writes through ARG1 alone may belong to an unrelated receiver and must not be conflated.
+The dispatcher loads object->[0] and then reads +0xD0/+0xD8 or +0xE0/+0xE8 from that pointed-to structure. The indirect-call alias report records the dataflow chain when it remains visible across register moves.
+A slot access is not proof that a slot is an IL2CPP virtual method entry. Confirm the stored pointer, paired metadata pointer, object/class identity, and call path before assigning a semantic role.
+Direct CALL/JMP xrefs are supplemental. Indirect dispatch and runtime-populated metadata can have no direct xref to their final target.
+No process memory is accessed or modified. Original GameAssembly.dll, metadata and UAB bundles remain read-only.

@@ -58,26 +58,6 @@ def field_access(m,funcs,selected,lookup):
     if ac in ("W","RW"):writers.add(st)
  return rows,writers
 
-def static_targets(m,secs,targets):
- wanted={BASE+x for x in targets};hits=[]
- for s in secs:
-  if s["name"] not in (".rdata",".data"):continue
-  lo=((s["raw"]+7)//8)*8;hi=min(len(m),s["raw"]+s["rs"])-8
-  for p in range(lo,hi+1,8):
-   v=struct.unpack_from("<Q",m,p)[0]
-   if v in wanted:
-    rv=s["va"]+p-s["raw"];hits.append((s,p,rv,v-BASE))
- cells={x[2] for x in hits}
- hit_rows=[{"section":s["name"],"cell_rva":hex(rv),"target_rva":hex(tr)} for s,p,rv,tr in hits]
- windows=[]
- for s,p,rv,tr in hits:
-  for q in range(max(s["raw"],p-0x20),min(len(m),s["raw"]+s["rs"],p+0x28),8):
-   v=struct.unpack_from("<Q",m,q)[0];pr=v-BASE if BASE<=v<BASE+0x80000000 else -1
-   if pr>=0 and (pr in targets or pr in funcs_placeholder):
-    windows.append({"section":s["name"],"cell_rva":hex(s["va"]+q-s["raw"]),
-     "value":hex(v),"target_rva":hex(pr),"near_focus_cell":hex(rv)})
- return hit_rows,windows,cells
-
 def main():
  ap=argparse.ArgumentParser()
  ap.add_argument("--dll",required=True);ap.add_argument("--meta",required=True)

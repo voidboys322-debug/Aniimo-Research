@@ -1,0 +1,9 @@
+GA87 STATIC ANALYSIS NOTES
+Expands the Script method window to indices 19480-19639 and includes likely field writers plus the FoliageVoxel generation and growth methods.
+The generation dispatcher passes parent +0x34 as an integer and +0x38 as a float to the spatial sampling routine on the non-mode-1 path.
+The scan records reads and writes to +0x20,+0x24,+0x28,+0x30,+0x34,+0x38,+0x3C,+0x40,+0x48,+0x50,+0x58,+0x5C,+0x60,+0x64,+0x68 by function and base register.
+The +0x34/+0x38 writers remain candidates until receiver/object identity is proven. Equal offsets or neighboring method indices alone do not prove shared object identity.
+The GrowDensity routes separately update a child property object at parent +0x50. They are kept separate from the spatial sampling count/scale inputs.
+RIP-relative references are reported as raw static cells. Type-5 token values are not decoded or assigned names from older builds.
+Direct E8 references and static function-pointer cells do not prove virtual/interface call targets.
+No process memory is accessed. No game or UAB files, assets, textures, or game data are modified.

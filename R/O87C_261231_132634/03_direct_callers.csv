@@ -1,0 +1,35 @@
+﻿target_rva,target_label,caller_rva,call_site_rva,caller_size
+0x17a2330,neighbor field consumer candidate 19484,0xb21fb8,0xb220b3,267
+0x17a2330,neighbor field consumer candidate 19484,0xb220c3,0xb22176,195
+0x17a2330,neighbor field consumer candidate 19484,0xb22186,0xb22194,24
+0x17a2ff0,neighbor field consumer candidate 19496,0x17a21dd,0x17a2267,163
+0x17a2ff0,neighbor field consumer candidate 19496,0x17a2330,0x17a24c4,689
+0x17a37c0,neighbor state writer candidate 19511,0x18e16c0,0x18e1815,702
+0x17a37c0,neighbor state writer candidate 19511,0x18e1980,0x18e1b3d,708
+0x17a40f0,neighbor state writer candidate 19512,0x17a37c0,0x17a3bd3,2347
+0x17a40f0,neighbor state writer candidate 19512,0x17a37c0,0x17a3ea8,2347
+0x17a40f0,neighbor state writer candidate 19512,0x17a37c0,0x17a3f6e,2347
+0x17a7da0,FoliageVoxel count/data helper,0x17a82e0,0x17a832d,1127
+0x17a7da0,FoliageVoxel count/data helper,0x17a8750,0x17a87ea,1082
+0x17a7da0,FoliageVoxel count/data helper,0x17a8750,0x17a89ee,1082
+0x17a7da0,FoliageVoxel count/data helper,0x17a8750,0x17a8a24,1082
+0x17a7da0,FoliageVoxel count/data helper,0x17a8750,0x17a8a50,1082
+0x17a7da0,FoliageVoxel count/data helper,0x17a8750,0x17a8a86,1082
+0x17a7da0,FoliageVoxel count/data helper,0x17a8c10,0x17a8c32,343
+0x17a7da0,FoliageVoxel count/data helper,0x17a8e70,0x17a8e9b,143
+0x17a7da0,FoliageVoxel count/data helper,0x17a8e70,0x17a8eee,143
+0x17a7da0,FoliageVoxel count/data helper,0x17a9120,0x17a9236,627
+0x17a7da0,FoliageVoxel count/data helper,0x17a9120,0x17a9332,627
+0x17a7da0,FoliageVoxel count/data helper,0x17a93a0,0x17a94b1,448
+0x17a7da0,FoliageVoxel count/data helper,0x17a93a0,0x17a9505,448
+0x17a82e0,FoliageVoxel voxel data builder,0x17a80b0,0x17a8121,248
+0x17a8750,FoliageVoxel spatial sampling/generation,0x17a80b0,0x17a8136,248
+0x17a98f0,neighbor large method candidate,0x12e0a70,0x12e0dcc,2092
+0x17a98f0,neighbor large method candidate,0x12e0a70,0x12e0fe3,2092
+0x17a98f0,neighbor large method candidate,0x12e0a70,0x12e11cc,2092
+0x17a98f0,neighbor large method candidate,0x18e4e10,0x18e4f71,876
+0x17aa360,neighbor method candidate,0x10ddc10,0x10dddbc,658
+0x17aa360,neighbor method candidate,0x10ddeb0,0x10de015,572
+0x17aa360,neighbor method candidate,0x17aa640,0x17aa684,127
+0x17aa360,neighbor method candidate,0x18e5180,0x18e51f5,217
+0x17aa360,neighbor method candidate,0x18e5260,0x18e52d8,196

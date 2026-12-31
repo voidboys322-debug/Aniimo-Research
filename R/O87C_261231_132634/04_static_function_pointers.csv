@@ -1,0 +1,29 @@
+﻿section,cell_rva,target_rva,target_label
+.data,0x6ed0560,0x17a2330,neighbor field consumer candidate 19484
+.data,0x6ed0590,0x17a2a80,neighbor field consumer candidate 19490
+.data,0x6ed0598,0x17a2bf0,neighbor field consumer candidate 19491
+.data,0x6ed05c0,0x17a2ff0,neighbor field consumer candidate 19496
+.data,0x6ed05e0,0x17a31c0,candidate writer of fields +0x30/+0x34
+.data,0x6ed0610,0x17a33d0,candidate writer of fields +0x30/+0x34/+0x38
+.data,0x6ed0638,0x17a37c0,neighbor state writer candidate 19511
+.data,0x6ed0640,0x17a40f0,neighbor state writer candidate 19512
+.data,0x6ed0668,0x17a5de0,vector transform writer candidate
+.data,0x6ed0680,0x17a5f90,neighbor object setup candidate
+.data,0x6ed06d8,0x17a6860,FoliageVoxel particle configuration candidate
+.data,0x6ed0720,0x17a7a00,FoliageVoxel defaults initializer candidate
+.data,0x6ed07a8,0x17a7da0,FoliageVoxel count/data helper
+.data,0x6ed07c0,0x17a80b0,FoliageVoxel generation dispatcher
+.data,0x6ed07d8,0x17a8260,FoliageVoxel generation callback
+.data,0x6ed07e0,0x17a82e0,FoliageVoxel voxel data builder
+.data,0x6ed07e8,0x17a8750,FoliageVoxel spatial sampling/generation
+.data,0x6ed07f8,0x17a8bb0,mode-dependent growth factor accessor
+.data,0x6ed0808,0x17a8c10,growth mode dispatcher
+.data,0x6ed0810,0x17a8d70,growth fallback
+.data,0x6ed0828,0x17a9120,GrowDensity route A
+.data,0x6ed0830,0x17a93a0,GrowDensity route B
+.data,0x6ed0840,0x17a97a0,growth property/default initializer candidate
+.data,0x6ed0868,0x17a98f0,neighbor large method candidate
+.data,0x6ed0870,0x17aa360,neighbor method candidate
+.data,0x6ed08f0,0x17ac5f0,neighbor initializer candidate
+.data,0x6ed08f8,0x17ac7a0,neighbor method candidate
+.data,0x6ed0900,0x17ac900,neighbor method candidate

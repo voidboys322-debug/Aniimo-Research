@@ -11,14 +11,14 @@ $src='ga101-global-layout-candidates'
 $ga90Commit='4493490508d45c5ab6223a41e8d107d92a1930c0'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G101_'+$tag)
-$rd=Join-Path $work 'R';$out=Join-Path $work 'OUT';$input=Join-Path $work 'INPUT'
+$rd=Join-Path $work 'R';$out=Join-Path $work 'OUT';$inDir=Join-Path $work 'INPUT'
 $py=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $git=(Get-Command git.exe -ErrorAction Stop).Source
 if(!(Test-Path $dll -PathType Leaf) -or !(Test-Path $meta -PathType Leaf) -or !(Test-Path $py -PathType Leaf)){throw 'INPUT_MISSING'}
 if((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $dsha){throw 'GAMEASSEMBLY_HASH_CHANGED'}
 if((Get-FileHash -LiteralPath $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $msha){throw 'METADATA_HASH_CHANGED'}
 $env:PYTHONDONTWRITEBYTECODE='1';$env:PYTHONUNBUFFERED='1'
-New-Item -ItemType Directory -Force -Path $work,$out,$input|Out-Null
+New-Item -ItemType Directory -Force -Path $work,$out,$inDir|Out-Null
 & $git clone --depth 1 --filter=blob:none --no-checkout --single-branch --branch $src $repo $rd
 if($LASTEXITCODE -ne 0){throw 'CLONE_FAILED'}
 $sparse=$true
@@ -44,7 +44,7 @@ if($gaBlob -ne '4c97975e9664afb129395a85292a43b632875c9d'){throw ('GA90_SOURCE_B
 foreach($q in @($scan,$ga)){if(!(Test-Path -LiteralPath $q -PathType Leaf)){throw ('SOURCE_FILE_MISSING='+$q)}}
 if((& $git -C $rd hash-object $scan).Trim() -ne $scanBlob){throw 'GA101_DISK_BLOB_MISMATCH'}
 if((& $git -C $rd hash-object $ga).Trim() -ne $gaBlob){throw 'GA90_DISK_BLOB_MISMATCH'}
-$clusters=Join-Path $input '02_field_clusters.csv'
+$clusters=Join-Path $inDir '02_field_clusters.csv'
 $cu='https://raw.githubusercontent.com/voidboys322-debug/Aniimo-Research/'+$ga90Commit+'/R/O90C_261231_135318/02_field_clusters.csv'
 Invoke-WebRequest -UseBasicParsing -Uri $cu -OutFile $clusters
 $clusterActual=(& $git -C $rd hash-object $clusters).Trim()

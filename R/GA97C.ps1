@@ -32,11 +32,25 @@ if($sparse){
 if(!$sparse){try{& $git -C $rd sparse-checkout disable 2>$null|Out-Null}catch{}}
 & $git -C $rd checkout -f $src
 if($LASTEXITCODE -ne 0){throw 'CHECKOUT_FAILED'}
+& $git -C $rd fetch --quiet --depth=1 origin $src
+if($LASTEXITCODE -ne 0){throw 'SOURCE_REFRESH_FAILED'}
+& $git -C $rd reset --hard FETCH_HEAD
+if($LASTEXITCODE -ne 0){throw 'SOURCE_RESET_FAILED'}
+$sourceCommit=(& $git -C $rd rev-parse HEAD).Trim()
+$sourceBlob=(& $git -C $rd rev-parse 'HEAD:R/GA97.py').Trim()
+if($sourceBlob -ne '786a1b52bf00146d1da7fa1e27af7ddf2e9e4496'){throw ('GA97_SOURCE_BLOB_MISMATCH='+$sourceBlob)}
+Write-Host ('SOURCE_COMMIT='+$sourceCommit)
+Write-Host ('GA97_SOURCE_BLOB='+$sourceBlob)
 $scan=Join-Path $rd 'R\GA97.py';$ga90=Join-Path $rd 'R\GA90.py'
 $x93=Join-Path $rd ($prior93 -replace '/','\');$s94=Join-Path $rd ($prior94 -replace '/','\')
 $s96=Join-Path $rd (($prior96+'/06_control_flow_edges.csv') -replace '/','\')
 foreach($q in @($scan,$ga90,$x93,$s94,$s96)){if(!(Test-Path $q -PathType Leaf)){throw ('SOURCE_FILE_MISSING='+$q)}}
 $priorFolder=Split-Path -Parent $s96
+if(!(Test-Path -LiteralPath (Join-Path $priorFolder '06_control_flow_edges.csv') -PathType Leaf)){throw ('GA96_EDGE_FILE_MISSING='+$priorFolder)}
+$diskBlob=(& $git -C $rd hash-object $scan).Trim()
+if($diskBlob -ne '786a1b52bf00146d1da7fa1e27af7ddf2e9e4496'){throw ('GA97_DISK_BLOB_MISMATCH='+$diskBlob)}
+Write-Host ('GA96_EDGE_FILE=True')
+Write-Host ('GA97_DISK_BLOB='+$diskBlob)
 & $py -B -c "import ast,sys,capstone;ast.parse(open(sys.argv[1],encoding='utf-8').read());print('PY_SYNTAX=True CAPSTONE='+capstone.__version__)" $scan
 if($LASTEXITCODE -ne 0){throw 'PYTHON_SYNTAX_OR_DEPENDENCY'}
 & $py -B $scan --dll $dll --meta $meta --prior-xrefs $x93 --prior-static $s94 --prior-ga96 $priorFolder --out $out

@@ -1,0 +1,8 @@
+GA109 STATIC READ-ONLY NOTES
+The scan verifies the known property-cell QWORDs and records every PDATA RIP-relative reference to those cells.
+The FoliageVoxel property IDs are tracked separately from GrowDensity property IDs. Their names do not by themselves establish final blade count or rendered instance count.
+A property-cell reference is not assumed to be a runtime value. The local instruction context and helper-call argument provenance are included to show how each identifier is used.
+Direct E8 calls are reported only where statically encoded. Absence of a direct call does not rule out virtual/interface dispatch.
+Field offsets in focus functions are reported as register-relative observations. Same-register grouping does not prove object identity.
+The dispatcher +0x30 mode, +0x34 integer argument and +0x38 float argument remain distinct from material/property values until a concrete dataflow connection is found.
+No process memory is accessed or written. GameAssembly.dll and global-metadata.dat are opened read-only and SHA-256 checked.

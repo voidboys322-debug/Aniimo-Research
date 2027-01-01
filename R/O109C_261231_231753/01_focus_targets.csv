@@ -1,0 +1,12 @@
+﻿target_rva,label,exact_pdata_start,owner_rva,method_indices,owner_size,section
+0x17a7a00,candidate initializer method19540,true,0x17a7a00,19540,153,il2cpp
+0x17a7ad5,FoliageVoxel property-reference function,true,0x17a7ad5,,494,il2cpp
+0x17a7da0,position-list helper,true,0x17a7da0,19557,23,il2cpp
+0x17a80b0,generation dispatcher,true,0x17a80b0,19560,248,il2cpp
+0x17a8260,generation callback,true,0x17a8260,19563,123,il2cpp
+0x17a82e0,mode-1 voxel builder,true,0x17a82e0,19564,1127,il2cpp
+0x17a8750,spatial sampler,true,0x17a8750,19565,1082,il2cpp
+0x17a8c10,generation count gate,true,0x17a8c10,19569,343,il2cpp
+0x17a8d70,generation fallback,true,0x17a8d70,19570,241,il2cpp
+0x17a9120,GrowDensity route A,true,0x17a9120,19573,627,il2cpp
+0x17a93a0,GrowDensity route B,true,0x17a93a0,19574,448,il2cpp

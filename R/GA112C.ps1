@@ -55,7 +55,7 @@ $scanOutput=@()
 & $py -u -B $scan --dll $dll --meta $meta --out $out 2>&1 | Tee-Object -Variable scanOutput | ForEach-Object { Write-Host $_ }
 $scanExit=$LASTEXITCODE
 if($scanExit -ne 0){throw ('GA112_SCAN_FAILED_EXIT='+$scanExit)}
-$scanSummary=@($scanOutput|ForEach-Object{[string]$_}|Where-Object{$_ -match '^(ANIIMO GA112|[A-Z][A-Z0-9_]+=)'})
+$scanSummary=@($scanOutput|ForEach-Object{[string]$_}|Where-Object{$_ -notmatch '^GA112_PROGRESS_FUNCTIONS=' -and $_ -match '^(ANIIMO GA112|[A-Z][A-Z0-9_]+=)'})
 if((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $dsha){throw 'DLL_CHANGED_DURING_SCAN'}
 if((Get-FileHash -LiteralPath $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $msha){throw 'META_CHANGED_DURING_SCAN'}
 $names=@(

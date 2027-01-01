@@ -250,7 +250,6 @@ def main():
  ("00_focus_targets.csv",["target_rva","role","methods","exact_pdata_start","direct_inbound","static_pointer_cells"],targetrows),
  ("01_direct_inbound.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],direct),
  ("02_upstream_callers.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],upstream),
- ("03_shared_callers.csv",["caller_rva","methods","target_roles"],shared),
  ("04_static_function_pointer_cells.csv",["section","cell_rva","target_rva","target_role","function_size"],ptr_rows),
  ("07_pointer_table_neighborhood.csv",["section","cell_rva","delta_from_target_cell","raw_qword","target_rva","target_role","target_is_pdata_start"],neigh),
  ("08_property_token_data_occurrences.csv",["section","cell_rva","token","property_name"],token_rows),

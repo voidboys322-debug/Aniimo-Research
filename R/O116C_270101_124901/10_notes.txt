@@ -1,0 +1,7 @@
+GA116 STATIC READ-ONLY NOTES
+This scan traces direct E8 callers of GA115 writer candidates and generation routines, then direct callers of candidate callers where the tier remains within the configured limit.
+A common caller that directly invokes both a candidate writer and a generation routine is stronger object-flow evidence, but RCX provenance and object identity still require inspection.
+RCX_LAST_DEF is a local instruction hint, not a complete reaching-definitions analysis.
+Direct-call absence does not exclude virtual/interface/delegate/table-driven calls.
+Field offsets are grouped per register in disassembly; identical offsets across unrelated object instances are not treated as equivalent.
+No process memory is accessed. No game/UAB files are modified.

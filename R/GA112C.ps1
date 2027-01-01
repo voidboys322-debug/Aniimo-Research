@@ -51,8 +51,11 @@ Write-Host ('GA112_SOURCE_BLOB='+$actualPy)
 Write-Host ('GA90_SOURCE_BLOB='+$actualGa)
 & $py -B -c "import ast,sys,capstone;ast.parse(open(sys.argv[1],encoding='utf-8').read());print('PY_SYNTAX=True CAPSTONE='+capstone.__version__)" $scan
 if($LASTEXITCODE -ne 0){throw 'PYTHON_SYNTAX_OR_DEPENDENCY'}
-& $py -B $scan --dll $dll --meta $meta --out $out
-if($LASTEXITCODE -ne 0){throw 'GA112_SCAN_FAILED'}
+$scanOutput=@(& $py -B $scan --dll $dll --meta $meta --out $out)
+$scanExit=$LASTEXITCODE
+if($scanExit -ne 0){$scanOutput;throw 'GA112_SCAN_FAILED'}
+$scanSummary=@($scanOutput|Where-Object{$_ -match '^(ANIIMO GA112|[A-Z][A-Z0-9_]+=)'})
+$scanOutput|ForEach-Object{Write-Host $_}
 if((Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $dsha){throw 'DLL_CHANGED_DURING_SCAN'}
 if((Get-FileHash -LiteralPath $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $msha){throw 'META_CHANGED_DURING_SCAN'}
 $names=@(
@@ -96,7 +99,6 @@ foreach($n in $names){
  if(!$lh -or !$rh -or $lh -ne $rh){throw ('READBACK_MISMATCH='+$n)};$readback++
 }
 if(@(& $git -C $rd status --porcelain).Count){throw 'WORKTREE_FINAL_DIRTY'}
-$sum=Get-Content -LiteralPath (Join-Path $out '00_methods.csv') -TotalCount 0
 $methods=@(Import-Csv -LiteralPath (Join-Path $out '00_methods.csv')|Where-Object{$_.focus_method -eq 'true'})
 $writes=@(Import-Csv -LiteralPath (Join-Path $out '02_rcx_field_writes.csv'))
 $props=@(Import-Csv -LiteralPath (Join-Path $out '05_property_cell_xrefs.csv'))
@@ -104,8 +106,9 @@ $resource=@(Import-Csv -LiteralPath (Join-Path $out '07_resource_field_access.cs
 $xrefs=@(Import-Csv -LiteralPath (Join-Path $out '04_direct_xrefs.csv'))
 $indirect=@(Import-Csv -LiteralPath (Join-Path $out '06_indirect_dispatch.csv'))
 $clip=@('ANIIMO GA112 - RECORTE PARA ANALISE','BRANCH='+$pubBranch,'COMMIT='+$local,'HASH_MATCH=True','READBACK='+$readback,
- 'REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/'+$folder,'','===== SUMMARY =====',
- 'SOURCE_COMMIT='+$sourceCommit,'REPORT_FILES='+$readback,'READ_ONLY=True',
+ 'REPORT=https://github.com/voidboys322-debug/Aniimo-Research/tree/'+$local+'/'+$folder,'','===== SUMMARY =====')
+$clip+=$scanSummary
+$clip+=@('SOURCE_COMMIT='+$sourceCommit,'REPORT_FILES='+$readback,'READ_ONLY=True',
  'GAMEASSEMBLY_SHA256='+$dsha,'METADATA_SHA256='+$msha,
  '','===== FOCUS METHODS 19530-19541 =====')
 $clip+=($methods|Format-Table method_index,owner_rva,owner_size -AutoSize|Out-String -Width 120).Trim()

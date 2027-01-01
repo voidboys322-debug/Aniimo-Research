@@ -7,8 +7,8 @@ $dsha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $msha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga107-density-path'
-$sourceCommit='2e6e9dbb8c06726eba57fdc1e8d459691b8af384'
-$pyBlob='a43a54f32e7b64c7184efa34dbaac0e81db28c63'
+$sourceCommit='0656c86cdf92fe3f12f05f5a87a5aa23c6a4df38'
+$pyBlob='d531e436166e73f30d4cf661ccef9649e8a2119a'
 $helperBlob='4c97975e9664afb129395a85292a43b632875c9d'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G107_'+$tag)
@@ -112,7 +112,7 @@ $clip+=($genw|Where-Object{$_.offset -in @('0x30','0x34','0x38')}|Format-Table f
 $clip+=('===== AB CLUSTER WRITES =====')
 $clip+=($abw|Where-Object{$_.offset -in @('0x30','0x34','0x38','0x3c','0x40')}|Select-Object -First 60|Format-Table function_rva,method_indices,site_rva,offset,operand_type,instruction -AutoSize|Out-String -Width 200).Trim()
 $clip+=('===== GENERATOR / AB / SHADER CALL PATHS =====')
-$clip+=(@($callers|Where-Object{$_.target_rva -in @('0x17a7020','0x17a80b0','0x17a82e0','0x17a8750','0x17a9120','0x17a93a0','0xab6c30','0xab7330','0xab7490','0x1822d45b0','0x1822d34b0')}|Select-Object -First 65)|Format-Table target_rva,caller_rva,call_site_rva,target_role -AutoSize|Out-String -Width 160).Trim()
+$clip+=(@($callers|Where-Object{$_.target_rva -in @('0x17a7020','0x17a80b0','0x17a82e0','0x17a8750','0x17a9120','0x17a93a0','0xab6c30','0xab7330','0xab7490','0x22d45b0','0x22d34b0')}|Select-Object -First 65)|Format-Table target_rva,caller_rva,call_site_rva,target_role -AutoSize|Out-String -Width 160).Trim()
 $clip+=('===== KEY RIP REFERENCES / STATIC PROPERTY STRINGS =====')
 $clip+=($rips|Where-Object{$_.function_rva -in @('0x17a9120','0x17a93a0','0xab6c30','0xaafaf0')}|Select-Object -First 55|Format-Table function_rva,site_rva,target_rva,string,value_qword -AutoSize|Out-String -Width 220).Trim()
 $clip+=($strings|Select-Object -First 45|Format-Table section,rva,encoding,value -AutoSize|Out-String -Width 180).Trim()

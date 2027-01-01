@@ -28,7 +28,6 @@ GEN={
  0x17a93a0:"GrowDensity route B 19574"
 }
 AB={
- 0xaa faf0:"parent config-to-buffer route",
  0xab6c30:"byte/count/scale setter candidate",
  0xab7330:"candidate active route",
  0xab7490:"candidate inactive route",
@@ -60,7 +59,6 @@ SETFLOAT={
 }
 ROLES={**GEN,**AB,**GEOM,**B5,**SETFLOAT}
 # Remove source typo defensively, while preserving explicit candidate addresses.
-ROLES.pop("0xaa faf0",None)
 WATCH=(0x20,0x28,0x30,0x34,0x38,0x3c,0x40,0x44,0x48,0x50,0x58,0x5c,0x60,0x64,0x68,0xb8,0xbc,0xc0,0xc4,0xc8,0xd0,0xd8)
 VOLATILE={"rax","rcx","rdx","r8","r9","r10","r11"}
 XMM_VOLATILE={f"xmm{i}" for i in range(6)}
@@ -150,16 +148,18 @@ def raw_function(m,secs,off,base,md,start,end):
 def scan_all(md,m,funcs,starts,lookup):
  accesses=[];writes=[];indirect=[];direct=[];rips=[];per_func={}
  focus_targets=set(ROLES)
+ key_rip_functions=set(GEN)|set(AB)|set(B5)|set(SETFLOAT)
  for n,st in enumerate(starts,1):
   en,fo=funcs[st];aliases=init_aliases();fa=fw=fi=fd=0
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
-   for oi,op in enumerate(ins.operands):
-    if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
-     rv=ins.address+ins.size+op.mem.disp-BASE
-     if rv>=0:
-      rips.append({"function_rva":hex(st),"method_indices":",".join(map(str,lookup.get(st,[]))),
-       "site_rva":hex(ins.address-BASE),"target_rva":hex(rv),
-       "instruction":ins.mnemonic+" "+ins.op_str})
+   if st in key_rip_functions:
+    for oi,op in enumerate(ins.operands):
+     if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
+      rv=ins.address+ins.size+op.mem.disp-BASE
+      if rv>=0:
+       rips.append({"function_rva":hex(st),"method_indices":",".join(map(str,lookup.get(st,[]))),
+        "site_rva":hex(ins.address-BASE),"target_rva":hex(rv),
+        "instruction":ins.mnemonic+" "+ins.op_str})
    for oi,op in enumerate(ins.operands):
     if op.type!=X86_OP_MEM:continue
     me=op.mem

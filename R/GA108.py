@@ -142,7 +142,7 @@ def helper_windows(m, secs, off, funcs, starts, lookup):
     dump = []
     for target, role in HELPERS.items():
         owner = g.owner(target, funcs, starts)
-        section = g.parse_section_name(secs, target) if hasattr(g, "parse_section_name") else ""
+        section = next((x["name"] for x in secs if x["va"] <= target < x["va"] + max(x["vs"], x["rs"])), "")
         if owner is not None:
             end, fileoff = funcs[owner]
             insns = list(md.disasm(m[fileoff:fileoff + end - owner], BASE + owner))

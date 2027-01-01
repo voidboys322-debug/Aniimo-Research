@@ -1,0 +1,15 @@
+﻿function_rva,methods,site_rva,kind,instruction
+0x17a6710,19530,0x17a6753,call,call rax
+0x17a6860,19531,0x17a68fe,call,call rax
+0x17a6860,19531,0x17a6941,call,call rax
+0x17a7020,19535,0x17a7073,call,call rax
+0x17a7020,19535,0x17a70a1,jmp,jmp rax
+0x17a7250,19538,0x17a76e4,call,call rax
+0x17a7ad5,,0x17a7ae2,call,call rax
+0x17a80b0,19560,0x17a80f9,call,call rax
+0x17a80b0,19560,0x17a8175,jmp,jmp rax
+0x17a82e0,19564,0x17a836f,call,call rax
+0x17a82e0,19564,0x17a8463,call,call rax
+0x17a82e0,19564,0x17a84ac,call,call rax
+0x17a8750,19565,0x17a890a,call,call rax
+0x17a8c10,19569,0x17a8c99,call,call rax

@@ -1,0 +1,9 @@
+GA112 STATIC READ-ONLY NOTES
+Purpose: trace writes to the generator object fields through RCX-origin aliases across Scripts method owners 19520-19621, with priority on methods 19530-19541.
+RCX alias tracking is a bounded static heuristic. A method's RCX is treated as an incoming instance pointer; register copies and simple LEA/add/sub offsets are propagated. Calls clear volatile aliases. This does not prove class identity where a method is static or has a different calling convention.
+The resource field scan collects offsets 0x30/0x34/0x38/0x3c/0x40/0x48/0x50/0x5c in native callers of property/application helpers and generator routines. Same displacement across unrelated base objects is not proof of object identity.
+Direct E8 call/jump xrefs are complete for decoded PDATA owners; virtual, indirect, interface, callback, and data-driven paths are separately listed when they occur in focused owners.
+The +0x30 output written by GrowDensity route A must be followed to its consumers before it is equated with blade count or visible density.
+The FoliageVoxel identifiers are metadata keys; their presence in registry code is not evidence that numeric values have been consumed.
+No process memory is accessed. DLL and metadata are opened read-only and their SHA-256 hashes are checked before and after the scan by the runner.
+No game files or UAB assets are modified.

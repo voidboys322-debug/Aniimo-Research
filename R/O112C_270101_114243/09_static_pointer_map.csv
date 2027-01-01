@@ -1,0 +1,26 @@
+﻿section,cell_rva,value,target_rva,target_role
+.rdata,0x60061e8,0x18329fda0,0x329fda0,downstream property application
+.rdata,0x60063b0,0x18329fda0,0x329fda0,downstream property application
+.rdata,0x60085d8,0x1832e24d0,0x32e24d0,material property application
+.rdata,0x6008c68,0x1832e5af0,0x32e5af0,vector notification/application
+.rdata,0x6009100,0x1832e24d0,0x32e24d0,material property application
+.data,0x6ed06d0,0x1817a6710,0x17a6710,generator method19530
+.data,0x6ed06d8,0x1817a6860,0x17a6860,generator method19531
+.data,0x6ed06f8,0x1817a7020,0x17a7020,generator-related method19535
+.data,0x6ed0710,0x1817a7250,0x17a7250,generator-related method19538
+.data,0x6ed0720,0x1817a7a00,0x17a7a00,generator initializer method19540
+.data,0x6ed0728,0x1817a7aa0,0x17a7aa0,Foliage registry wrapper method19541
+.data,0x6ed07c0,0x1817a80b0,0x17a80b0,generation dispatcher
+.data,0x6ed07d8,0x1817a8260,0x17a8260,generation callback
+.data,0x6ed07e0,0x1817a82e0,0x17a82e0,mode-1 voxel builder
+.data,0x6ed07e8,0x1817a8750,0x17a8750,spatial sampler
+.data,0x6ed0808,0x1817a8c10,0x17a8c10,generation count gate
+.data,0x6ed0828,0x1817a9120,0x17a9120,GrowDensity route A
+.data,0x6ed0830,0x1817a93a0,0x17a93a0,Blossom route B
+.data,0x6f4a498,0x1822d34b0,0x22d34b0,property validity check
+.data,0x6f4a5c8,0x1822d45b0,0x22d45b0,property update/queue helper
+.data,0x6f4a650,0x1822d6e70,0x22d6e70,property lookup
+.data,0x6f4a680,0x1822d7750,0x22d7750,material/property update
+.data,0x6f4a6c8,0x1822d7cd0,0x22d7cd0,vector descriptor preparation
+.data,0x6f4a728,0x1822d85f0,0x22d85f0,vector/scalar record update
+.data,0x6f4a730,0x1822d8810,0x22d8810,vector record update

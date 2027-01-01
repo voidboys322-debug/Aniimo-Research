@@ -5,7 +5,7 @@ from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 import GA90 as g
 from capstone import Cs,CS_ARCH_X86,CS_MODE_64,CS_GRP_CALL
-from capstone.x86_const import X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP,X86_OP_REG
+from capstone.x86_const import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP,X86_OP_REG
 
 BASE=0x180000000
 DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
@@ -107,7 +107,7 @@ def analyze(m,funcs,selected,lookup,callrows,cells):
         "instruction":z.mnemonic+" "+z.op_str})
     if z.group(CS_GRP_CALL) and z.operands:
      op=z.operands[0]
-     if op.type!=3:
+     if op.type!=X86_OP_IMM:
       indirect.append({"function_rva":hex(st),"methods":mids(lookup,st),"site_rva":hex(z.address-BASE),
        "operand":z.op_str,"kind":"REGISTER" if op.type==X86_OP_REG else "MEMORY" if op.type==X86_OP_MEM else str(op.type)})
   if st in callmap:
@@ -184,7 +184,7 @@ def main():
   "STATIC_FOCUS_POINTER_CELLS="+str(len(ptrs)),"POINTER_WINDOW_ROWS="+str(len(windows)),
   "ALL_CODE_RIP_POINTER_REFS="+str(len(refs)),"PROCESS_MEMORY_ACCESSED=FALSE",
   "PROCESS_MEMORY_WRITTEN=FALSE","GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE",
-  "READ_ONLY=True","REPORT_FILES=12","GA117_ENTRYPOINT_TRACE_COMPLETE=True"]
+  "READ_ONLY=True","REPORT_FILES=13","GA117_ENTRYPOINT_TRACE_COMPLETE=True"]
  csvout(out/"00_focus_targets.csv",["target_rva","role","script_methods","direct_callers"],targetrows)
  csvout(out/"01_direct_inbound.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],direct)
  csvout(out/"02_upstream_callers.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],upstream)

@@ -307,7 +307,7 @@ def main():
         "CODE_REFERENCES_NEAR_STATIC_POINTER_CELLS="+str(sum(1 for x in xref_rows if x["section"]=="CODE_RIP_XREF")),
         "PROCESS_MEMORY_ACCESSED=FALSE", "PROCESS_MEMORY_WRITTEN=FALSE",
         "GAME_FILES_MODIFIED=FALSE", "UAB_FILES_MODIFIED=FALSE",
-        "READ_ONLY=True", "REPORT_FILES=9",
+        "READ_ONLY=True", "REPORT_FILES=10",
     ]
     (out/"00.txt").write_text("\n".join(summary)+"\n", encoding="utf-8")
     csvout(out/"01_function_map.csv",

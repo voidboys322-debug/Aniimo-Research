@@ -56,8 +56,9 @@ def csvout(path,fields,rows):
 def mids(lookup,st):return ",".join(map(str,lookup.get(st,[])))
 def access_counts(d):
  out={}
- for off,counts in d.items():
-  out[hex(off)]={k:v for k,v in counts.items() if v}
+ for reg,fields in d.items():
+  out[reg]={hex(off):{k:v for k,v in counts.items() if v}
+   for off,counts in fields.items() if any(counts.values())}
  return out
 def scan_part(args):
  m,part,lookup,call_targets,known=args

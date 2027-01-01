@@ -1,0 +1,235 @@
+#!/usr/bin/env python3
+"""GA125: narrow field-flow and method-window trace around Aniimo vegetation generation."""
+import argparse,csv,hashlib,json,time
+from pathlib import Path
+from concurrent.futures import ThreadPoolExecutor,as_completed
+import GA90 as g
+from capstone import Cs,CS_ARCH_X86,CS_MODE_64,CS_GRP_CALL
+from capstone.x86_const import X86_OP_IMM,X86_OP_MEM,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP
+BASE=0x180000000
+DLL_SHA="2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
+META_SHA="a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
+IDX_LO,IDX_HI=19520,19620
+OFFSETS={0x30,0x148}
+SLOTS={0xc0,0xd0,0xe0,0xf0,0x100,0x110,0x120,0x130}
+CORE={
+ 0x17a7a00:"generation_initializer",0x17a80b0:"generation_dispatcher",
+ 0x17a8260:"generation_callback",0x17a82e0:"mode1_voxel_builder",
+ 0x17a8750:"spatial_sampler",0x17a8c10:"generation_gate",
+ 0x17a8e70:"generated_position_helper",0x17a9050:"generation_resource_helper",
+ 0x17a9120:"GrowDensity_route",0x17a93a0:"Blossom_route"
+}
+RENDER={
+ 0x1edac00:"VegetationMultiDraw_Init_native",0x1ed7180:"CaptureMultiDrawIndirectVegetation_A",
+ 0x4486890:"CaptureMultiDrawIndirectVegetation_B",0x44879f0:"CaptureMultiDrawIndirectVegetation_C",
+ 0x1ed3660:"VegetationCullingJob_A",0x4511360:"VegetationCullingJob_D",0x4511700:"VegetationCullingJob_E",
+ 0x445a5a0:"ComputeShader_DispatchIndirect_A",0x445a620:"ComputeShader_DispatchIndirectGraphicsBuffer_A",
+ 0x445b9f0:"ComputeShader_DispatchIndirect_B",0x445bb70:"ComputeShader_DispatchIndirect_C",
+ 0x445bce0:"ComputeShader_DispatchIndirectGraphicsBuffer_B",0x445be60:"ComputeShader_DispatchIndirectGraphicsBuffer_C",
+ 0x445a2a0:"ComputeShader_InternalSetBuffer_A",0x445b740:"ComputeShader_InternalSetBuffer_B",
+ 0x4459da0:"ComputeShader_SetFloat_C",0x445ad50:"ComputeShader_SetFloat_D",
+ 0x443c120:"VegetationMultiDraw_Init_B",0x443c210:"VegetationMultiDraw_SetMeshIndexList",
+ 0x443c280:"VegetationMultiDraw_SetSubMeshIndexList",0x443c2f0:"VegetationMultiDraw_SetMaterialIndexList",
+ 0x443c360:"VegetationMultiDraw_SetBoundsList"
+}
+KNOWN={**CORE,**RENDER}
+def sha(path):
+ h=hashlib.sha256()
+ with open(path,"rb") as f:
+  for b in iter(lambda:f.read(1<<20),b""):h.update(b)
+ return h.hexdigest()
+def csvout(path,fields,rows):
+ with path.open("w",encoding="utf-8-sig",newline="") as f:
+  w=csv.DictWriter(f,fieldnames=fields,extrasaction="ignore");w.writeheader();w.writerows(rows)
+def mids(lookup,st):return ",".join(map(str,lookup.get(st,[])))
+def access(op,ins):
+ if ins.mnemonic.lower()=="lea":return "ADDR"
+ return g.access(op,ins)
+def scan_part(args):
+ m,part,lookup,window,known=args
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+ fieldrows=[];typed30={};candidates=[];outgoing=[];virtual=[]
+ for st,en,fo in part:
+  ids=lookup.get(st,[]);in_window=st in window
+  byreg={};events=[];calls=[];inslist=[]
+  for ins in md.disasm(m[fo:fo+en-st],BASE+st):
+   inslist.append(ins)
+   for oi,op in enumerate(ins.operands):
+    if op.type!=X86_OP_MEM:continue
+    me=op.mem
+    if me.base in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) or me.index or me.disp not in OFFSETS:continue
+    reg=ins.reg_name(me.base);disp=me.disp;ac=access(op,ins);sz=op.size
+    d=byreg.setdefault(reg,{})
+    k=(disp,sz,ac);d[k]=d.get(k,0)+1
+    events.append({"function_rva":hex(st),"methods":mids(lookup,st),
+      "site_rva":hex(ins.address-BASE),"base_register":reg,"field_offset":hex(disp),
+      "operand_size":sz,"access":ac,"mnemonic":ins.mnemonic,
+      "instruction":ins.mnemonic+" "+ins.op_str})
+   if in_window and ins.group(CS_GRP_CALL) and ins.operands and ins.operands[0].type==X86_OP_IMM:
+    tr=ins.operands[0].imm-BASE
+    if 0<=tr<0x80000000:
+     calls.append({"caller_rva":hex(st),"caller_methods":mids(lookup,st),
+       "site_rva":hex(ins.address-BASE),"target_rva":hex(tr),
+       "target_methods":mids(lookup,tr),"target_role":known.get(tr,""),
+       "kind":"call" if ins.group(CS_GRP_CALL) else "jump",
+       "instruction":ins.mnemonic+" "+ins.op_str})
+  regs30={r for r,d in byreg.items() if any(k[0]==0x30 for k in d)}
+  regs148={r for r,d in byreg.items() if any(k[0]==0x148 for k in d)}
+  same=regs30&regs148
+  if events and (in_window or same):
+   fieldrows.extend(events)
+  if any(k[0]==0x30 and k[1]==4 and k[2] in ("R","W","RW") for d in byreg.values() for k in d):
+   r4=w4=0
+   for d in byreg.values():
+    for (off,sz,ac),n in d.items():
+     if off==0x30 and sz==4:
+      if ac in ("R","RW"):r4+=n
+      if ac in ("W","RW"):w4+=n
+   typed30[st]={"function_rva":hex(st),"methods":mids(lookup,st),
+     "read4_count":r4,"write4_count":w4,"same_base_148":str(bool(same)).lower()}
+  if same:
+   def n(disp,sz,ac):
+    return sum(v for d in byreg.values() for (o,z,a),v in d.items() if o==disp and z==sz and a==ac)
+   candidates.append({"function_rva":hex(st),"methods":mids(lookup,st),"size":en-st,
+    "shared_base_registers":",".join(sorted(same)),
+    "field30_read4":n(0x30,4,"R")+n(0x30,4,"RW"),
+    "field30_write4":n(0x30,4,"W")+n(0x30,4,"RW"),
+    "field30_read8":n(0x30,8,"R")+n(0x30,8,"RW"),
+    "field30_write8":n(0x30,8,"W")+n(0x30,8,"RW"),
+    "field148_read8":n(0x148,8,"R")+n(0x148,8,"RW"),
+    "field148_write8":n(0x148,8,"W")+n(0x148,8,"RW")})
+  if in_window:
+   outgoing.extend(calls)
+   for i,ins in enumerate(inslist):
+    if ins.mnemonic.lower()!="mov" or len(ins.operands)<2:continue
+    dst,src=ins.operands[0],ins.operands[1]
+    if dst.type!=1 or src.type!=X86_OP_MEM or src.mem.disp not in SLOTS or src.mem.index:continue
+    reg=ins.reg_name(dst.reg);slot=src.mem.disp
+    for j in range(i+1,min(i+5,len(inslist))):
+     q=inslist[j]
+     if q.mnemonic.lower() not in ("call","jmp") or not q.operands:continue
+     if q.operands[0].type==1 and ins.reg_name(q.operands[0].reg)==reg:
+      virtual.append({"function_rva":hex(st),"methods":mids(lookup,st),
+       "load_site_rva":hex(ins.address-BASE),"dispatch_site_rva":hex(q.address-BASE),
+       "slot":hex(slot),"register":reg,"load_instruction":ins.mnemonic+" "+ins.op_str,
+       "dispatch_instruction":q.mnemonic+" "+q.op_str})
+      break
+ return fieldrows,typed30,candidates,outgoing,virtual
+def inbound_part(args):
+ m,part,targets,lookup,known,window=args
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
+ rows=[]
+ for st,en,fo in part:
+  for ins in md.disasm(m[fo:fo+en-st],BASE+st):
+   if ins.mnemonic.lower() not in ("call","jmp") or not ins.operands or ins.operands[0].type!=X86_OP_IMM:continue
+   tr=ins.operands[0].imm-BASE
+   if tr not in targets:continue
+   rows.append({"caller_rva":hex(st),"caller_methods":mids(lookup,st),
+    "site_rva":hex(ins.address-BASE),"target_rva":hex(tr),
+    "target_methods":mids(lookup,tr),"target_role":known.get(tr,"method_window_or_samebase"),
+    "kind":ins.mnemonic.lower(),"instruction":ins.mnemonic+" "+ins.op_str,
+    "caller_is_method_window":str(st in window).lower()})
+ return rows
+def main():
+ ap=argparse.ArgumentParser()
+ ap.add_argument("--dll",required=True);ap.add_argument("--meta",required=True)
+ ap.add_argument("--out",required=True);ap.add_argument("--workers",type=int,default=7)
+ a=ap.parse_args();dll=Path(a.dll);meta=Path(a.meta);out=Path(a.out);out.mkdir(parents=True,exist_ok=True)
+ ds,ms=sha(dll),sha(meta)
+ if ds!=DLL_SHA:raise SystemExit("GAMEASSEMBLY_HASH_CHANGED="+ds)
+ if ms!=META_SHA:raise SystemExit("METADATA_HASH_CHANGED="+ms)
+ f,m,secs,off,secname,base=g.parse_pe(dll)
+ if base!=BASE:raise SystemExit("IMAGE_BASE_MISMATCH")
+ funcs,starts=g.pdata_functions(m,secs,off)
+ sm=g.scripts_module(m,secs,off,secname);lookup,byidx,_=g.method_map(m,sm,funcs,starts)
+ window={byidx[i] for i in range(IDX_LO,IDX_HI+1) if i in byidx}
+ if len(window)<40:raise SystemExit("METHOD_WINDOW_TOO_SMALL="+str(len(window)))
+ entries=[(st,en,fo) for st,(en,fo) in funcs.items()]
+ chunk=(len(entries)+a.workers-1)//a.workers
+ parts=[entries[i:i+chunk] for i in range(0,len(entries),chunk)]
+ print("PHASE=MAP PDATA="+str(len(funcs))+" SCRIPT_METHODS="+str(sm["count"])+" WINDOW_METHODS="+str(len(window))+" WINDOW="+str(IDX_LO)+"-"+str(IDX_HI),flush=True)
+ t=time.monotonic();all_fields=[];typed={};same=[];outgoing=[];virtual=[]
+ with ThreadPoolExecutor(max_workers=a.workers) as ex:
+  fut=[ex.submit(scan_part,(m,p,lookup,window,KNOWN)) for p in parts]
+  for done,fu in enumerate(as_completed(fut),1):
+   x,y,z,c,v=fu.result();all_fields.extend(x);typed.update(y);same.extend(z);outgoing.extend(c);virtual.extend(v)
+   print("PHASE=FIELD_AND_METHOD_SCAN "+str(done)+"/"+str(len(fut))+" SAMEBASE="+str(len(same))+" TYPED30="+str(len(typed)),flush=True)
+ print("PHASE=FIELD_AND_METHOD_COMPLETE ELAPSED_S="+str(round(time.monotonic()-t,1)),flush=True)
+ same_by={int(x["function_rva"],16):x for x in same}
+ targets=set(window)|set(same_by)
+ known={**KNOWN,**{k:"same_base_30_148_candidate" for k in same_by}}
+ t2=time.monotonic();inbound=[]
+ with ThreadPoolExecutor(max_workers=a.workers) as ex:
+  fut=[ex.submit(inbound_part,(m,p,targets,lookup,known,window)) for p in parts]
+  for done,fu in enumerate(as_completed(fut),1):
+   inbound.extend(fu.result())
+   print("PHASE=INBOUND_SCAN "+str(done)+"/"+str(len(fut))+" EDGES="+str(len(inbound)),flush=True)
+ print("PHASE=INBOUND_COMPLETE ELAPSED_S="+str(round(time.monotonic()-t2,1)),flush=True)
+ def uniq(rows,keys):
+  d={tuple(x[k] for k in keys):x for x in rows}
+  return sorted(d.values(),key=lambda x:(int(x.get("caller_rva",x.get("function_rva","0")),16),int(x.get("site_rva",x.get("load_site_rva","0")),16)))
+ all_fields=uniq(all_fields,["function_rva","site_rva","field_offset","base_register"])
+ outgoing=uniq(outgoing,["caller_rva","site_rva","target_rva"])
+ inbound=uniq(inbound,["caller_rva","site_rva","target_rva"])
+ virtual=uniq(virtual,["function_rva","dispatch_site_rva","slot"])
+ same=sorted(same_by.values(),key=lambda x:(-int(x["field30_read4"])-int(x["field30_write4"]),int(x["function_rva"],16)))
+ # Window map and exact codegen pointer cells.
+ method_rows=[]
+ for idx in range(IDX_LO,IDX_HI+1):
+  if idx not in byidx:continue
+  own=byidx[idx];v=struct.unpack_from("<Q",m,sm["array_off"]+idx*8)[0]
+  rv=v-BASE if BASE<=v<BASE+0x80000000 else -1
+  method_rows.append({"method_index":idx,"method_token":"0x%08x"%(0x06000000|(idx+1)),
+   "function_rva":hex(own),"pointer_cell_rva":hex(sm["array_rva"]+idx*8),
+   "pointer_rva":hex(rv) if rv>=0 else "","pointer_matches_function":str(rv==own).lower(),
+   "role":KNOWN.get(own,"")})
+ # Choose disassembly from generator window, all same-base candidates with scalar +30, and direct callers to either set.
+ caller_targets={int(x["caller_rva"],16) for x in inbound}
+ priority=list(window)+[int(x["function_rva"],16) for x in same if int(x["field30_read4"])+int(x["field30_write4"])>0]+sorted(caller_targets)
+ selected=[];seen=set();budget=6_000_000
+ for rv in priority:
+  if rv in seen or rv not in funcs:continue
+  size=funcs[rv][0]-rv
+  if size>budget:continue
+  selected.append(rv);seen.add(rv);budget-=size
+ dis=g.disassemble(m,funcs,set(selected),lookup,"FUNCTION")
+ summary=[
+  "ANIIMO GA125 VEGETATION RESOURCE FIELD FLOW TRACE (STATIC READ ONLY)",
+  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,
+  "P_DATA_FUNCTIONS="+str(len(funcs)),"SCRIPTS_METHOD_COUNT="+str(sm["count"]),
+  "METHOD_WINDOW="+str(IDX_LO)+"-"+str(IDX_HI),"METHOD_WINDOW_FUNCTIONS="+str(len(window)),
+  "METHOD_WINDOW_MAP_ROWS="+str(len(method_rows)),
+  "FIELD30_TYPED_FUNCTIONS="+str(len(typed)),
+  "SAME_BASE_FIELD30_AND_148_FUNCTIONS="+str(len(same)),
+  "FIELD_ACCESS_ROWS_WINDOW_OR_SAMEBASE="+str(len(all_fields)),
+  "WINDOW_DIRECT_CALL_EDGES="+str(len(outgoing)),
+  "WINDOW_VIRTUAL_DISPATCH_SITES="+str(len(virtual)),
+  "INBOUND_DIRECT_EDGES_TO_WINDOW_OR_SAMEBASE="+str(len(inbound)),
+  "INBOUND_CALLER_FUNCTIONS="+str(len(caller_targets)),
+  "SELECTED_DISASSEMBLY_FUNCTIONS="+str(len(selected)),
+  "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
+  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
+  "REPORT_FILES=9","GA125_TRACE_COMPLETE=True"]
+ reports=[
+  ("00_method_window.csv",["method_index","method_token","function_rva","pointer_cell_rva","pointer_rva","pointer_matches_function","role"],method_rows),
+  ("01_typed_field30.csv",["function_rva","methods","read4_count","write4_count","same_base_148"],[typed[k] for k in sorted(typed)]),
+  ("02_field_accesses.csv",["function_rva","methods","site_rva","base_register","field_offset","operand_size","access","mnemonic","instruction"],all_fields),
+  ("03_samebase_candidates.csv",["function_rva","methods","size","shared_base_registers","field30_read4","field30_write4","field30_read8","field30_write8","field148_read8","field148_write8"],same),
+  ("04_window_outgoing_calls.csv",["caller_rva","caller_methods","site_rva","target_rva","target_methods","target_role","kind","instruction"],outgoing),
+  ("05_inbound_edges.csv",["caller_rva","caller_methods","site_rva","target_rva","target_methods","target_role","kind","instruction","caller_is_method_window"],inbound),
+  ("06_virtual_dispatch.csv",["function_rva","methods","load_site_rva","dispatch_site_rva","slot","register","load_instruction","dispatch_instruction"],virtual)]
+ for n,fields,rows in reports:csvout(out/n,fields,rows)
+ (out/"07_selected_disassembly.txt").write_text(dis,encoding="utf-8")
+ (out/"08_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
+ for p in out.iterdir():
+  if p.is_file() and p.stat().st_size>=100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)
+ print("\n".join(summary),flush=True)
+ print("===== GENERATION WINDOW METHODS =====",flush=True)
+ for x in method_rows:print(x["method_index"]+","+x["function_rva"]+","+x["role"])
+ print("===== SAME-BASE CONSUMERS WITH 32-BIT +0x30 =====",flush=True)
+ for x in same:
+  if int(x["field30_read4"])+int(x["field30_write4"])>0:print(x["function_rva"]+","+x["methods"]+","+x["shared_base_registers"]+","+x["field30_read4"]+","+x["field30_write4"])
+ print("===== INBOUND EDGES TO GENERATION WINDOW / SAME-BASE =====",flush=True)
+ for x in inbound:print(x["caller_rva"]+","+x["site_rva"]+","+x["target_rva"]+","+x["target_role"]+","+x["kind"])
+ m.close();f.close()
+if __name__=="__main__":main()

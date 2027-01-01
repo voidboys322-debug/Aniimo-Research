@@ -25,8 +25,7 @@ TARGETS={
  0x17a31c0:"method19500_grid_writer",0x17a33d0:"method19506_grid_writer",
  0x17a37c0:"method19511",0x17a5de0:"method19517",0x17a5f90:"method19520",
  0x17a63e0:"method19525",0x17a6710:"method19530",0x17a6860:"method19531",
-,
- **GEN_TARGETS**
+ **GEN_TARGETS
 }
 
 def sha(path):
@@ -130,7 +129,7 @@ def scan_chunk(args):
     fd=pf["fields"].setdefault(off,{"R":0,"W":0,"RW":0,"sizes":set(),"kinds":set(),"W_int":0,"W_float":0,"W_qword":0,"W_vector16":0})
     fd[ac]+=1;fd["sizes"].add(op.size);fd["kinds"].add(kind)
     if ac in ("W","RW"):
-     k="W_"+("int" if ins.mnemonic.lower()=="mov" and op.size<=4 else kind)
+     k="W_"+("int" if ins.mnemonic.lower()=="mov" and op.size==4 else kind)
      if k in fd:fd[k]+=1
      row={"function_rva":hex(st),"methods":method_ids(lookup,st),"origin":origin,
       "field_offset":hex(off),"site_rva":hex(ins.address-BASE),"access":ac,
@@ -244,7 +243,7 @@ def main():
  "STATIC_TARGET_POINTER_CELLS="+str(len(ptrs)),"SCRIPT_CODE_REFERENCES_NEAR_POINTER_CELLS="+str(len(riprefs)),
  "WORKERS="+str(workers),"PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
- "REPORT_FILES=9","GA115_ALL_SCRIPTS_SCAN_COMPLETE=True"
+ "REPORT_FILES=10","GA115_ALL_SCRIPTS_SCAN_COMPLETE=True"
  ]
  (out/"08_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"09_notes.txt").write_text("\n".join([
@@ -264,7 +263,7 @@ def main():
  print("===== TOP WRITER CANDIDATES =====",flush=True)
  for x in top:print(",".join([x["function_rva"],x["methods"],x["origin"],str(x["score"]),x["read_offsets"],x["write_offsets"],x["field_signature"]]),flush=True)
  print("===== GENERATION CALLERS =====",flush=True)
- for x in direct:print(",".join([hex(x["target_rva"]),x["caller_rva"],method_ids(lookup,int(x["caller_rva"],16)),x["call_site_rva"]]),flush=True)
+ for x in direct:print(",".join([str(x["target_rva"]),x["caller_rva"],method_ids(lookup,int(x["caller_rva"],16)),x["call_site_rva"]]),flush=True)
  m.close();f.close()
 
 if __name__=="__main__":main()

@@ -45,9 +45,9 @@ def direct_rows(m,secs,off,funcs,starts,targets,lookup,tier):
  return out
 def scan_writers_chunk(args):
  m,part,lookup=args;md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
- rows=[];groups={}
+ rows=[];fps=[]
  for st,en,fo in part:
-  methods=mids(lookup,st)
+  methods=mids(lookup,st);groups={}
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
    for op in ins.operands:
     if op.type!=X86_OP_MEM:continue
@@ -59,19 +59,18 @@ def scan_writers_chunk(args):
     item={"function_rva":hex(st),"methods":methods,"base_register":br,"site_rva":hex(ins.address-BASE),
      "field_offset":hex(me.disp),"access":ac,"size":op.size,"instruction":ins.mnemonic+" "+ins.op_str}
     groups.setdefault(key,[]).append(item)
- fps=[]
- for (st,br),items in groups.items():
-  ofs={int(x["field_offset"],16) for x in items}
-  w=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("W","RW"))
-  r=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("R","RW"))
-  if not (w(0x34) or w(0x3c)):continue
-  score=12*w(0x34)+12*w(0x3c)+4*w(0x30)+3*w(0x38)+2*w(0x40)+2*w(0x50)+2*w(0x5c)+w(0x64)+w(0x68)+r(0x34)+r(0x3c)
-  fp={"function_rva":hex(st),"methods":mids(lookup,st),"base_register":br,
-   "offsets":",".join(hex(x) for x in sorted(ofs)),"w30":w(0x30),"w34":w(0x34),"w38":w(0x38),
-   "w3c":w(0x3c),"w40":w(0x40),"w50":w(0x50),"w5c":w(0x5c),
-   "r30":r(0x30),"r34":r(0x34),"r38":r(0x38),"r3c":r(0x3c),
-   "score":score,"generation_owner":str(st in SEEDS).lower()}
-  rows.extend(items);fps.append(fp)
+  for (owner,br),items in groups.items():
+   w=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("W","RW"))
+   r=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("R","RW"))
+   if not (w(0x34) or w(0x3c)):continue
+   ofs={int(x["field_offset"],16) for x in items}
+   score=12*w(0x34)+12*w(0x3c)+4*w(0x30)+3*w(0x38)+2*w(0x40)+2*w(0x50)+2*w(0x5c)+w(0x64)+w(0x68)+r(0x34)+r(0x3c)
+   fp={"function_rva":hex(owner),"methods":methods,"base_register":br,
+    "offsets":",".join(hex(x) for x in sorted(ofs)),"w30":w(0x30),"w34":w(0x34),"w38":w(0x38),
+    "w3c":w(0x3c),"w40":w(0x40),"w50":w(0x50),"w5c":w(0x5c),
+    "r30":r(0x30),"r34":r(0x34),"r38":r(0x38),"r3c":r(0x3c),
+    "score":score,"generation_owner":str(owner in SEEDS).lower()}
+   rows.extend(items);fps.append(fp)
  return rows,fps
 def string_hits(blob,base_rva,section,terms,limit=120):
  out=[]
@@ -87,7 +86,7 @@ def string_hits(blob,base_rva,section,terms,limit=120):
    out.append({"section":section,"rva":hex(base_rva+p),"term":term,"string":blob[a:z].decode("ascii","replace")})
    p+=len(b);n+=1
  return out
-def rip_refs(m,secs,off,funcs,selected):
+def rip_refs(m,secs,off,funcs,selected,lookup):
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;rows=[]
  for st in sorted(selected):
   if st not in funcs:continue
@@ -103,7 +102,7 @@ def rip_refs(m,secs,off,funcs,selected):
      if po+k+8<=len(m):
       v=struct.unpack_from("<Q",m,po+k)[0];q.append(hex(v))
     asc="".join(chr(x) if 32<=x<127 else "." for x in raw)
-    rows.append({"function_rva":hex(st),"methods":"","site_rva":hex(ins.address-BASE),
+    rows.append({"function_rva":hex(st),"methods":mids(lookup,st),"site_rva":hex(ins.address-BASE),
      "data_rva":hex(rv),"instruction":ins.mnemonic+" "+ins.op_str,"qwords":";".join(q),
      "ascii_window":asc})
  return rows
@@ -120,17 +119,17 @@ def indirect_calls(m,funcs,selected,lookup):
    rows.append({"function_rva":hex(st),"methods":mids(lookup,st),"site_rva":hex(ins.address-BASE),
     "operand":ins.op_str,"kind":kind})
  return rows
-def contexts(m,funcs,selected,lookup,callrows):
+def contexts(m,funcs,selected,lookup,callrows,deep):
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;out=[];calls={}
  for x in callrows:calls.setdefault(int(x["caller_rva"],16),{}).setdefault(int(x["call_site_rva"],16),[]).append(x)
  for st in sorted(selected):
   if st not in funcs:continue
   en,fo=funcs[st];ins=list(md.disasm(m[fo:fo+en-st],BASE+st));by={x.address:i for i,x in enumerate(ins)}
-  if st in SEEDS or st in calls:
+  if st in deep or st in calls:
    out.append("\n"+"="*84+"\nFUNCTION="+hex(st)+" METHODS="+mids(lookup,st))
    for i,z in enumerate(ins):
     # Keep full critical generator paths and compact neighborhoods elsewhere.
-    if st in SEEDS:out.append("%08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
+    if st in deep:out.append("%08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
    for site,xs in calls.get(st,{}).items():
     ix=by.get(BASE+site)
     if ix is None:continue
@@ -199,9 +198,9 @@ def main():
    if p<0:break
    mh.append({"offset":hex(p),"term":term,"context":mb[max(0,p-20):min(len(mb),p+len(b)+20)].hex()})
    p+=len(b)
- rip=rip_refs(m,secs,off,funcs,selected)
+ deep=SEEDS|api_owners\n rip=rip_refs(m,secs,off,funcs,selected,lookup)
  ind=indirect_calls(m,funcs,selected,lookup)
- ctx=contexts(m,funcs,selected,lookup,direct+upstream)
+ ctx=contexts(m,funcs,selected,lookup,direct+upstream,deep)
  # Direct outgoing edges of the core generation route.
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;outbound=[]
  for st in sorted(SEEDS):

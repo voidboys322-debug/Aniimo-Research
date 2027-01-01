@@ -56,7 +56,7 @@ $scanExit=$LASTEXITCODE
 if($scanExit -ne 0){throw ('GA121_SCAN_FAILED_EXIT='+$scanExit)}
 if((Get-FileHash $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $dsha){throw 'DLL_CHANGED_DURING_SCAN'}
 if((Get-FileHash $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $msha){throw 'META_CHANGED_DURING_SCAN'}
-$names=@('00_focus_targets.csv','01_direct_inbound.csv','02_upstream_callers.csv','03_shared_callers.csv','04_engine_signature_strings.csv','05_engine_string_pointer_cells.csv','06_all_code_string_xrefs.csv','07_key_vegetation_gpu_xrefs.csv','08_indirect_calls_jumps.csv','09_selected_disasm_and_contexts.txt','10_summary.txt')
+$names=@('00_focus_targets.csv','01_direct_inbound.csv','02_upstream_callers.csv','03_shared_callers.csv','04_generation_global_references.csv','05_static_unity_function_pointers.csv','06_code_xrefs_to_unity_function_pointers.csv','07_vegetation_growth_strings.csv','08_indirect_calls_jumps.csv','09_selected_disasm_and_contexts.txt','10_summary.txt')
 $files=@(Get-ChildItem $out -File)
 if($files.Count -ne $names.Count){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}

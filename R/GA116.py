@@ -176,7 +176,7 @@ def main():
   "SELECTED_CODE_POINTER_REFS="+str(len(ptrrefs)),"SELECTED_CODE_BYTES="+str(codebytes),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "REPORT_FILES=10","GA116_CALLER_LINEAGE_COMPLETE=True"]
+  "REPORT_FILES=11","GA116_CALLER_LINEAGE_COMPLETE=True"]
  csvout(out/"00_focus_methods.csv",["target_rva","role","script_methods","candidate","generation"],frows)
  csvout(out/"01_direct_callers.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],tier1+gen)
  csvout(out/"02_upstream_callers.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],tier2)

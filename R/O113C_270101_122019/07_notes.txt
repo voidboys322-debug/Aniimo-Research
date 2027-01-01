@@ -1,0 +1,7 @@
+GA113 STATIC READ-ONLY NOTES
+Scope: method owners 19440-19660, direct E8 callers of generator lifecycle/generation methods, plus direct callers of special parents 0x82F740 and 0x17A6F30.
+Object-flow aliases start from Windows x64 argument registers RCX/RDX/R8/R9. Copies and simple LEA/add/sub are propagated; volatile aliases are cleared at calls.
+The alias model is a bounded static heuristic. It can distinguish argument-origin field access but does not prove class identity, lifetime, virtual dispatch targets, or runtime values.
+Direct calls are resolved by E8 scan and Capstone validation. Indirect calls, virtual dispatch, interface calls, callbacks and data-driven targets may not appear in the call graph.
+Offsets with the same displacement on different base objects must not be assumed to be the same structure.
+No process memory is read or written; game/UAB files are not modified.

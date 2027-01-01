@@ -1,0 +1,136 @@
+
+CALLER=0x82f740 METHODS=32152 SITE=0x82f95e TARGET=0x17a7020 ROLE=method19535
+   0082F945 mov      rbp, rax
+   0082F948 test     rax, rax
+   0082F94B je       0x18082f982
+   0082F94D cmp      qword ptr [rax + 0x10], 0
+   0082F952 je       0x18082f982
+   0082F954 mov      rdx, qword ptr [rsi + 0x30]
+   0082F958 xor      r8d, r8d
+   0082F95B mov      rcx, rax
+>> 0082F95E call     0x1817a7020
+   0082F963 lea      rcx, [rsi + 0x10]
+   0082F967 mov      qword ptr [rsi + 0x10], rbp
+   0082F96B call     0x180003ff0
+   0082F970 lea      rcx, [rsi + 0x18]
+   0082F974 mov      qword ptr [rsi + 0x18], rdi
+   0082F978 call     0x180003ff0
+
+CALLER=0x82ff00 METHODS= SITE=0x8300f0 TARGET=0x17a7120 ROLE=method19536
+   008300D6 mov      rax, qword ptr [rbx + 0x10]
+   008300DA test     rax, rax
+   008300DD je       0x180830127
+   008300DF cmp      qword ptr [rax + 0x10], 0
+   008300E4 je       0x180830127
+   008300E6 mov      rdx, qword ptr [rbx + 0x30]
+   008300EA xor      r8d, r8d
+   008300ED mov      rcx, rax
+>> 008300F0 call     0x1817a7120
+   008300F5 mov      byte ptr [rbx + 0x38], 0
+   008300F9 jmp      0x180830127
+   008300FB xor      r8d, r8d
+   008300FE mov      rdx, rbx
+   00830101 mov      rcx, rsi
+   00830104 call     0x18082fad0
+
+CALLER=0x17a6f30 METHODS=19533 SITE=0x17a6f4e TARGET=0x17a7250 ROLE=method19538
+   017A6F36 mov      rbx, rcx
+   017A6F39 xor      edx, edx
+   017A6F3B mov      ecx, 0x111b
+   017A6F40 call     0x1810dbba0
+   017A6F45 xor      edx, edx
+   017A6F47 test     al, al
+   017A6F49 jne      0x1817a6f66
+   017A6F4B mov      rcx, rbx
+>> 017A6F4E call     0x1817a7250
+   017A6F53 xor      r8d, r8d
+   017A6F56 mov      rdx, rax
+   017A6F59 mov      rcx, rbx
+   017A6F5C add      rsp, 0x20
+   017A6F60 pop      rbx
+   017A6F61 jmp      0x1817a7020
+
+CALLER=0x17a7020 METHODS=19535 SITE=0x17a707e TARGET=0x17a71b0 ROLE=method19537
+   017A705F mov      rdx, qword ptr [rdi]
+   017A7062 mov      rcx, rdi
+   017A7065 mov      rax, qword ptr [rdx + 0xd0]
+   017A706C mov      rdx, qword ptr [rdx + 0xd8]
+   017A7073 call     rax
+   017A7075 xor      r8d, r8d
+   017A7078 mov      rdx, rbx
+   017A707B mov      rcx, rdi
+>> 017A707E call     0x1817a71b0
+   017A7083 mov      rdx, qword ptr [rdi]
+   017A7086 mov      rcx, rdi
+   017A7089 mov      rax, qword ptr [rdx + 0xe0]
+   017A7090 mov      rdx, qword ptr [rdx + 0xe8]
+   017A7097 mov      rbx, qword ptr [rsp + 0x30]
+   017A709C add      rsp, 0x20
+
+CALLER=0x17a7120 METHODS=19536 SITE=0x17a715b TARGET=0x17a71b0 ROLE=method19537
+   017A7145 je       0x1817a719e
+   017A7147 test     rbx, rbx
+   017A714A je       0x1817a719e
+   017A714C cmp      dword ptr [rbx + 0x18], 0
+   017A7150 je       0x1817a719e
+   017A7152 xor      r8d, r8d
+   017A7155 mov      rdx, rbx
+   017A7158 mov      rcx, rdi
+>> 017A715B call     0x1817a71b0
+   017A7160 mov      rcx, qword ptr [rdi + 0x20]
+   017A7164 test     rcx, rcx
+   017A7167 je       0x1817a71a9
+   017A7169 mov      rdx, qword ptr [rdi + 0x68]
+   017A716D mov      rbx, qword ptr [rsp + 0x30]
+   017A7172 add      rsp, 0x20
+
+CALLER=0x17a80b0 METHODS=19560 SITE=0x17a8121 TARGET=0x17a82e0 ROLE=mode1_voxel_builder
+   017A810B mov      eax, dword ptr [rbx + 0x30]
+   017A810E test     eax, eax
+   017A8110 je       0x1817a8128
+   017A8112 cmp      eax, 1
+   017A8115 jne      0x1817a8128
+   017A8117 mov      rdx, qword ptr [rbx + 0x40]
+   017A811B xor      r8d, r8d
+   017A811E mov      rcx, rbx
+>> 017A8121 call     0x1817a82e0
+   017A8126 jmp      0x1817a815c
+   017A8128 movss    xmm2, dword ptr [rbx + 0x38]
+   017A812D xor      r9d, r9d
+   017A8130 mov      edx, dword ptr [rbx + 0x34]
+   017A8133 mov      rcx, rbx
+   017A8136 call     0x1817a8750
+
+CALLER=0x17a80b0 METHODS=19560 SITE=0x17a8136 TARGET=0x17a8750 ROLE=spatial_sampler
+   017A811B xor      r8d, r8d
+   017A811E mov      rcx, rbx
+   017A8121 call     0x1817a82e0
+   017A8126 jmp      0x1817a815c
+   017A8128 movss    xmm2, dword ptr [rbx + 0x38]
+   017A812D xor      r9d, r9d
+   017A8130 mov      edx, dword ptr [rbx + 0x34]
+   017A8133 mov      rcx, rbx
+>> 017A8136 call     0x1817a8750
+   017A813B jmp      0x1817a815c
+   017A813D xor      edx, edx
+   017A813F mov      ecx, 0x1124
+   017A8144 call     0x1810dbb20
+   017A8149 test     rax, rax
+   017A814C je       0x1817a81a2
+
+CALLER=0x17a8c10 METHODS=19569 SITE=0x17a8c4a TARGET=0x17a8e70 ROLE=generated_position_helper
+   017A8C2F mov      rcx, rbx
+   017A8C32 call     0x1817a7da0
+   017A8C37 test     rax, rax
+   017A8C3A je       0x1817a8d61
+   017A8C40 xor      edx, edx
+   017A8C42 cmp      dword ptr [rax + 0x18], edx
+   017A8C45 jle      0x1817a8c6e
+   017A8C47 mov      rcx, rbx
+>> 017A8C4A call     0x1817a8e70
+   017A8C4F xor      edx, edx
+   017A8C51 mov      rcx, rbx
+   017A8C54 cmp      dword ptr [rbx + 0x30], 1
+   017A8C58 je       0x1817a8c64
+   017A8C5A add      rsp, 0x30
+   017A8C5E pop      rbx

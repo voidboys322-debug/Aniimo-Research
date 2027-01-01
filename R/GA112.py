@@ -169,6 +169,8 @@ def main():
  tracked={**FOCUS_RVAS,**HELPERS};tracked_rvas=set(tracked)
  target_xrefs=[];prop_xrefs=[];callers_by_target={x:set() for x in tracked_rvas}
  total_ins=0
+ import time
+ scan_start=time.monotonic()
  for n,(st,(en,fo)) in enumerate(sorted(funcs.items()),1):
   for ins in md.disasm(m[fo:fo+en-st],BASE+st):
    total_ins+=1
@@ -187,7 +189,8 @@ def main():
        "caller_rva":hex(st),"caller_methods":method_ids(lookup,st),
        "site_rva":hex(ins.address-BASE),"kind":ins.mnemonic.lower(),
        "instruction":ins.mnemonic+" "+ins.op_str})
-  if n%60000==0:print("GA112_SCANNED_PDATA="+str(n),flush=True)
+  if n%10000==0:print("GA112_PROGRESS_FUNCTIONS="+str(n)+"/"+str(len(funcs))+" INSTRUCTIONS="+str(total_ins)+" ELAPSED_S="+str(round(time.monotonic()-scan_start,1)),flush=True)
+ scan_elapsed=round(time.monotonic()-scan_start,1)
 
  # Trace +0x30 and surrounding resource fields in direct callers of property-application helpers.
  candidate_owners=set(focus_owners)
@@ -217,8 +220,10 @@ def main():
     ptr_rows.append({"section":s["name"],"cell_rva":hex(cell),"value":hex(v),
      "target_rva":hex(rv),"target_role":tracked[rv]})
  pointer_rip=[]
+ pointer_scan_owners=sorted((band_owners|focus_owners|candidate_owners) & set(funcs))
  if ptr_cells:
-  for st,(en,fo) in sorted(funcs.items()):
+  for st in pointer_scan_owners:
+   en,fo=funcs[st]
    for ins in md.disasm(m[fo:fo+en-st],BASE+st):
     for op in ins.operands:
      if op.type==X86_OP_MEM and op.mem.base==X86_REG_RIP:
@@ -246,6 +251,8 @@ def main():
  "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,
  "P_DATA_FUNCTIONS="+str(len(funcs)),"ALL_PDATA_FUNCTIONS_SCANNED="+str(len(funcs)),
  "TOTAL_DECODED_INSTRUCTIONS="+str(total_ins),
+ "MAIN_SCAN_ELAPSED_SECONDS="+str(scan_elapsed),
+ "POINTER_RIP_SCAN_OWNERS="+str(len(pointer_scan_owners)),
  "SCRIPTS_METHOD_COUNT="+str(sm["count"]),"SCRIPTS_METHOD_OWNERS="+str(len(lookup)),
  "METHOD_BAND="+str(IDX_LO)+"-"+str(IDX_HI),
  "FOCUS_METHODS="+",".join(map(str,sorted(FOCUS_METHODS))),

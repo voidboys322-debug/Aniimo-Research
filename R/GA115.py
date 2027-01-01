@@ -48,6 +48,9 @@ def regname(ins,reg):
 def field_kind(ins,op):
  m=ins.mnemonic.lower()
  if m.startswith(("movss","movsd","addss","subss","mulss","divss","minss","maxss")):return "float"
+ if m=="mov" and op.size==4 and len(ins.operands)>1 and ins.operands[1].type==X86_OP_IMM:
+  value=ins.operands[1].imm & 0xffffffff
+  if 0x3e000000<=value<=0x4b800000:return "float_constant_bits"
  if op.size==16:return "vector16"
  if op.size==8:return "qword"
  if op.size==4:return "dword"
@@ -129,7 +132,7 @@ def scan_chunk(args):
     fd=pf["fields"].setdefault(off,{"R":0,"W":0,"RW":0,"sizes":set(),"kinds":set(),"W_int":0,"W_float":0,"W_qword":0,"W_vector16":0})
     fd[ac]+=1;fd["sizes"].add(op.size);fd["kinds"].add(kind)
     if ac in ("W","RW"):
-     k="W_"+("int" if ins.mnemonic.lower()=="mov" and op.size==4 else kind)
+     k="W_"+("float" if kind=="float_constant_bits" else "int" if ins.mnemonic.lower()=="mov" and op.size==4 else kind)
      if k in fd:fd[k]+=1
      row={"function_rva":hex(st),"methods":method_ids(lookup,st),"origin":origin,
       "field_offset":hex(off),"site_rva":hex(ins.address-BASE),"access":ac,

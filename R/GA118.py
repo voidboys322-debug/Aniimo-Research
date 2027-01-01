@@ -196,13 +196,13 @@ def main():
    sh.extend(string_hits(blob,s["va"],s["name"],PROPERTY_TERMS))
  mh=[]
  mb=meta.read_bytes()
- for term in PROPERTY_TERMS[:8]:
-  b=term.encode("ascii");p=0
-  while True:
+ for term in PROPERTY_TERMS:
+  b=term.encode("ascii");p=0;n=0
+  while n<80:
    p=mb.find(b,p)
    if p<0:break
    mh.append({"offset":hex(p),"term":term,"context":mb[max(0,p-20):min(len(mb),p+len(b)+20)].hex()})
-   p+=len(b)
+   p+=len(b);n+=1
  deep=SEEDS|api_owners
  rip=rip_refs(m,secs,off,funcs,selected,lookup)
  ind=indirect_calls(m,funcs,selected,lookup)

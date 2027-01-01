@@ -1,0 +1,8 @@
+GA111 STATIC READ-ONLY NOTES
+The GA110 helpers 0x22D6E70, 0x2D5B30, 0x6594E0 and 0x65E500 have very short PDATA fragments. GA111 follows their direct branch destinations to other PDATA owners or bounded raw code.
+The FoliageVoxel registry fragment 0x17A7AD5 is checked against calls, unconditional jumps, conditional jumps, static function pointer cells, and RIP references near pointer tables.
+No direct caller is not interpreted as unreachable: indirect calls, virtual dispatch and data-driven callbacks may remain.
+RIP references within +/-0x80 of a static pointer cell are reported as possible table-base references; these are proximity evidence only, not proof that the target pointer is consumed.
+Property identifiers in .rdata/.data are tracked separately from property values and from generated instance counts.
+The full disassembly includes the named functions, their PDATA owners, selected branch continuations and known direct callees.
+No process memory is accessed. GameAssembly.dll and global-metadata.dat are opened read-only and SHA-256 checked.

@@ -1,0 +1,28 @@
+﻿target_rva,role,section,owner_rva,target_is_pdata_start,owner_method_indices,owner_size
+0x17a7aa0,Foliage registry dispatch wrapper / branch source,il2cpp,0x17a7aa0,true,19541,53
+0x17a7ad5,FoliageVoxel property-ID registry fragment,il2cpp,0x17a7ad5,true,,494
+0x17a7a00,generator object initializer,il2cpp,0x17a7a00,true,19540,153
+0x17a80b0,generation dispatcher,il2cpp,0x17a80b0,true,19560,248
+0x17a8260,generation callback,il2cpp,0x17a8260,true,19563,123
+0x17a82e0,mode-1 voxel builder,il2cpp,0x17a82e0,true,19564,1127
+0x17a8750,spatial sampler,il2cpp,0x17a8750,true,19565,1082
+0x17a8c10,generation count gate,il2cpp,0x17a8c10,true,19569,343
+0x17a8d70,generation fallback,il2cpp,0x17a8d70,true,19570,241
+0x17a9120,GrowDensity route A,il2cpp,0x17a9120,true,19573,627
+0x17a93a0,GrowDensity route B,il2cpp,0x17a93a0,true,19574,448
+0x22d45b0,property value update / enqueue candidate,il2cpp,0x22d45b0,true,,597
+0x22d6e70,property lookup,il2cpp,0x22d6e70,true,,33
+0x22d34b0,property/resource validity check,il2cpp,0x22d34b0,true,,84
+0x2d5b30,resource/property resolution,.text,0x2d5b30,true,,28
+0x6594e0,float conversion,il2cpp,0x6594e0,true,,22
+0x22d7750,material/property update candidate,il2cpp,0x22d7750,true,,276
+0x22d8810,vector record append/update,il2cpp,0x22d8810,true,,474
+0x22d85f0,vector/scalar record append/update,il2cpp,0x22d85f0,true,,536
+0x65e500,scalar conversion,il2cpp,0x65e500,true,,22
+0x22d4260,property descriptor/value preparation,il2cpp,0x22d4260,true,,496
+0x329fda0,downstream property application,il2cpp,0x329fda0,true,,38
+0x1c0a70,property/resource update continuation,.text,0x1c0a70,true,,199
+0x32e24d0,material property application,il2cpp,0x32e24d0,true,,205
+0x22d7cd0,vector descriptor preparation,il2cpp,0x22d7cd0,true,,83
+0xc55060,vector record overflow/append path,il2cpp,0xc55050,false,43673,56
+0x32e5af0,vector notification/application,il2cpp,0x32e5af0,true,,469

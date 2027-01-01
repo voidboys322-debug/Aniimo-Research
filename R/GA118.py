@@ -62,7 +62,7 @@ def scan_writers_chunk(args):
   for (owner,br),items in groups.items():
    w=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("W","RW"))
    r=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("R","RW"))
-   if not (w(0x34) or w(0x3c)):continue
+   if not (w(0x34) or w(0x3c)) and owner not in SEEDS:continue
    ofs={int(x["field_offset"],16) for x in items}
    score=12*w(0x34)+12*w(0x3c)+4*w(0x30)+3*w(0x38)+2*w(0x40)+2*w(0x50)+2*w(0x5c)+w(0x64)+w(0x68)+r(0x34)+r(0x3c)
    fp={"function_rva":hex(owner),"methods":methods,"base_register":br,
@@ -232,8 +232,8 @@ def main():
  "DIRECT_CALLER_OWNERS="+str(len(callers)),"UPSTREAM_CALL_ROWS="+str(len(upstream)),
  "UPSTREAM_CALLER_OWNERS="+str(len(upowners)),"MULTI_TARGET_CALLERS="+str(len(multi)),
  "SELECTED_OWNERS="+str(len(selected)),"SELECTED_CODE_BYTES="+str(codebytes),
- "ALL_PDATA_FIELD_WRITER_GROUPS="+str(len(fps)),"SAVED_FIELD_WRITER_GROUPS="+str(len(fp_keep)),
- "SAVED_FIELD_WRITER_SITES="+str(len(write_keep)),"STATIC_STRING_HITS="+str(len(sh)),
+ "ALL_PDATA_MATCHED_FIELD_GROUPS="+str(len(fps)),"SAVED_FIELD_WRITER_GROUPS="+str(len(fp_keep)),
+ "SAVED_FIELD_ACCESS_SITES="+str(len(write_keep)),"STATIC_STRING_HITS="+str(len(sh)),
  "METADATA_PROPERTY_HITS="+str(len(mh)),"FOCUS_RIP_REFERENCE_ROWS="+str(len(rip)),
  "SELECTED_INDIRECT_CALLS="+str(len(ind)),"CORE_OUTBOUND_CALLS="+str(len(outbound)),
  "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",

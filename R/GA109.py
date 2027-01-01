@@ -11,7 +11,7 @@ from capstone import Cs, CS_ARCH_X86, CS_MODE_64
 from capstone.x86_const import X86_OP_IMM, X86_OP_MEM, X86_OP_REG, X86_REG_RIP, X86_INS_CALL
 
 BASE = 0x180000000
-DLL_SHA = "2b6dd603f54c74fd8e1b5da638951c1c282875c9d94451f5fad2aaafda8b54cd242"
+DLL_SHA = "2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936"
 META_SHA = "a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5"
 
 PROPERTIES = {
@@ -47,9 +47,9 @@ HELPERS = {
     0x2d5b30: "GrowDensity resource/property helper",
     0x6594e0: "float-to-integer conversion candidate",
     0x65e500: "scalar conversion/helper candidate",
-    0x1822d4260: "property descriptor/value helper",
-    0x18329fda0: "downstream property application helper",
-    0x1832e24d0: "downstream material/property helper",
+    0x22d4260: "property descriptor/value helper",
+    0x329fda0: "downstream property application helper",
+    0x32e24d0: "downstream material/property helper",
 }
 FIELD_OFFSETS = (0x18, 0x20, 0x24, 0x28, 0x30, 0x34, 0x38, 0x3c,
                  0x40, 0x48, 0x50, 0x58, 0x5c, 0x60, 0x64, 0x68)
@@ -196,6 +196,11 @@ def main():
     if len(disasm_starts) > 100 or disasm_bytes > 25_000_000:
         raise SystemExit("FOCUS_DISASM_LIMIT_EXCEEDED")
 
+    property_map = []
+    for cell, (name, expected, token_index) in PROPERTIES.items():
+        p = off(cell)
+        actual = struct.unpack_from("<Q", m, p)[0] if p is not None and p+8 <= len(m) else 0
+        property_map.append({"cell_rva":hex(cell),"property_name":name,"qword_actual":hex(actual),"qword_expected":hex(expected),"token_index":token_index,"qword_matches":str(actual == expected).lower()})
     prop_rows = []
     helper_calls = []
     call_edges = []
@@ -331,6 +336,7 @@ def main():
         "FOCUS_TARGETS=" + str(len(FOCUS)),
         "FOCUS_OWNER_FUNCTIONS=" + str(len(focus_starts)),
         "FOCUS_DISASM_BYTES=" + str(disasm_bytes),
+        "PROPERTY_CELLS_MATCHED=" + str(sum(1 for x in property_map if x["qword_matches"] == "true")),
         "PROPERTY_REFERENCE_ROWS=" + str(len(prop_rows)),
         "HELPER_CALL_ROWS=" + str(len(helper_calls)),
         "DIRECT_CALL_EDGE_ROWS=" + str(len(call_edges)),
@@ -341,23 +347,25 @@ def main():
         "GAME_FILES_MODIFIED=FALSE",
         "UAB_FILES_MODIFIED=FALSE",
         "READ_ONLY=True",
-        "REPORT_FILES=9",
+        "REPORT_FILES=10",
     ]
     (out/"00.txt").write_text("\n".join(summary)+"\n", encoding="utf-8")
     csvout(out/"01_focus_targets.csv",
            ["target_rva","label","exact_pdata_start","owner_rva","method_indices","owner_size","section"], focus_rows)
-    csvout(out/"02_property_refs.csv",
+    csvout(out/"02_property_map.csv",
+           ["cell_rva","property_name","qword_actual","qword_expected","token_index","qword_matches"], property_map)
+    csvout(out/"03_property_refs.csv",
            ["function_rva","method_indices","site_rva","cell_rva","property_name","qword_actual","qword_expected","token_index","qword_matches","context"], prop_rows)
-    (out/"03_focus_disasm.txt").write_text("\n".join(focus_disasm)+"\n", encoding="utf-8")
-    csvout(out/"04_helper_calls.csv",
+    (out/"04_focus_disasm.txt").write_text("\n".join(focus_disasm)+"\n", encoding="utf-8")
+    csvout(out/"05_helper_calls.csv",
            ["caller_rva","method_indices","call_site_rva","helper_rva","helper_role","arg_rcx","arg_rdx","arg_r8","arg_r9","arg_xmm0","arg_xmm1","arg_xmm2","arg_xmm3","context"], helper_calls)
-    csvout(out/"05_direct_call_edges.csv",
+    csvout(out/"06_direct_call_edges.csv",
            ["caller_rva","method_indices","call_site_rva","target_rva","target_role","caller_is_focus"], call_edges)
-    csvout(out/"06_focus_field_access.csv",
+    csvout(out/"07_focus_field_access.csv",
            ["function_rva","method_indices","site_rva","base_register","field_offset","access","instruction"], field_rows)
-    csvout(out/"07_target_callers.csv",
+    csvout(out/"08_target_callers.csv",
            ["target_rva","target_owner_rva","target_role","caller_rva","caller_methods","call_site_rva"], caller_rows)
-    (out/"08_notes.txt").write_text("\n".join([
+    (out/"09_notes.txt").write_text("\n".join([
         "GA109 STATIC READ-ONLY NOTES",
         "The scan verifies the known property-cell QWORDs and records every PDATA RIP-relative reference to those cells.",
         "The FoliageVoxel property IDs are tracked separately from GrowDensity property IDs. Their names do not by themselves establish final blade count or rendered instance count.",
@@ -367,7 +375,7 @@ def main():
         "The dispatcher +0x30 mode, +0x34 integer argument and +0x38 float argument remain distinct from material/property values until a concrete dataflow connection is found.",
         "No process memory is accessed or written. GameAssembly.dll and global-metadata.dat are opened read-only and SHA-256 checked."
     ])+"\n", encoding="utf-8")
-    if sum(1 for x in prop_rows if x["qword_matches"] == "true") < len(PROPERTIES):
+    if sum(1 for x in property_map if x["qword_matches"] == "true") != len(PROPERTIES):
         print("WARNING_PROPERTY_QWORD_MISMATCH=True", flush=True)
     for p in out.iterdir():
         if p.is_file() and p.stat().st_size > 100_000_000:

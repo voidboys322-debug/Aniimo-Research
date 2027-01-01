@@ -1,0 +1,7 @@
+GA114 STATIC READ-ONLY NOTES
+This batch combines direct-call graph expansion, neighboring Script method field scans, argument-origin writer tracing, key routine disassembly, call-site contexts and static target-pointer grouping.
+GA113 methods 19500/19506 write +0x30/+0x34 on their own incoming objects, but the observed +0x30 is a floating-point step and +0x34 is a grid count/limit. Matching offsets do not prove identity with the dispatcher object whose +0x30 is an integer mode.
+Argument origins are a bounded Windows x64 register heuristic. RCX/RDX/R8/R9 begin as incoming argument roots; MOV/LEA/add/sub propagate simple aliases. Volatile aliases are cleared at calls.
+Direct-call graph covers validated E8 calls only; virtual/interface/indirect/callback and data-driven paths may remain unresolved.
+Static pointer clusters indicate adjacency only; they do not prove vtable identity or runtime use.
+No process memory is accessed. No game/UAB files are modified.

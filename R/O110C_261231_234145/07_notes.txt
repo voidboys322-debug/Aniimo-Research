@@ -1,0 +1,7 @@
+GA110 STATIC READ-ONLY NOTES
+The helper disassembly is captured from a PDATA owner when available; otherwise a bounded raw decode starts at the requested RVA and stops at a return/trap or instruction limit.
+A helper's function name is not inferred from its RVA. The role labels remain hypotheses until its instructions establish behavior.
+The registry function 0x17A7AD5 is checked for direct calls, direct jumps, static function-pointer cells, and code references to those cells.
+Property-cell references and code-address references are distinct categories. A reference to a property ID cell can be registration/metadata setup rather than a runtime read of its value.
+The scan includes all PDATA functions, not only Scripts method owners. Static pointer cells are scanned in aligned .rdata/.data QWORDs.
+No process memory is accessed or written. The two game binaries are opened read-only and SHA-256 checked.

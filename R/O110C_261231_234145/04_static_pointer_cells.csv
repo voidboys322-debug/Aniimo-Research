@@ -1,0 +1,18 @@
+﻿section,cell_rva,cell_va,value,target_rva,target_role
+.data,0x6ed0720,0x186ed0720,0x1817a7a00,0x17a7a00,generator object initializer candidate
+.data,0x6ed07c0,0x186ed07c0,0x1817a80b0,0x17a80b0,generation dispatcher
+.data,0x6ed07d8,0x186ed07d8,0x1817a8260,0x17a8260,generation callback
+.data,0x6ed07e0,0x186ed07e0,0x1817a82e0,0x17a82e0,mode-1 voxel builder
+.data,0x6ed07e8,0x186ed07e8,0x1817a8750,0x17a8750,spatial sampler
+.data,0x6ed0808,0x186ed0808,0x1817a8c10,0x17a8c10,generation count gate
+.data,0x6ed0810,0x186ed0810,0x1817a8d70,0x17a8d70,generation fallback
+.data,0x6ed0828,0x186ed0828,0x1817a9120,0x17a9120,GrowDensity route A
+.data,0x6ed0830,0x186ed0830,0x1817a93a0,0x17a93a0,GrowDensity route B
+.data,0x6f4a498,0x186f4a498,0x1822d34b0,0x22d34b0,property operation/check candidate
+.data,0x6f4a5c8,0x186f4a5c8,0x1822d45b0,0x22d45b0,property value application candidate
+.data,0x6f4a650,0x186f4a650,0x1822d6e70,0x22d6e70,property lookup candidate
+.data,0x6f4a680,0x186f4a680,0x1822d7750,0x22d7750,material/property operation candidate
+.data,0x6f4a728,0x186f4a728,0x1822d85f0,0x22d85f0,vector/count operation candidate
+.data,0x6f4a730,0x186f4a730,0x1822d8810,0x22d8810,vector/count operation candidate
+.data,0x72fbc40,0x1872fbc40,0x1806594e0,0x6594e0,float-to-integer conversion candidate
+.data,0x72fbc48,0x1872fbc48,0x18065e500,0x65e500,scalar conversion/helper candidate

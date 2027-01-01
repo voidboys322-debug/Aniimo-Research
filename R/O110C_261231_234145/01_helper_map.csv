@@ -1,0 +1,10 @@
+﻿helper_rva,role,section,owner_rva,owner_method_indices,owner_size,capture_mode,captured_instructions,target_offset_in_capture,target_instruction_found
+0x22d45b0,property value application candidate,il2cpp,0x22d45b0,,597,PDATA_OWNER,131,0x0,true
+0x22d6e70,property lookup candidate,il2cpp,0x22d6e70,,33,PDATA_OWNER,6,0x0,true
+0x22d34b0,property operation/check candidate,il2cpp,0x22d34b0,,84,PDATA_OWNER,24,0x0,true
+0x2d5b30,property/resource resolution candidate,.text,0x2d5b30,,28,PDATA_OWNER,9,0x0,true
+0x6594e0,float-to-integer conversion candidate,il2cpp,0x6594e0,,22,PDATA_OWNER,6,0x0,true
+0x22d7750,material/property operation candidate,il2cpp,0x22d7750,,276,PDATA_OWNER,68,0x0,true
+0x22d8810,vector/count operation candidate,il2cpp,0x22d8810,,474,PDATA_OWNER,125,0x0,true
+0x22d85f0,vector/count operation candidate,il2cpp,0x22d85f0,,536,PDATA_OWNER,134,0x0,true
+0x65e500,scalar conversion/helper candidate,il2cpp,0x65e500,,22,PDATA_OWNER,6,0x0,true

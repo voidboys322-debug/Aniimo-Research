@@ -1,0 +1,14 @@
+﻿target_rva,role,owner_rva,methods,exact_pdata_start,direct_inbound
+0x17a7a00,generation_object_initializer,0x17a7a00,19540,true,0
+0x17a80b0,generation_dispatcher,0x17a80b0,19560,true,0
+0x17a8260,generation_callback,0x17a8260,19563,true,0
+0x17a82e0,mode1_voxel_builder,0x17a82e0,19564,true,1
+0x17a8750,spatial_sampler,0x17a8750,19565,true,1
+0x17a8c10,generation_gate,0x17a8c10,19569,true,0
+0x17a8e70,generated_position_helper,0x17a8e70,19571,true,1
+0x17a9120,GrowDensity_route_A,0x17a9120,19573,true,0
+0x17a93a0,Blossom_route_B,0x17a93a0,19574,true,0
+0x22d45b0,property_value_sink_RVA_corrected,0x22d45b0,,true,46
+0x22d6e70,resource_property_accessor_RVA_corrected,0x22d6e70,,true,16
+0x2d5b30,property_resolver_RVA_corrected,0x2d5b30,,true,70
+0x6594e0,numeric_conversion_RVA_corrected,0x6594e0,,true,187

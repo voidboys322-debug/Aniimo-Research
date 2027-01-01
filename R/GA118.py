@@ -198,7 +198,8 @@ def main():
    if p<0:break
    mh.append({"offset":hex(p),"term":term,"context":mb[max(0,p-20):min(len(mb),p+len(b)+20)].hex()})
    p+=len(b)
- deep=SEEDS|api_owners\n rip=rip_refs(m,secs,off,funcs,selected,lookup)
+ deep=SEEDS|api_owners
+ rip=rip_refs(m,secs,off,funcs,selected,lookup)
  ind=indirect_calls(m,funcs,selected,lookup)
  ctx=contexts(m,funcs,selected,lookup,direct+upstream,deep)
  # Direct outgoing edges of the core generation route.

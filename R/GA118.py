@@ -59,6 +59,7 @@ def scan_writers_chunk(args):
     item={"function_rva":hex(st),"methods":methods,"base_register":br,"site_rva":hex(ins.address-BASE),
      "field_offset":hex(me.disp),"access":ac,"size":op.size,"instruction":ins.mnemonic+" "+ins.op_str}
     groups.setdefault(key,[]).append(item)
+ fps=[]
  for (st,br),items in groups.items():
   ofs={int(x["field_offset"],16) for x in items}
   w=lambda o:sum(1 for x in items if int(x["field_offset"],16)==o and x["access"] in ("W","RW"))
@@ -70,9 +71,8 @@ def scan_writers_chunk(args):
    "w3c":w(0x3c),"w40":w(0x40),"w50":w(0x50),"w5c":w(0x5c),
    "r30":r(0x30),"r34":r(0x34),"r38":r(0x38),"r3c":r(0x3c),
    "score":score,"generation_owner":str(st in SEEDS).lower()}
-  rows.extend(items);rows[-1]["_fp"]=fp
- # Return all writer rows; caller strips duplicates from fingerprint marker.
- return rows
+  rows.extend(items);fps.append(fp)
+ return rows,fps
 def string_hits(blob,base_rva,section,terms,limit=120):
  out=[]
  for term in terms:
@@ -158,10 +158,12 @@ def main():
  # Direct inbound across all generation methods and suspected property API sinks.
  direct=direct_rows(m,secs,off,funcs,starts,FOCUS,lookup,"DIRECT_INBOUND")
  callers={int(x["caller_rva"],16) for x in direct}
+ api_owners={g.owner(rv,funcs,starts) for rv in FOCUS}
+ api_owners={x for x in api_owners if x is not None}
  # Upstream of generation entrypoints and property sinks.
  upstream=direct_rows(m,secs,off,funcs,starts,callers,lookup,"UPSTREAM_CALLER") if len(callers)<=450 else []
  upowners={int(x["caller_rva"],16) for x in upstream}
- selected=set(FOCUS)|callers|upowners|SEEDS
+ selected=api_owners|callers|upowners|SEEDS
  if len(selected)>900:raise SystemExit("SELECTED_OWNER_LIMIT="+str(len(selected)))
  codebytes=sum(funcs[x][0]-x for x in selected if x in funcs)
  if codebytes>80_000_000:raise SystemExit("SELECTED_CODE_LIMIT="+str(codebytes))
@@ -173,11 +175,9 @@ def main():
  t=time.monotonic()
  with ThreadPoolExecutor(max_workers=a.workers) as ex:
   raw=list(ex.map(scan_writers_chunk,[(m,p,lookup) for p in parts]))
- writer_rows=[x for part in raw for x in part]
- fingerprints={}
- for x in writer_rows:
-  fp=x.pop("_fp");fingerprints[(fp["function_rva"],fp["base_register"])]=fp
- fps=sorted(fingerprints.values(),key=lambda x:(-x["score"],x["function_rva"]))
+ writer_rows=[x for rows0,fp0 in raw for x in rows0]
+ fps=[x for rows0,fp0 in raw for x in fp0]
+ fps=sorted(fps,key=lambda x:(-x["score"],x["function_rva"]))
  print("PHASE=ALL_PDATA_FIELD_SCAN WRITER_GROUPS="+str(len(fps))+" WRITER_SITES="+str(len(writer_rows))+" ELAPSED_S="+str(round(time.monotonic()-t,1)),flush=True)
  # Prioritize fields in generation method owners, plus highest-scoring candidates.
  fp_keep=[x for x in fps if x["generation_owner"]=="true"]+fps[:600]
@@ -199,7 +199,7 @@ def main():
    if p<0:break
    mh.append({"offset":hex(p),"term":term,"context":mb[max(0,p-20):min(len(mb),p+len(b)+20)].hex()})
    p+=len(b)
- rip=rip_refs(m,secs,off,funcs,SEEDS|{0x1822d45b0,0x1822d6e70,0x1802d5b30})
+ rip=rip_refs(m,secs,off,funcs,selected)
  ind=indirect_calls(m,funcs,selected,lookup)
  ctx=contexts(m,funcs,selected,lookup,direct+upstream)
  # Direct outgoing edges of the core generation route.

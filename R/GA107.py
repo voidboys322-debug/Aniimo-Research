@@ -28,6 +28,7 @@ GEN={
  0x17a93a0:"GrowDensity route B 19574"
 }
 AB={
+ 0xaafaf0:"parent config-to-buffer route",
  0xab6c30:"byte/count/scale setter candidate",
  0xab7330:"candidate active route",
  0xab7490:"candidate inactive route",
@@ -47,15 +48,15 @@ GEOM={
 }
 B5={0xb5e5a0:"configuration/preset initializer candidate",0xb5e770:"state/timer update candidate"}
 SETFLOAT={
- 0x1822d45b0:"shader/material float setter candidate",
- 0x1822d34b0:"shader/material property operation candidate",
- 0x1822d6e70:"shader/material property lookup candidate",
- 0x1822d7a20:"shader/material property check candidate",
- 0x1822d7750:"shader/material operation candidate",
- 0x1822d8810:"shader/material vector/count operation candidate",
- 0x1822d85f0:"shader/material vector/count operation candidate",
- 0x1806594e0:"scalar helper used by GrowDensity route B",
- 0x18065e500:"scalar helper used by generator-family wrapper"
+ 0x22d45b0:"shader/material float setter candidate",
+ 0x22d34b0:"shader/material property operation candidate",
+ 0x22d6e70:"shader/material property lookup candidate",
+ 0x22d7a20:"shader/material property check candidate",
+ 0x22d7750:"shader/material operation candidate",
+ 0x22d8810:"shader/material vector/count operation candidate",
+ 0x22d85f0:"shader/material vector/count operation candidate",
+ 0x6594e0:"scalar helper used by GrowDensity route B",
+ 0x65e500:"scalar helper used by generator-family wrapper"
 }
 ROLES={**GEN,**AB,**GEOM,**B5,**SETFLOAT}
 # Remove source typo defensively, while preserving explicit candidate addresses.
@@ -369,7 +370,7 @@ def main():
  "0x3612D30, 0x36136C0, 0x20F5570 and 0x20F6080 iterate point arrays and calculate min/max X/Y bounds. Treat them as geometric AABB utilities, not density controls.",
  "0xEA8F50 and 0xEA91D0 build coordinate/bounds records. 0xB5E770 is a time/state update path that decrements a float timer and loads multiple preset values. None has established object identity with the generator.",
  "The raw AB code window recovers hot/cold or split blocks beyond short PDATA extents. Do not assume every PDATA range includes all branch destinations.",
- "The raw GrowDensity windows and helper caller xrefs expose parameter names, values and call paths around 0x1822D45B0 and adjacent shader/material helpers. A helper name is provisional until corroborated by decoded string/property data.",
+ "The raw GrowDensity windows and helper caller xrefs expose parameter names, values and call paths around VA 0x1822D45B0 (RVA 0x22D45B0) and adjacent shader/material helpers. A helper name is provisional until corroborated by decoded string/property data.",
  "The static string list is evidence of literal presence only; a string does not identify a property unless a code reference or registration relationship is established.",
  "No process memory is accessed or modified. Original GameAssembly.dll, metadata and UAB bundles remain read-only."
  ]

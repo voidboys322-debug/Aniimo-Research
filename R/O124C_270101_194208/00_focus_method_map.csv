@@ -1,0 +1,12 @@
+﻿function_rva,role,method_index,method_token,module_pointer_cell_rva,module_pointer_rva,pointer_matches_function
+0x17a7a00,generation_initializer,19540,0x06004c55,0x6ed0720,0x17a7a00,true
+0x17a80b0,generation_dispatcher,19560,0x06004c69,0x6ed07c0,0x17a80b0,true
+0x17a8260,generation_callback,19563,0x06004c6c,0x6ed07d8,0x17a8260,true
+0x17a82e0,mode1_voxel_builder,19564,0x06004c6d,0x6ed07e0,0x17a82e0,true
+0x17a8750,spatial_sampler,19565,0x06004c6e,0x6ed07e8,0x17a8750,true
+0x17a8c10,generation_gate,19569,0x06004c72,0x6ed0808,0x17a8c10,true
+0x17a8e70,generated_position_helper,19571,0x06004c74,0x6ed0818,0x17a8e70,true
+0x17a9120,GrowDensity_route,19573,0x06004c76,0x6ed0828,0x17a9120,true
+0x17a93a0,Blossom_route,19574,0x06004c77,0x6ed0830,0x17a93a0,true
+0x17a7da0,position_list_helper,19557,0x06004c66,0x6ed07a8,0x17a7da0,true
+0x17a9050,generation_resource_helper,19572,0x06004c75,0x6ed0820,0x17a9050,true

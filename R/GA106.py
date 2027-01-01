@@ -32,14 +32,13 @@ FIXED={
  0xab6c30:"boolean/count/scale setter candidate",
  0xab7330:"active route from setter candidate",
  0xab7490:"inactive cleanup from setter candidate",
- 0xaa faf0:"candidate caller context A",
+ 0xaafaf0:"candidate caller context A",
  0xab6a20:"candidate caller context B",
  0xab692f:"candidate caller context C",
  0xb5e770:"typed field-writer candidate",
  0xea8f50:"typed geometry/bounds writer candidate A",
  0xea91d0:"typed geometry/bounds writer candidate B"
 }
-FIXED.pop(0xaa faf0,None)
 WATCH=(0x20,0x28,0x30,0x34,0x38,0x3c,0x40,0x44,0x48,0x50,0x58,0x5c,0x60,0x64,0x68)
 VOLATILE={"rax","rcx","rdx","r8","r9","r10","r11"}
 XMM_VOLATILE={f"xmm{i}" for i in range(6)}

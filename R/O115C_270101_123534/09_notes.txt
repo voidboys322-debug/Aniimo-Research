@@ -1,0 +1,8 @@
+GA115 STATIC READ-ONLY NOTES
+This batch scans all method owners identified in the IL2CPP Scripts module, not only the previously examined 19440-19660 neighborhood.
+Register-origin propagation is a bounded Windows x64 heuristic for RCX/RDX/R8/R9 and simple MOV/LEA/add/sub aliases. It does not prove runtime object identity.
+Writer scoring prioritizes a possible object layout with DWORD +0x30 mode, DWORD +0x34 budget, FLOAT +0x38 spacing, and pointer-like +0x40/+0x50 fields. Scores rank candidates; they are not proof.
+FLOAT stores to +0x30/+0x34 and fields on different incoming objects are intentionally distinguished from integer writes to the generation dispatcher layout.
+Direct calls are validated E8 call sites. Virtual/interface/indirect/callback paths may still be unresolved.
+Pointer references are RIP-relative code references within +/-0x80 of the known target-pointer cells, not proof of table use.
+No process memory is accessed. No game/UAB files are modified.

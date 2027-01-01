@@ -1,0 +1,1551 @@
+
+OWNER=0x8248b0 METHODS=31962 ORIGIN=arg0_rcx SCORE=24.9 FIELD=0x30 SITE=0x8248ef
+   008248D8 mov      rax, qword ptr [rcx + 0x20]
+   008248DC mov      dword ptr [rcx + 0x10], 0xffffffff
+   008248E3 test     rax, rax
+   008248E6 je       0x180824ab0
+   008248EC mov      eax, dword ptr [rax + 0x28]
+>> 008248EF mov      dword ptr [rcx + 0x30], eax
+   008248F2 mov      dword ptr [rcx + 0x34], 0
+   008248F9 jmp      0x18082490e
+   008248FB cmp      eax, 1
+   008248FE jne      0x180824a93
+   00824904 inc      dword ptr [rcx + 0x34]
+
+OWNER=0x85afa0 METHODS=32631 ORIGIN=arg1_rdx SCORE=9.1 FIELD=0x38 SITE=0x85b069
+   0085B057 cmp      dword ptr [rdi + 0x40], 2
+   0085B05B jne      0x18085b0ae
+   0085B05D cmp      byte ptr [rdi + 0xa1], 0
+   0085B064 je       0x18085b0ae
+   0085B066 mov      esi, dword ptr [rdi + 0x3c]
+>> 0085B069 mov      dword ptr [rdi + 0x38], esi
+   0085B06C mov      eax, dword ptr [rip + 0x67b5a9e]
+   0085B072 test     eax, eax
+   0085B074 jne      0x18085b099
+   0085B076 mov      rbx, qword ptr [rip + 0x67b5a8b]
+   0085B07D cmp      dword ptr [rbx + 0x5c], eax
+
+OWNER=0x9962e0 METHODS=36014 ORIGIN=arg0_rcx SCORE=7.7 FIELD=0x50 SITE=0x99636c
+   00996355 call     0x18056dd20
+   0099635A mov      rdi, rax
+   0099635D mov      rdx, qword ptr [rip + 0x66b9834]
+   00996364 mov      rcx, rax
+   00996367 call     0x182c44d60
+>> 0099636C mov      qword ptr [rbx + 0x50], rdi
+   00996370 mov      r9, qword ptr [rip + 0x6a39561]
+   00996377 lea      rcx, [rbx + 0x50]
+   0099637B shr      rcx, 0xc
+   0099637F and      ecx, 0x1fffff
+   00996385 mov      edx, ecx
+
+OWNER=0x9eb4a0 METHODS=36952 ORIGIN=arg0_rcx SCORE=12.1 FIELD=0x34 SITE=0x9eb54c
+   009EB53B test     al, al
+   009EB53D jne      0x1809eb6dc
+   009EB543 movups   xmm0, xmmword ptr [rbx + 0x1c]
+   009EB547 mov      eax, dword ptr [rbx + 0x18]
+   009EB54A xor      edi, edi
+>> 009EB54C movss    dword ptr [rbx + 0x34], xmm6
+   009EB551 movups   xmmword ptr [rbx + 0x3c], xmm0
+   009EB555 mov      dword ptr [rbx + 0x30], eax
+   009EB558 movups   xmm0, xmmword ptr [r8]
+   009EB55C mov      dword ptr [rbx + 0x38], edi
+   009EB55F movups   xmmword ptr [rbx + 0x4c], xmm0
+
+OWNER=0xa0acc0 METHODS=37287 ORIGIN=arg0_rcx SCORE=8.6 FIELD=0x30 SITE=0xa0ae31
+   00A0AE1E comiss   xmm0, dword ptr [rbx + 0x24]
+   00A0AE22 jbe      0x180a0af0e
+   00A0AE28 mov      eax, dword ptr [rbx + 0x30]
+   00A0AE2B mov      rcx, qword ptr [rbx + 0x10]
+   00A0AE2F inc      eax
+>> 00A0AE31 mov      dword ptr [rbx + 0x30], eax
+   00A0AE34 test     rcx, rcx
+   00A0AE37 je       0x180a0b06b
+   00A0AE3D cmp      eax, dword ptr [rcx + 0x18]
+   00A0AE40 jge      0x180a0aff4
+   00A0AE46 mov      rdi, qword ptr [rbx + 0x18]
+
+OWNER=0xab2b80 METHODS=39335 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x30 SITE=0xab2ba8
+   00AB2B91 mov      dword ptr [rsp + 4], eax
+   00AB2B95 xor      eax, eax
+   00AB2B97 mov      dword ptr [rsp], 3
+   00AB2B9E movsd    xmm0, qword ptr [rsp]
+   00AB2BA3 movsd    qword ptr [rcx + 0x28], xmm0
+>> 00AB2BA8 mov      dword ptr [rcx + 0x30], eax
+   00AB2BAB add      rsp, 0x18
+   00AB2BAF ret      
+   00AB2BB0 mov      rdx, qword ptr [rcx + 0x10]
+   00AB2BB4 xor      eax, eax
+   00AB2BB6 mov      dword ptr [rsp], 2
+
+OWNER=0xc15dc0 METHODS=43037 ORIGIN=arg0_rcx SCORE=24.3 FIELD=0x30 SITE=0xc15e4c
+   00C15E3C test     rcx, rcx
+   00C15E3F je       0x180c15e90
+   00C15E41 movups   xmm0, xmmword ptr [rcx + 0x20]
+   00C15E45 movups   xmmword ptr [rdi + 0x20], xmm0
+   00C15E49 mov      eax, dword ptr [rcx + 0x30]
+>> 00C15E4C mov      dword ptr [rdi + 0x30], eax
+   00C15E4F mov      eax, dword ptr [rcx + 0x34]
+   00C15E52 mov      dword ptr [rdi + 0x34], eax
+   00C15E55 mov      eax, dword ptr [rcx + 0x38]
+   00C15E58 mov      dword ptr [rdi + 0x38], eax
+   00C15E5B mov      rbx, qword ptr [rsp + 0x30]
+
+OWNER=0xd9c6b0 METHODS=48523 ORIGIN=arg0_rcx SCORE=9.6 FIELD=0x34 SITE=0xd9c75a
+   00D9C741 test     rbx, rbx
+   00D9C744 je       0x180d9c8ab
+   00D9C74A movss    xmm3, dword ptr [rsp + 0x30]
+   00D9C750 xor      edx, edx
+   00D9C752 movdqa   xmm7, xmmword ptr [rip + 0x58e63e6]
+>> 00D9C75A movss    dword ptr [rbx + 0x34], xmm0
+   00D9C75F movaps   xmm0, xmm3
+   00D9C762 andps    xmm0, xmm7
+   00D9C765 mov      dword ptr [rbx + 0x30], edx
+   00D9C768 comiss   xmm0, dword ptr [rip + 0x58e3071]
+   00D9C76F jbe      0x180d9c7e8
+
+OWNER=0xea8f50 METHODS=51975 ORIGIN=arg0_rcx SCORE=36.2 FIELD=0x30 SITE=0xea8fca
+   00EA8FB0 movss    xmm0, dword ptr [r12 + 4]
+   00EA8FB7 mov      dword ptr [rdi + 0x28], eax
+   00EA8FBA subss    xmm0, xmm6
+   00EA8FBE mov      eax, dword ptr [r12 + 8]
+   00EA8FC3 addss    xmm6, dword ptr [r12 + 4]
+>> 00EA8FCA mov      dword ptr [rdi + 0x30], eax
+   00EA8FCD mov      eax, dword ptr [r12]
+   00EA8FD1 movss    dword ptr [rdi + 0x2c], xmm0
+   00EA8FD6 mov      dword ptr [rdi + 0x34], eax
+   00EA8FD9 mov      eax, dword ptr [r12 + 8]
+   00EA8FDE mov      dword ptr [rdi + 0x3c], eax
+
+OWNER=0xeb9780 METHODS=52249 ORIGIN=arg0_rcx SCORE=12.2 FIELD=0x34 SITE=0xeb97da
+   00EB97C6 call     0x180892570
+   00EB97CB test     rax, rax
+   00EB97CE je       0x180eb99d9
+   00EB97D4 cmp      byte ptr [rax + 0x18], 0
+   00EB97D8 jne      0x180eb97de
+>> 00EB97DA and      dword ptr [rdi + 0x34], 2
+   00EB97DE movups   xmm0, xmmword ptr [rdi + 0x34]
+   00EB97E2 movups   xmm1, xmmword ptr [rdi + 0x44]
+   00EB97E6 movsd    xmm2, qword ptr [rdi + 0x54]
+   00EB97EB movd     esi, xmm0
+   00EB97EF movups   xmmword ptr [rsp + 0x20], xmm0
+
+OWNER=0x17ac5f0 METHODS=19598 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x34 SITE=0x17ac669
+   017AC654 jne      0x1817ac65b
+   017AC656 lock or  qword ptr [r8 + rdx*8], r9
+   017AC65B movss    xmm6, dword ptr [rip + 0x4ed3551]
+   017AC663 xorps    xmm0, xmm0
+   017AC666 movaps   xmm3, xmm6
+>> 017AC669 mov      dword ptr [rdi + 0x34], 0xa
+   017AC670 movaps   xmm2, xmm6
+   017AC673 mov      byte ptr [rdi + 0x38], bl
+   017AC676 movaps   xmm1, xmm6
+   017AC679 mov      qword ptr [rsp + 0x20], 0
+   017AC682 call     0x1843e4af0
+
+OWNER=0x195d070 METHODS=23879 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0x195d0c0
+   0195D0A9 call     0x180586a40
+   0195D0AE test     rax, rax
+   0195D0B1 je       0x18195d350
+   0195D0B7 mov      qword ptr [rip + 0x5a79bc2], rax
+   0195D0BE call     rax
+>> 0195D0C0 mov      dword ptr [rbx + 0x30], eax
+   0195D0C3 mov      dl, 1
+   0195D0C5 mov      r8, qword ptr [rip + 0x564bc14]
+   0195D0CC mov      rcx, rbx
+   0195D0CF call     0x1827db290
+   0195D0D4 mov      r9, qword ptr [rip + 0x5a727fd]
+
+OWNER=0x19742b0 METHODS=24196 ORIGIN=arg0_rcx SCORE=7.6 FIELD=0x30 SITE=0x19743ce
+   019743B6 mov      r9, qword ptr [rip + 0x5a5b51b]
+   019743BD lea      rcx, [rbx + 0x30]
+   019743C1 shr      rcx, 0xc
+   019743C5 mov      r8, r14
+   019743C8 and      ecx, 0x1fffff
+>> 019743CE mov      qword ptr [rbx + 0x30], rax
+   019743D2 mov      edx, ecx
+   019743D4 and      cl, 0x3f
+   019743D7 shr      rdx, 6
+   019743DB shl      r8, cl
+   019743DE mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x19c7020 METHODS=24888 ORIGIN=arg0_rcx SCORE=7.6 FIELD=0x34 SITE=0x19c706e
+   019C7061 jmp      0x1819c706b
+   019C7063 movaps   xmm1, xmm0
+   019C7066 jmp      0x1819c706b
+   019C7068 xorps    xmm1, xmm1
+   019C706B comiss   xmm7, xmm3
+>> 019C706E movss    dword ptr [rbx + 0x34], xmm1
+   019C7073 ja       0x1819c7091
+   019C7075 movss    dword ptr [rbx + 0x2c], xmm6
+   019C707A mov      dword ptr [rbx + 0x30], 0xbf800000
+   019C7081 movaps   xmm6, xmmword ptr [rsp + 0x40]
+   019C7086 movaps   xmm7, xmmword ptr [rsp + 0x30]
+
+OWNER=0x1a0c660 METHODS=25707 ORIGIN=arg0_rcx SCORE=10.0 FIELD=0x34 SITE=0x1a0c68c
+   01A0C67D movaps   xmm6, xmm2
+   01A0C680 call     0x1810dbba0
+   01A0C685 test     al, al
+   01A0C687 jne      0x181a0c6b0
+   01A0C689 mov      eax, dword ptr [rbx + 0x28]
+>> 01A0C68C mov      dword ptr [rbx + 0x34], eax
+   01A0C68F movss    dword ptr [rbx + 0x38], xmm7
+   01A0C694 movss    dword ptr [rbx + 0x30], xmm6
+   01A0C699 mov      dword ptr [rbx + 0x2c], 0
+   01A0C6A0 movaps   xmm6, xmmword ptr [rsp + 0x40]
+   01A0C6A5 movaps   xmm7, xmmword ptr [rsp + 0x30]
+
+OWNER=0x1a0dc80 METHODS=25733 ORIGIN=arg0_rcx SCORE=35.5 FIELD=0x38 SITE=0x1a0dcea
+   01A0DCD8 movsd    xmm0, qword ptr [rsi]
+   01A0DCDC xor      ecx, ecx
+   01A0DCDE movups   xmm3, xmmword ptr [rax + 0x20]
+   01A0DCE2 movsd    xmm2, qword ptr [rax + 0x18]
+   01A0DCE7 mov      eax, dword ptr [rsi + 8]
+>> 01A0DCEA movsd    qword ptr [rdi + 0x38], xmm0
+   01A0DCEF movss    xmm0, dword ptr [rsp + 0x208]
+   01A0DCF8 mov      dword ptr [rdi + 0x40], eax
+   01A0DCFB mov      eax, dword ptr [rsp + 0x200]
+   01A0DD02 movsd    qword ptr [rdi + 0x48], xmm2
+   01A0DD07 movss    dword ptr [rdi + 0x2c], xmm0
+
+OWNER=0x1a0fea0 METHODS=25754 ORIGIN=arg0_rcx SCORE=25.3 FIELD=0x34 SITE=0x1a0ffd9
+   01A0FFC0 mov      eax, dword ptr [rcx + 8]
+   01A0FFC3 movss    xmm0, dword ptr [rbp + 0x140]
+   01A0FFCB movsd    qword ptr [rbx + 0x3c], xmm1
+   01A0FFD0 mov      dword ptr [rbx + 0x44], eax
+   01A0FFD3 mov      eax, dword ptr [rbp + 0x130]
+>> 01A0FFD9 mov      dword ptr [rbx + 0x34], eax
+   01A0FFDC mov      eax, dword ptr [rbp + 0x138]
+   01A0FFE2 mov      dword ptr [rbx + 0x30], eax
+   01A0FFE5 xor      eax, eax
+   01A0FFE7 mov      dword ptr [rbx + 0x38], eax
+   01A0FFEA mov      dword ptr [rbx + 0x24], eax
+
+OWNER=0x1a22e80 METHODS=26076 ORIGIN=arg0_rcx SCORE=10.1 FIELD=0x30 SITE=0x1a22f02
+   01A22EE2 mov      word ptr [rdi + 0x19], 0x101
+   01A22EE8 lea      rcx, [rsp + 0x20]
+   01A22EED mov      dword ptr [rdi + 0x1c], 0x3f000000
+   01A22EF4 mov      dword ptr [rdi + 0x20], 0x3f000000
+   01A22EFB mov      dword ptr [rdi + 0x2c], 0x40000000
+>> 01A22F02 mov      dword ptr [rdi + 0x30], 2
+   01A22F09 mov      dword ptr [rdi + 0x34], 0x42480000
+   01A22F10 mov      dword ptr [rdi + 0x38], 0x41300000
+   01A22F17 mov      dword ptr [rdi + 0x3c], 0x3e19999a
+   01A22F1E mov      dword ptr [rdi + 0x40], 0x469c4000
+   01A22F25 call     0x181a24570
+
+OWNER=0x1a27f60 METHODS=26134 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0x1a280a1
+   01A28087 mov      r9, qword ptr [rip + 0x59a784a]
+   01A2808E lea      rcx, [rdi + 0x30]
+   01A28092 shr      rcx, 0xc
+   01A28096 mov      esi, 1
+   01A2809B and      ecx, 0x1fffff
+>> 01A280A1 mov      qword ptr [rdi + 0x30], rax
+   01A280A5 mov      edx, ecx
+   01A280A7 mov      r8d, esi
+   01A280AA shr      rdx, 6
+   01A280AE and      cl, 0x3f
+   01A280B1 shl      r8, cl
+
+OWNER=0x1ab2c30 METHODS=27167 ORIGIN=arg0_rcx SCORE=8.3 FIELD=0x38 SITE=0x1ab2c60
+   01AB2C49 mov      eax, dword ptr [rcx + 0x10]
+   01AB2C4C test     eax, eax
+   01AB2C4E jne      0x181ab2e24
+   01AB2C54 mov      dword ptr [rcx + 0x10], 0xffffffff
+   01AB2C5B mov      edi, 1
+>> 01AB2C60 mov      dword ptr [rcx + 0x38], edi
+   01AB2C63 mov      rax, qword ptr [rip + 0x559d766]
+   01AB2C6A mov      rdx, qword ptr [rax + 0x20]
+   01AB2C6E mov      rax, qword ptr [rdx]
+   01AB2C71 mov      qword ptr [rcx + 0x40], rax
+   01AB2C75 mov      r8, qword ptr [rip + 0x591cc5c]
+
+OWNER=0x1afe8d0 METHODS=1565 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x34 SITE=0x1afe9fe
+   01AFE9EA mov      rcx, rdi
+   01AFE9ED call     rax
+   01AFE9EF mov      eax, dword ptr [rsp + 0x28]
+   01AFE9F3 movsd    xmm0, qword ptr [rsp + 0x20]
+   01AFE9F9 movsd    qword ptr [rbx + 0x2c], xmm0
+>> 01AFE9FE mov      dword ptr [rbx + 0x34], eax
+   01AFEA01 mov      rax, qword ptr [rip + 0x58d76f8]
+   01AFEA08 test     rax, rax
+   01AFEA0B jne      0x181afea29
+   01AFEA0D lea      rcx, [rip + 0x3eaf654]
+   01AFEA14 call     0x180586a40
+
+OWNER=0x945de0 METHODS=35048 ORIGIN=arg0_rcx SCORE=12.6 FIELD=0x30 SITE=0x945eca
+   00945EB6 cmp      byte ptr [rax + 0x30], 0
+   00945EBA jne      0x18094602c
+   00945EC0 xor      edx, edx
+   00945EC2 mov      rcx, rdi
+   00945EC5 call     0x1809440a0
+>> 00945ECA mov      qword ptr [rbx + 0x30], rax
+   00945ECE lea      rcx, [rbx + 0x30]
+   00945ED2 call     0x180003ff0
+   00945ED7 mov      r10, qword ptr [rbx + 0x20]
+   00945EDB mov      rax, qword ptr [rbx + 0x30]
+   00945EDF test     rax, rax
+
+OWNER=0xa76af0 METHODS=38374 ORIGIN=arg0_rcx SCORE=33.6 FIELD=0x34 SITE=0xa76b25
+   00A76B16 xor      al, al
+   00A76B18 add      rsp, 0x28
+   00A76B1C ret      
+   00A76B1D mov      eax, dword ptr [r8 + 0x34]
+   00A76B21 add      eax, dword ptr [r8 + 0x30]
+>> 00A76B25 mov      dword ptr [r8 + 0x34], eax
+   00A76B29 mov      eax, dword ptr [r8 + 0x38]
+   00A76B2D add      eax, dword ptr [r8 + 0x30]
+   00A76B31 jmp      0x180a76b6f
+   00A76B33 mov      dword ptr [r8 + 0x10], 0xffffffff
+   00A76B3B cmp      dword ptr [r8 + 0x20], r9d
+
+OWNER=0xaba5f0 METHODS=39442 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x30 SITE=0xaba627
+   00ABA615 mov      rbp, r9
+   00ABA618 movups   xmmword ptr [rcx + 0x10], xmm0
+   00ABA61C xor      r15d, r15d
+   00ABA61F movzx    r14d, r8b
+   00ABA623 movups   xmmword ptr [rcx + 0x20], xmm0
+>> 00ABA627 mov      dword ptr [rcx + 0x30], eax
+   00ABA62A mov      rsi, rdx
+   00ABA62D mov      eax, dword ptr [rdx + 0x13c]
+   00ABA633 xorps    xmm1, xmm1
+   00ABA636 movdqu   xmmword ptr [rsp + 0x24], xmm0
+   00ABA63C mov      dword ptr [rsp + 0x20], eax
+
+OWNER=0xabb850 METHODS=39459 ORIGIN=arg0_rcx SCORE=7.9 FIELD=0x30 SITE=0xabb896
+   00ABB882 inc      edx
+   00ABB884 mov      dword ptr [r8 + r9*4 + 0x20], 0xffffffff
+   00ABB88D add      r10, 4
+   00ABB891 cmp      edx, dword ptr [rcx + 0x30]
+   00ABB894 jl       0x180abb861
+>> 00ABB896 mov      dword ptr [rcx + 0x30], 0
+   00ABB89D add      rsp, 0x28
+   00ABB8A1 ret      
+   00ABB8A2 call     0x1804fa7d0
+   00ABB8A7 int3     
+   00ABB8A8 call     0x1804fa7e0
+
+OWNER=0xb268d0 METHODS=40831 ORIGIN=arg0_rcx SCORE=7.7 FIELD=0x34 SITE=0xb2699d
+   00B26981 je       0x180b26cc6
+   00B26987 test     rcx, rcx
+   00B2698A je       0x180b26cc6
+   00B26990 cmp      byte ptr [rcx + 0x80], 0
+   00B26997 jne      0x180b26c22
+>> 00B2699D mov      dword ptr [rbx + 0x34], 0xffffffff
+   00B269A4 mov      rcx, qword ptr [rbx + 0x38]
+   00B269A8 test     rcx, rcx
+   00B269AB je       0x180b26c9d
+   00B269B1 mov      rdx, qword ptr [rip + 0x64c9958]
+   00B269B8 call     0x1833edc10
+
+OWNER=0xc10870 METHODS=42925 ORIGIN=arg0_rcx SCORE=23.5 FIELD=0x30 SITE=0xc108f8
+   00C108E8 test     rcx, rcx
+   00C108EB je       0x180c10936
+   00C108ED movups   xmm0, xmmword ptr [rcx + 0x20]
+   00C108F1 movups   xmmword ptr [rdi + 0x20], xmm0
+   00C108F5 mov      eax, dword ptr [rcx + 0x30]
+>> 00C108F8 mov      dword ptr [rdi + 0x30], eax
+   00C108FB mov      eax, dword ptr [rcx + 0x34]
+   00C108FE mov      dword ptr [rdi + 0x34], eax
+   00C10901 mov      rbx, qword ptr [rsp + 0x30]
+   00C10906 add      rsp, 0x20
+   00C1090A pop      rdi
+
+OWNER=0xee6c60 METHODS=52941 ORIGIN=arg0_rcx SCORE=7.5 FIELD=0x30 SITE=0xee6c6b
+   00EE6C60 push     rbx
+   00EE6C62 sub      rsp, 0x30
+   00EE6C66 mov      r8, qword ptr [rcx]
+   00EE6C69 xor      edx, edx
+>> 00EE6C6B mov      dword ptr [rcx + 0x30], 0
+   00EE6C72 mov      rbx, rcx
+   00EE6C75 mov      rax, qword ptr [r8 + 0x300]
+   00EE6C7C mov      r8, qword ptr [r8 + 0x308]
+   00EE6C83 call     rax
+   00EE6C85 mov      r8, qword ptr [rbx + 0x40]
+
+OWNER=0x165fa40 METHODS=14756 ORIGIN=arg0_rcx SCORE=7.7 FIELD=0x38 SITE=0x165fa58
+   0165FA4A mov      eax, dword ptr [rcx + 0x10]
+   0165FA4D mov      rbx, rcx
+   0165FA50 mov      rdi, qword ptr [rcx + 0x20]
+   0165FA54 test     eax, eax
+   0165FA56 jne      0x18165fa5d
+>> 0165FA58 mov      dword ptr [rcx + 0x38], eax
+   0165FA5B jmp      0x18165fa66
+   0165FA5D cmp      eax, 1
+   0165FA60 jne      0x18165fb32
+   0165FA66 movss    xmm0, dword ptr [rcx + 0x34]
+   0165FA6B comiss   xmm0, dword ptr [rcx + 0x38]
+
+OWNER=0x16d6020 METHODS=17264 ORIGIN=arg0_rcx SCORE=7.6 FIELD=0x30 SITE=0x16d606d
+   016D604C mov      qword ptr [rbx + 0x18], 0x32
+   016D6054 mov      dword ptr [rbx + 0x20], 0x41200000
+   016D605B mov      dword ptr [rbx + 0x24], 0x41a00000
+   016D6062 mov      dword ptr [rbx + 0x28], 0x3e4ccccd
+   016D6069 mov      byte ptr [rbx + 0x2c], 1
+>> 016D606D mov      dword ptr [rbx + 0x30], 0x41000000
+   016D6074 mov      dword ptr [rbx + 0x34], 0x40800000
+   016D607B mov      dword ptr [rbx + 0x38], 0x40c00000
+   016D6082 mov      dword ptr [rbx + 0x3c], 0x43fa0000
+   016D6089 mov      dword ptr [rbx + 0x40], 0x3e99999a
+   016D6090 mov      dword ptr [rbx + 0x44], 0x40000000
+
+OWNER=0x179e860 METHODS=19425 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0x179e8a9
+   0179E892 call     0x180586a40
+   0179E897 test     rax, rax
+   0179E89A je       0x18179ea10
+   0179E8A0 mov      qword ptr [rip + 0x5c38329], rax
+   0179E8A7 call     rax
+>> 0179E8A9 movss    dword ptr [rbx + 0x30], xmm0
+   0179E8AE test     rdi, rdi
+   0179E8B1 je       0x18179ea55
+   0179E8B7 mov      eax, dword ptr [rdi + 0x90]
+   0179E8BD mov      dword ptr [rbx + 0x34], eax
+   0179E8C0 jmp      0x18179e8d2
+
+OWNER=0x17a33d0 METHODS=19506 ORIGIN=arg0_rcx SCORE=9.7 FIELD=0x34 SITE=0x17a342b
+   017A3414 test     rbx, rbx
+   017A3417 je       0x1817a3731
+   017A341D comiss   xmm7, dword ptr [rcx + 0x24]
+   017A3421 subss    xmm0, dword ptr [rcx + 0x24]
+   017A3426 divss    xmm0, dword ptr [rbx + 0x30]
+>> 017A342B mov      dword ptr [rcx + 0x34], eax
+   017A342E movss    dword ptr [rcx + 0x30], xmm0
+   017A3433 jbe      0x1817a344c
+   017A3435 mov      rcx, qword ptr [rbx + 0x40]
+   017A3439 test     rcx, rcx
+   017A343C je       0x1817a3731
+
+OWNER=0x1c06180 METHODS=30737 ORIGIN=arg0_rcx SCORE=8.5 FIELD=0x30 SITE=0x1c0618e
+   01C06180 sub      rsp, 0x28
+   01C06184 xor      eax, eax
+   01C06186 mov      qword ptr [rcx + 0x20], rax
+   01C0618A mov      qword ptr [rcx + 0x28], rax
+>> 01C0618E mov      qword ptr [rcx + 0x30], rax
+   01C06192 mov      qword ptr [rcx + 0x38], rax
+   01C06196 mov      qword ptr [rcx + 0x40], rax
+   01C0619A mov      dword ptr [rcx + 0x48], eax
+   01C0619D movsd    xmm0, qword ptr [r9]
+   01C061A2 mov      eax, dword ptr [r9 + 8]
+
+OWNER=0x7f2770 METHODS=31485 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x50 SITE=0x7f27b4
+   007F279D mov      qword ptr [rsp + 0x48], r14
+   007F27A2 test     eax, eax
+   007F27A4 jne      0x1807f27f7
+   007F27A6 mov      dword ptr [rcx + 0x10], 0xffffffff
+   007F27AD mov      rax, qword ptr [rip + 0x690ee2c]
+>> 007F27B4 mov      qword ptr [rcx + 0x50], rax
+   007F27B8 mov      r9, qword ptr [rip + 0x6bdd119]
+   007F27BF add      rcx, 0x50
+   007F27C3 shr      rcx, 0xc
+   007F27C7 and      ecx, 0x1fffff
+   007F27CD mov      edx, ecx
+
+OWNER=0x924c30 METHODS=34652 ORIGIN=arg0_rcx SCORE=13.7 FIELD=0x34 SITE=0x9251f8
+   009251DE cmp      dword ptr [rsi + 0x5c], 0
+   009251E2 je       0x1809251eb
+   009251E4 xchg     dword ptr [rip + 0x67a6185], r15d
+   009251EB mov      dword ptr [rsp + 0xe0], 8
+   009251F6 mov      dword ptr [rdi], ebx
+>> 009251F8 mov      dword ptr [rdi + 0x34], 8
+   009251FF lea      rcx, [rdi + 8]
+   00925203 mov      r9, qword ptr [rip + 0x67008d6]
+   0092520A mov      r8, rdi
+   0092520D lea      rdx, [rsp + 0xe0]
+   00925215 call     0x1827b2330
+
+OWNER=0xab6c30 METHODS=39380 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x30 SITE=0xab6c39
+   00AB6C30 push     rbx
+   00AB6C32 sub      rsp, 0x20
+   00AB6C36 mov      rbx, rcx
+>> 00AB6C39 mov      byte ptr [rcx + 0x30], dl
+   00AB6C3C mov      dword ptr [rcx + 0x34], r8d
+   00AB6C40 mov      eax, dword ptr [rsp + 0x50]
+   00AB6C44 xorps    xmm0, xmm0
+   00AB6C47 mov      dword ptr [rcx + 0x3c], eax
+   00AB6C4A maxss    xmm0, xmm3
+
+OWNER=0xadf9b0 METHODS=39900 ORIGIN=arg0_rcx SCORE=9.4 FIELD=0x34 SITE=0xadf9df
+   00ADF9C9 call     0x1810dbba0
+   00ADF9CE test     al, al
+   00ADF9D0 jne      0x180adfae1
+   00ADF9D6 cmp      dword ptr [rbx + 0x30], 0
+   00ADF9DA mov      edi, 1
+>> 00ADF9DF mov      word ptr [rbx + 0x34], 0
+   00ADF9E5 je       0x180adfa36
+   00ADF9E7 mov      eax, dword ptr [rip + 0x661e1f3]
+   00ADF9ED test     eax, eax
+   00ADF9EF jne      0x180adfa13
+   00ADF9F1 mov      rsi, qword ptr [rip + 0x661e1e0]
+
+OWNER=0xbbbab0 METHODS=42081 ORIGIN=arg0_rcx SCORE=7.5 FIELD=0x34 SITE=0xbbbb14
+   00BBBAFF mov      rdi, qword ptr [rbx + 0x10]
+   00BBBB03 mov      rcx, qword ptr [rax + 0x20]
+   00BBBB07 movsd    xmm0, qword ptr [rcx + 0x18]
+   00BBBB0C mov      eax, dword ptr [rcx + 0x20]
+   00BBBB0F movsd    qword ptr [rbx + 0x2c], xmm0
+>> 00BBBB14 mov      dword ptr [rbx + 0x34], eax
+   00BBBB17 test     rdi, rdi
+   00BBBB1A je       0x180bbc18d
+   00BBBB20 mov      rdi, qword ptr [rdi + 0x28]
+   00BBBB24 test     rdi, rdi
+   00BBBB27 je       0x180bbc18d
+
+OWNER=0xc0f3a0 METHODS=42872 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x38 SITE=0xc0f3dd
+   00C0F3CA mov      eax, dword ptr [rbx + 0x4c]
+   00C0F3CD movsd    qword ptr [rdi + 0x20], xmm0
+   00C0F3D2 mov      dword ptr [rdi + 0x28], eax
+   00C0F3D5 movsd    xmm0, qword ptr [rbx + 0x38]
+   00C0F3DA mov      eax, dword ptr [rbx + 0x40]
+>> 00C0F3DD movsd    qword ptr [rdi + 0x38], xmm0
+   00C0F3E2 mov      dword ptr [rdi + 0x40], eax
+   00C0F3E5 movsd    xmm0, qword ptr [rbx + 0x68]
+   00C0F3EA mov      eax, dword ptr [rbx + 0x70]
+   00C0F3ED movsd    qword ptr [rdi + 0x2c], xmm0
+   00C0F3F2 mov      dword ptr [rdi + 0x34], eax
+
+OWNER=0xc1a850 METHODS=43116 ORIGIN=arg0_rcx SCORE=24.3 FIELD=0x30 SITE=0xc1a8dc
+   00C1A8CC test     rcx, rcx
+   00C1A8CF je       0x180c1a920
+   00C1A8D1 movups   xmm0, xmmword ptr [rcx + 0x20]
+   00C1A8D5 movups   xmmword ptr [rdi + 0x20], xmm0
+   00C1A8D9 mov      eax, dword ptr [rcx + 0x30]
+>> 00C1A8DC mov      dword ptr [rdi + 0x30], eax
+   00C1A8DF mov      eax, dword ptr [rcx + 0x34]
+   00C1A8E2 mov      dword ptr [rdi + 0x34], eax
+   00C1A8E5 mov      eax, dword ptr [rcx + 0x38]
+   00C1A8E8 mov      dword ptr [rdi + 0x38], eax
+   00C1A8EB mov      rbx, qword ptr [rsp + 0x30]
+
+OWNER=0xd197d0 METHODS=45442 ORIGIN=arg0_rcx SCORE=8.5 FIELD=0x40 SITE=0xd19800
+   00D197E5 mov      r9, qword ptr [rip + 0x66b60ec]
+   00D197EC lea      rcx, [rbx + 0x40]
+   00D197F0 shr      rcx, 0xc
+   00D197F4 mov      r8d, 1
+   00D197FA and      ecx, 0x1fffff
+>> 00D19800 mov      qword ptr [rbx + 0x40], rax
+   00D19804 mov      edx, ecx
+   00D19806 and      cl, 0x3f
+   00D19809 shr      rdx, 6
+   00D1980D shl      r8, cl
+   00D19810 mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0xea91d0 METHODS=51976 ORIGIN=arg0_rcx SCORE=35.5 FIELD=0x30 SITE=0xea926f
+   00EA9259 movss    xmm0, dword ptr [r13 + 4]
+   00EA925F mov      eax, dword ptr [r13]
+   00EA9263 subss    xmm0, xmm10
+   00EA9268 mov      dword ptr [rdi + 0x28], eax
+   00EA926B mov      eax, dword ptr [r13 + 8]
+>> 00EA926F mov      dword ptr [rdi + 0x30], eax
+   00EA9272 mov      eax, dword ptr [r13]
+   00EA9276 movss    dword ptr [rdi + 0x2c], xmm0
+   00EA927B movaps   xmm0, xmm8
+   00EA927F addss    xmm0, dword ptr [r13 + 4]
+   00EA9285 mov      dword ptr [rdi + 0x34], eax
+
+OWNER=0xf1ac80 METHODS=53220 ORIGIN=arg0_rcx SCORE=10.0 FIELD=0x34 SITE=0xf1ac9e
+   00F1AC8F push     rdi
+   00F1AC90 sub      rsp, 0x20
+   00F1AC94 xor      ebp, ebp
+   00F1AC96 mov      rdi, rcx
+   00F1AC99 mov      esi, 1
+>> 00F1AC9E mov      dword ptr [rcx + 0x34], ebp
+   00F1ACA1 cmp      qword ptr [rcx + 0x38], rbp
+   00F1ACA5 je       0x180f1acca
+   00F1ACA7 mov      rcx, qword ptr [rcx + 0x38]
+   00F1ACAB mov      r8d, dword ptr [rcx + 0x18]
+   00F1ACAF inc      dword ptr [rcx + 0x1c]
+
+OWNER=0x16608c0 METHODS=14804 ORIGIN=arg0_rcx SCORE=8.4 FIELD=0x30 SITE=0x16608d8
+   016608CA mov      eax, dword ptr [rcx + 0x10]
+   016608CD mov      rbx, rcx
+   016608D0 mov      rdi, qword ptr [rcx + 0x20]
+   016608D4 test     eax, eax
+   016608D6 jne      0x1816608dd
+>> 016608D8 mov      dword ptr [rcx + 0x30], eax
+   016608DB jmp      0x1816608e6
+   016608DD cmp      eax, 1
+   016608E0 jne      0x1816609d6
+   016608E6 movss    xmm0, dword ptr [rcx + 0x2c]
+   016608EB comiss   xmm0, dword ptr [rcx + 0x30]
+
+OWNER=0x1716690 METHODS=17993 ORIGIN=arg0_rcx SCORE=12.7 FIELD=0x30 SITE=0x171671d
+   0171670D je       0x18171671a
+   0171670F movss    xmm0, dword ptr [rax + 0x18]
+   01716714 comiss   xmm0, xmm8
+   01716718 ja       0x18171671d
+   0171671A movaps   xmm0, xmm7
+>> 0171671D movss    dword ptr [rbx + 0x30], xmm0
+   01716722 mov      dword ptr [rbx + 0x34], ebp
+   01716725 mov      rax, qword ptr [rdi + 0x38]
+   01716729 test     rax, rax
+   0171672C je       0x181716bb2
+   01716732 mov      eax, dword ptr [rax + 0x18]
+
+OWNER=0x1719c90 METHODS=18049 ORIGIN=arg0_rcx SCORE=7.8 FIELD=0x30 SITE=0x1719d9f
+   01719D8B call     rax
+   01719D8D mov      rax, qword ptr [rdi + 0x30]
+   01719D91 test     rax, rax
+   01719D94 je       0x18171a10c
+   01719D9A movss    xmm1, dword ptr [rax + 0x18]
+>> 01719D9F movss    dword ptr [rbx + 0x30], xmm1
+   01719DA4 mov      rax, qword ptr [rdi + 0x38]
+   01719DA8 test     rax, rax
+   01719DAB je       0x18171a10c
+   01719DB1 mov      eax, dword ptr [rax + 0x18]
+   01719DB4 xorps    xmm0, xmm0
+
+OWNER=0x18912b0 METHODS=1159 ORIGIN=arg0_rcx SCORE=8.2 FIELD=0x50 SITE=0x18912f2
+   018912D9 test     al, al
+   018912DB jne      0x18189193c
+   018912E1 movss    xmm0, dword ptr [rbx + 0x50]
+   018912E6 movss    xmm1, dword ptr [rip + 0x4dee47a]
+   018912EE maxss    xmm0, xmm1
+>> 018912F2 movss    dword ptr [rbx + 0x50], xmm0
+   018912F7 movss    xmm0, dword ptr [rbx + 0x74]
+   018912FC maxss    xmm0, xmm1
+   01891300 movss    dword ptr [rbx + 0x74], xmm0
+   01891305 movss    xmm0, dword ptr [rbx + 0xb0]
+   0189130D maxss    xmm0, xmm1
+
+OWNER=0x1907840 METHODS=22920 ORIGIN=arg0_rcx SCORE=15.1 FIELD=0x50 SITE=0x1907afd
+   01907AE2 mov      r9, qword ptr [rip + 0x5ac7def]
+   01907AE9 lea      rcx, [rbx + 0x50]
+   01907AED shr      rcx, 0xc
+   01907AF1 mov      r8d, 1
+   01907AF7 and      ecx, 0x1fffff
+>> 01907AFD mov      qword ptr [rbx + 0x50], rax
+   01907B01 mov      edx, ecx
+   01907B03 and      cl, 0x3f
+   01907B06 shr      rdx, 6
+   01907B0A shl      r8, cl
+   01907B0D mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x1a48ce0 METHODS=26441 ORIGIN=arg0_rcx SCORE=12.0 FIELD=0x30 SITE=0x1a48f48
+   01A48F31 movsd    xmm0, qword ptr [rbp - 0x49]
+   01A48F36 mov      esi, 1
+   01A48F3B mov      eax, dword ptr [rbp - 0x41]
+   01A48F3E movsd    qword ptr [rbx + 0x28], xmm0
+   01A48F43 movsd    xmm0, qword ptr [rbp - 0x39]
+>> 01A48F48 mov      dword ptr [rbx + 0x30], eax
+   01A48F4B mov      eax, dword ptr [rbp - 0x31]
+   01A48F4E movsd    qword ptr [rbx + 0x38], xmm0
+   01A48F53 mov      dword ptr [rbx + 0x40], eax
+   01A48F56 movss    dword ptr [rbx + 0x34], xmm6
+   01A48F5B mov      eax, dword ptr [rip + 0x56b4c7f]
+
+OWNER=0x1aab6a0 METHODS=27077 ORIGIN=arg0_rcx SCORE=10.9 FIELD=0x38 SITE=0x1aab7a4
+   01AAB78D call     0x180586a40
+   01AAB792 test     rax, rax
+   01AAB795 je       0x181aac183
+   01AAB79B mov      qword ptr [rip + 0x592812e], rax
+   01AAB7A2 call     rax
+>> 01AAB7A4 mov      dword ptr [rsi + 0x38], eax
+   01AAB7A7 mov      rax, qword ptr [rip + 0x592812a]
+   01AAB7AE test     rax, rax
+   01AAB7B1 jne      0x181aab7cf
+   01AAB7B3 lea      rcx, [rip + 0x3eeb19e]
+   01AAB7BA call     0x180586a40
+
+OWNER=0x1c06600 METHODS=30740 ORIGIN=arg0_rcx SCORE=8.1 FIELD=0x30 SITE=0x1c0660e
+   01C06600 sub      rsp, 0x18
+   01C06604 xor      eax, eax
+   01C06606 mov      qword ptr [rcx + 0x20], rax
+   01C0660A mov      qword ptr [rcx + 0x28], rax
+>> 01C0660E mov      dword ptr [rcx + 0x30], eax
+   01C06611 movsd    xmm0, qword ptr [rdx]
+   01C06615 movss    xmm2, dword ptr [rdx + 8]
+   01C0661A movaps   xmm1, xmm0
+   01C0661D movsd    xmm3, qword ptr [rdx + 0xc]
+   01C06622 mov      rax, rcx
+
+OWNER=0x7f1680 METHODS=31473 ORIGIN=arg0_rcx SCORE=11.1 FIELD=0x50 SITE=0x7f1958
+   007F1946 mov      r9b, 2
+   007F1949 mov      r8, qword ptr [rsi + 0x78]
+   007F194D mov      edx, dword ptr [rsi + 0x74]
+   007F1950 call     0x183473aa0
+   007F1955 xor      r14d, r14d
+>> 007F1958 mov      qword ptr [rsi + 0x50], r14
+   007F195C mov      r8, qword ptr [rip + 0x6bddf75]
+   007F1963 lea      rcx, [rsi + 0x50]
+   007F1967 shr      rcx, 0xc
+   007F196B and      ecx, 0x1fffff
+   007F1971 mov      edx, ecx
+
+OWNER=0x83a150 METHODS=32325 ORIGIN=arg0_rcx SCORE=9.3 FIELD=0x34 SITE=0x83a1fd
+   0083A1E7 jbe      0x18083a2dd
+   0083A1ED movsd    xmm0, qword ptr [r15]
+   0083A1F2 xor      ecx, ecx
+   0083A1F4 mov      eax, dword ptr [r15 + 8]
+   0083A1F8 movsd    qword ptr [rbx + 0x2c], xmm0
+>> 0083A1FD mov      dword ptr [rbx + 0x34], eax
+   0083A200 mov      rax, qword ptr [rbp + 0x50]
+   0083A204 movsd    xmm0, qword ptr [rax]
+   0083A208 mov      eax, dword ptr [rax + 8]
+   0083A20B movsd    qword ptr [rbx + 0x48], xmm0
+   0083A210 mov      dword ptr [rbx + 0x50], eax
+
+OWNER=0xa35570 METHODS=37472 ORIGIN=arg0_rcx SCORE=7.9 FIELD=0x34 SITE=0xa35623
+   00A3560C movzx    r9d, bpl
+   00A35610 xor      edx, edx
+   00A35612 mov      qword ptr [rsp + 0x20], 0
+   00A3561B mov      rcx, rax
+   00A3561E call     0x181a73d40
+>> 00A35623 mov      dword ptr [rbx + 0x34], 0
+   00A3562A jmp      0x180a3564f
+   00A3562C xor      edx, edx
+   00A3562E mov      ecx, 0x4312
+   00A35633 call     0x1810dbb20
+   00A35638 test     rax, rax
+
+OWNER=0xa76a80 METHODS=38371 ORIGIN=arg0_rcx SCORE=8.5 FIELD=0x30 SITE=0xa76a97
+   00A76A80 push     rbx
+   00A76A82 sub      rsp, 0x20
+   00A76A86 mov      rbx, rcx
+   00A76A89 mov      dword ptr [rcx + 0x20], 0x40000000
+   00A76A90 mov      dword ptr [rcx + 0x24], 0x3ca3d70a
+>> 00A76A97 mov      dword ptr [rcx + 0x30], 0xf
+   00A76A9E mov      rcx, qword ptr [rip + 0x65677f3]
+   00A76AA5 call     0x18056dd20
+   00A76AAA mov      r8, qword ptr [rip + 0x6958e27]
+   00A76AB1 lea      rcx, [rbx + 0x40]
+   00A76AB5 shr      rcx, 0xc
+
+OWNER=0xa92420 METHODS=38720 ORIGIN=arg0_rcx SCORE=8.4 FIELD=0x40 SITE=0xa92542
+   00A9252A movsd    qword ptr [rsp + 0x30], xmm0
+   00A92530 mov      qword ptr [rsp + 0x28], rax
+   00A92535 mov      rcx, r10
+   00A92538 mov      qword ptr [rsp + 0x20], rax
+   00A9253D call     0x180a9e780
+>> 00A92542 mov      qword ptr [rbx + 0x40], rax
+   00A92546 add      rsp, 0x40
+   00A9254A pop      rbx
+   00A9254B ret      
+   00A9254C test     rax, rax
+   00A9254F je       0x180a925e7
+
+OWNER=0xadbf80 METHODS=39840 ORIGIN=arg0_rcx SCORE=11.3 FIELD=0x40 SITE=0xadc03a
+   00ADC027 shr      rcx, 0xc
+   00ADC02B mov      r10, r8
+   00ADC02E and      ecx, 0x1fffff
+   00ADC034 mov      dword ptr [rbx + 0x2c], r11d
+   00ADC038 mov      edx, ecx
+>> 00ADC03A mov      qword ptr [rbx + 0x40], r11
+   00ADC03E shr      rdx, 6
+   00ADC042 and      cl, 0x3f
+   00ADC045 shl      r10, cl
+   00ADC048 mov      rax, qword ptr [r9 + rdx*8]
+   00ADC04C test     r10, rax
+
+OWNER=0xb264c0 METHODS=40830 ORIGIN=arg0_rcx SCORE=7.7 FIELD=0x34 SITE=0xb2658f
+   00B26573 je       0x180b268b0
+   00B26579 test     rcx, rcx
+   00B2657C je       0x180b268b0
+   00B26582 cmp      byte ptr [rcx + 0x80], 0
+   00B26589 jne      0x180b2680d
+>> 00B2658F mov      dword ptr [rbx + 0x34], 0xffffffff
+   00B26596 mov      rcx, qword ptr [rbx + 0x38]
+   00B2659A test     rcx, rcx
+   00B2659D je       0x180b26887
+   00B265A3 mov      rdx, qword ptr [rip + 0x64c9d66]
+   00B265AA call     0x1833edc10
+
+OWNER=0xb5e770 METHODS=41222 ORIGIN=arg0_rcx SCORE=36.4 FIELD=0x30 SITE=0xb5e7e0
+   00B5E7C9 movss    xmm6, dword ptr [rbx + 0x30]
+   00B5E7CE xor      ecx, ecx
+   00B5E7D0 mov      dword ptr [rbx + 0x10], 0xffffffff
+   00B5E7D7 call     0x18445f2d0
+   00B5E7DC subss    xmm6, xmm0
+>> 00B5E7E0 movss    dword ptr [rbx + 0x30], xmm6
+   00B5E7E5 jmp      0x180b5e804
+   00B5E7E7 mov      dword ptr [rbx + 0x10], 0xffffffff
+   00B5E7EE test     rdi, rdi
+   00B5E7F1 je       0x180b5ed4a
+   00B5E7F7 mov      dword ptr [rdi + 0x3c], 0x400ccccd
+
+OWNER=0xb64120 METHODS=41273 ORIGIN=arg0_rcx SCORE=12.3 FIELD=0x50 SITE=0xb641f0
+   00B641D9 movss    dword ptr [rbx + 0x28], xmm0
+   00B641DE movss    xmm0, dword ptr [rbx + 0x2c]
+   00B641E3 comiss   xmm0, xmm8
+   00B641E7 jbe      0x180b64280
+   00B641ED movaps   xmm0, xmm7
+>> 00B641F0 mov      dword ptr [rbx + 0x50], r14d
+   00B641F4 divss    xmm0, dword ptr [rbx + 0x2c]
+   00B641F9 movss    dword ptr [rbx + 0x54], xmm0
+   00B641FE comiss   xmm7, dword ptr [rbx + 0x50]
+   00B64202 jbe      0x180b64280
+   00B64204 movss    xmm0, dword ptr [rbx + 0x28]
+
+OWNER=0xb96b20 METHODS=41713 ORIGIN=arg0_rcx SCORE=8.6 FIELD=0x30 SITE=0xb96c6e
+   00B96C59 call     0x18260ed80
+   00B96C5E mov      rdx, qword ptr [rdi + 0x18]
+   00B96C62 movsd    xmm0, qword ptr [rax]
+   00B96C66 mov      ecx, dword ptr [rax + 8]
+   00B96C69 movsd    qword ptr [rdi + 0x28], xmm0
+>> 00B96C6E mov      dword ptr [rdi + 0x30], ecx
+   00B96C71 test     rdx, rdx
+   00B96C74 je       0x180b97b08
+   00B96C7A xor      r8d, r8d
+   00B96C7D lea      rcx, [rsp + 0x50]
+   00B96C82 call     0x18260ed80
+
+OWNER=0xc0ed10 METHODS=42868 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x38 SITE=0xc0ed73
+   00C0ED60 mov      eax, dword ptr [rbx + 0x28]
+   00C0ED63 movsd    qword ptr [rdi + 0x20], xmm0
+   00C0ED68 mov      dword ptr [rdi + 0x28], eax
+   00C0ED6B movsd    xmm0, qword ptr [rbx + 0x38]
+   00C0ED70 mov      eax, dword ptr [rbx + 0x40]
+>> 00C0ED73 movsd    qword ptr [rdi + 0x38], xmm0
+   00C0ED78 mov      dword ptr [rdi + 0x40], eax
+   00C0ED7B movsd    xmm0, qword ptr [rbx + 0x2c]
+   00C0ED80 mov      eax, dword ptr [rbx + 0x34]
+   00C0ED83 movsd    qword ptr [rdi + 0x2c], xmm0
+   00C0ED88 mov      dword ptr [rdi + 0x34], eax
+
+OWNER=0xdd98f0 METHODS=48817 ORIGIN=arg0_rcx SCORE=12.8 FIELD=0x30 SITE=0xdd9fa5
+   00DD9F8F mulss    xmm6, xmm0
+   00DD9F93 addss    xmm8, dword ptr [rbp - 0x35]
+   00DD9F99 movd     xmm0, esi
+   00DD9F9D addss    xmm6, xmm0
+   00DD9FA1 unpcklps xmm7, xmm8
+>> 00DD9FA5 movsd    qword ptr [rdi + 0x30], xmm7
+   00DD9FAA movss    dword ptr [rdi + 0x38], xmm6
+   00DD9FAF mov      rax, qword ptr [rbx + 0x28]
+   00DD9FB3 test     rax, rax
+   00DD9FB6 je       0x180dda199
+   00DD9FBC mov      rcx, qword ptr [rax + 0xd8]
+
+OWNER=0xe956f0 METHODS=51909 ORIGIN=arg0_rcx SCORE=7.5 FIELD=0x38 SITE=0xe956f9
+   00E956F0 push     rbx
+   00E956F2 sub      rsp, 0x30
+   00E956F6 mov      rbx, rcx
+>> 00E956F9 mov      dword ptr [rcx + 0x38], 0x3fc00000
+   00E95700 mov      dword ptr [rcx + 0x3c], 0x40a00000
+   00E95707 mov      dword ptr [rcx + 0x40], 0x40400000
+   00E9570E mov      dword ptr [rcx + 0x44], 0x3f800000
+   00E95715 mov      dword ptr [rcx + 0x48], 0x40400000
+   00E9571C mov      dword ptr [rcx + 0x4c], 0x40000000
+
+OWNER=0xea18e0 METHODS=51921 ORIGIN=arg0_rcx SCORE=8.5 FIELD=0x30 SITE=0xea1b8a
+   00EA1B77 xor      eax, eax
+   00EA1B79 unpcklps xmm3, xmm1
+   00EA1B7C mov      qword ptr [rbp - 0x49], rax
+   00EA1B80 mov      dword ptr [rbp - 0x41], eax
+   00EA1B83 mov      rax, qword ptr [rip + 0x65376be]
+>> 00EA1B8A movsd    qword ptr [rsi + 0x30], xmm3
+   00EA1B8F movss    dword ptr [rsi + 0x38], xmm2
+   00EA1B94 test     rax, rax
+   00EA1B97 jne      0x180ea1bb5
+   00EA1B99 lea      rcx, [rip + 0x4b2e0b0]
+   00EA1BA0 call     0x180586a40
+
+OWNER=0xec3e70 METHODS=52391 ORIGIN=arg2_r8 SCORE=12.7 FIELD=0x30 SITE=0xec3f57
+   00EC3F3E mov      r14b, 1
+   00EC3F41 movss    xmm0, dword ptr [rbx + 0x10]
+   00EC3F46 movss    xmm1, dword ptr [rip + 0x57bb8a6]
+   00EC3F4E mulss    xmm0, xmm1
+   00EC3F52 addss    xmm0, dword ptr [rbx + 0x30]
+>> 00EC3F57 movss    dword ptr [rbx + 0x30], xmm0
+   00EC3F5C movss    xmm0, dword ptr [rbx + 0x14]
+   00EC3F61 mulss    xmm0, xmm1
+   00EC3F65 addss    xmm0, dword ptr [rbx + 0x34]
+   00EC3F6A movss    dword ptr [rbx + 0x34], xmm0
+   00EC3F6F movss    xmm0, dword ptr [rbx + 0x18]
+
+OWNER=0xf24be0 METHODS=53356 ORIGIN=arg0_rcx SCORE=8.2 FIELD=0x34 SITE=0xf24c17
+   00F24BFE je       0x180f24d17
+   00F24C04 mov      rdx, qword ptr [rcx]
+   00F24C07 mov      rax, qword ptr [rdx + 0xa0]
+   00F24C0E mov      rdx, qword ptr [rdx + 0xa8]
+   00F24C15 call     rax
+>> 00F24C17 mov      dword ptr [rbx + 0x34], eax
+   00F24C1A mov      esi, 1
+   00F24C1F mov      eax, dword ptr [rip + 0x61d8fbb]
+   00F24C25 test     eax, eax
+   00F24C27 jne      0x180f24c4b
+   00F24C29 mov      rdi, qword ptr [rip + 0x61d8fa8]
+
+OWNER=0xf619e0 METHODS=54182 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x38 SITE=0xf619fa
+   00F619E5 mov      qword ptr [rsp + 0x20], rdi
+   00F619EA push     r14
+   00F619EC sub      rsp, 0x20
+   00F619F0 mov      r8, qword ptr [rip + 0x646dee1]
+   00F619F7 mov      rdi, rcx
+>> 00F619FA mov      dword ptr [rcx + 0x38], 0x3f000000
+   00F61A01 xor      r14d, r14d
+   00F61A04 mov      dword ptr [rcx + 0x34], r14d
+   00F61A08 mov      ebx, 1
+   00F61A0D mov      qword ptr [rcx + 0x48], r14
+   00F61A11 mov      r9d, ebx
+
+OWNER=0xf69b30 METHODS=54327 ORIGIN=arg1_rdx SCORE=10.0 FIELD=0x30 SITE=0xf69b9e
+   00F69B87 movups   xmm1, xmmword ptr [rcx + r9 + 0x30]
+   00F69B8D movups   xmm2, xmmword ptr [rcx + r9 + 0x40]
+   00F69B93 movups   xmmword ptr [rdx], xmm0
+   00F69B96 movups   xmmword ptr [rdx + 0x10], xmm1
+   00F69B9A movups   xmmword ptr [rdx + 0x20], xmm2
+>> 00F69B9E mov      dword ptr [rdx + 0x30], eax
+   00F69BA1 mov      al, 1
+   00F69BA3 add      rsp, 0x28
+   00F69BA7 ret      
+   00F69BA8 xorps    xmm0, xmm0
+   00F69BAB xor      eax, eax
+
+OWNER=0x17e5940 METHODS=20265 ORIGIN=arg0_rcx SCORE=11.0 FIELD=0x38 SITE=0x17e59a3
+   017E598B mov      r9, qword ptr [rip + 0x5be9f46]
+   017E5992 lea      rcx, [rdi + 0x38]
+   017E5996 shr      rcx, 0xc
+   017E599A mov      r8d, esi
+   017E599D and      ecx, 0x1fffff
+>> 017E59A3 mov      qword ptr [rdi + 0x38], rbx
+   017E59A7 mov      edx, ecx
+   017E59A9 and      cl, 0x3f
+   017E59AC shr      rdx, 6
+   017E59B0 shl      r8, cl
+   017E59B3 mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x1ab37e0 METHODS=27179 ORIGIN=arg0_rcx SCORE=9.3 FIELD=0x38 SITE=0x1ab380c
+   01AB37F5 mov      eax, dword ptr [rcx + 0x10]
+   01AB37F8 test     eax, eax
+   01AB37FA jne      0x181ab3a41
+   01AB3800 mov      dword ptr [rcx + 0x10], 0xffffffff
+   01AB3807 mov      edi, 1
+>> 01AB380C mov      dword ptr [rcx + 0x38], edi
+   01AB380F mov      rax, qword ptr [rip + 0x559cbba]
+   01AB3816 mov      rdx, qword ptr [rax + 0x20]
+   01AB381A mov      rax, qword ptr [rdx]
+   01AB381D mov      qword ptr [rcx + 0x40], rax
+   01AB3821 mov      r8, qword ptr [rip + 0x591c0b0]
+
+OWNER=0x8c84c0 METHODS=33785 ORIGIN=arg0_rcx SCORE=9.6 FIELD=0x38 SITE=0x8c850f
+   008C84FB mov      esi, 1
+   008C8500 cmovne   eax, esi
+   008C8503 test     eax, eax
+   008C8505 je       0x1808c86f2
+   008C850B mov      rax, qword ptr [rbx + 0x20]
+>> 008C850F mov      byte ptr [rbx + 0x38], dil
+   008C8513 test     rax, rax
+   008C8516 je       0x1808c86f2
+   008C851C cmp      qword ptr [rax + 0x10], 0
+   008C8521 je       0x1808c86f2
+   008C8527 mov      rcx, rax
+
+OWNER=0x9938c0 METHODS=36006 ORIGIN=arg0_rcx SCORE=11.4 FIELD=0x40 SITE=0x993909
+   009938F0 mov      rsi, qword ptr [rcx + 0x28]
+   009938F4 test     r13d, r13d
+   009938F7 je       0x180993b22
+   009938FD mov      rcx, qword ptr [rip + 0x669df24]
+   00993904 call     0x18056dd20
+>> 00993909 mov      qword ptr [rbx + 0x40], rax
+   0099390D mov      r9, qword ptr [rip + 0x6a3bfc4]
+   00993914 lea      rcx, [rbx + 0x40]
+   00993918 shr      rcx, 0xc
+   0099391C and      ecx, 0x1fffff
+   00993922 mov      edx, ecx
+
+OWNER=0xa53bc0 METHODS=37945 ORIGIN=arg0_rcx SCORE=13.6 FIELD=0x30 SITE=0xa53c55
+   00A53C46 call     0x183460700
+   00A53C4B mov      edi, dword ptr [rbx + 0x30]
+   00A53C4E test     eax, eax
+   00A53C50 js       0x180a53c98
+   00A53C52 lea      eax, [rdi + 1]
+>> 00A53C55 mov      dword ptr [rbx + 0x30], eax
+   00A53C58 cmp      eax, 0x7fffffff
+   00A53C5D jl       0x180a53c62
+   00A53C5F mov      dword ptr [rbx + 0x30], esi
+   00A53C62 mov      rcx, qword ptr [rbx + 0x10]
+   00A53C66 mov      edx, dword ptr [rbx + 0x30]
+
+OWNER=0xb63d00 METHODS=41270 ORIGIN=arg0_rcx SCORE=10.0 FIELD=0x30 SITE=0xb63d6c
+   00B63D47 movsd    qword ptr [rcx + 0x168], xmm0
+   00B63D4F movss    dword ptr [rcx + 0x170], xmm2
+   00B63D57 mov      dword ptr [rcx + 0x24], 0x42480000
+   00B63D5E mov      dword ptr [rcx + 0x28], 0x3fc00000
+   00B63D65 mov      dword ptr [rcx + 0x2c], 0x3d4ccccd
+>> 00B63D6C mov      dword ptr [rcx + 0x30], 0x3f7d70a4
+   00B63D73 mov      dword ptr [rcx + 0x34], 0x3ca3d70a
+   00B63D7A mov      dword ptr [rcx + 0x38], 0x3f800000
+   00B63D81 mov      byte ptr [rcx + 0x184], 1
+   00B63D88 mov      rcx, qword ptr [rip + 0x64ef679]
+   00B63D8F call     0x18056d290
+
+OWNER=0xc0e590 METHODS=42847 ORIGIN=arg0_rcx SCORE=10.1 FIELD=0x30 SITE=0xc0e5e2
+   00C0E5CD movsd    qword ptr [rdi + 0x1c], xmm0
+   00C0E5D2 mov      dword ptr [rdi + 0x24], eax
+   00C0E5D5 movsd    xmm0, qword ptr [rbx + 0x28]
+   00C0E5DA mov      eax, dword ptr [rbx + 0x30]
+   00C0E5DD movsd    qword ptr [rdi + 0x28], xmm0
+>> 00C0E5E2 mov      dword ptr [rdi + 0x30], eax
+   00C0E5E5 movss    xmm1, dword ptr [rbx + 0x38]
+   00C0E5EA movss    xmm0, dword ptr [rbx + 0x34]
+   00C0E5EF movss    dword ptr [rdi + 0x34], xmm0
+   00C0E5F4 movss    dword ptr [rdi + 0x38], xmm1
+   00C0E5F9 mov      rbx, qword ptr [rsp + 0x30]
+
+OWNER=0xc0ec00 METHODS=42867 ORIGIN=arg0_rcx SCORE=9.5 FIELD=0x38 SITE=0xc0ecae
+   00C0EC9B mov      eax, dword ptr [rbx + 0x28]
+   00C0EC9E movsd    qword ptr [rdi + 0x20], xmm0
+   00C0ECA3 mov      dword ptr [rdi + 0x28], eax
+   00C0ECA6 movsd    xmm0, qword ptr [rbx + 0x38]
+   00C0ECAB mov      eax, dword ptr [rbx + 0x40]
+>> 00C0ECAE movsd    qword ptr [rdi + 0x38], xmm0
+   00C0ECB3 mov      dword ptr [rdi + 0x40], eax
+   00C0ECB6 movsd    xmm0, qword ptr [rbx + 0x2c]
+   00C0ECBB mov      eax, dword ptr [rbx + 0x34]
+   00C0ECBE movsd    qword ptr [rdi + 0x2c], xmm0
+   00C0ECC3 mov      dword ptr [rdi + 0x34], eax
+
+OWNER=0xc8a050 METHODS=44047 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x30 SITE=0xc8a164
+   00C8A14C mov      r9, qword ptr [rip + 0x6745785]
+   00C8A153 lea      rcx, [rdi + 0x38]
+   00C8A157 shr      rcx, 0xc
+   00C8A15B mov      r8, rsi
+   00C8A15E and      ecx, 0x1fffff
+>> 00C8A164 mov      dword ptr [rdi + 0x30], 0xffffffff
+   00C8A16B mov      edx, ecx
+   00C8A16D mov      qword ptr [rdi + 0x38], r14
+   00C8A171 shr      rdx, 6
+   00C8A175 and      cl, 0x3f
+   00C8A178 shl      r8, cl
+
+OWNER=0xe7c580 METHODS=51789 ORIGIN=arg0_rcx SCORE=8.7 FIELD=0x30 SITE=0xe7c597
+   00E7C580 mov      qword ptr [rsp + 8], rbx
+   00E7C585 push     rdi
+   00E7C586 sub      rsp, 0xb0
+   00E7C58D mov      r10, qword ptr [rip + 0x6553344]
+   00E7C594 mov      rbx, rcx
+>> 00E7C597 mov      qword ptr [rcx + 0x30], rdx
+   00E7C59B mov      r9, rdx
+   00E7C59E add      rcx, 0x30
+   00E7C5A2 movaps   xmmword ptr [rsp + 0xa0], xmm6
+   00E7C5AA shr      rcx, 0xc
+   00E7C5AE mov      edi, 1
+
+OWNER=0xf38760 METHODS=53676 ORIGIN=arg2_r8 SCORE=10.0 FIELD=0x30 SITE=0xf3879b
+   00F3878A mov      qword ptr [rax + 0x10], rdi
+   00F3878E mov      rsi, r8
+   00F38791 xor      eax, eax
+   00F38793 mov      rbp, rdx
+   00F38796 movups   xmmword ptr [r8 + 0x20], xmm0
+>> 00F3879B mov      dword ptr [r8 + 0x30], eax
+   00F3879F mov      r14, rcx
+   00F387A2 mov      eax, dword ptr [rip + 0x60d4948]
+   00F387A8 test     eax, eax
+   00F387AA jne      0x180f387d0
+   00F387AC mov      rbx, qword ptr [rip + 0x60d4935]
+
+OWNER=0x1488ab0 METHODS=889 ORIGIN=arg0_rcx SCORE=7.7 FIELD=0x30 SITE=0x1488d46
+   01488D30 je       0x1814896cc
+   01488D36 mov      rdx, qword ptr [rip + 0x5c03f83]
+   01488D3D test     rbx, rbx
+   01488D40 jne      0x181488d56
+   01488D42 lea      rcx, [rsi + 0x30]
+>> 01488D46 mov      qword ptr [rsi + 0x30], rbp
+   01488D4A call     0x180003ff0
+   01488D4F mov      al, 1
+   01488D51 jmp      0x1814895e9
+   01488D56 mov      r8, qword ptr [rbx]
+   01488D59 movzx    eax, byte ptr [rdx + 0x63]
+
+OWNER=0x17a31c0 METHODS=19500 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x34 SITE=0x17a3212
+   017A31FB test     rdi, rdi
+   017A31FE je       0x1817a337c
+   017A3204 comiss   xmm6, dword ptr [rcx + 0x24]
+   017A3208 subss    xmm0, dword ptr [rcx + 0x24]
+   017A320D divss    xmm0, dword ptr [rdi + 0x30]
+>> 017A3212 mov      dword ptr [rcx + 0x34], eax
+   017A3215 movss    dword ptr [rcx + 0x30], xmm0
+   017A321A jbe      0x1817a3233
+   017A321C mov      rcx, qword ptr [rdi + 0x38]
+   017A3220 test     rcx, rcx
+   017A3223 je       0x1817a337c
+
+OWNER=0x1a68fc0 METHODS=26758 ORIGIN=arg0_rcx SCORE=9.9 FIELD=0x30 SITE=0x1a690ab
+   01A69092 mov      r13d, 1
+   01A69098 jmp      0x181a6910b
+   01A6909A mov      edx, 0x2000
+   01A6909F mov      rcx, qword ptr [rip + 0x55f2cf2]
+   01A690A6 call     0x18056d290
+>> 01A690AB mov      qword ptr [rdi + 0x30], rax
+   01A690AF mov      r9, qword ptr [rip + 0x5966822]
+   01A690B6 lea      rcx, [rdi + 0x30]
+   01A690BA shr      rcx, 0xc
+   01A690BE and      ecx, 0x1fffff
+   01A690C4 mov      edx, ecx
+
+OWNER=0x1bc7500 METHODS=30325 ORIGIN=arg0_rcx SCORE=8.6 FIELD=0x30 SITE=0x1bc761f
+   01BC7607 subss    xmm1, dword ptr [rsp + 0x34]
+   01BC760D subss    xmm2, dword ptr [rsp + 0x38]
+   01BC7613 movd     edx, xmm2
+   01BC7617 unpcklps xmm3, xmm1
+   01BC761A movsd    qword ptr [rbx + 0x28], xmm3
+>> 01BC761F mov      dword ptr [rbx + 0x30], edx
+   01BC7622 movss    xmm0, dword ptr [rbx + 0x2c]
+   01BC7627 movss    xmm2, dword ptr [rbx + 0x28]
+   01BC762C movss    xmm1, dword ptr [rbx + 0x30]
+   01BC7631 mov      rax, qword ptr [rip + 0x5493980]
+   01BC7638 mulss    xmm2, xmm2
+
+OWNER=0x831840 METHODS=32201 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x50 SITE=0x83188f
+   0083187B lea      rcx, [rbx + 0x48]
+   0083187F shr      rcx, 0xc
+   00831883 and      ecx, 0x1fffff
+   00831889 mov      qword ptr [rbx + 0x48], rsi
+   0083188D mov      edx, ecx
+>> 0083188F mov      byte ptr [rbx + 0x50], 1
+   00831893 shr      rdx, 6
+   00831897 and      cl, 0x3f
+   0083189A mov      esi, 1
+   0083189F mov      r8d, esi
+   008318A2 shl      r8, cl
+
+OWNER=0xa38c00 METHODS=37533 ORIGIN=arg0_rcx SCORE=9.6 FIELD=0x30 SITE=0xa38c7e
+   00A38C6A movss    xmm6, dword ptr [rbx + 0x30]
+   00A38C6F xor      ecx, ecx
+   00A38C71 call     0x18445f2d0
+   00A38C76 mov      rcx, qword ptr [rbx + 0x28]
+   00A38C7A addss    xmm0, xmm6
+>> 00A38C7E movss    dword ptr [rbx + 0x30], xmm0
+   00A38C83 test     rcx, rcx
+   00A38C86 je       0x180a38de1
+   00A38C8C xor      r8d, r8d
+   00A38C8F movaps   xmm1, xmm0
+   00A38C92 call     0x1843e44c0
+
+OWNER=0xa56030 METHODS=37970 ORIGIN=arg0_rcx SCORE=12.0 FIELD=0x30 SITE=0xa56064
+   00A5604E mov      dword ptr [rsp + 0x80], ebx
+   00A56055 xor      edx, edx
+   00A56057 call     0x1810dbba0
+   00A5605C test     al, al
+   00A5605E jne      0x180a56217
+>> 00A56064 mov      dword ptr [r15 + 0x30], ebx
+   00A56068 mov      edi, 1
+   00A5606D mov      eax, dword ptr [rip + 0x65e689d]
+   00A56073 test     eax, eax
+   00A56075 jne      0x180a5609b
+   00A56077 mov      rbx, qword ptr [rip + 0x65e688a]
+
+OWNER=0xab2b10 METHODS=39334,39336 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x30 SITE=0xab2b3e
+   00AB2B27 mov      dword ptr [rsp + 4], eax
+   00AB2B2B xor      eax, eax
+   00AB2B2D mov      dword ptr [rsp], 3
+   00AB2B34 movsd    xmm0, qword ptr [rsp]
+   00AB2B39 movsd    qword ptr [rcx + 0x28], xmm0
+>> 00AB2B3E mov      dword ptr [rcx + 0x30], eax
+   00AB2B41 add      rsp, 0x18
+   00AB2B45 ret      
+   00AB2B46 mov      rdx, qword ptr [rcx + 0x10]
+   00AB2B4A xor      eax, eax
+   00AB2B4C mov      dword ptr [rsp], 2
+
+OWNER=0xada4e0 METHODS=39821 ORIGIN=arg0_rcx SCORE=11.3 FIELD=0x30 SITE=0xada594
+   00ADA581 shr      rcx, 0xc
+   00ADA585 mov      r10, r8
+   00ADA588 and      ecx, 0x1fffff
+   00ADA58E mov      qword ptr [rbx + 0x28], r11
+   00ADA592 mov      edx, ecx
+>> 00ADA594 mov      dword ptr [rbx + 0x30], r11d
+   00ADA598 shr      rdx, 6
+   00ADA59C and      cl, 0x3f
+   00ADA59F mov      word ptr [rbx + 0x34], r11w
+   00ADA5A4 mov      dword ptr [rbx + 0x38], r11d
+   00ADA5A8 mov      dword ptr [rbx + 0x3c], 0x3f800000
+
+OWNER=0xae0090 METHODS=39919 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x30 SITE=0xae00ae
+   00AE0095 mov      qword ptr [rsp + 0x10], rdi
+   00AE009A mov      rbx, qword ptr [rip + 0x68ef837]
+   00AE00A1 mov      r10, rcx
+   00AE00A4 mov      qword ptr [rcx + 0x20], rdx
+   00AE00A8 mov      r11d, 1
+>> 00AE00AE mov      dword ptr [rcx + 0x30], r11d
+   00AE00B2 mov      rdi, r8
+   00AE00B5 add      rcx, 0x20
+   00AE00B9 mov      r8d, r11d
+   00AE00BC shr      rcx, 0xc
+   00AE00C0 and      ecx, 0x1fffff
+
+OWNER=0xbc6d40 METHODS=42151 ORIGIN=arg0_rcx SCORE=10.5 FIELD=0x40 SITE=0xbc6d8f
+   00BC6D75 mov      r10, qword ptr [rip + 0x6808b5c]
+   00BC6D7C lea      rcx, [rbx + 0x40]
+   00BC6D80 shr      rcx, 0xc
+   00BC6D84 mov      esi, 1
+   00BC6D89 and      ecx, 0x1fffff
+>> 00BC6D8F mov      qword ptr [rbx + 0x40], rax
+   00BC6D93 mov      edx, ecx
+   00BC6D95 mov      r8d, esi
+   00BC6D98 shr      rdx, 6
+   00BC6D9C and      cl, 0x3f
+   00BC6D9F shl      r8, cl
+
+OWNER=0xbd8f30 METHODS=42271 ORIGIN=arg0_rcx SCORE=12.2 FIELD=0x34 SITE=0xbd8f64
+   00BD8F58 mov      eax, dword ptr [rdi + 0x34]
+   00BD8F5B test     sil, sil
+   00BD8F5E jne      0x180bd8f77
+   00BD8F60 not      ebx
+   00BD8F62 and      ebx, eax
+>> 00BD8F64 mov      dword ptr [rdi + 0x34], ebx
+   00BD8F67 mov      rbx, qword ptr [rsp + 0x40]
+   00BD8F6C mov      rsi, qword ptr [rsp + 0x48]
+   00BD8F71 add      rsp, 0x30
+   00BD8F75 pop      rdi
+   00BD8F76 ret      
+
+OWNER=0xc8b800 METHODS=44050 ORIGIN=arg0_rcx SCORE=12.9 FIELD=0x30 SITE=0xc8b873
+   00C8B85C mov      dword ptr [rsp + 0x34], eax
+   00C8B860 mov      byte ptr [rsp + 0x30], 1
+   00C8B865 mov      rax, qword ptr [rsp + 0x30]
+   00C8B86A mov      qword ptr [rsp + 0x30], rax
+   00C8B86F mov      eax, dword ptr [rsp + 0x34]
+>> 00C8B873 mov      dword ptr [rbx + 0x30], eax
+   00C8B876 add      rsp, 0x20
+   00C8B87A pop      rbx
+   00C8B87B ret      
+   00C8B87C mov      qword ptr [rsp + 0x30], 0
+   00C8B885 mov      eax, dword ptr [rsp + 0x34]
+
+OWNER=0xd45c10 METHODS=46205 ORIGIN=arg0_rcx SCORE=24.3 FIELD=0x30 SITE=0xd45cc4
+   00D45CB3 mov      rax, qword ptr [r9 + r8*8]
+   00D45CB7 test     rdx, rax
+   00D45CBA jne      0x180d45cc1
+   00D45CBC lock or  qword ptr [r9 + r8*8], rdx
+   00D45CC1 mov      eax, dword ptr [rbx + 0x30]
+>> 00D45CC4 mov      dword ptr [rdi + 0x30], eax
+   00D45CC7 mov      eax, dword ptr [rbx + 0x34]
+   00D45CCA mov      dword ptr [rdi + 0x34], eax
+   00D45CCD mov      eax, dword ptr [rbx + 0x38]
+   00D45CD0 mov      dword ptr [rdi + 0x38], eax
+   00D45CD3 mov      eax, dword ptr [rbx + 0x3c]
+
+OWNER=0xecda90 METHODS=52541 ORIGIN=arg0_rcx SCORE=8.1 FIELD=0x40 SITE=0xecdac8
+   00ECDAAB jne      0x180ecdbaf
+   00ECDAB1 mov      r8, qword ptr [rip + 0x6501e20]
+   00ECDAB8 mov      r9d, 1
+   00ECDABE mov      dword ptr [rcx + 0x10], 0xffffffff
+   00ECDAC5 mov      dword ptr [rcx + 0x3c], eax
+>> 00ECDAC8 mov      qword ptr [rcx + 0x40], 0
+   00ECDAD0 add      rcx, 0x40
+   00ECDAD4 shr      rcx, 0xc
+   00ECDAD8 and      ecx, 0x1fffff
+   00ECDADE mov      edx, ecx
+   00ECDAE0 and      cl, 0x3f
+
+OWNER=0x1708830 METHODS=17858 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x30 SITE=0x17088ec
+   017088D8 mov      edx, ecx
+   017088DA movss    dword ptr [rbx + 0x2c], xmm1
+   017088DF shr      rdx, 6
+   017088E3 and      cl, 0x3f
+   017088E6 mov      r9d, 1
+>> 017088EC mov      dword ptr [rbx + 0x30], r10d
+   017088F0 mov      qword ptr [rbx + 0x38], r10
+   017088F4 shl      r9, cl
+   017088F7 mov      rax, qword ptr [r8 + rdx*8]
+   017088FB test     r9, rax
+   017088FE jne      0x181708905
+
+OWNER=0x17f9270 METHODS=20596 ORIGIN=arg0_rcx SCORE=31.5 FIELD=0x34 SITE=0x17f92aa
+   017F9292 mov      qword ptr [rsp + 0xa0], r14
+   017F929A mov      dword ptr [rsp + 0x58], r14d
+   017F929F mov      byte ptr [rcx + 0x4c], 1
+   017F92A3 xor      edx, edx
+   017F92A5 call     0x1817f8300
+>> 017F92AA mov      dword ptr [rdi + 0x34], ebx
+   017F92AD mov      qword ptr [rdi + 0x38], r15
+   017F92B1 mov      r9, qword ptr [rip + 0x5bd6620]
+   017F92B8 lea      rcx, [rdi + 0x38]
+   017F92BC shr      rcx, 0xc
+   017F92C0 and      ecx, 0x1fffff
+
+OWNER=0x188dc00 METHODS=1134 ORIGIN=arg0_rcx SCORE=23.5 FIELD=0x30 SITE=0x188dd70
+   0188DD59 call     0x180586a40
+   0188DD5E test     rax, rax
+   0188DD61 je       0x18188dfba
+   0188DD67 mov      qword ptr [rip + 0x5b45b62], rax
+   0188DD6E call     rax
+>> 0188DD70 mov      dword ptr [rdi + 0x30], eax
+   0188DD73 mov      rax, qword ptr [rip + 0x5b45b5e]
+   0188DD7A test     rax, rax
+   0188DD7D jne      0x18188dd9b
+   0188DD7F lea      rcx, [rip + 0x4108bd2]
+   0188DD86 call     0x180586a40
+
+OWNER=0x1930e40 METHODS=23308 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x38 SITE=0x1930e75
+   01930E58 movss    xmm0, dword ptr [rcx + 0x20]
+   01930E5D mov      dword ptr [rcx + 0x10], 0xffffffff
+   01930E64 test     rdi, rdi
+   01930E67 je       0x181930f7f
+   01930E6D subss    xmm0, dword ptr [rdi + 0x90]
+>> 01930E75 mov      dword ptr [rcx + 0x38], eax
+   01930E78 divss    xmm0, dword ptr [rcx + 0x30]
+   01930E7D movss    dword ptr [rcx + 0x34], xmm0
+   01930E82 jmp      0x181930e94
+   01930E84 cmp      eax, 1
+   01930E87 jne      0x181930f5b
+
+OWNER=0x197f320 METHODS=24328 ORIGIN=arg0_rcx SCORE=8.4 FIELD=0x38 SITE=0x197f445
+   0197F42D movsd    qword ptr [r10 + 0x18], xmm0
+   0197F433 addsd    xmm6, qword ptr [rdi + 0x28]
+   0197F438 movsd    qword ptr [r10 + 0x20], xmm6
+   0197F43E mov      rdx, qword ptr [rdi + 0x38]
+   0197F442 inc      rdx
+>> 0197F445 mov      qword ptr [rdi + 0x38], rdx
+   0197F449 mov      qword ptr [r10 + 0x28], rdx
+   0197F44D mov      rax, qword ptr [rip + 0x562bb4c]
+   0197F454 mov      rdx, qword ptr [rax + 0x20]
+   0197F458 mov      rax, qword ptr [rdx + 0x18]
+   0197F45C mov      rdx, qword ptr [rax + 0xf8]
+
+OWNER=0x1a44bb0 METHODS=26400 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0x1a44c7f
+   01A44C67 mov      r9, qword ptr [rip + 0x598ac6a]
+   01A44C6E lea      rcx, [rdi + 0x30]
+   01A44C72 shr      rcx, 0xc
+   01A44C76 mov      r8, rsi
+   01A44C79 and      ecx, 0x1fffff
+>> 01A44C7F mov      qword ptr [rdi + 0x30], rbp
+   01A44C83 mov      edx, ecx
+   01A44C85 and      cl, 0x3f
+   01A44C88 shr      rdx, 6
+   01A44C8C shl      r8, cl
+   01A44C8F mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x1a6a5d0 METHODS=26762 ORIGIN=arg0_rcx SCORE=27.7 FIELD=0x50 SITE=0x1a6a733
+   01A6A71B mov      eax, esi
+   01A6A71D xchg     dword ptr [rip + 0x55a670d], eax
+   01A6A723 test     r12d, 0x1600000
+   01A6A72A ja       0x181a6a831
+   01A6A730 mov      dword ptr [rdi], r14d
+>> 01A6A733 mov      qword ptr [rdi + 0x50], rbx
+   01A6A737 mov      r9, qword ptr [rip + 0x596519a]
+   01A6A73E lea      rcx, [rdi + 0x50]
+   01A6A742 shr      rcx, 0xc
+   01A6A746 and      ecx, 0x1fffff
+   01A6A74C mov      edx, ecx
+
+OWNER=0x993390 METHODS=36004 ORIGIN=arg0_rcx SCORE=8.1 FIELD=0x40 SITE=0x993408
+   009933F3 je       0x18099355e
+   009933F9 xor      r8d, r8d
+   009933FC mov      rdx, qword ptr [rbx + 0x28]
+   00993400 mov      rcx, rsi
+   00993403 call     0x1809924c0
+>> 00993408 mov      qword ptr [rbx + 0x40], rax
+   0099340C lea      rcx, [rbx + 0x40]
+   00993410 call     0x180003ff0
+   00993415 mov      r10, qword ptr [rbx + 0x40]
+   00993419 test     r10, r10
+   0099341C je       0x18099382d
+
+OWNER=0x9b0220 METHODS=36427 ORIGIN=arg0_rcx SCORE=11.5 FIELD=0x34 SITE=0x9b030e
+   009B02FA mov      dword ptr [rsp + 0x24], eax
+   009B02FE xor      edx, edx
+   009B0300 movsd    xmm0, qword ptr [rsp + 0x20]
+   009B0306 mov      rcx, rdi
+   009B0309 movsd    qword ptr [rdi + 0x2c], xmm0
+>> 009B030E mov      dword ptr [rdi + 0x34], esi
+   009B0311 call     0x1809b03c0
+   009B0316 jmp      0x1809b039e
+   009B031B mov      rcx, qword ptr [rax + 0x20]
+   009B031F test     rcx, rcx
+   009B0322 je       0x1809b03b3
+
+OWNER=0x9b6eb0 METHODS=36543 ORIGIN=arg0_rcx SCORE=8.5 FIELD=0x38 SITE=0x9b6f36
+   009B6F21 mov      qword ptr [rip + 0x6a1fcc8], rax
+   009B6F28 call     rax
+   009B6F2A mov      rcx, qword ptr [rbx + 0x20]
+   009B6F2E movaps   xmm7, xmm0
+   009B6F31 addss    xmm7, xmm9
+>> 009B6F36 movss    dword ptr [rbx + 0x38], xmm7
+   009B6F3B divss    xmm7, dword ptr [rbx + 0x2c]
+   009B6F40 comiss   xmm6, xmm7
+   009B6F43 ja       0x1809b6f56
+   009B6F45 comiss   xmm7, xmm8
+   009B6F49 ja       0x1809b6f50
+
+OWNER=0x9d42a0 METHODS=36805 ORIGIN=arg0_rcx SCORE=9.2 FIELD=0x38 SITE=0x9d4d09
+   009D4CF1 cvtdq2ps xmm0, xmm0
+   009D4CF4 mov      word ptr [r12 + 1], r14w
+   009D4CFA lea      rcx, [r12 + 0x30]
+   009D4CFF mov      byte ptr [r12 + 3], r14b
+   009D4D04 mov      dword ptr [r12 + 0x2c], r14d
+>> 009D4D09 mov      qword ptr [r12 + 0x38], r14
+   009D4D0E mov      qword ptr [r12 + 0x40], r14
+   009D4D13 movss    xmm4, dword ptr [rbp - 0x60]
+   009D4D18 mov      eax, dword ptr [rbp - 0x78]
+   009D4D1B movss    xmm2, dword ptr [rbp - 0x5c]
+   009D4D20 movd     xmm3, dword ptr [rbp - 0x7c]
+
+OWNER=0xa55950 METHODS=37965 ORIGIN=arg0_rcx SCORE=13.6 FIELD=0x30 SITE=0xa559a5
+   00A55996 call     0x183460700
+   00A5599B mov      ecx, dword ptr [rbx + 0x30]
+   00A5599E test     eax, eax
+   00A559A0 js       0x180a559c0
+   00A559A2 lea      eax, [rcx + 1]
+>> 00A559A5 mov      dword ptr [rbx + 0x30], eax
+   00A559A8 cmp      eax, 0x7fffffff
+   00A559AD jl       0x180a559b2
+   00A559AF mov      dword ptr [rbx + 0x30], edi
+   00A559B2 mov      rcx, qword ptr [rbx + 0x10]
+   00A559B6 mov      edx, dword ptr [rbx + 0x30]
+
+OWNER=0xa687a0 METHODS=38235 ORIGIN=arg0_rcx SCORE=13.7 FIELD=0x40 SITE=0xa68952
+   00A68939 mov      r10, qword ptr [rip + 0x6966f98]
+   00A68940 mov      edx, 1
+   00A68945 shr      rcx, 0xc
+   00A68949 mov      r11d, edx
+   00A6894C and      ecx, 0x1fffff
+>> 00A68952 mov      qword ptr [rbx + 0x40], rax
+   00A68956 mov      r8d, ecx
+   00A68959 and      cl, 0x3f
+   00A6895C shr      r8, 6
+   00A68960 shl      r11, cl
+   00A68963 mov      rax, qword ptr [r10 + r8*8]
+
+OWNER=0xa74ed0 METHODS=38352 ORIGIN=arg0_rcx SCORE=34.4 FIELD=0x34 SITE=0xa74efd
+   00A74EEB mov      dword ptr [rcx + 0x10], 0xffffffff
+   00A74EF2 add      rsp, 0x28
+   00A74EF6 ret      
+   00A74EF7 mov      eax, dword ptr [rcx + 0x34]
+   00A74EFA add      eax, dword ptr [rcx + 0x30]
+>> 00A74EFD mov      dword ptr [rcx + 0x34], eax
+   00A74F00 mov      eax, dword ptr [rcx + 0x38]
+   00A74F03 add      eax, dword ptr [rcx + 0x30]
+   00A74F06 jmp      0x180a74f2a
+   00A74F08 mov      r8, qword ptr [rcx + 0x28]
+   00A74F0C mov      dword ptr [rcx + 0x10], 0xffffffff
+
+OWNER=0xa7a1b0 METHODS=38406 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0xa7a24d
+   00A7A235 test     rax, rax
+   00A7A238 je       0x180a7a612
+   00A7A23E mov      rdx, qword ptr [rip + 0x6566e23]
+   00A7A245 mov      rcx, rax
+   00A7A248 call     0x1800200e0
+>> 00A7A24D mov      qword ptr [rbx + 0x30], rax
+   00A7A251 mov      r9, qword ptr [rip + 0x6955680]
+   00A7A258 lea      rcx, [rbx + 0x30]
+   00A7A25C shr      rcx, 0xc
+   00A7A260 and      ecx, 0x1fffff
+   00A7A266 mov      edx, ecx
+
+OWNER=0xabb610 METHODS=39456 ORIGIN=arg0_rcx SCORE=7.9 FIELD=0x30 SITE=0xabb68b
+   00ABB679 add      edx, edx
+   00ABB67B call     0x18276d310
+   00ABB680 movsxd   rdx, dword ptr [rbx + 0x30]
+   00ABB684 mov      rcx, qword ptr [rbx + 0x28]
+   00ABB688 lea      eax, [rdx + 1]
+>> 00ABB68B mov      dword ptr [rbx + 0x30], eax
+   00ABB68E test     rcx, rcx
+   00ABB691 je       0x180abb6a7
+   00ABB693 cmp      edx, dword ptr [rcx + 0x18]
+   00ABB696 jae      0x180abb6ad
+   00ABB698 mov      dword ptr [rcx + rdx*4 + 0x20], edi
+
+OWNER=0xd19830 METHODS=45465 ORIGIN=arg0_rcx SCORE=9.0 FIELD=0x50 SITE=0xd19885
+   00D1986B mov      r10, qword ptr [rip + 0x66b6066]
+   00D19872 lea      rcx, [rdi + 0x50]
+   00D19876 shr      rcx, 0xc
+   00D1987A mov      edx, 1
+   00D1987F and      ecx, 0x1fffff
+>> 00D19885 mov      qword ptr [rdi + 0x50], rbx
+   00D19889 mov      r8d, ecx
+   00D1988C mov      r9d, edx
+   00D1988F shr      r8, 6
+   00D19893 and      cl, 0x3f
+   00D19896 shl      r9, cl
+
+OWNER=0x14704c0 METHODS=741 ORIGIN=arg0_rcx SCORE=7.9 FIELD=0x50 SITE=0x14705c8
+   014705B4 mov      rcx, qword ptr [rbx]
+   014705B7 mov      rax, qword ptr [rdx + 0x10]
+   014705BB cmp      qword ptr [rcx + 0x10], rax
+   014705BF jne      0x181470d50
+   014705C5 mov      eax, dword ptr [rbx + 0x10]
+>> 014705C8 mov      dword ptr [rsi + 0x50], eax
+   014705CB mov      al, 1
+   014705CD jmp      0x181470d33
+   014705D2 cmp      edx, 0xbdca0e95
+   014705D8 jne      0x1814706a6
+   014705DE mov      rdx, qword ptr [rip + 0x5bac513]
+
+OWNER=0x17ac900 METHODS=19600 ORIGIN=arg0_rcx SCORE=9.1 FIELD=0x30 SITE=0x17ac959
+   017AC942 je       0x1817aca30
+   017AC948 mov      qword ptr [rip + 0x5c2a2a1], rax
+   017AC94F call     rax
+   017AC951 cmp      byte ptr [rbx + 0x34], 0
+   017AC955 addss    xmm0, xmm6
+>> 017AC959 movss    dword ptr [rbx + 0x30], xmm0
+   017AC95E jne      0x1817aca25
+   017AC964 divss    xmm0, dword ptr [rbx + 0x20]
+   017AC969 mov      rcx, qword ptr [rbx + 0x28]
+   017AC96D movss    xmm6, dword ptr [rip + 0x4ed323f]
+   017AC975 xorps    xmm1, xmm1
+
+OWNER=0x17b6710 METHODS=19710 ORIGIN=arg0_rcx SCORE=23.5 FIELD=0x30 SITE=0x17b6724
+   017B6710 mov      qword ptr [rsp + 8], rbx
+   017B6715 push     rdi
+   017B6716 sub      rsp, 0x20
+   017B671A mov      rax, qword ptr [rip + 0x5c1df47]
+   017B6721 mov      rbx, rcx
+>> 017B6724 mov      dword ptr [rcx + 0x30], 5
+   017B672B mov      dword ptr [rcx + 0x34], 5
+   017B6732 mov      byte ptr [rcx + 0x48], 1
+   017B6736 mov      dword ptr [rcx + 0x4c], 0x40000000
+   017B673D mov      rdi, qword ptr [rip + 0x583bcb4]
+   017B6744 test     rax, rax
+
+OWNER=0x17bb900 METHODS=19770 ORIGIN=arg0_rcx SCORE=7.5 FIELD=0x50 SITE=0x17bbb47
+   017BBB2F mov      r9, qword ptr [rip + 0x5c13da2]
+   017BBB36 lea      rcx, [rdi + 0x50]
+   017BBB3A shr      rcx, 0xc
+   017BBB3E mov      r8, r12
+   017BBB41 and      ecx, 0x1fffff
+>> 017BBB47 mov      qword ptr [rdi + 0x50], rax
+   017BBB4B mov      edx, ecx
+   017BBB4D and      cl, 0x3f
+   017BBB50 shr      rdx, 6
+   017BBB54 shl      r8, cl
+   017BBB57 mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x1841d60 METHODS=21227 ORIGIN=arg1_rdx SCORE=8.6 FIELD=0x50 SITE=0x1841da8
+   01841D95 movups   xmmword ptr [rbx], xmm0
+   01841D98 movups   xmmword ptr [rbx + 0x10], xmm0
+   01841D9C movups   xmmword ptr [rbx + 0x20], xmm0
+   01841DA0 movups   xmmword ptr [rbx + 0x30], xmm0
+   01841DA4 movups   xmmword ptr [rbx + 0x40], xmm0
+>> 01841DA8 mov      qword ptr [rbx + 0x50], rax
+   01841DAC test     r14, r14
+   01841DAF je       0x181842440
+   01841DB5 mov      rbp, qword ptr [r14 + 0x30]
+   01841DB9 test     rbp, rbp
+   01841DBC je       0x1818423fd
+
+OWNER=0x1abc080 METHODS=27585 ORIGIN=arg0_rcx SCORE=7.5 FIELD=0x38 SITE=0x1abc100
+   01ABC0E5 mov      r9, qword ptr [rip + 0x59137ec]
+   01ABC0EC lea      rcx, [rbx + 0x38]
+   01ABC0F0 shr      rcx, 0xc
+   01ABC0F4 mov      r8d, 1
+   01ABC0FA and      ecx, 0x1fffff
+>> 01ABC100 mov      qword ptr [rbx + 0x38], rdi
+   01ABC104 mov      edx, ecx
+   01ABC106 and      cl, 0x3f
+   01ABC109 shr      rdx, 6
+   01ABC10D shl      r8, cl
+   01ABC110 mov      rax, qword ptr [r9 + rdx*8]
+
+OWNER=0x1b00250 METHODS=1579 ORIGIN=arg0_rcx SCORE=25.6 FIELD=0x34 SITE=0x1b0025a
+   01B00250 mov      qword ptr [rsp + 8], rbx
+   01B00255 push     rdi
+   01B00256 sub      rsp, 0x50
+>> 01B0025A mov      dword ptr [rcx + 0x34], r8d
+   01B0025E mov      rbx, rdx
+   01B00261 mov      edx, dword ptr [rdx + 8]
+   01B00264 mov      rdi, rcx
+   01B00267 mov      dword ptr [rcx + 0x30], edx
+   01B0026A xorps    xmm0, xmm0
+
+OWNER=0x1b45e80 METHODS=28472 ORIGIN=arg0_rcx SCORE=9.4 FIELD=0x30 SITE=0x1b461ef
+   01B461E0 mov      rdx, rbx
+   01B461E3 mov      rcx, r15
+   01B461E6 call     0x1844b8fe0
+   01B461EB test     al, al
+   01B461ED je       0x181b461f3
+>> 01B461EF mov      dword ptr [rdi + 0x30], r14d
+   01B461F3 mov      eax, dword ptr [rip + 0x553944f]
+   01B461F9 test     eax, eax
+   01B461FB jne      0x181b46220
+   01B461FD mov      rbx, qword ptr [rip + 0x553943c]
+   01B46204 cmp      dword ptr [rbx + 0x5c], r13d

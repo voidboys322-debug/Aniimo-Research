@@ -1,0 +1,11 @@
+﻿helper_rva,helper_va,role,section,owner_rva,target_offset_in_owner,owner_size,owner_method_indices,capture_mode,captured_instructions
+0x22d45b0,0x1822d45b0,float/property setter candidate,il2cpp,0x22d45b0,0x0,597,,PDATA_OWNER_CONTEXT,65
+0x22d6e70,0x1822d6e70,property lookup candidate,il2cpp,0x22d6e70,0x0,33,,PDATA_OWNER_CONTEXT,6
+0x22d34b0,0x1822d34b0,property operation candidate,il2cpp,0x22d34b0,0x0,84,,PDATA_OWNER_CONTEXT,24
+0x22d7a20,0x1822d7a20,property check candidate,il2cpp,0x22d7a20,0x0,216,,PDATA_OWNER_CONTEXT,65
+0x22d7750,0x1822d7750,material/property operation candidate,il2cpp,0x22d7750,0x0,276,,PDATA_OWNER_CONTEXT,65
+0x22d8810,0x1822d8810,vector/count operation candidate,il2cpp,0x22d8810,0x0,474,,PDATA_OWNER_CONTEXT,65
+0x22d85f0,0x1822d85f0,vector/count operation candidate,il2cpp,0x22d85f0,0x0,536,,PDATA_OWNER_CONTEXT,65
+0x2d5b30,0x1802d5b30,GrowDensity resource/property helper,.text,0x2d5b30,0x0,28,,PDATA_OWNER_CONTEXT,9
+0x6594e0,0x1806594e0,float-to-integer conversion candidate,il2cpp,0x6594e0,0x0,22,,PDATA_OWNER_CONTEXT,6
+0x65e500,0x18065e500,scalar helper used by generator-family wrappers,il2cpp,0x65e500,0x0,22,,PDATA_OWNER_CONTEXT,6

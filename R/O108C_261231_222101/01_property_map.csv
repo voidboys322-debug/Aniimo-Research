@@ -1,0 +1,9 @@
+﻿cell_rva,property_name,encoded_qword_expected,encoded_qword_actual,token_type,token_index,qword_matches_expected,referenced_by_known_growdensity_method
+0x6ff2520,_Blossom_GrowRange,0xa00105b9,0xa00105b9,5,33500,true,true
+0x6ff2558,_Blossom_GrowGroupCount,0xa00105b7,0xa00105b7,5,33499,true,true
+0x6ff2570,_GrowGroupCount,0xa0011537,0xa0011537,5,35483,true,true
+0x6ff2578,_GrowDensity,0xa0011535,0xa0011535,5,35482,true,true
+0x6ff2580,_GrowRange,0xa0011543,0xa0011543,5,35489,true,true
+0x6ff2588,_FoliageVoxel_GrassParticlesPerVoxel,0xa00111c1,0xa00111c1,5,35040,true,false
+0x6ff2590,_FoliageVoxel_FlowerParticlesPerVoxel,0xa00111bf,0xa00111bf,5,35039,true,false
+0x6ff2610,_FoliageVoxel_VoxelCount,0xa00111c5,0xa00111c5,5,35042,true,false

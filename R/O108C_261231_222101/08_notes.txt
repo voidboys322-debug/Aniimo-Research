@@ -1,0 +1,10 @@
+GA108 STATIC READ-ONLY ANALYSIS
+The five GrowDensity property IDs were named by matching their static cells and Type-5 QWORDs to the earlier GA75 global-cell report.
+GrowDensity A cells: 0x6FF2580=_GrowRange, 0x6FF2570=_GrowGroupCount, 0x6FF2578=_GrowDensity.
+GrowDensity B cells: 0x6FF2520=_Blossom_GrowRange, 0x6FF2558=_Blossom_GrowGroupCount.
+A Type-5 token index is metadata provenance, not a semantic density value. It is not interpreted as a count or scale.
+Helper call arguments are recovered with a bounded register-provenance model. Register expressions are evidence of data flow, not source-level types.
+Helper disassembly prefers validated PDATA owner ranges; when none contains the target, it uses a bounded raw executable-section fallback.
+Writer candidates are ranked by same-register writes to +0x30/+0x34/+0x38 and neighboring generator-like offsets. They are candidates only; same-register grouping does not prove object identity.
+Generated position count, GrowDensity property values, and final rendered blade/instance count remain separate quantities until a consumer chain proves otherwise.
+No process memory is accessed or written. GameAssembly.dll and global-metadata.dat are SHA-256 checked and opened read-only.

@@ -25,7 +25,7 @@ FOCUS={
 }
 SEEDS={0x17a9120,0x17a93a0,0x17a8750,0x17a8c10,0x17a80b0,0x17a82e0,0x17a7a00,0x17a7da0}
 KEYFIELDS={0x30,0x34,0x38,0x3c,0x40,0x48,0x50,0x58,0x5c,0x60,0x64,0x68}
-PROPERTY_TERMS=["_GrowDensity","_GrowRange","_GrowGroupCount","_Blossom_GrowRange","_Blossom_GrowGroupCount","_FoliageVoxel_GrassParticlesPerVoxel","_FoliageVoxel_FlowerParticlesPerVoxel","Vegetation","Foliage","ComputeShader","GraphicsBuffer","ComputeBuffer","DrawMeshInstancedIndirect","RenderMeshIndirect","DrawProceduralIndirect","Dispatch","SetFloat","SetBuffer","CopyCount"]
+PROPERTY_TERMS=["_GrowDensity","_GrowRange","_GrowGroupCount","_Blossom_GrowRange","_Blossom_GrowGroupCount","_FoliageVoxel_GrassParticlesPerVoxel","_FoliageVoxel_FlowerParticlesPerVoxel","Vegetation","Foliage","ComputeShader","GraphicsBuffer","ComputeBuffer","DrawMeshInstancedIndirect","RenderMeshIndirect","DrawProceduralIndirect","Dispatch","DispatchCompute","SetFloat","SetBuffer","CopyCount","IndirectArgs","instanceCount","argsBuffer","CommandBuffer","DrawMesh","DrawProcedural","RenderMesh"]
 def sha(path):
  h=hashlib.sha256()
  with open(path,"rb") as f:
@@ -119,28 +119,33 @@ def indirect_calls(m,funcs,selected,lookup):
    rows.append({"function_rva":hex(st),"methods":mids(lookup,st),"site_rva":hex(ins.address-BASE),
     "operand":ins.op_str,"kind":kind})
  return rows
-def contexts(m,funcs,selected,lookup,callrows,deep):
+def contexts(m,funcs,selected,lookup,callrows):
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;out=[];calls={}
  for x in callrows:calls.setdefault(int(x["caller_rva"],16),{}).setdefault(int(x["call_site_rva"],16),[]).append(x)
  for st in sorted(selected):
-  if st not in funcs:continue
+  if st not in funcs or st not in calls:continue
   en,fo=funcs[st];ins=list(md.disasm(m[fo:fo+en-st],BASE+st));by={x.address:i for i,x in enumerate(ins)}
-  if st in deep or st in calls:
-   out.append("\n"+"="*84+"\nFUNCTION="+hex(st)+" METHODS="+mids(lookup,st))
-   for i,z in enumerate(ins):
-    # Keep full critical generator paths and compact neighborhoods elsewhere.
-    if st in deep:out.append("%08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
-   for site,xs in calls.get(st,{}).items():
-    ix=by.get(BASE+site)
-    if ix is None:continue
-    rcx="unknown"
-    for j in range(ix-1,max(-1,ix-22),-1):
-     z=ins[j]
-     if z.operands and z.operands[0].type==X86_OP_REG and z.reg_name(z.operands[0].reg).lower() in ("rcx","ecx"):
-      rcx="%08X %s %s"%(z.address-BASE,z.mnemonic,z.op_str);break
-    out.append("\nCALL="+hex(site)+" TARGET="+",".join(sorted({x["target_role"] for x in xs}))+" RCX_LAST_DEF="+rcx)
-    for j in range(max(0,ix-12),min(len(ins),ix+7)):
-     z=ins[j];out.append((">>" if j==ix else "  ")+" %08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
+  out.append("\n"+"="*84+"\nFUNCTION="+hex(st)+" METHODS="+mids(lookup,st))
+  for site,xs in calls[st].items():
+   ix=by.get(BASE+site)
+   if ix is None:continue
+   rcx="unknown"
+   for j in range(ix-1,max(-1,ix-22),-1):
+    z=ins[j]
+    if z.operands and z.operands[0].type==X86_OP_REG and z.reg_name(z.operands[0].reg).lower() in ("rcx","ecx"):
+     rcx="%08X %s %s"%(z.address-BASE,z.mnemonic,z.op_str);break
+   out.append("\nCALL="+hex(site)+" TARGET="+",".join(sorted({x["target_role"] for x in xs}))+" RCX_LAST_DEF="+rcx)
+   for j in range(max(0,ix-12),min(len(ins),ix+7)):
+    z=ins[j];out.append((">>" if j==ix else "  ")+" %08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
+ return "\n".join(out)+"\n"
+def selected_disasm(m,funcs,selected,lookup):
+ md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=False;out=[]
+ for st in sorted(selected):
+  if st not in funcs:continue
+  en,fo=funcs[st]
+  out.append("\n"+"="*84+"\nFUNCTION="+hex(st)+" METHODS="+mids(lookup,st)+" SIZE="+str(en-st))
+  for ins in md.disasm(m[fo:fo+en-st],BASE+st):
+   out.append("%08X %-8s %s"%(ins.address-BASE,ins.mnemonic,ins.op_str))
  return "\n".join(out)+"\n"
 def main():
  ap=argparse.ArgumentParser();ap.add_argument("--dll",required=True);ap.add_argument("--meta",required=True);ap.add_argument("--out",required=True);ap.add_argument("--workers",type=int,default=7);a=ap.parse_args()
@@ -201,7 +206,8 @@ def main():
  deep=SEEDS|api_owners
  rip=rip_refs(m,secs,off,funcs,selected,lookup)
  ind=indirect_calls(m,funcs,selected,lookup)
- ctx=contexts(m,funcs,selected,lookup,direct+upstream,deep)
+ ctx=contexts(m,funcs,selected,lookup,direct+upstream)
+ full=selected_disasm(m,funcs,deep,lookup)
  # Direct outgoing edges of the core generation route.
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True;outbound=[]
  for st in sorted(SEEDS):
@@ -245,7 +251,7 @@ def main():
  csvout(out/"09_property_strings_gameassembly.csv",["section","rva","term","string"],sh)
  csvout(out/"10_property_strings_metadata.csv",["offset","term","context"],mh)
  csvout(out/"11_selected_indirect_calls.csv",["function_rva","methods","site_rva","operand","kind"],ind)
- (out/"12_selected_disasm.txt").write_text(ctx,encoding="utf-8")
+ (out/"12_selected_disasm.txt").write_text(full,encoding="utf-8")
  (out/"13_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  for p in out.iterdir():
   if p.is_file() and p.stat().st_size>=100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)

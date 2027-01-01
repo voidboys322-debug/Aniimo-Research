@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """GA126: integrated generation-to-render candidate and object-lineage trace; static read-only."""
-import argparse,csv,hashlib,json,time
+import argparse,csv,hashlib,json,struct,time
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor,as_completed
 import GA90 as g
@@ -315,7 +315,7 @@ def main():
  dis=g.disassemble(m,funcs,set(selected),lookup,"FUNCTION")
  data_fields,data_calls,lineage_candidates=lineage_scan(m,funcs,set(selected),lookup,known,window,same_by)
  summary=[
-  "ANIIMO GA125 VEGETATION RESOURCE FIELD FLOW TRACE (STATIC READ ONLY)",
+  "ANIIMO GA126 INTEGRATED GENERATION-TO-RENDER OBJECT LINEAGE TRACE (STATIC READ ONLY)",
   "GAMEASSEMBLY_SHA256="+ds,"METADATA_SHA256="+ms,
   "P_DATA_FUNCTIONS="+str(len(funcs)),"SCRIPTS_METHOD_COUNT="+str(sm["count"]),
   "METHOD_WINDOW="+str(IDX_LO)+"-"+str(IDX_HI),"METHOD_WINDOW_FUNCTIONS="+str(len(window)),
@@ -328,10 +328,10 @@ def main():
   "INBOUND_DIRECT_EDGES_TO_WINDOW_SAMEBASE_OR_RENDER="+str(len(inbound)),
   "INBOUND_CALLER_FUNCTIONS="+str(len(caller_targets)),
   "SELECTED_DISASSEMBLY_FUNCTIONS="+str(len(selected)),
+  "DATAFLOW_FUNCTIONS="+str(len(selected)),
+  "OBJECT_LINEAGE_CANDIDATES="+str(sum(1 for x in lineage_candidates if int(x["heuristic_score"])>0)),
+  "RENDER_TARGETS_SCANNED="+str(len(RENDER)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
-  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "DATAFLOW_FUNCTIONS="+str(len(selected)),"OBJECT_LINEAGE_CANDIDATES="+str(sum(1 for x in lineage_candidates if int(x["heuristic_score"])>0)),
-  "RENDER_TARGETS_SCANNED="+str(len(RENDER)),"PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
   "REPORT_FILES=13","GA126_TRACE_COMPLETE=True"]
  reports=[
@@ -347,7 +347,7 @@ def main():
  csvout(out/"09_object_field_lineage.csv",["function_rva","methods","site_rva","base_register","base_origin","field_offset","operand_size","access","index_register","index_origin","value_origin","instruction"],data_fields)
  csvout(out/"10_call_argument_lineage.csv",["caller_rva","caller_methods","site_rva","target_rva","target_role","kind","arg_rcx","arg_rdx","arg_r8","arg_r9","arg_rdi","arg_rsi","resource_pointer_argument","instruction"],data_calls)
  csvout(out/"11_lineage_candidates.csv",["function_rva","methods","is_generation_window","is_samebase_30_148","resource_path_field30_events","resource_path_field148_events","resource_pointer_call_count","known_render_or_compute_targets","origin_paths","heuristic_score","classification"],lineage_candidates)
- (out/"12_ga126_summary.txt").write_text("\\n".join(summary)+"\\n",encoding="utf-8")
+ (out/"12_ga126_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"08_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  for p in out.iterdir():
   if p.is_file() and p.stat().st_size>=100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)

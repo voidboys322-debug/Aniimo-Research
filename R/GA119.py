@@ -185,7 +185,7 @@ def main():
  "CORRECTED_API_TARGETS_RVA="+",".join(hex(x) for x in sorted(API)),
  "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
- "REPORT_FILES=10","GA119_TRACE_COMPLETE=True"]
+ "REPORT_FILES=11","GA119_TRACE_COMPLETE=True"]
  csvout(out/"00_focus_targets.csv",["target_rva","role","owner_rva","methods","exact_pdata_start","direct_inbound"],targetrows)
  csvout(out/"01_direct_inbound.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],direct)
  csvout(out/"02_upstream_callers.csv",["tier","target_rva","target_role","caller_rva","caller_methods","call_site_rva","caller_size"],upstream)

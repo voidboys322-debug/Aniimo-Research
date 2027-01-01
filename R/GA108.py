@@ -78,9 +78,30 @@ def prop_cell_info(m, off, cell):
     q = struct.unpack_from("<Q", m, p)[0] if p is not None and p + 8 <= len(m) else 0
     return name, hex(q), str(index), q == token
 
+def canon_reg(name):
+    aliases = {
+        "eax":"rax","ax":"rax","al":"rax","ah":"rax",
+        "ebx":"rbx","bx":"rbx","bl":"rbx","bh":"rbx",
+        "ecx":"rcx","cx":"rcx","cl":"rcx","ch":"rcx",
+        "edx":"rdx","dx":"rdx","dl":"rdx","dh":"rdx",
+        "esi":"rsi","si":"rsi","sil":"rsi",
+        "edi":"rdi","di":"rdi","dil":"rdi",
+        "ebp":"rbp","bp":"rbp","bpl":"rbp",
+        "esp":"rsp","sp":"rsp","spl":"rsp",
+        "r8d":"r8","r8w":"r8","r8b":"r8",
+        "r9d":"r9","r9w":"r9","r9b":"r9",
+        "r10d":"r10","r10w":"r10","r10b":"r10",
+        "r11d":"r11","r11w":"r11","r11b":"r11",
+        "r12d":"r12","r12w":"r12","r12b":"r12",
+        "r13d":"r13","r13w":"r13","r13b":"r13",
+        "r14d":"r14","r14w":"r14","r14b":"r14",
+        "r15d":"r15","r15w":"r15","r15b":"r15",
+    }
+    return aliases.get(name, name)
+
 def operand_source(ins, op, state, m, off):
     if op.type == X86_OP_REG:
-        name = ins.reg_name(op.reg)
+        name = canon_reg(ins.reg_name(op.reg))
         return state.get(name, "REG:" + name)
     if op.type == X86_OP_IMM:
         return "IMM:" + hex(op.imm & 0xffffffffffffffff)
@@ -109,13 +130,13 @@ def operand_source(ins, op, state, m, off):
 def update_state(ins, state, m, off):
     if not ins.operands or ins.operands[0].type != X86_OP_REG:
         return
-    dst = ins.reg_name(ins.operands[0].reg)
+    dst = canon_reg(ins.reg_name(ins.operands[0].reg))
     src = ins.operands[1] if len(ins.operands) > 1 else None
     mn = ins.mnemonic.lower()
     if mn in ("mov", "movss", "movsd", "movaps", "movups", "movd", "movq", "lea") and src is not None:
         state[dst] = operand_source(ins, src, state, m, off)
     elif mn in ("xor", "pxor", "xorps") and len(ins.operands) > 1:
-        if ins.operands[1].type == X86_OP_REG and ins.reg_name(ins.operands[1].reg) == dst:
+        if ins.operands[1].type == X86_OP_REG and canon_reg(ins.reg_name(ins.operands[1].reg)) == dst:
             state[dst] = "IMM:0"
         else:
             state[dst] = mn + "(" + operand_source(ins, src, state, m, off) + ")"
@@ -298,7 +319,7 @@ def main():
             # Track simple source provenance until a call invalidates volatile regs.
             if ins.id == X86_INS_CALL:
                 for reg in VOLATILE:
-                    state.pop(reg, None)
+                    state.pop(canon_reg(reg), None)
             else:
                 update_state(ins, state, m, off)
 

@@ -1,0 +1,10 @@
+﻿function_rva,method_indices,site_rva,base_register,base_origin,offset,access,operand_type,operand_size,instruction
+0xaafaf0,39290,0xaafdc3,rbx,ARG1,0x20,W,FLOAT64,8,"movsd qword ptr [rbx + 0x20], xmm0"
+0xaafaf0,39290,0xaafdc8,rbx,ARG1,0x28,W,DWORD32,4,"mov dword ptr [rbx + 0x28], eax"
+0xaafaf0,39290,0xaafdfc,rbx,ARG1,0x30,W,QWORD64,8,"mov qword ptr [rbx + 0x30], rax"
+0xab67b0,39378,0xab6815,r14,ARG1,0x20,W,QWORD64,8,"mov qword ptr [r14 + 0x20], rcx"
+0xab67b0,39378,0xab6861,r14,ARG1,0x28,W,QWORD64,8,"mov qword ptr [r14 + 0x28], rcx"
+0xab6c30,39380,0xab6c39,rcx,ARG1,0x30,W,BYTE,1,"mov byte ptr [rcx + 0x30], dl"
+0xab6c30,39380,0xab6c3c,rcx,ARG1,0x34,W,DWORD32,4,"mov dword ptr [rcx + 0x34], r8d"
+0xab6c30,39380,0xab6c47,rcx,ARG1,0x3c,W,DWORD32,4,"mov dword ptr [rcx + 0x3c], eax"
+0xab6c30,39380,0xab6c4e,rcx,ARG1,0x38,W,FLOAT32,4,"movss dword ptr [rcx + 0x38], xmm0"

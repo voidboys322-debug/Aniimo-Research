@@ -1,0 +1,564 @@
+﻿target_rva,caller_rva,site_rva,method_indices,rcx_origin,rdx_origin,r8_origin,r9_origin,xmm2_origin,xmm3_origin,target_role,branch
+0x6594e0,0x64d220,0x64d4f2,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x64d220,0x64d4fc,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x64d730,0x64d751,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x64d730,0x64d75b,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x65a820,0x65a857,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x65aca0,0x65acd2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x65adb0,0x65adf4,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x65aee0,0x65af29,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x687ca0,0x687cd9,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x687ca0,0x687d03,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6892c0,0x68930e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6893a0,0x689438,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x689a43,0x689a8c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x689fc3,0x68a00a,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6a88c0,0x6a8a78,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6a88c0,0x6a8b5d,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6b6490,0x6b6544,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x6b6490,0x6b65eb,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x6b6dc0,0x6b6e44,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6b6f61,0x6b6fc4,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x6b7060,0x6b70fe,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x6bcc50,0x6bcc65,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x6dc510,0x6dc743,,,,,,,,scalar helper used by GrowDensity route B,call
+0x22d45b0,0x6df100,0x6df3c6,,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x6df77d,0x6dfc16,,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x6e0ce2,0x6e13a7,,,,,,,,shader/material float setter candidate,call
+0x6594e0,0x733181,0x7331c9,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x79fc30,0x79fd5c,16,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x79fc30,0x79ffcd,16,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x7a1b50,0x7a1bb1,25,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x7a1c00,0x7a1c61,26,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x809927,0x80997c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x809927,0x809991,,,,,,,,scalar helper used by GrowDensity route B,call
+0x17a7020,0x82f740,0x82f95e,32152,,,,,,,generator-family virtual wrapper 19535,call
+0x6594e0,0x8567a0,0x856bcc,32597,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x86e560,0x86e6b0,32829,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x86e560,0x86e72a,32829,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x86e560,0x86e826,32829,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x8738c4,0x8738f7,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x8738c4,0x87392f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x8738c4,0x873967,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x8738c4,0x87399a,,,,,,,,scalar helper used by GrowDensity route B,call
+0x3612d30,0x88b7a0,0x88bcaa,33064,,,,,ARG1->DEREF+0xb4,,AABB accumulator candidate,call
+0x6594e0,0x8f1710,0x8f17ce,34338,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x954d00,0x954e3b,35196,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x954d00,0x954e67,35196,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x954d00,0x95502f,35196,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x954d00,0x955043,35196,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x955630,0x95589d,35200,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x955630,0x9558b1,35200,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x9568c0,0x956ac2,35213,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x9568c0,0x956ad7,35213,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x9eae78,0x9eafae,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x9eae78,0x9eb00a,,,,,,,,scalar helper used by generator-family wrapper,call
+0xea91d0,0x9fb325,0x9fb34d,,,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,coordinate/bounds builder,call
+0x22d45b0,0xa340c0,0xa3413a,37452,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa340c0,0xa34166,37452,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa341d0,0xa3425f,37453,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa34572,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa3459e,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa3475e,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa3478a,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa347b2,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa344e0,0xa347d5,37458,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0xa34b10,0xa34b36,37463,,,,ARG4,XMM2_ARG,XMM1_ARG,shader/material float setter candidate,call
+0x3612d30,0xa7c9f0,0xa7caf5,38426,,,,,,,AABB accumulator candidate,call
+0x3612d30,0xa7d170,0xa7d2bb,38430,,,,,,,AABB accumulator candidate,call
+0x3612d30,0xa7d430,0xa7d53a,38431,,,,,,,AABB accumulator candidate,call
+0xab7330,0xaafaf0,0xaafece,39290,,,,,,,candidate active route,call
+0xab7490,0xaafaf0,0xaafefd,39290,,,,,,,candidate inactive route,call
+0xab67b0,0xab6496,0xab65c5,,,,,,,,candidate setup method B,call
+0xab6a20,0xab6600,0xab6746,39377,ARG1,,,,,,candidate cleanup/setup method,call
+0xab6a20,0xab67b0,0xab67be,39378,ARG1,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,candidate cleanup/setup method,call
+0xab7330,0xab692f,0xab69da,,,,,,,,candidate active route,call
+0xab7490,0xab6a20,0xab6a41,39379,ARG1,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,candidate inactive route,call
+0xab7330,0xab6c30,0xab6c63,39380,ARG1,,,ARG4,XMM2_ARG,XMM3_ARG,candidate active route,jmp
+0xab7490,0xab6c30,0xab6c6a,39380,ARG1,,,ARG4,XMM2_ARG,XMM3_ARG,candidate inactive route,call
+0x65e500,0xaba5f0,0xaba752,39442,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xabb0eb,0xabb1cb,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xae8f80,0xae918c,40038,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0xb1a6a0,0xb1a710,40652,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xb1a760,0xb1a7c9,40653,,,,,,,scalar helper used by GrowDensity route B,jmp
+0xea91d0,0xbc0e80,0xbc1052,42096,,,,,,,coordinate/bounds builder,call
+0x6594e0,0xd1fdb0,0xd1fe28,45584,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xd56ce0,0xd56eeb,46805,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0xe38bc0,0xe38c80,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe38bc0,0xe38cad,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe38bc0,0xe38cda,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe38bc0,0xe38d88,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe38bc0,0xe38db4,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe38bc0,0xe38de9,51248,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0xe3f660,0xe3f68d,51317,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0xe4bbb0,0xe4cbc2,51381,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xe4bbb0,0xe4e0cc,51381,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xe4e580,0xe4ec7a,51382,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xe4f0e5,0xe4f1d8,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xe54893,0xe5495a,,,,,,,,scalar helper used by GrowDensity route B,call
+0xea91d0,0xea1620,0xea17dc,51916,,,,,,,coordinate/bounds builder,call
+0x6594e0,0xea4850,0xea48d5,51938,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0xea4850,0xea48ef,51938,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xea509d,0xea582c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xea509d,0xea5848,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xea939c,0xea946c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xea9610,0xea97ed,51978,,,,,,,scalar helper used by GrowDensity route B,call
+0xea91d0,0xeaddba,0xeadece,,,,,,,,coordinate/bounds builder,call
+0xea91d0,0xeadf30,0xeae051,52064,,,,,ARG1->DEREF+0x2c,,coordinate/bounds builder,call
+0x6594e0,0xf1b140,0xf1b757,53225,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0xf1b140,0xf1b779,53225,,,,,,,scalar helper used by GrowDensity route B,call
+0xea91d0,0xf4ac6f,0xf4ad4c,,,,,,,,coordinate/bounds builder,call
+0xea91d0,0xf59b84,0xf59d00,,,,,,,,coordinate/bounds builder,call
+0x65e500,0x13d65f0,0x13d672b,9175,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d34b0,0x1408c30,0x1408d3a,9586,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x1408c30,0x1408d65,9586,,,,,,,shader/material float setter candidate,call
+0x6594e0,0x15329c0,0x1532aa8,11594,,,,,,,scalar helper used by GrowDensity route B,call
+0x22d85f0,0x1705420,0x170563e,17822,,,,,,,shader/material vector/count operation candidate,jmp
+0x65e500,0x17163e0,0x1716419,17987,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x1716690,0x17167e4,17993,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1719c90,0x1719eff,18049,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x1770150,0x177032d,18675,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1770150,0x177038a,18675,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1770150,0x17703de,18675,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1770150,0x1770431,18675,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d45b0,0x17a1f30,0x17a20b3,"19472,19477",,,,,,,shader/material float setter candidate,call
+0x22d7750,0x17a6787,0x17a67b2,,,,,,XMM2_ARG,XMM3_ARG,shader/material operation candidate,call
+0x22d8810,0x17a6787,0x17a67cc,,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17a6787,0x17a67e2,,,,,,,,shader/material vector/count operation candidate,call
+0x22d8810,0x17a6787,0x17a67fb,,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17a6787,0x17a6814,,,,,,,,shader/material vector/count operation candidate,call
+0x22d7750,0x17a6860,0x17a69c2,19531,,,ARG1->DEREF+0x20,,,,shader/material operation candidate,call
+0x22d34b0,0x17a6860,0x17a6a2e,19531,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17a6860,0x17a6a9b,19531,,,,,,,shader/material float setter candidate,call
+0x65e500,0x17a6860,0x17a6af9,19531,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d8810,0x17a6860,0x17a6b12,19531,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17a6860,0x17a6b2c,19531,,,,,,,shader/material vector/count operation candidate,call
+0x65e500,0x17a6860,0x17a6b38,19531,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d8810,0x17a6860,0x17a6b54,19531,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17a6860,0x17a6b71,19531,,,,,,,shader/material vector/count operation candidate,call
+0x22d34b0,0x17a6860,0x17a6bc7,19531,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17a6860,0x17a6c31,19531,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x17a6860,0x17a6c87,19531,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17a6860,0x17a6cf1,19531,,,,,,,shader/material float setter candidate,call
+0x17a7250,0x17a6f30,0x17a6f4e,19533,ARG1,,,,,,spatial/grid processor 19538,call
+0x17a7020,0x17a6f30,0x17a6f61,19533,ARG1,,,,,,generator-family virtual wrapper 19535,jmp
+0x22d7a20,0x17a8000,0x17a8018,,,,,ARG4,XMM2_ARG,XMM3_ARG,shader/material property check candidate,call
+0x22d7750,0x17a8000,0x17a805b,,,,,,,,shader/material operation candidate,call
+0x17a82e0,0x17a80b0,0x17a8121,19560,ARG1,ARG1->DEREF+0x40,,,,,mode-1 position builder 19564,call
+0x17a8750,0x17a80b0,0x17a8136,19560,ARG1,ARG1->DEREF+0x34,,,ARG1->DEREF+0x38,,spatial sampler 19565,call
+0x17a82e0,0x17a8260,0x17a8294,19563,ARG1,ARG1->DEREF+0x40,,,,,mode-1 position builder 19564,jmp
+0x17a8750,0x17a8260,0x17a82ac,19563,,,,,,,spatial sampler 19565,jmp
+0x17a7da0,0x17a82e0,0x17a832d,19564,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8750,0x17a87ea,19565,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8750,0x17a89ee,19565,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8750,0x17a8a24,19565,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8750,0x17a8a50,19565,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8750,0x17a8a86,19565,ARG1,,,,,,position-list helper 19557,call
+0x6594e0,0x17a8b90,0x17a8b99,19566,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x17a8bb0,0x17a8bbf,19567,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x17a7da0,0x17a8c10,0x17a8c32,19569,ARG1,,,,,,position-list helper 19557,call
+0x17a8e70,0x17a8c10,0x17a8c4a,19569,ARG1,,,,,,generated-position helper 19571,call
+0x17a9120,0x17a8c10,0x17a8c5f,19569,ARG1,,,,,,GrowDensity route A 19573,jmp
+0x17a93a0,0x17a8c10,0x17a8c69,19569,ARG1,,,,,,GrowDensity route B 19574,jmp
+0x22d34b0,0x17a8c10,0x17a8cc2,19569,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x17a8c10,0x17a8ce8,19569,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17a8c10,0x17a8d13,19569,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x17a8d70,0x17a8dcf,19570,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x17a8d70,0x17a8df1,19570,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17a8d70,0x17a8e1c,19570,,,,,,,shader/material float setter candidate,call
+0x17a7da0,0x17a8e70,0x17a8e9b,19571,ARG1,,,,,,position-list helper 19557,call
+0x17a7da0,0x17a8e70,0x17a8eee,19571,ARG1,,,,,,position-list helper 19557,call
+0x22d7a20,0x17a9050,0x17a9085,19572,,ARG1->DEREF+0x58,,,,,shader/material property check candidate,call
+0x22d7750,0x17a9050,0x17a90d7,19572,,ARG1->DEREF+0x58,ARG1->DEREF+0x20,,,,shader/material operation candidate,jmp
+0x22d6e70,0x17a9120,0x17a9169,19573,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x17a9120,0x17a91db,19573,,,,,,ARG1->DEREF+0x38,shader/material float setter candidate,call
+0x22d6e70,0x17a9120,0x17a91f9,19573,,,,,,,shader/material property lookup candidate,call
+0x17a7da0,0x17a9120,0x17a9236,19573,ARG1,,,,,,position-list helper 19557,call
+0x22d45b0,0x17a9120,0x17a926b,19573,,,,,,,shader/material float setter candidate,call
+0x22d6e70,0x17a9120,0x17a9289,19573,,,,,,,shader/material property lookup candidate,call
+0x6594e0,0x17a9120,0x17a92cb,19573,,,,,,,scalar helper used by GrowDensity route B,call
+0x22d45b0,0x17a9120,0x17a9302,19573,,,,,,ARG1->DEREF+0x3c,shader/material float setter candidate,call
+0x6594e0,0x17a9120,0x17a9315,19573,,,,,,,scalar helper used by GrowDensity route B,call
+0x17a7da0,0x17a9120,0x17a9332,19573,ARG1,,,,,,position-list helper 19557,call
+0x22d6e70,0x17a93a0,0x17a93e4,19574,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x17a93a0,0x17a9456,19574,,,,,,ARG1->DEREF+0x38,shader/material float setter candidate,call
+0x22d6e70,0x17a93a0,0x17a9474,19574,,,,,,,shader/material property lookup candidate,call
+0x17a7da0,0x17a93a0,0x17a94b1,19574,ARG1,,,,,,position-list helper 19557,call
+0x22d45b0,0x17a93a0,0x17a94e6,19574,,,,,,,shader/material float setter candidate,call
+0x6594e0,0x17a93a0,0x17a94f4,19574,,,,,,,scalar helper used by GrowDensity route B,call
+0x17a7da0,0x17a93a0,0x17a9505,19574,ARG1,,,,,,position-list helper 19557,call
+0x6594e0,0x17ac370,0x17ac378,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x22d7a20,0x17b3500,0x17b3518,,,,,ARG4,XMM2_ARG,XMM3_ARG,shader/material property check candidate,call
+0x22d7750,0x17b3500,0x17b355b,,,,,,,,shader/material operation candidate,call
+0x22d7a20,0x17b3be0,0x17b3d43,19678,,ARG1->DEREF+0x48,,,,,shader/material property check candidate,call
+0x22d7750,0x17b3be0,0x17b3d8a,19678,,ARG1->DEREF+0x48,ARG1->DEREF+0x20,,,,shader/material operation candidate,call
+0x22d34b0,0x17b3be0,0x17b3da6,19678,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x17b3be0,0x17b3dd8,19678,,,,,,,shader/material float setter candidate,call
+0x22d7750,0x17b6a87,0x17b6ab2,,,,,,XMM2_ARG,XMM3_ARG,shader/material operation candidate,call
+0x22d7750,0x17b6b30,0x17b6c83,19716,,,ARG1->DEREF+0x20,,,,shader/material operation candidate,call
+0x22d45b0,0x17b6d7e,0x17b6da1,,,ARG2,ARG3,ARG4,XMM2_ARG,,shader/material float setter candidate,call
+0x22d45b0,0x17b72b6,0x17b72f6,,,,,ARG4,XMM2_ARG,,shader/material float setter candidate,call
+0x22d85f0,0x17b73b0,0x17b73fb,19721,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17b73b0,0x17b7414,19721,,,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17b73b0,0x17b7432,19721,,,,,,,shader/material vector/count operation candidate,jmp
+0x65e500,0x17b7470,0x17b74a3,19722,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d8810,0x17b7470,0x17b74b8,19722,,ARG2,,,,,shader/material vector/count operation candidate,call
+0x22d85f0,0x17b7470,0x17b74ce,19722,,ARG2,,,XMM2_ARG,,shader/material vector/count operation candidate,call
+0x6594e0,0x17d57a0,0x17d5bb4,20035,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x17d57a0,0x17d5bce,20035,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x17e37e0,0x17e382c,20184,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x17e7fa0,0x17e80bd,20290,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x17e8ae0,0x17e8b46,20305,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x17e8be0,0x17e8c24,20306,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x186804d,0x186806c,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x187ff80,0x1880131,21532,,,,,,,scalar helper used by generator-family wrapper,call
+0x22d34b0,0x188a8a0,0x188a8d6,1116,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x188a8a0,0x188a901,1116,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x188aa60,0x188aaf5,1118,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aa60,0x188ab19,1118,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aa60,0x188ab3d,1118,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aa60,0x188ab61,1118,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x188aa60,0x188abec,1118,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x188aa60,0x188ac4a,1118,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x188aa60,0x188ac8d,1118,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x188aee0,0x188af22,1119,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aee0,0x188af3e,1119,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aee0,0x188af5a,1119,,,,,,,shader/material property operation candidate,call
+0x22d34b0,0x188aee0,0x188af7b,1119,,,,,,,shader/material property operation candidate,jmp
+0x22d6e70,0x188afb0,0x188afef,1120,,,,,,,shader/material property lookup candidate,call
+0x22d34b0,0x188afb0,0x188b057,1120,,,,,,,shader/material property operation candidate,jmp
+0x22d7750,0x1895e13,0x1895e1f,,,ARG2->DEREF,,,XMM2_ARG,XMM3_ARG,shader/material operation candidate,call
+0x22d6e70,0x1896ae0,0x1896b8f,1189,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x1896ae0,0x1896c1e,1189,,,,,,,shader/material float setter candidate,call
+0x22d6e70,0x1896ae0,0x1896c72,1189,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x1896ae0,0x1896d01,1189,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x1896da0,0x1896f0e,1190,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x1896da0,0x1896f85,1190,,,,,,,shader/material float setter candidate,call
+0x22d34b0,0x1896da0,0x1896fdc,1190,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x1896da0,0x189703e,1190,,,,,,,shader/material float setter candidate,call
+0x22d6e70,0x18970b0,0x1897138,1191,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x18970b0,0x18971cc,1191,,,,,,XMM1_ARG,shader/material float setter candidate,call
+0x22d34b0,0x1897270,0x18973b9,1193,,,,,,,shader/material property operation candidate,call
+0x22d45b0,0x1897270,0x1897431,1193,,,,,,,shader/material float setter candidate,call
+0x22d7750,0x1897270,0x18974eb,1193,,,ARG1->DEREF+0x38,,,,shader/material operation candidate,call
+0x22d6e70,0x1897270,0x18975eb,1193,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x1897270,0x1897676,1193,,,,,,,shader/material float setter candidate,call
+0x6594e0,0x18a83a0,0x18a8475,21731,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x18aa5f0,0x18aa646,21764,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x18aa5f0,0x18aa670,21764,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x18ab7c3,0x18ab876,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x18ab7c3,0x18ab91c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x18ac690,0x18ac72a,21791,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x18ac860,0x18ac8fa,21792,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x18ac9c0,0x18aca98,21793,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x18ad5e0,0x18ad64b,21806,,,,,,,scalar helper used by GrowDensity route B,call
+0x22d45b0,0x18ced60,0x18ceda3,22375,,,,,,XMM1_ARG,shader/material float setter candidate,call
+0x22d45b0,0x18f64d0,0x18f6600,22725,,ARG2,,,,XMM2_ARG,shader/material float setter candidate,call
+0xea91d0,0x1904360,0x1904534,22883,,,,,,,coordinate/bounds builder,call
+0xea91d0,0x1904360,0x1904633,22883,,,,,,,coordinate/bounds builder,call
+0xea91d0,0x1904360,0x1904739,22883,,,,,,,coordinate/bounds builder,call
+0x22d6e70,0x1904890,0x1904914,22884,,,,,,,shader/material property lookup candidate,call
+0x22d6e70,0x1904890,0x19049a0,22884,,,,,,,shader/material property lookup candidate,call
+0x22d6e70,0x1904890,0x1904a2c,22884,,,,,,,shader/material property lookup candidate,call
+0x22d45b0,0x1904890,0x1904a8f,22884,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x1905f50,0x19060d2,22906,,,,,,,shader/material float setter candidate,call
+0x22d45b0,0x1906860,0x1906a44,22912,,,,,,ARG1->DEREF+0x28,shader/material float setter candidate,call
+0x65e500,0x19070d1,0x1907101,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1960670,0x196073e,23909,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x197e6b0,0x197e892,24315,,,,,,,scalar helper used by generator-family wrapper,call
+0xea8f50,0x19a0380,0x19a043d,24764,,,,,ARG1->DEREF+0x44,,coordinate/bounds builder,call
+0xea8f50,0x19a0620,0x19a06dd,24765,,,,,ARG1->DEREF+0x44,,coordinate/bounds builder,call
+0xea8f50,0x19a2769,0x19a27be,,,,,,,,coordinate/bounds builder,call
+0xea8f50,0x19a2a20,0x19a2b29,24773,,,,,ARG1->DEREF+0x44,,coordinate/bounds builder,call
+0xea8f50,0x19ca990,0x19caa44,24941,,,,,XMM2_ARG,,coordinate/bounds builder,call
+0x65e500,0x1a031e0,0x1a03240,25532,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x1a32810,0x1a3286e,26211,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a32810,0x1a32887,26211,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a32ac0,0x1a32b0c,26212,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a32ac0,0x1a32b22,26212,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a32c50,0x1a32d5e,26213,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a32c50,0x1a32d77,26213,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a3ca80,0x1a3cb89,26305,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1a3ca80,0x1a3cba2,26305,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1acb5f0,0x1acb6e5,27743,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1acb5f0,0x1acb70f,27743,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x1acc480,0x1acc5ee,27746,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1acc480,0x1acc607,27746,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1accba0,0x1accd00,27747,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1accba0,0x1accd27,27747,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1accba0,0x1accd4d,27747,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1accba0,0x1accd73,27747,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1accba0,0x1accdae,27747,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1b10190,0x1b10257,28026,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1b10190,0x1b10276,28026,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1bada70,0x1badb6a,30190,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1baeb80,0x1baeccc,30196,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1baeb80,0x1baed08,30196,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1bb6770,0x1bb6877,30254,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c101e0,0x1c1034f,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c10365,0x1c10388,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c1039e,0x1c103be,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c105f0,0x1c106b0,30840,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c19700,0x1c19754,30943,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1c3ad70,0x1c3aea1,31177,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x1c578a4,0x1c57959,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c57bec,0x1c57c14,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c5865c,0x1c58ae3,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c5865c,0x1c59511,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c5de05,0x1c5de52,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c7f335,0x1c7f34e,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c7f335,0x1c7f35d,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c7f335,0x1c7f36c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x1c7f335,0x1c7f37d,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x1edf0b0,0x1edf196,,,,,,,,scalar helper used by generator-family wrapper,jmp
+0x6594e0,0x1f19820,0x1f19858,,ARG1,ARG2,ARG3,ARG4,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x1f898b0,0x1f89d49,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f898b0,0x1f89d6c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f898b0,0x1f89d8f,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f898b0,0x1f89de6,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8bd29,0x1f8c08a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8bd29,0x1f8c0ae,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8bd29,0x1f8c0d2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8bd29,0x1f8c12b,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8d4db,0x1f8dbb6,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8d4db,0x1f8dbda,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8d4db,0x1f8dbfe,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x1f8d4db,0x1f8dc59,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207ec4c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207ec5b,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207ec73,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207ec83,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207ec93,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207ebe5,0x207eca3,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f366,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f376,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f387,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f39c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f3b1,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x207f020,0x207f3c6,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x208e430,0x208e540,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x208e8b0,0x208e9fa,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x208f410,0x208f4ce,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x208fad0,0x208fb88,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x20d2817,0x20d282d,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x3612d30,0x20ed848,0x20ed88f,,,,,,,,AABB accumulator candidate,call
+0x36136c0,0x20ef860,0x20ef95a,,ARG1,,ARG1,,ARG2->DEREF,ARG2->DEREF+0x8,AABB accumulator helper,jmp
+0x20f5570,0x20f4614,0x20f484a,,,,,,,,AABB accumulator candidate shifted layout,call
+0x20f5570,0x20f4614,0x20f4a3c,,,,,,,,AABB accumulator candidate shifted layout,call
+0x65e500,0x219d560,0x219d6b8,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x219d560,0x219d6c9,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x2257c57,0x2257caa,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x2257c57,0x2257d49,,,,,,,,scalar helper used by GrowDensity route B,call
+0x22d6e70,0x22d34b0,0x22d34c2,,ARG1,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,shader/material property lookup candidate,call
+0x22d6e70,0x22d3510,0x22d352f,,ARG1,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,shader/material property lookup candidate,call
+0x22d45b0,0x22d40a0,0x22d40b6,,ARG1,ARG2,,ARG4,XMM2_ARG,XMM2_ARG,shader/material float setter candidate,call
+0x22d45b0,0x22d4240,0x22d4253,,ARG1,ARG2,,ARG4,XMM2_ARG,XMM2_ARG,shader/material float setter candidate,call
+0x22d6e70,0x22d4260,0x22d428e,,ARG2,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,shader/material property lookup candidate,call
+0x22d85f0,0x22d937e,0x22d9384,,ARG1,ARG2,ARG3,,XMM6_ARG,XMM3_ARG,shader/material vector/count operation candidate,call
+0x22d8810,0x22d9400,0x22d9417,,ARG1,ARG2,ARG4,,XMM2_ARG,XMM3_ARG,shader/material vector/count operation candidate,jmp
+0x6594e0,0x238fca0,0x238ff2f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x238fca0,0x238ff3e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x238fca0,0x238ff4d,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x238fca0,0x238ffc3,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x238fca0,0x238ffd5,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x238fca0,0x238ffe4,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x23b6010,0x23b6113,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x23b6010,0x23b667f,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x23c7d70,0x23c7dd9,,,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x65e500,0x23cb910,0x23cc109,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x23fb0f0,0x23fb25c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x2474410,0x247486d,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x24786b6,0x2478763,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x24b7e1a,0x24b7e82,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x24b7e1a,0x24b7e8c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x24b9ebf,0x24b9f8c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x24b9ebf,0x24b9fe2,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x24c9add,0x24c9b41,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x24c9add,0x24c9b62,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x2533e15,0x2533f14,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x2533e15,0x2533f27,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x2533e15,0x2533f4a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x2533e15,0x2533f6e,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x259e9a0,0x259eb34,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x259e9a0,0x259eb4f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x259e9a0,0x259eb69,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a7b20,0x25a7cb4,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a7b20,0x25a7ccf,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a7b20,0x25a7ce9,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a92d0,0x25a95e2,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a92d0,0x25a95f8,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a92d0,0x25a9608,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a9db0,0x25a9e0f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a9db0,0x25a9e23,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25a9db0,0x25a9e37,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x25b2640,0x25b2686,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x25b2640,0x25b26ac,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x25d53df,0x25d569c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x25f6860,0x25f7433,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25f6860,0x25f74ab,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x25f7fc0,0x25f805d,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x321e9a0,0x321e9b3,,ARG1,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x321e9d0,0x321f24e,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x321e9d0,0x321f273,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x32207e9,0x3220d6c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x32207e9,0x3220d90,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3221efb,0x3222325,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3221efb,0x3222346,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3223390,0x3223a08,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3223390,0x3223a30,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3224a40,0x3225032,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3224a40,0x322505b,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3226230,0x322676a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3226230,0x322678f,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322791e,0x3227d2c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322791e,0x3227d51,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3228d80,0x322940b,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3228d80,0x3229430,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322a540,0x322ab14,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322a540,0x322ab3d,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322b1c0,0x322b7b1,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322b1c0,0x322b7da,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322c44e,0x322c880,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322c44e,0x322c8a5,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322d8b0,0x322e032,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x322d8b0,0x322e05a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3240610,0x3240628,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x3285f20,0x328612b,,,,,,,,scalar helper used by GrowDensity route B,call
+0x3612d30,0x3608221,0x36082d8,,,,,,,,AABB accumulator candidate,call
+0x3612d30,0x36140f0,0x361414b,,,,,ARG4,XMM2_ARG,,AABB accumulator candidate,call
+0x65e500,0x3a03ab0,0x3a03dac,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3a52a20,0x3a52a9b,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x3a52a20,0x3a52ab2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3a53130,0x3a53374,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ab9a70,0x3ab9ba5,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ab9a70,0x3ab9bb8,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x3ab9a70,0x3ab9c61,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3ab9a70,0x3ab9c98,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x3ac1f60,0x3ac21c4,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ac1f60,0x3ac21cf,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ac1f60,0x3ac21db,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ac1f60,0x3ac21e5,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ac1f60,0x3ac2218,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3ac1f60,0x3ac2223,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x3ac2590,0x3ac26b0,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3ac2590,0x3ac26e8,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3b95991,0x3b959ce,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3b966f7,0x3b9670f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3b969b0,0x3b969c4,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3bab0b3,0x3bab0cb,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x65e500,0x3bab0b3,0x3bab0de,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3bab420,0x3bab9e0,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x3bacb70,0x3bacbce,,,,,,,,scalar helper used by generator-family wrapper,jmp
+0x65e500,0x3bc2040,0x3bc2057,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x3bc684d,0x3bc68d2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x3bc7571,0x3bc759e,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3bca3f9,0x3bca525,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x3bcacda,0x3bcad09,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x4254a10,0x4254a36,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x4254a10,0x4254a4d,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4255d00,0x4255e8e,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4255d00,0x4255ea8,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x42ec1a8,0x42ec21a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x42ee886,0x42ef11b,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x443e760,0x443e77b,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x443e760,0x443e7a3,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x443e760,0x443e7cb,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x4444a20,0x4444a30,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4444af0,0x4444b4a,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4445770,0x444577f,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4445770,0x444578e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x4520a13,0x4520cb0,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4520a13,0x4520cc6,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x458ab2f,0x458ab61,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x458ab2f,0x458ab76,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x45fcd21,0x45fcd4c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x45fcd21,0x45fcd70,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x45fcd21,0x45fcd81,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x45fcd21,0x45fcd92,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461bede,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461beec,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461befa,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461bf08,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461c4ef,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461c4fc,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461c50c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x461b960,0x461c51c,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x4672220,0x46722ec,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x467256f,0x4672577,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4673120,0x467312c,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x46738ea,0x46738f2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x46739d7,0x46739ef,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x46847b6,0x4684bec,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x46b2b8d,0x46b2bd7,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x46b2b8d,0x46b2be2,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x46b2b8d,0x46b2bfc,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x46b2b8d,0x46b2c10,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x46cbca0,0x46cbce9,,,,,,,,scalar helper used by generator-family wrapper,jmp
+0x65e500,0x46cbd8c,0x46cbe95,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x46d9460,0x46d95e1,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x46d9460,0x46d961e,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x46d9780,0x46d97a4,,,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,jmp
+0x65e500,0x470123b,0x4701294,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x6594e0,0x4724590,0x4724669,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47247c0,0x472491b,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47247c0,0x4724978,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47247c0,0x4724b86,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x472e83d,0x472e867,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x472e83d,0x472e894,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x47b645f,0x47b64a0,,ARG1,ARG2,ARG3,ARG4,,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x6594e0,0x47b8700,0x47b8860,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47d7f60,0x47d807f,,,,,,,,scalar helper used by GrowDensity route B,jmp
+0x6594e0,0x47d828f,0x47d82aa,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47e36d0,0x47e39b6,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47e36d0,0x47e39f4,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47e36d0,0x47e3a66,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x47e36d0,0x47e3a7e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48057a0,0x4805e65,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x480d123,0x480d170,,ARG1,ARG2,ARG3,ARG4,,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x6594e0,0x480d1d0,0x480d21c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4824663,0x482468f,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4824663,0x48246c0,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4855370,0x485540e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4855840,0x485592e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4855bc0,0x4855c88,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4855ed0,0x4855f69,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48562a0,0x4856368,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4856950,0x4856a53,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x4868000,0x4868283,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x486847d,0x48684c2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x488f230,0x488f287,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x488f320,0x488f36e,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x488fca8,0x488fccc,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48907c0,0x4890f57,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4891670,0x4891e4b,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48947e0,0x4894862,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48949e0,0x4894a58,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4894f60,0x4895054,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4895460,0x489556c,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x48ab160,0x48ab1a2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x48ab210,0x48ab252,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x48ace70,0x48acf67,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x48d6ce7,0x48d6d07,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x48d6dd0,0x48d6e10,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x48d79b0,0x48d7cf2,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x48ef2f0,0x48f0141,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x48f0fd0,0x48f19a6,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x490397f,0x49039a6,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call
+0x65e500,0x490397f,0x49039b1,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4911f39,0x4911f84,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x4911f39,0x4911f9a,,,,,,,,scalar helper used by generator-family wrapper,call
+0x65e500,0x49cfcc0,0x49cfce8,,,,,,,,scalar helper used by generator-family wrapper,jmp
+0x6594e0,0x49cfd20,0x49cfd48,,,,,,,,scalar helper used by GrowDensity route B,jmp
+0x6594e0,0x49cfd80,0x49cfda8,,,,,,,,scalar helper used by GrowDensity route B,jmp
+0x6594e0,0x49ef734,0x49ef758,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7f0c0,0x4a7f0ef,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7f100,0x4a7f13c,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7f4c6,0x4a7f53a,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7f619,0x4a7f655,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7f796,0x4a7f80a,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4a7fe7e,0x4a7feae,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x65e500,0x4a9c590,0x4a9c5b4,,,,,,,,scalar helper used by generator-family wrapper,call
+0x6594e0,0x4aa079d,0x4aa07e2,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4aa0890,0x4aa09eb,,,,,,,,scalar helper used by GrowDensity route B,call
+0x6594e0,0x4cb63f0,0x4cb64a8,,,,,,,,scalar helper used by GrowDensity route B,call
+0x65e500,0x5628d1a,0x5628d36,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,scalar helper used by generator-family wrapper,call

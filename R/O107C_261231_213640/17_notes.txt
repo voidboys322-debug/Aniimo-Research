@@ -1,0 +1,10 @@
+GA106 confirms that the generator-family method range contains only one write to +0x30/+0x34/+0x38: the initializer 0x17A7A00 writes +0x38=0.5. No method in that family writes +0x30 or +0x34.
+The dispatcher 0x17A80B0 reads mode +0x30, integer +0x34 and float +0x38 from its receiver, and passes them to either the position builder or spatial sampler. The upstream writer/object initializer is still not identified.
+0xAB6C30 and its AB7330/AB7490 methods form a self-contained byte/count/scale subsystem. This is a layout resemblance only; the AB receiver checks +0x40 as a BYTE flag while the generator uses +0x40 as a pointer/vector field.
+The parent method 0xAAFAF0 copies fields +0xBC/+0xC0/+0xC4/+0xC8 into a separate object at +0x30/+0x34/+0x3C/+0x38, then calls 0xAB7330/0xAB7490. This establishes a real AB config route but not a relation to the generator.
+0x3612D30, 0x36136C0, 0x20F5570 and 0x20F6080 iterate point arrays and calculate min/max X/Y bounds. Treat them as geometric AABB utilities, not density controls.
+0xEA8F50 and 0xEA91D0 build coordinate/bounds records. 0xB5E770 is a time/state update path that decrements a float timer and loads multiple preset values. None has established object identity with the generator.
+The raw AB code window recovers hot/cold or split blocks beyond short PDATA extents. Do not assume every PDATA range includes all branch destinations.
+The raw GrowDensity windows and helper caller xrefs expose parameter names, values and call paths around VA 0x1822D45B0 (RVA 0x22D45B0) and adjacent shader/material helpers. A helper name is provisional until corroborated by decoded string/property data.
+The static string list is evidence of literal presence only; a string does not identify a property unless a code reference or registration relationship is established.
+No process memory is accessed or modified. Original GameAssembly.dll, metadata and UAB bundles remain read-only.

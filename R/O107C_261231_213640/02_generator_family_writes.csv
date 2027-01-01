@@ -1,0 +1,10 @@
+﻿function_rva,method_indices,site_rva,base_register,base_origin,offset,access,operand_type,operand_size,instruction
+0x17a7a00,19540,0x17a7a1a,rcx,ARG1,0x40,W,XMM128,16,"movups xmmword ptr [rcx + 0x40], xmm0"
+0x17a7a00,19540,0x17a7a1e,rcx,ARG1,0x38,W,DWORD32,4,"mov dword ptr [rcx + 0x38], 0x3f000000"
+0x17a7a00,19540,0x17a7a2a,rcx,ARG1,0x3c,W,DWORD32,4,"mov dword ptr [rcx + 0x3c], esi"
+0x17a7a00,19540,0x17a7a2d,rcx,ARG1,0x50,W,XMM128,16,"movups xmmword ptr [rcx + 0x50], xmm0"
+0x17a7a00,19540,0x17a7a31,rcx,ARG1,0x64,W,DWORD32,4,"mov dword ptr [rcx + 0x64], 0x40000000"
+0x17a7a00,19540,0x17a7a6b,rdi,ARG1,0x68,W,QWORD64,8,"mov qword ptr [rdi + 0x68], rbx"
+0x17a82e0,19564,0x17a8348,rsi,ARG1,0x5c,W,DWORD32,4,"mov dword ptr [rsi + 0x5c], edi"
+0x17a82e0,19564,0x17a8557,rsi,ARG1,0x60,W,QWORD64,8,"mov qword ptr [rsi + 0x60], rbx"
+0x17a82e0,19564,0x17a8695,rsi,ARG1,0x5c,W,FLOAT32,4,"movss dword ptr [rsi + 0x5c], xmm8"

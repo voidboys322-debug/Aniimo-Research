@@ -1,0 +1,18 @@
+﻿section,string_rva,string
+.rdata,0x5997880,UnityEngine.Graphics::set_vulkanSkipEmptyIndexedIndirectDraws(System.Boolean)
+.rdata,0x59998c0,UnityEngine.QualitySettings::get_softVegetation()
+.rdata,0x5999900,UnityEngine.QualitySettings::set_softVegetation(System.Boolean)
+.rdata,0x59ab290,UnityEngine.VegetationMultiDraw::Init()
+.rdata,0x59ab2b8,UnityEngine.VegetationMultiDraw::DisposeImpl()
+.rdata,0x59ab2f0,"UnityEngine.VegetationMultiDraw::SetMeshIndexList(System.Int32[],System.Int32)"
+.rdata,0x59ab340,"UnityEngine.VegetationMultiDraw::SetSubMeshIndexList(System.Int32[],System.Int32)"
+.rdata,0x59ac070,"UnityEngine.VegetationMultiDraw::SetMaterialIndexList(System.Int32[],System.Int32)"
+.rdata,0x59ac0d0,"UnityEngine.VegetationMultiDraw::SetBoundsList(UnityEngine.Vector3[],UnityEngine.Vector3[],System.Int32)"
+.rdata,0x59b1800,"UnityEngine.ComputeShader::Internal_DispatchIndirect(System.Int32,UnityEngine.ComputeBuffer,System.UInt32)"
+.rdata,0x59b1870,"UnityEngine.ComputeShader::Internal_DispatchIndirectGraphicsBuffer(System.Int32,UnityEngine.GraphicsBuffer,System.UInt32)"
+.rdata,0x59b4438,UnityEngine.SystemInfo::SupportsIndirectArgumentsBuffer()
+.rdata,0x59ba610,"UnityEngine.Rendering.CommandBuffer2::Internal_CaptureMultiDrawIndirectVegetation(UnityEngine.ManagedObjectTable,UnityEngine.VegetationMultiDraw,System.IntPtr,System.Int32,System.IntPtr,System.Int32,System.Int32,System.Int32,UnityEngine.GraphicsBuffer)"
+.rdata,0x59d4e30,"UnityEngine.Rendering.MaskedOcclusionCullingCpp::ScheduleVegetationCullingJob16Bit_Injected(Unity.Jobs.JobHandle&,System.Int32,UnityEngine.Bounds*,System.UInt16*,Unity.Jobs.JobHandle&)"
+.rdata,0x59dc2d0,"UnityEngine.Yoga.Native::YGNodeStyleSetFlexGrow(System.IntPtr,System.Single)"
+.rdata,0x65fb208,An unresolved indirect call lookup failed
+.rdata,0x65fb238,An unresolved indirect call to a value type failed

@@ -1,0 +1,34 @@
+﻿target_rva,caller_rva,site_rva,method_indices,rcx_origin,rdx_origin,r8_origin,r9_origin,xmm2_origin,xmm3_origin,target_role
+0x236140,0x47f00,0x47f6c,,ARG1->DEREF,,,,,,field-config candidate
+0x236140,0x276ad0,0x276b3c,,ARG1->DEREF+0x10,,,,,,field-config candidate
+0x5ba780,0x5ba2e8,0x5ba304,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,field-config candidate
+0x5bb128,0x5ba5f8,0x5ba614,,ARG1,ARG2,ARG3,ARG4,XMM2_ARG,XMM3_ARG,field-config candidate
+0xab7330,0xab6c30,0xab6c63,39380,ARG1,,,ARG4,XMM2_ARG,XMM3_ARG,active route from setter candidate
+0x17a7020,0x17a6f30,0x17a6f61,19533,ARG1,,,,,,generator-family virtual dispatch wrapper
+0x17a82e0,0x17a8260,0x17a8294,19563,ARG1,ARG1->DEREF+0x40,,,,,mode-1 position builder
+0x17a8750,0x17a8260,0x17a82ac,19563,,,,,,,spatial sampler
+0x17a9120,0x17a8c10,0x17a8c5f,19569,ARG1,,,,,,GrowDensity route A
+0x17a93a0,0x17a8c10,0x17a8c69,19569,ARG1,,,,,,GrowDensity route B
+0x18e3680,0x18f75f0,0x18f7703,22761,ARG1,,,,,,field-config candidate
+0x1a22e80,0x19c6481,0x19c64b1,,,,ARG3,ARG4,XMM2_ARG,XMM3_ARG,field-config candidate
+0x1a22e80,0x19ccee0,0x19cd040,24980,ARG1,,,,,,field-config candidate
+0x1a22e80,0x19cea2e,0x19cece2,,,,,,,,field-config candidate
+0x1a22e80,0x19cfea0,0x19d020b,25033,ARG1,,,,,,field-config candidate
+0x1a22e80,0x19f5e60,0x19f5f88,25372,ARG1,,,,,,field-config candidate
+0x1a22e80,0x1a0b700,0x1a0b785,25685,ARG1,,,,,,field-config candidate
+0x244b070,0x1ed2c29,0x1ed2c5c,,,,,,,,field-config candidate
+0x36136c0,0x20ef860,0x20ef95a,,ARG1,,ARG1,,ARG2->DEREF,ARG2->DEREF+0x8,field-config candidate
+0x2b206e0,0x2b20640,0x2b206b1,,ARG1,,ARG3->DEREF+0x20->DEREF+0x18->DEREF+0x68,,,,field-config candidate
+0x236140,0x2b544a0,0x2b54763,,ARG1,,,,,,field-config candidate
+0x236140,0x2b55a40,0x2b55d03,,ARG1,,,,,,field-config candidate
+0x236140,0x2b56c20,0x2b56ee3,,ARG1,,,,,,field-config candidate
+0x236140,0x2b58ae0,0x2b58da3,,ARG1,,,,,,field-config candidate
+0x236140,0x2b5e430,0x2b5e6f3,,ARG1,,,,,,field-config candidate
+0x236140,0x2b5f6a0,0x2b5f963,,ARG1,,,,,,field-config candidate
+0x236140,0x2de5790,0x2de57fc,,ARG1->DEREF,,,,,,field-config candidate
+0x361f600,0x361f150,0x361f26c,,ARG1,,,,,,field-config candidate
+0x361f600,0x361f280,0x361f304,,ARG1,,,,,,field-config candidate
+0x361f600,0x361f340,0x361f38e,,ARG1,,ARG1,,XMM2_ARG,XMM3_ARG,field-config candidate
+0x3d00e20,0x3d00d79,0x3d00de2,,,,,ARG4,XMM2_ARG,XMM3_ARG,field-config candidate
+0x47729a0,0x477246a,0x477250a,,,,,,,,field-config candidate
+0x4b4ecf0,0x4b4d680,0x4b4d6d0,,,,,,,,field-config candidate

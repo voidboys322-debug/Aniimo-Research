@@ -1,0 +1,8 @@
+The generator object fields are read by dispatcher RVA 0x17A80B0: +0x30 mode, +0x34 integer passed to the sampler, and +0x38 float passed in XMM2. The builder path also receives +0x40.
+The generator initializer at 0x17A7A00 writes +0x38=0.5, +0x3C=1, +0x40/+0x50 vectors, +0x64=2.0 and +0x68 pointer; it does not write +0x30 or +0x34.
+Candidate 0xAB6C30 writes BYTE +0x30, DWORD +0x34 and FLOAT32 +0x38, then branches to 0xAB7330 or calls 0xAB7490. This signature resemblance is not proof of shared object identity or vegetation ownership.
+Candidates 0xEA8F50 and 0xEA91D0 also write DWORD +0x30, DWORD +0x34 and FLOAT32 +0x38, but their disassembly uses these values as coordinate/bounds data. Treat them as likely geometric false positives unless lineage proves otherwise.
+The GA106 memory direction classifier treats the source memory operand of arithmetic/logical instructions as READ; only a memory destination is counted as a write. This corrects GA105's false RW classification for instructions such as sub reg,[mem].
+Direct CALL/JMP lineage is incomplete for virtual dispatch. A caller may reach a virtual implementation through runtime-built class vtables and therefore have no direct native xref.
+Method-index windows are contextual only; adjacency is not proof of common type ownership.
+No process memory is accessed or modified. Original GameAssembly.dll, metadata and UAB bundles remain read-only.

@@ -65,7 +65,7 @@ def scan_part(args):
       "site_rva":hex(ins.address-BASE),"base_register":reg,"field_offset":hex(disp),
       "operand_size":sz,"access":ac,"mnemonic":ins.mnemonic,
       "instruction":ins.mnemonic+" "+ins.op_str})
-   if in_window and ins.group(CS_GRP_CALL) and ins.operands and ins.operands[0].type==X86_OP_IMM:
+   if in_window and (ins.group(CS_GRP_CALL) or ins.mnemonic.lower()=="jmp") and ins.operands and ins.operands[0].type==X86_OP_IMM:
     tr=ins.operands[0].imm-BASE
     if 0<=tr<0x80000000:
      calls.append({"caller_rva":hex(st),"caller_methods":mids(lookup,st),

@@ -73,11 +73,7 @@ foreach($n in $names){Copy-Item -LiteralPath (Join-Path $out $n) -Destination (J
 $pubBranch='ga109c-'+$tag
 & $git -C $rd switch -c $pubBranch
 if($LASTEXITCODE -ne 0){throw 'BRANCH_CREATE_FAILED'}
-if($sparse){
- & $git -C $rd sparse-checkout disable
- if($LASTEXITCODE -ne 0){throw 'SPARSE_CHECKOUT_DISABLE_FAILED'}
-}
-& $git -C $rd add -f -- $folder
+& $git -C $rd add --sparse -f -- $folder
 if($LASTEXITCODE -ne 0){throw 'GIT_ADD_FAILED'}
 $staged=@(& $git -C $rd diff --cached --name-only)
 if($staged.Count -ne $names.Count){$staged;throw 'STAGED_COUNT_MISMATCH'}

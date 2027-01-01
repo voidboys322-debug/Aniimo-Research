@@ -138,7 +138,7 @@ ALIASES={"eax":"rax","ax":"rax","al":"rax","ah":"rax",
  "esi":"rsi","si":"rsi","sil":"rsi","edi":"rdi","di":"rdi","dil":"rdi",
  "ebp":"rbp","bp":"rbp","bpl":"rbp","esp":"rsp","sp":"rsp","spl":"rsp"}
 for _n in range(8,16):
- ALIASES[_n and ("r"+str(_n)+"d")]="r"+str(_n)
+ ALIASES["r"+str(_n)+"d"]="r"+str(_n)
  ALIASES["r"+str(_n)+"w"]="r"+str(_n)
  ALIASES["r"+str(_n)+"b"]="r"+str(_n)
 def canonreg(name):
@@ -206,10 +206,15 @@ def lineage_scan(m,funcs,selected,lookup,known,window,same_by):
    # Track simple register copies, pointer loads and address calculations.
    if not ins.operands or ins.operands[0].type!=X86_OP_REG:continue
    dst=canonreg(ins.reg_name(ins.operands[0].reg))
+   if mn in ("cmp","test","bt"):continue
    src=ins.operands[1] if len(ins.operands)>1 else None
-   if src is not None and src.type==X86_OP_REG:
+   if mn in ("xor","pxor","vpxor") and src is not None and src.type==X86_OP_REG and canonreg(ins.reg_name(src.reg))==dst:
+    regs[dst]="CONST(0)"
+   elif src is not None and src.type==X86_OP_REG:
     sr=canonreg(ins.reg_name(src.reg));p=regs.get(sr,"UNRESOLVED("+sr+")")
-    regs[dst]=p if mn.startswith("mov") else "DERIVED("+p+")"
+    if mn.startswith("mov"):regs[dst]=p
+    elif mn in ("add","sub","and","or","xor"):regs[dst]="DERIVED("+regs.get(dst,"UNRESOLVED("+dst+")")+";"+p+")"
+    else:regs[dst]="DERIVED("+p+")"
    elif src is not None and src.type==X86_OP_MEM:
     me=src.mem;br=canonreg(ins.reg_name(me.base)) if me.base else ""
     bp=regs.get(br,"UNRESOLVED("+br+")")
@@ -218,11 +223,13 @@ def lineage_scan(m,funcs,selected,lookup,known,window,same_by):
     off=("+" if me.disp>=0 else "-")+hex(abs(me.disp))
     path=bp+"["+off+"]"
     if ix:path+="*"+ip
-    regs[dst]=("ADDR("+path+")" if mn=="lea" else path)
+    if mn=="lea":regs[dst]="ADDR("+path+")"
+    elif mn.startswith("mov"):regs[dst]=path
+    else:regs[dst]="DERIVED("+regs.get(dst,"UNRESOLVED("+dst+")")+";"+path+")"
    elif src is not None and src.type==X86_OP_IMM:
-    regs[dst]="CONST("+hex(src.imm & ((1<<64)-1))+")"
-   elif mn in ("xor","pxor","vpxor") and len(ins.operands)>1 and ins.operands[1].type==X86_OP_REG and canonreg(ins.reg_name(ins.operands[1].reg))==dst:
-    regs[dst]="CONST(0)"
+    if mn.startswith("mov"):regs[dst]="CONST("+hex(src.imm & ((1<<64)-1))+")"
+    elif mn in ("add","sub"):regs[dst]="ARITH("+regs.get(dst,"UNRESOLVED("+dst+")")+","+hex(src.imm & ((1<<64)-1))+")"
+    else:regs[dst]="DERIVED_UNKNOWN"
    else:
     regs[dst]="DERIVED_UNKNOWN"
   resource_origin=sorted(paths)

@@ -95,6 +95,8 @@ def scan_part(args):
   reasons=[]
   if same:reasons.append("SAME_BASE_30_148")
   elif has30 and has148:reasons.append("CROSS_BASE_30_148")
+  elif has30:reasons.append("FIELD30_ONLY")
+  elif has148:reasons.append("FIELD148_ONLY")
   if local_calls:reasons.append("DIRECT_CALL_TO_FOCUS_API")
   if st in known:reasons.append("FOCUS_FUNCTION")
   if reasons:
@@ -172,7 +174,9 @@ def main():
  api_callers={int(x["function_rva"],16) for x in all_calls}
  strong=[int(x["function_rva"],16) for x in all_candidates if "SAME_BASE_30_148" in x["reason"]]
  cross=[int(x["function_rva"],16) for x in all_candidates if "CROSS_BASE_30_148" in x["reason"]]
- priority=list(CORE)+list(HELPERS)+list(RENDER)+sorted(api_callers)+strong[:120]+cross[:40]
+ f30=[int(x["function_rva"],16) for x in all_candidates if "FIELD30_ONLY" in x["reason"]]
+ f148=[int(x["function_rva"],16) for x in all_candidates if "FIELD148_ONLY" in x["reason"]]
+ priority=list(CORE)+list(HELPERS)+list(RENDER)+sorted(api_callers)+strong[:120]+cross[:40]+f30[:250]+f148[:150]
  selected=[];seen=set();budget=4_000_000
  for rv in priority:
   if rv in seen or rv not in funcs:continue

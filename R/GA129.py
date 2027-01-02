@@ -145,11 +145,11 @@ def main():
  priority=[]
  priority.extend(sorted(PRIMARY))
  priority.extend(callers1)
- priority.extend(callers2)
- priority.extend(writer_targets[:60])
- priority.extend(int(x["caller_rva"],16) for x in writer_inbound)
- # Include Script methods neighbouring the known generator family and every typed writer owner.
+ # Keep the known generator family early in the disassembly budget.
  priority.extend(byidx[idx] for idx in sorted(byidx) if 19530<=idx<=19620)
+ priority.extend(writer_targets[:60])
+ priority.extend(callers2)
+ priority.extend(int(x["caller_rva"],16) for x in writer_inbound)
  seen=set();priority=[x for x in priority if not (x in seen or seen.add(x))]
  dis_text,chosen,used=disasm(m,funcs,priority,lookup,14_000_000,220)
  # Method/pointer mapping for the functions selected or referenced in the call graph.

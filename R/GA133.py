@@ -15,13 +15,13 @@ METHODS={19540:"initializer",19557:"position_list",19560:"dispatcher",
  19576:"parameter_init",19674:"candidate_dispatch",19677:"candidate_pointer",
  19678:"candidate_amount"}
 API={
- 0x22d34b0:"property_set_int_or_value",
- 0x22d45b0:"property_set_float",
- 0x22d6e70:"property_get_or_check",
- 0x22d7a20:"resource_validate",
- 0x22d7750:"resource_update",
- 0x2d5b30:"property_lookup",
- 0x6594e0:"numeric_conversion_or_clamp"
+ 0x22d34b0:"property_value_helper_candidate",
+ 0x22d45b0:"float_property_helper_candidate",
+ 0x22d6e70:"property_get_or_validate_candidate",
+ 0x22d7a20:"resource_check_candidate",
+ 0x22d7750:"resource_update_candidate",
+ 0x2d5b30:"property_lookup_candidate",
+ 0x6594e0:"numeric_conversion_or_clamp_candidate"
 }
 WATCH={0x30:4,0x3c:4,0x48:4,0x50:8,0x148:8}
 PROPS={

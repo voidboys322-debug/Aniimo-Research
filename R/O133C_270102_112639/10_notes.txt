@@ -1,0 +1,7 @@
+GA133 STATIC ANALYSIS NOTES
+Core density route: method 19569 branches to method 19573 (GrowDensity) or 19574 (Blossom). Both write a float to [resource+0x30] where resource is loaded from [this+0x50].
+GrowDensity derives its amount from the position-list count multiplied by a mode-dependent value from the script object. Blossom derives its amount from the position-list count multiplied by max(1, integer conversion of this+0x48).
+The scanner records call arguments and XMM register provenance immediately before the property API calls; this is linear instruction-order tracking, not path-sensitive SSA.
+Static property cells are read as raw qwords/dwords only. Their interpretation as string pointers or runtime values is not assumed unless the report supports it.
+Method 19677/19678 are kept as separate candidates; matching +0x50 or +0x30 offsets do not establish the same object as methods 19569-19574.
+No process memory was accessed or modified. GameAssembly.dll, global-metadata.dat, and UAB assets are read-only inputs.

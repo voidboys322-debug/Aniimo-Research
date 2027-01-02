@@ -93,7 +93,7 @@ def main():
        rip_rows.append({"function_rva":hex(st),"methods":",".join(map(str,mids)),"site_rva":hex(addr),
         "cell_rva":hex(cell),"cell_kind":"static_function_pointer","method_index":",".join(map(str,ptr_to_methods.get(v,[]))),
         "target_function_rva":hex(v),"instruction":z.mnemonic+" "+z.op_str})
-     if me.base not in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) and not me.index and me.disp in WATCH and op.size==WATCH[me.disp]:
+     if me.base not in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) and not me.index and me.disp in WATCH and (op.size==WATCH[me.disp] or (op.size==16 and me.disp in (0x40,0x50))):
       br=canon(z.reg_name(me.base));bor=regs.get(br,"reg:"+br);ac=g.access(op,z)
       src=""; 
       if ac in ("W","RW"):
@@ -197,8 +197,8 @@ def main():
   ptr_rows.append({"section":sec,"cell_rva":hex(cell),"target_rva":hex(rv),"target_methods":",".join(map(str,ptr_to_methods.get(rv,[]))),"target_role":KEY.get(rv,"generation_neighborhood_method")})
 
  # Distill receiver +0x50 candidates and all generation-object scalar/linked field writes.
- this_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"]==8 and x["base_origin"]=="arg0_this"]
- arg_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"]==8 and x["base_origin"] in ("arg1","arg2","arg3")]
+ this_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"] in (8,16) and x["base_origin"]=="arg0_this"]
+ arg_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"] in (8,16) and x["base_origin"] in ("arg1","arg2","arg3")]
  family_rows=[x for x in field_rows if any(int(v) in range(19530,19621) for v in x["methods"].split(",") if v.isdigit())]
  summary=[
   "ANIIMO GA131 - GENERATOR OBJECT INITIALIZATION / RESOURCE POINTER / PARAMETER LINEAGE",
@@ -207,7 +207,7 @@ def main():
   "NEIGHBOR_FUNCTIONS="+str(len(selected)),"NEIGHBOR_CODE_BYTES="+str(codebytes),
   "FIELD_ACCESS_ROWS="+str(len(field_rows)),"FIELD_WRITE_ROWS="+str(len(write_rows)),
   "GENERATOR_FAMILY_FIELD_ROWS="+str(len(family_rows)),
-  "THIS_PLUS50_QWORD_WRITES="+str(len(this_w50)),"ARGUMENT_PLUS50_QWORD_WRITES="+str(len(arg_w50)),
+  "THIS_PLUS50_WRITES_8_OR_16B="+str(len(this_w50)),"ARGUMENT_PLUS50_WRITES_8_OR_16B="+str(len(arg_w50)),
   "DIRECT_CALL_EDGES="+str(len(caller_rows)),"NEIGHBOR_DIRECT_BRANCH_ROWS="+str(len(branch_rows)),
   "RIP_REFERENCES_TO_METHOD_CELLS="+str(len(rip_rows)),"STATIC_METHOD_POINTER_CELLS="+str(len(ptr_rows)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",

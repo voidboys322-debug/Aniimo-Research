@@ -1,0 +1,17 @@
+﻿caller_rva,methods,site_rva,target_rva,target_role,kind,arg0_origin,arg1_origin,arg2_origin,arg3_origin,instruction
+0x17a80b0,19560,0x17a8121,0x17a82e0,mode1_voxel_builder,call,arg0,"load(arg0,0x40)",?,?,call 0x1817a82e0
+0x17a80b0,19560,0x17a8136,0x17a8750,spatial_sampler,call,arg0,?,?,?,call 0x1817a8750
+0x17a8260,19563,0x17a8294,0x17a82e0,mode1_voxel_builder,jump,arg0,"load(arg0,0x40)",?,?,jmp 0x1817a82e0
+0x17a8260,19563,0x17a82ac,0x17a8750,spatial_sampler,jump,reg:rbx,"load(arg0,0x40)",?,?,jmp 0x1817a8750
+0x17a8c10,19569,0x17a8c4a,0x17a8e70,generated_position_helper,call,arg0,?,?,?,call 0x1817a8e70
+0x17a8c10,19569,0x17a8c5f,0x17a9120,GrowDensity_route,jump,arg0,?,?,?,jmp 0x1817a9120
+0x17a8c10,19569,0x17a8c69,0x17a93a0,Blossom_route,jump,arg0,?,?,?,jmp 0x1817a93a0
+0x17a8c10,19569,0x17a8ca0,0x17a9050,generation_resource_helper,call,reg:rbx,?,?,?,call 0x1817a9050
+0x17a8d70,19570,0x17a8dad,0x17a9050,generation_resource_helper,call,arg0,?,?,?,call 0x1817a9050
+0x17a8eff,,0x17a8fb1,0x17a9050,generation_resource_helper,jump,reg:rbx,?,?,?,jmp 0x1817a9050
+0x1ee1cd9,,0x1ee1d8a,0x1edac00,VegetationMultiDraw_Init_native,call,"addr(?,0x18)","load(?,0xc8)","addr(?,0x1e8)",?,call 0x181edac00
+0x1efb73d,,0x1efb78b,0x1edac00,VegetationMultiDraw_Init_native,call,"addr(?,0x18)",reg:rbp,"addr(?,0x1e8)",?,call 0x181edac00
+0x394f958,,0x394f970,0x3950890,resource_consumer_entry_candidate,call,reg:rbx,?,?,?,call 0x183950890
+0x3950890,,0x39508a3,0x39508c1,resource_consumer_body_candidate,jump,arg0,arg1,arg2,arg3,jne 0x1839508c1
+0x395340c,,0x395350e,0x3950890,resource_consumer_entry_candidate,call,reg:r14,?,?,?,call 0x183950890
+0x3957890,,0x3957f40,0x3950890,resource_consumer_entry_candidate,call,?,?,?,?,call 0x183950890

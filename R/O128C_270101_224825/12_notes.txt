@@ -1,0 +1,8 @@
+GA128 STATIC ANALYSIS NOTES
+The consumer at 0x39508C1 reads +0x30, writes +0x3C, iterates a collection at +0x148 and later another at +0x140, and calls each first-collection element through vtable slot +0x100.
+0x3950890 is a short entry block that conditionally jumps into 0x39508C1. The register-origin trace is linear and conservative; it is not full SSA or a proof of object identity across all branches.
+Field clusters group accesses by function and machine register. A matching offset set is only a candidate layout until constructor/caller dataflow establishes the same object.
+Static vtable candidates require executable method pointers and adjacent MethodInfo-like data pointers. Runtime-generated vtables or heap-only Il2CppClass structures will not appear in file-backed .data/.rdata.
+A missing static vtable candidate does not prove the virtual slot is unused. A slot implementation match alone does not prove vegetation relevance.
+Render direct edges are separate from collection/object candidates. No generation-to-render relationship is asserted unless a direct or register-flow edge supports it.
+All analysis is offline and read-only. Process memory is not accessed; no game, metadata, or UAB file is modified.

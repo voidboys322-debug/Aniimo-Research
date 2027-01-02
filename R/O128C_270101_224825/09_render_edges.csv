@@ -1,0 +1,3 @@
+﻿caller_rva,methods,site_rva,target_rva,target_role,kind,arg0_origin,arg1_origin,arg2_origin,arg3_origin,instruction
+0x1ee1cd9,,0x1ee1d8a,0x1edac00,VegetationMultiDraw_Init_native,call,"addr(?,0x18)","load(?,0xc8)","addr(?,0x1e8)",?,call 0x181edac00
+0x1efb73d,,0x1efb78b,0x1edac00,VegetationMultiDraw_Init_native,call,"addr(?,0x18)",reg:rbp,"addr(?,0x1e8)",?,call 0x181edac00

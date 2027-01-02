@@ -1,0 +1,12 @@
+﻿function_rva,site_rva,target_rva,target_role,arg0_origin,arg1_origin,arg2_origin,arg3_origin
+0x17a8c10,0x17a8c5f,0x17a9120,GrowDensity_route,arg0,?,?,?
+0x17a8c10,0x17a8c69,0x17a93a0,Blossom_route,arg0,?,?,?
+0x17a8c10,0x17a8ca0,0x17a9050,generation_resource_helper,reg:rbx,?,?,?
+0x17a8d70,0x17a8dad,0x17a9050,generation_resource_helper,arg0,?,?,?
+0x17a8eff,0x17a8fb1,0x17a9050,generation_resource_helper,reg:rbx,?,?,?
+0x1ee1cd9,0x1ee1d8a,0x1edac00,VegetationMultiDraw_Init_native,"addr(?,0x18)","load(?,0xc8)","addr(?,0x1e8)",?
+0x1efb73d,0x1efb78b,0x1edac00,VegetationMultiDraw_Init_native,"addr(?,0x18)",reg:rbp,"addr(?,0x1e8)",?
+0x394f958,0x394f970,0x3950890,resource_consumer_entry_candidate,reg:rbx,?,?,?
+0x3950890,0x39508a3,0x39508c1,resource_consumer_body_candidate,arg0,arg1,arg2,arg3
+0x395340c,0x395350e,0x3950890,resource_consumer_entry_candidate,reg:r14,?,?,?
+0x3957890,0x3957f40,0x3950890,resource_consumer_entry_candidate,?,?,?,?

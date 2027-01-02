@@ -47,15 +47,15 @@ def acc(op,ins):
  if mn.startswith(("mov","stos")):return "W"
  if mn in ("inc","dec","add","sub","and","or","xor","shl","shr","sar","sal","rol","ror","neg","not","imul","bts","btr","btc","cmpxchg","xadd"):return "RW"
  return "?"
-def ptr_rva(v,secs):
+def ptr_rva(v,secs,secname):
  if BASE<=v<BASE+0x80000000:
   rv=v-BASE
-  if g.secname(rv):return rv
+  if secname(rv):return rv
  return -1
 def data_rva(v):
  rv=ptr_rva(v,None)
  if rv<0:return -1
- return rv if g.secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
+ return rv if secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
 def flow_scan_part(args):
  m,part,lookup,funcs=args
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
@@ -119,6 +119,8 @@ def flow_scan_part(args):
     "r150":rc[0x150],"w150":wc[0x150],"r158":rc[0x158],"w158":wc[0x158],
     "collection_pair":str(has_col).lower(),"amount_pair":str(has_amount).lower(),"score":score}
   # Flow-origin tracking for direct edges that involve target functions.
+  regs={"rcx":"arg0","rdx":"arg1","r8":"arg2","r9":"arg3"}
+  if st==0x39508c1:regs["rdi"]="arg0_from_3950890"
   for z in ins:
    mn=z.mnemonic.lower()
    if (z.group(CS_GRP_CALL) or z.group(CS_GRP_JUMP)) and z.operands and z.operands[0].type==X86_OP_IMM:
@@ -191,7 +193,7 @@ def main():
  # Static .data/.rdata vtable candidates: slot +0x100 is a code pointer and neighboring entries resemble 16-byte VirtualInvokeData pairs.
  code_sections={s["name"] for s in secs if s["flags"]&0x20000000}
  def method_info(v):
-  rv=ptr_rva(v,secs)
+  rv=ptr_rva(v,secs,secname)
   return rv if rv>=0 and g.secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
  vt=[];vt_seen=set()
  for s in secs:
@@ -210,7 +212,7 @@ def main():
     q=startp+ix*16
     if q<lo or q+16>min(len(m),s["raw"]+s["rs"]):continue
     fv=struct.unpack_from("<Q",m,q)[0];mv=struct.unpack_from("<Q",m,q+8)[0]
-    fr=ptr_rva(fv,secs);mr=method_info(mv)
+    fr=ptr_rva(fv,secs,secname);mr=method_info(mv)
     if fr>=0 and g.owner(fr,funcs,starts) is not None and mr>=0:
      score+=1;neighbors.append((ix,fr,mr))
    if score<5:continue

@@ -52,10 +52,6 @@ def ptr_rva(v,secs,secname):
   rv=v-BASE
   if secname(rv):return rv
  return -1
-def data_rva(v):
- rv=ptr_rva(v,None)
- if rv<0:return -1
- return rv if secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
 def flow_scan_part(args):
  m,part,lookup,funcs=args
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
@@ -194,13 +190,13 @@ def main():
  code_sections={s["name"] for s in secs if s["flags"]&0x20000000}
  def method_info(v):
   rv=ptr_rva(v,secs,secname)
-  return rv if rv>=0 and g.secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
+  return rv if rv>=0 and secname(rv).lower() in (".data",".rdata",".bss","il2cpp") else -1
  vt=[];vt_seen=set()
  for s in secs:
   if s["name"] not in (".data",".rdata"):continue
   lo=((s["raw"]+7)//8)*8;hi=min(len(m),s["raw"]+s["rs"])-0x108
   for p in range(lo+0x100,hi+1,8):
-   v=struct.unpack_from("<Q",m,p)[0];rv=ptr_rva(v,secs)
+   v=struct.unpack_from("<Q",m,p)[0];rv=ptr_rva(v,secs,secname)
    if rv<0 or g.owner(rv,funcs,starts) is None:continue
    mi=struct.unpack_from("<Q",m,p+8)[0];mir=method_info(mi)
    if mir<0:continue

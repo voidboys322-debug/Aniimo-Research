@@ -72,8 +72,19 @@ def main():
  inbound_callers={int(x["caller_rva"],16) for x in focus_edges}
  print("PHASE=CALLERS TARGETS="+str(len(targets))+" EDGES="+str(len(edges))+" FOCUS_INBOUND="+str(len(focus_edges))+" ELAPSED_S="+str(round(time.monotonic()-t,1)),flush=True)
 
- # Include exact direct callers of focus functions, plus the owner of branch targets outside their PDATA fragment.
- selected=set(targets)|inbound_callers
+ # Resolve out-of-range direct branch targets from core methods, especially method 19671's cold tail.
+ pre_branch_owners=set()
+ md_pre=Cs(CS_ARCH_X86,CS_MODE_64);md_pre.detail=True
+ for st in focus:
+  en,fo=funcs[st]
+  for z in md_pre.disasm(m[fo:fo+en-st],BASE+st):
+   if not z.group(CS_GRP_JUMP) or not z.operands or z.operands[0].type!=X86_OP_IMM:continue
+   va=z.operands[0].imm
+   if BASE<=va<BASE+0x80000000:
+    ow=g.owner(va-BASE,funcs,starts)
+    if ow is not None and ow not in targets:pre_branch_owners.add(ow)
+ # Include exact direct callers and split cold-code owners of focus functions.
+ selected=set(targets)|inbound_callers|pre_branch_owners
  if len(selected)>850:raise SystemExit("SELECTED_FUNCTION_LIMIT="+str(len(selected)))
  branch_owner_rows=[];call_rows=[];indirect_rows=[];arg_rows=[];field_rows=[];write_rows=[];store_rows=[];contexts=[]
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
@@ -206,7 +217,7 @@ def main():
   "STATIC_POINTER_CELLS_TO_NEIGHBORHOOD="+str(len(static_cells)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "REPORT_FILES=13","GA132_TRACE_COMPLETE=True"]
+  "REPORT_FILES=14","GA132_TRACE_COMPLETE=True"]
  csvout(out/"01_focus_methods.csv",["method_index","method_token","function_rva","pointer_cell_rva","function_size","focus","role"],method_rows)
  csvout(out/"02_field_accesses.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],field_rows)
  csvout(out/"03_field_writes.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],write_rows)

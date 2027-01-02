@@ -1,0 +1,7 @@
+GA129 STATIC ANALYSIS NOTES
+The consumer body 0x39508C1 accesses +0x140 and +0x148 as 8-byte references and +0x30/+0x3C as 4-byte values.
+This pass only treats +0x140/+0x148 as collection-reference candidates when Capstone reports an 8-byte memory operand. Four-byte fields at the same offsets are deliberately excluded.
+QWORD_PAIR_WRITER groups require writes to both +0x140 and +0x148 on the same function/base-register grouping. They remain candidates until caller/constructor evidence establishes object identity.
+Primary caller graph traces direct E8 call instructions to the consumer entry/body, their known callers, generator routes and render entry points. Indirect/runtime dispatch may not appear.
+All direct callers are statically discovered from executable sections. Absence of a direct edge does not prove runtime absence.
+This scan performs no process-memory access and does not modify GameAssembly, metadata, game files or UAB bundles.

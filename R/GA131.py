@@ -63,6 +63,7 @@ def main():
 
  md=Cs(CS_ARCH_X86,CS_MODE_64);md.detail=True
  method_rows=[];field_rows=[];write_rows=[];branch_rows=[];rip_rows=[];dis=[];contexts=[]
+ ptr_cells={}
  table_cells={sm["array_rva"]+i*8:i for i in method_map}
  ptr_to_methods={}
  for idx,rv in method_map.items():ptr_to_methods.setdefault(rv,[]).append(idx)

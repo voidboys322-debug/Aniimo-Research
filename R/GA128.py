@@ -99,6 +99,26 @@ def flow_scan_part(args):
         "vtable_base_origin":regs.get(z.reg_name(src.mem.base),"?") if src.mem.base else "?",
         "dispatch_kind":q.mnemonic.lower(),"context":" | ".join("%08X %s %s"%(v.address-BASE,v.mnemonic,v.op_str) for v in ins[max(0,i-4):min(len(ins),i+5)])})
        break
+   # Update origin aliases after the current instruction; conservative linear tracking only.
+   if z.group(CS_GRP_CALL):
+    for r in VOLATILE:regs.pop(r,None)
+    regs["rax"]="return@"+hex(z.address-BASE)
+   elif z.operands and z.operands[0].type==X86_OP_REG:
+    dst=z.reg_name(z.operands[0].reg);origin=None
+    if mn=="mov" and len(z.operands)>1:
+     src=z.operands[1]
+     if src.type==X86_OP_REG:origin=regs.get(z.reg_name(src.reg),"reg:"+z.reg_name(src.reg))
+     elif src.type==X86_OP_MEM:
+      b=z.reg_name(src.mem.base) if src.mem.base else "?"
+      origin="load("+regs.get(b,"?")+","+hex(src.mem.disp)+")"
+     elif src.type==X86_OP_IMM:origin="imm:"+hex(src.imm & 0xffffffffffffffff)
+    elif mn=="lea" and len(z.operands)>1 and z.operands[1].type==X86_OP_MEM:
+     src=z.operands[1];b=z.reg_name(src.mem.base) if src.mem.base else "?"
+     origin="addr("+regs.get(b,"?")+","+hex(src.mem.disp)+")"
+    elif mn=="xor" and len(z.operands)>1 and z.operands[1].type==X86_OP_REG and z.operands[1].reg==z.operands[0].reg:
+     origin="zero"
+    if origin is not None:regs[dst]=origin
+    else:regs.pop(dst,None)
   # Summarize per-function/base-register object-field clusters.
   for br,gm in per.items():
    ofs=set(gm)

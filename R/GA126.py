@@ -363,10 +363,10 @@ def main():
  for x in lineage_candidates[:100]:
   print(",".join([x["function_rva"],x["methods"],x["classification"],str(x["heuristic_score"]),str(x["resource_path_field30_events"]),str(x["resource_path_field148_events"]),x["known_render_or_compute_targets"]]),flush=True)
  print("===== GENERATION WINDOW METHODS =====",flush=True)
- for x in method_rows:print(x["method_index"]+","+x["function_rva"]+","+x["role"])
+ for x in method_rows:print(str(x["method_index"])+","+x["function_rva"]+","+x["role"])
  print("===== SAME-BASE CONSUMERS WITH 32-BIT +0x30 =====",flush=True)
  for x in same:
-  if int(x["field30_read4"])+int(x["field30_write4"])>0:print(x["function_rva"]+","+x["methods"]+","+x["shared_base_registers"]+","+x["field30_read4"]+","+x["field30_write4"])
+  if int(x["field30_read4"])+int(x["field30_write4"])>0:print(x["function_rva"]+","+x["methods"]+","+x["shared_base_registers"]+","+str(x["field30_read4"])+","+str(x["field30_write4"]))
  print("===== INBOUND EDGES TO GENERATION WINDOW / SAME-BASE =====",flush=True)
  for x in inbound:print(x["caller_rva"]+","+x["site_rva"]+","+x["target_rva"]+","+x["target_role"]+","+x["kind"])
  m.close();f.close()

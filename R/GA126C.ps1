@@ -7,8 +7,8 @@ $dsha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $msha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga126-integrated'
-$sourceCommit='e87436c5ffbe4676af5e6e6c62cbd52ed2d0b9d2'
-$pyBlob='5e7a11ba764bb719382c8e1195651ef189b2e195'
+$sourceCommit='1383529372b13a580fba8309547e060d045ceaa8'
+$pyBlob='1efdabcc7e8abe9cb2671d0350f54aef35822ec0'
 $helperBlob='4c97975e9664afb129395a85292a43b632875c9d'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G126_'+$tag)
@@ -47,8 +47,12 @@ Write-Host ('GA126_SOURCE_BLOB='+$actualPy)
 Write-Host ('GA90_SOURCE_BLOB='+$actualGa)
 & $python -B -c "import ast,sys,capstone;src=open(sys.argv[1],encoding='utf-8').read();ast.parse(src);compile(src,sys.argv[1],'exec');print('PY_SYNTAX=True CAPSTONE='+capstone.__version__)" $scan
 if($LASTEXITCODE -ne 0){throw 'PYTHON_SYNTAX_OR_DEPENDENCY'}
-& $python -u -B $scan --dll $dll --meta $meta --out $out --workers 7 2>&1 | Tee-Object -Variable scanOutput | ForEach-Object { Write-Host $_ }
-$scanExit=$LASTEXITCODE
+$priorEap=$ErrorActionPreference
+$ErrorActionPreference='Continue'
+try{
+ & $python -u -B $scan --dll $dll --meta $meta --out $out --workers 7 2>&1 | Tee-Object -Variable scanOutput | ForEach-Object { Write-Host $_ }
+ $scanExit=$LASTEXITCODE
+}finally{$ErrorActionPreference=$priorEap}
 if($scanExit -ne 0){throw ('GA126_SCAN_FAILED_EXIT='+$scanExit)}
 if((Get-FileHash $dll -Algorithm SHA256).Hash.ToLowerInvariant() -ne $dsha){throw 'DLL_CHANGED_DURING_SCAN'}
 if((Get-FileHash $meta -Algorithm SHA256).Hash.ToLowerInvariant() -ne $msha){throw 'META_CHANGED_DURING_SCAN'}

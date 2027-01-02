@@ -1,0 +1,9 @@
+GA130 STATIC ANALYSIS NOTES
+The scan compares +0x30/+0x3C as 4-byte fields and +0x50/+0x140/+0x148 as 8-byte fields.
+The generator family includes Script method indices 19530-19620. Its +0x50 pointer is tracked separately from the consumer's +0x140/+0x148 collections.
+Direct call argument origins are reconstructed with conservative linear register tracking. They are not path-sensitive SSA and do not prove runtime object identity.
+Pair writers are grouped by function and base register. A same-register pair can still reflect register reuse; callers, constructor patterns, and field semantics must corroborate it.
+GC write-barrier patterns are counted as context only. They do not identify the managed type.
+0x1EDF500 accesses and clears +0x140/+0x148 in the renderer path; this is cleanup evidence, not evidence of vegetation generation.
+No direct call edge does not exclude virtual/interface dispatch or function-pointer invocation.
+No process memory is accessed; no game files, metadata, UAB bundles, or installed files are modified.

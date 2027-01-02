@@ -1,0 +1,2 @@
+﻿function_rva,methods,site_rva,base_register,base_origin,offset,size,access,source_origin,instruction
+0x17ad6b0,19612,0x17ad93a,rdx,return@0x17ad751,0x50,8,W,static@0x6ff2420,"mov qword ptr [rdx + 0x50], rax"

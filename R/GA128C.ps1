@@ -12,6 +12,7 @@ $pyBlob='2e0f04fbbb1b80f4424ad7a1e987a3edf20f9107'
 $gaBlob='4c97975e9664afb129395a85292a43b632875c9d'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $reuse=$false
+$reuseOut=$null
 $work=Join-Path $env:TEMP ('G128_'+$tag)
 $reuseNames=@('01_direct_edges.csv','02_field_accesses.csv','03_field_groups.csv','04_object_candidates.csv','05_candidate_disasm.txt','06_slot100_calls.csv','07_slot100_vtables.csv','08_vtable_refs.csv','09_render_edges.csv','10_method_map.csv','11_register_flow.csv','12_notes.txt')
 $prior=Get-ChildItem -LiteralPath $env:TEMP -Directory -Filter 'G128_*' -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending
@@ -23,9 +24,9 @@ foreach($d in $prior){
  $found=@($items|ForEach-Object{$_.Name})
  if(@($reuseNames|Where-Object{$_ -notin $found}).Count){continue}
  if(@($items|Where-Object{$_.Length -ge 100000000}).Count){continue}
- $work=$d.FullName;$reuse=$true;break
+ $reuseOut=$candidate;$reuse=$true;break
 }
-$rd=Join-Path $work 'R';$out=Join-Path $work 'OUT'
+$rd=Join-Path $work 'R';$out=if($reuse){$reuseOut}else{Join-Path $work 'OUT'}
 $python=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
 $git=(Get-Command git.exe -ErrorAction Stop).Source
 if(!(Test-Path $dll -PathType Leaf) -or !(Test-Path $meta -PathType Leaf) -or !(Test-Path $python -PathType Leaf)){throw 'INPUT_MISSING'}

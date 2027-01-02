@@ -8,6 +8,7 @@ $msha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga127-render-lineage'
 $sourceCommit='6c165f53ed9baefed8fa0e8832269ff0fc23d42a'
+$pyBlob='d267051ea41ea766adc8c6594a5296d0fa457701'
 $helperBlob='4c97975e9664afb129395a85292a43b632875c9d'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G127_'+$tag)
@@ -37,6 +38,7 @@ $scan=Join-Path $rd 'R\GA127.py';$helper=Join-Path $rd 'R\GA90.py'
 if(!(Test-Path $scan -PathType Leaf) -or !(Test-Path $helper -PathType Leaf)){throw 'SOURCE_FILE_MISSING'}
 $actualPy=(& $git -C $rd rev-parse 'HEAD:R/GA127.py').Trim()
 $actualGa=(& $git -C $rd rev-parse 'HEAD:R/GA90.py').Trim()
+if($actualPy -ne $pyBlob){throw ('GA127_BLOB_MISMATCH='+$actualPy)}
 if($actualGa -ne $helperBlob){throw ('GA90_BLOB_MISMATCH='+$actualGa)}
 if((& $git -C $rd hash-object $scan).Trim() -ne $actualPy){throw 'GA127_DISK_BLOB_MISMATCH'}
 if((& $git -C $rd hash-object $helper).Trim() -ne $helperBlob){throw 'GA90_DISK_BLOB_MISMATCH'}

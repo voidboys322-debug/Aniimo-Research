@@ -103,6 +103,21 @@ def scan_part(args):
        "target_rva":hex(target),"target_role":TARGETS[target],
        "loaded_register":reg,"indirect_dispatch_site":dispatch,
        "instruction":z.mnemonic+" "+z.op_str})
+   # Also catch a function address materialized directly as an immediate,
+   # then invoked through the destination register.
+   if z.mnemonic.lower() in ("mov","movabs") and len(z.operands)>=2 and z.operands[0].type==X86_OP_REG and z.operands[1].type==X86_OP_IMM:
+    tr=z.operands[1].imm-BASE
+    if tr in TARGETS:
+     reg=z.reg_name(z.operands[0].reg);dispatch=""
+     for q in ins[i+1:min(i+7,len(ins))]:
+      if q.mnemonic.lower() not in ("call","jmp") or not q.operands:continue
+      if q.operands[0].type==X86_OP_REG and q.reg_name(q.operands[0].reg)==reg:
+       dispatch=hex(q.address-BASE);break
+     xrefs.append({"function_rva":hex(st),"methods":methods,
+      "site_rva":hex(z.address-BASE),"cell_rva":"IMMEDIATE",
+      "target_rva":hex(tr),"target_role":TARGETS[tr],
+      "loaded_register":reg,"indirect_dispatch_site":dispatch,
+      "instruction":z.mnemonic+" "+z.op_str})
    if z.mnemonic.lower()!="mov" or len(z.operands)<2:continue
    dst,src=z.operands[0],z.operands[1]
    if dst.type!=X86_OP_REG or src.type!=X86_OP_MEM or src.mem.disp not in WATCH_SLOTS or src.mem.index:continue

@@ -8,6 +8,7 @@ $msha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $out=Join-Path $env:TEMP 'G130_270102_101629\OUT'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga130-object-id'
+$sourceCommit='8731ff1d165589edda1c1d506f69382bf662c98a'
 $tag='270102_101629'
 $names=@('00_summary.txt','01_direct_edges.csv','02_call_argument_lineage.csv','03_typed_field_accesses.csv','04_typed_object_groups.csv','05_pair_writer_candidates.csv','06_pair_writer_inbound.csv','07_call_contexts.txt','08_selected_disasm.txt','09_static_pointer_cells.csv','10_method_map.csv','11_generator_groups.csv','12_notes.txt')
 $python=Join-Path $env:LOCALAPPDATA 'Programs\Python\Python311\python.exe'
@@ -48,6 +49,7 @@ if($sparse){& $git -C $rd sparse-checkout set --no-cone '/R/GA90.py' '/R/GA130.p
 if(!$sparse){try{& $git -C $rd sparse-checkout disable 2>$null|Out-Null}catch{}}
 & $git -C $rd checkout -f $src
 if($LASTEXITCODE -ne 0){throw 'CHECKOUT_FAILED'}
+if((& $git -C $rd rev-parse HEAD).Trim() -ne $sourceCommit){throw 'SOURCE_COMMIT_MISMATCH'}
 if((& $git -C $rd rev-parse 'HEAD:R/GA130.py').Trim() -ne 'a28a4e3b80461f7c3465f988ae583c878cb590ff'){throw 'FIXED_SCANNER_BLOB_MISMATCH'}
 if((& $git -C $rd rev-parse 'HEAD:R/GA130C.ps1').Trim() -ne 'fb69b45d3d11b3775efea9394cf7bc11ae4f899e'){throw 'FIXED_RUNNER_BLOB_MISMATCH'}
 New-Item -ItemType Directory -Force -Path $dest|Out-Null

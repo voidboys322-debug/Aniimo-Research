@@ -293,16 +293,16 @@ def main():
  print("\n".join(summary),flush=True)
  print("===== GENERATOR GROUPS =====",flush=True)
  for x in gen_groups[:100]:
-  print(",".join([x["function_rva"],x["methods"],x["base_register"],x["offsets"],x["w50"],x["r30"],x["w30"],x["w3c"],x["score"]]),flush=True)
+  print(",".join(map(str,[x["function_rva"],x["methods"],x["base_register"],x["offsets"],x["w50"],x["r30"],x["w30"],x["w3c"],x["score"]])),flush=True)
  print("===== TOP PAIR WRITERS =====",flush=True)
  for x in pair_writers[:100]:
-  print(",".join([x["function_rva"],x["methods"],x["base_register"],x["offsets"],x["w140_qword"],x["w148_qword"],x["r50"],x["w50"],x["score"]]),flush=True)
+  print(",".join(map(str,[x["function_rva"],x["methods"],x["base_register"],x["offsets"],x["w140_qword"],x["w148_qword"],x["r50"],x["w50"],x["score"]])),flush=True)
  print("===== CALL ARGUMENT LINEAGE =====",flush=True)
  for x in arg_rows[:240]:
-  print(",".join([x["target_rva"],x["target_role"],x["caller_rva"],x["call_site_rva"],x["arg0_origin"],x["arg1_origin"],x["arg2_origin"],x["arg3_origin"]]),flush=True)
+  print(",".join(map(str,[x["target_rva"],x["target_role"],x["caller_rva"],x["call_site_rva"],x["arg0_origin"],x["arg1_origin"],x["arg2_origin"],x["arg3_origin"]])),flush=True)
  print("===== WRITER INBOUND =====",flush=True)
  for x in writer_edges[:160]:
-  print(",".join([x["target_rva"],x["caller_rva"],x["call_site_rva"],str(x["caller_size"])]),flush=True)
+  print(",".join(map(str,[x["target_rva"],x["caller_rva"],x["call_site_rva"],x["caller_size"]])),flush=True)
  m.close();f.close()
 
 if __name__=="__main__":main()

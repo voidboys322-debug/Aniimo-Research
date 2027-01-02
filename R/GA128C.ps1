@@ -70,7 +70,7 @@ if($reuse){
  $notePath=Join-Path $out '12_notes.txt'
  $noteText=[IO.File]::ReadAllText($notePath).Replace('\n',[Environment]::NewLine)
  [IO.File]::WriteAllText($notePath,$noteText,[Text.UTF8Encoding]::new($false))
- function Get-CsvRows([string]$Name){return @((Import-Csv -LiteralPath (Join-Path $out $Name))).Count}
+ function Get-CsvRows([string]$Name){$rows=Import-Csv -LiteralPath (Join-Path $out $Name);return ($rows|Measure-Object).Count}
  $summary=@(
   'ANIIMO GA128 TARGETED OBJECT LINEAGE / VIRTUAL SLOT / VEGETATION RENDER CROSS-CHECK',
   'GAMEASSEMBLY_SHA256='+$dsha,'METADATA_SHA256='+$msha,

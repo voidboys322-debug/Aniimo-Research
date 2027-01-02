@@ -91,7 +91,7 @@ def field_scan_part(args):
    barrier_indices=set()
    for i in store_indices:
     for j in range(i+1,min(len(insns),i+10)):
-     if insns[j].mnemonic.lower()=="or" and insns[j].prefix[0]==0xf0:
+     if insns[j].mnemonic.lower().endswith("or") and 0xf0 in insns[j].prefix:
       barrier_indices.add(j);break
    gc_barriers=len(barrier_indices)
    score=(12 if pair_write else 0)+(7 if pair_read else 0)+(4 if amount_pair else 0)+(3 if resource_link else 0)+(5 if gen_method else 0)+(min(gc_barriers,4))
@@ -260,7 +260,7 @@ def main():
   "SELECTED_FUNCTIONS_DISASSEMBLED="+str(len(chosen)),"DISASSEMBLY_BYTES="+str(used),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
-  "REPORT_FILES=12","GA130_TRACE_COMPLETE=True"]
+  "REPORT_FILES=13","GA130_TRACE_COMPLETE=True"]
 
  csvout(out/"01_direct_edges.csv",["target_rva","caller_rva","call_site_rva","caller_size"],edges)
  csvout(out/"02_call_argument_lineage.csv",["target_rva","target_role","caller_rva","caller_methods","call_site_rva","arg0_origin","arg1_origin","arg2_origin","arg3_origin","arg0_register","arg1_register","arg2_register","arg3_register"],arg_rows)

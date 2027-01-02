@@ -7,8 +7,8 @@ $dsha='2b6dd603f54c74fd8e1b5da638951c1c28240b2c54d16cfce21a7c53cf52c936'
 $msha='a2764e3ab787c5b98805785dc0fe3819cabb2332a849819b6a1bf7d555582ed5'
 $repo='https://github.com/voidboys322-debug/Aniimo-Research.git'
 $src='ga131-object-lineage'
-$sourceCommit='6205c03082c0f95ec6f1e8ee6ea04bd3e114f8f2'
-$pyBlob='f8344289f4a0f278b4188285385a83cc6ca48a61'
+$sourceCommit='76811e52e01d2268f9651805a7bf858d40fae7a3'
+$pyBlob='36182ce20eac4d14f11247fe4da47a6b02373127'
 $gaBlob='4c97975e9664afb129395a85292a43b632875c9d'
 $tag=Get-Date -Format 'yyMMdd_HHmmss'
 $work=Join-Path $env:TEMP ('G131_'+$tag)
@@ -61,7 +61,7 @@ if($files.Count -ne $names.Count){throw ('REPORT_COUNT='+$files.Count)}
 foreach($n in $names){if(!(Test-Path (Join-Path $out $n) -PathType Leaf)){throw ('REPORT_MISSING='+$n)}}
 if(@($files|Where-Object{$_.Length -ge 100000000}).Count){throw 'FILE_OVER_100MB'}
 $sum=Get-Content -LiteralPath (Join-Path $out '00_summary.txt')
-if($sum -notcontains 'GA131_TRACE_COMPLETE=True'){throw 'GA131_COMPLETION_MARKER_MISSING'}
+if($sum -notcontains 'GA131_TRACE_COMPLETE=True' -or $sum -notcontains 'REPORT_FILES=12'){throw 'GA131_COMPLETION_MARKER_MISSING'}
 $folder='R/O131C_'+$tag;$dest=Join-Path $rd ($folder -replace '/','\')
 New-Item -ItemType Directory -Force -Path $dest|Out-Null
 foreach($n in $names){Copy-Item (Join-Path $out $n) (Join-Path $dest $n)}

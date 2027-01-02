@@ -1,0 +1,7 @@
+GA132 STATIC ANALYSIS NOTES
+The central +0x50 pointer writer is function 0x17b3700 / Script method 19677, with the observed assignment at 0x17b38ea.
+GA131 showed its source as return@0x17b38b8. GA132 adds the whole method, direct callers, call arguments, nearby virtual dispatch, and generator methods 19569-19574.
+The register-origin analysis is linear and conservative, not path-sensitive SSA; unknowns remain unknown.
+Direct call edges and matching field offsets do not establish runtime object identity. Static method-pointer cells are not equivalent to vtable slot resolution.
+No process memory was accessed or modified. GameAssembly.dll, global-metadata.dat, and UAB assets are read-only inputs.
+No game files, metadata, bundles, or process state were modified.

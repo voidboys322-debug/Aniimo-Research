@@ -1,0 +1,7 @@
+﻿function_rva,methods,site_rva,base_register,base_origin,offset,size,source_origin,instruction
+0x17ad6b0,19612,0x17ad93a,rdx,return@0x17ad751,0x50,8,static@0x6ff2420,"mov qword ptr [rdx + 0x50], rax"
+0x17b3700,19677,0x17b38ea,rdi,arg0_this,0x50,8,return@0x17b38b8,"mov qword ptr [rdi + 0x50], rbx"
+0x17b4fb0,19701,0x17b51d1,rsi,arg0_this,0x50,8,"load(reg:rsp,0x48)","movsd qword ptr [rsi + 0x50], xmm0"
+0x17bb900,19770,0x17bbb47,rdi,arg0_this,0x50,8,return@0x17bbb2d,"mov qword ptr [rdi + 0x50], rax"
+0x17bb900,19770,0x17bc1d5,rdi,arg0_this,0x50,8,"load(load(reg:rsp,0x70),0x20)","mov qword ptr [rdi + 0x50], rcx"
+0x17bb900,19770,0x17bc680,rdi,arg0_this,0x50,8,zero,"mov qword ptr [rdi + 0x50], r15"

@@ -1,0 +1,167 @@
+FUNCTION=0x17ad6b0 METHODS=19612 STORE50=0x17ad93a
+017AD903 mov      rax, qword ptr [r9 + r8*8]
+017AD907 test     r10, rax
+017AD90A jne      0x1817ad911
+017AD90C lock or  qword ptr [r9 + r8*8], r10
+017AD911 cmp      dword ptr [rdx + 0x18], 6
+017AD915 mov      rax, qword ptr [rip + 0x5844b04]
+017AD91C jbe      0x1817adb49
+017AD922 mov      r9, qword ptr [rip + 0x5c21faf]
+017AD929 lea      rcx, [rdx + 0x50]
+017AD92D shr      rcx, 0xc
+017AD931 mov      r10, rbx
+017AD934 and      ecx, 0x1fffff
+017AD93A mov      qword ptr [rdx + 0x50], rax
+017AD93E mov      r8d, ecx
+017AD941 and      cl, 0x3f
+017AD944 shr      r8, 6
+017AD948 shl      r10, cl
+017AD94B mov      rax, qword ptr [r9 + r8*8]
+017AD94F test     r10, rax
+017AD952 jne      0x1817ad959
+017AD954 lock or  qword ptr [r9 + r8*8], r10
+017AD959 cmp      dword ptr [rdx + 0x18], 7
+017AD95D mov      rax, qword ptr [rip + 0x5844a54]
+017AD964 jbe      0x1817adb49
+017AD96A mov      r9, qword ptr [rip + 0x5c21f67]
+017AD971 lea      rcx, [rdx + 0x58]
+
+FUNCTION=0x17b3700 METHODS=19677 STORE50=0x17b38ea
+017B38AF jne      0x1817b3908
+017B38B1 mov      rcx, qword ptr [rip + 0x583e900]
+017B38B8 call     0x18056dd20
+017B38BD mov      rdx, qword ptr [rip + 0x583e914]
+017B38C4 mov      rcx, rax
+017B38C7 mov      rbx, rax
+017B38CA call     0x180002ed0
+017B38CF mov      r8, qword ptr [rip + 0x5c1c002]
+017B38D6 lea      rcx, [rdi + 0x50]
+017B38DA shr      rcx, 0xc
+017B38DE mov      r9d, 1
+017B38E4 and      ecx, 0x1fffff
+017B38EA mov      qword ptr [rdi + 0x50], rbx
+017B38EE mov      edx, ecx
+017B38F0 and      cl, 0x3f
+017B38F3 shr      rdx, 6
+017B38F7 shl      r9, cl
+017B38FA mov      rax, qword ptr [r8 + rdx*8]
+017B38FE test     r9, rax
+017B3901 jne      0x1817b3908
+017B3903 lock or  qword ptr [r8 + rdx*8], r9
+017B3908 mov      rsi, qword ptr [rip + 0x583e8d1]
+017B390F mov      rbx, qword ptr [rdi + 0x50]
+017B3913 cmp      qword ptr [rsi + 0x38], 0
+017B3918 jne      0x1817b3922
+017B391A mov      rcx, rsi
+
+FUNCTION=0x17b4fb0 METHODS=19701 STORE50=0x17b51d1
+017B5198 je       0x1817b5500
+017B519E mov      qword ptr [rip + 0x5c21d43], rax
+017B51A5 lea      rdx, [rsp + 0x48]
+017B51AA mov      rcx, rdi
+017B51AD call     rax
+017B51AF movsd    xmm0, qword ptr [rsp + 0x48]
+017B51B5 lea      rdx, [r13 + 0x18]
+017B51B9 mov      eax, dword ptr [rsp + 0x50]
+017B51BD lea      rcx, [r13 + 0x18]
+017B51C1 movss    xmm7, dword ptr [rip + 0x4eca58f]
+017B51C9 lea      rdi, [r15 + 0x20]
+017B51CD add      r12, 0x24
+017B51D1 movsd    qword ptr [rsi + 0x50], xmm0
+017B51D6 mov      dword ptr [rsi + 0x58], eax
+017B51D9 sub      r13, r15
+017B51DC mov      qword ptr [rbp - 0x28], rdx
+017B51E0 mov      qword ptr [rbp - 0x30], rcx
+017B51E4 mov      eax, ebx
+017B51E6 cmp      ebx, dword ptr [rdx]
+017B51E8 jge      0x1817b545f
+017B51EE cmp      ebx, dword ptr [rcx]
+017B51F0 jae      0x1817b5545
+017B51F6 mov      eax, dword ptr [rdi + r13 + 8]
+017B51FB movsd    xmm6, qword ptr [rdi + r13]
+017B5201 mov      dword ptr [rbp + 0xc8], eax
+017B5207 mov      rax, qword ptr [rip + 0x5c20ef2]
+
+FUNCTION=0x17bb900 METHODS=19770 STORE50=0x17bbb47
+017BBB0E lea      rcx, [rip + 0x41f2553]
+017BBB15 call     0x180586a40
+017BBB1A test     rax, rax
+017BBB1D je       0x1817bc994
+017BBB23 mov      qword ptr [rip + 0x5c1a5d6], rax
+017BBB2A mov      rcx, rbx
+017BBB2D call     rax
+017BBB2F mov      r9, qword ptr [rip + 0x5c13da2]
+017BBB36 lea      rcx, [rdi + 0x50]
+017BBB3A shr      rcx, 0xc
+017BBB3E mov      r8, r12
+017BBB41 and      ecx, 0x1fffff
+017BBB47 mov      qword ptr [rdi + 0x50], rax
+017BBB4B mov      edx, ecx
+017BBB4D and      cl, 0x3f
+017BBB50 shr      rdx, 6
+017BBB54 shl      r8, cl
+017BBB57 mov      rax, qword ptr [r9 + rdx*8]
+017BBB5B test     r8, rax
+017BBB5E jne      0x1817bbb65
+017BBB60 lock or  qword ptr [r9 + rdx*8], r8
+017BBB65 mov      rbx, qword ptr [rdi + 0x48]
+017BBB69 mov      rsi, qword ptr [rdi + 0x50]
+017BBB6D test     rbx, rbx
+017BBB70 je       0x1817bca97
+017BBB76 xor      eax, eax
+
+FUNCTION=0x17bb900 METHODS=19770 STORE50=0x17bc1d5
+017BC19E addss    xmm8, xmm1
+017BC1A3 movaps   xmm1, xmm2
+017BC1A6 mulss    xmm1, dword ptr [rsp + 0x70]
+017BC1AC addss    xmm7, xmm3
+017BC1B0 mulss    xmm2, dword ptr [rsp + 0x60]
+017BC1B6 addss    xmm9, xmm0
+017BC1BB addss    xmm7, xmm2
+017BC1BF addss    xmm9, xmm1
+017BC1C4 cmp      esi, dword ptr [rdx + 0x18]
+017BC1C7 jae      0x1817bca7a
+017BC1CD movsxd   rax, esi
+017BC1D0 mov      rcx, qword ptr [rdx + rax*8 + 0x20]
+017BC1D5 mov      qword ptr [rdi + 0x50], rcx
+017BC1D9 lea      rcx, [rdi + 0x50]
+017BC1DD call     0x180003ff0
+017BC1E2 xor      edx, edx
+017BC1E4 mov      rcx, r14
+017BC1E7 call     0x18441afc0
+017BC1EC test     rax, rax
+017BC1EF je       0x1817bc204
+017BC1F1 cmp      qword ptr [rax + 0x10], 0
+017BC1F6 je       0x1817bc204
+017BC1F8 xor      edx, edx
+017BC1FA mov      rcx, r14
+017BC1FD call     0x18441afc0
+017BC202 jmp      0x1817bc20e
+
+FUNCTION=0x17bb900 METHODS=19770 STORE50=0x17bc680
+017BC645 test     rax, rax
+017BC648 jne      0x1817bc728
+017BC64E lea      rcx, [rip + 0x41fa13b]
+017BC655 call     0x180586a40
+017BC65A test     rax, rax
+017BC65D je       0x1817bca63
+017BC663 jmp      0x1817bc721
+017BC668 mov      r9, qword ptr [rip + 0x5c13269]
+017BC66F lea      rcx, [rdi + 0x50]
+017BC673 shr      rcx, 0xc
+017BC677 mov      r8, r12
+017BC67A and      ecx, 0x1fffff
+017BC680 mov      qword ptr [rdi + 0x50], r15
+017BC684 mov      edx, ecx
+017BC686 and      cl, 0x3f
+017BC689 shr      rdx, 6
+017BC68D shl      r8, cl
+017BC690 mov      rax, qword ptr [r9 + rdx*8]
+017BC694 test     r8, rax
+017BC697 jne      0x1817bc69e
+017BC699 lock or  qword ptr [r9 + rdx*8], r8
+017BC69E mov      rax, qword ptr [rdi + 0x1a0]
+017BC6A5 cmp      rax, rbx
+017BC6A8 je       0x1817bc71a
+017BC6AA test     rax, rax
+017BC6AD jne      0x1817bc6b5

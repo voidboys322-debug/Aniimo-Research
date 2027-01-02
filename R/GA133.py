@@ -219,6 +219,7 @@ def main():
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
   "REPORT_FILES=11","GA133_TRACE_COMPLETE=True"]
+ (out/"00_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  csvout(out/"01_focus_methods.csv",["method_index","function_rva","method_token","focus_role","function_size"],method_rows)
  csvout(out/"02_api_and_focus_callers.csv",["target_rva","caller_rva","call_site_rva","caller_size","target_role","caller_methods"],edge_rows)
  csvout(out/"03_property_api_calls.csv",["caller_rva","caller_methods","call_site_rva","kind","target_rva","target_role","arg0","arg1","arg2","arg3","xmm0","xmm1","xmm2","xmm3","instruction"],call_rows)

@@ -198,7 +198,7 @@ def main():
 
  # Distill receiver +0x50 candidates and all generation-object scalar/linked field writes.
  this_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"] in (8,16) and x["base_origin"]=="arg0_this"]
- arg_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"] in (8,16) and x["base_origin"] in ("arg1","arg2","arg3")]
+ other_w50=[x for x in write_rows if x["offset"]=="0x50" and x["size"] in (8,16) and x["base_origin"]!="arg0_this"]
  family_rows=[x for x in field_rows if any(int(v) in range(19530,19621) for v in x["methods"].split(",") if v.isdigit())]
  summary=[
   "ANIIMO GA131 - GENERATOR OBJECT INITIALIZATION / RESOURCE POINTER / PARAMETER LINEAGE",
@@ -207,7 +207,7 @@ def main():
   "NEIGHBOR_FUNCTIONS="+str(len(selected)),"NEIGHBOR_CODE_BYTES="+str(codebytes),
   "FIELD_ACCESS_ROWS="+str(len(field_rows)),"FIELD_WRITE_ROWS="+str(len(write_rows)),
   "GENERATOR_FAMILY_FIELD_ROWS="+str(len(family_rows)),
-  "THIS_PLUS50_WRITES_8_OR_16B="+str(len(this_w50)),"ARGUMENT_PLUS50_WRITES_8_OR_16B="+str(len(arg_w50)),
+  "THIS_PLUS50_WRITES_8_OR_16B="+str(len(this_w50)),"OTHER_OBJECT_PLUS50_WRITES_8_OR_16B="+str(len(other_w50)),
   "DIRECT_CALL_EDGES="+str(len(caller_rows)),"NEIGHBOR_DIRECT_BRANCH_ROWS="+str(len(branch_rows)),
   "RIP_REFERENCES_TO_METHOD_CELLS="+str(len(rip_rows)),"STATIC_METHOD_POINTER_CELLS="+str(len(ptr_rows)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
@@ -217,7 +217,7 @@ def main():
  csvout(out/"02_field_accesses.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],field_rows)
  csvout(out/"03_field_writes.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],write_rows)
  csvout(out/"04_this_plus50_writers.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],this_w50)
- csvout(out/"05_arg_plus50_writers.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],arg_w50)
+ csvout(out/"05_other_plus50_writers.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],other_w50)
  csvout(out/"06_branch_links.csv",["kind","caller_rva","caller_methods","site_rva","target_rva","target_methods","target_role","arg0","arg1","arg2","arg3","instruction"],branch_rows)
  csvout(out/"07_direct_callers.csv",["target_rva","caller_rva","call_site_rva","caller_size","caller_methods","target_methods","target_role"],caller_rows)
  csvout(out/"08_rip_pointer_refs.csv",["function_rva","methods","site_rva","cell_rva","cell_kind","method_index","target_function_rva","instruction"],rip_rows)
@@ -225,7 +225,7 @@ def main():
  (out/"00_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  (out/"10_write_contexts.txt").write_text("\n\n".join(contexts)+"\n",encoding="utf-8")
  (out/"11_neighborhood_disasm.txt").write_text("\n".join(dis)+"\n",encoding="utf-8")
- expected={"00_summary.txt","01_method_map.csv","02_field_accesses.csv","03_field_writes.csv","04_this_plus50_writers.csv","05_arg_plus50_writers.csv","06_branch_links.csv","07_direct_callers.csv","08_rip_pointer_refs.csv","09_static_method_pointers.csv","10_write_contexts.txt","11_neighborhood_disasm.txt"}
+ expected={"00_summary.txt","01_method_map.csv","02_field_accesses.csv","03_field_writes.csv","04_this_plus50_writers.csv","05_other_plus50_writers.csv","06_branch_links.csv","07_direct_callers.csv","08_rip_pointer_refs.csv","09_static_method_pointers.csv","10_write_contexts.txt","11_neighborhood_disasm.txt"}
  if {p.name for p in out.iterdir() if p.is_file()}!=expected:raise SystemExit("REPORT_SET_MISMATCH")
  for p in out.iterdir():
   if p.is_file() and p.stat().st_size>=100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)
@@ -235,8 +235,8 @@ def main():
   print(",".join(map(str,[x["function_rva"],x["methods"],x["site_rva"],x["base_origin"],x["offset"],x["size"],x["access"],x["source_origin"],x["instruction"]])),flush=True)
  print("===== THIS +0x50 WRITERS =====",flush=True)
  for x in this_w50:print(",".join(map(str,[x["function_rva"],x["methods"],x["site_rva"],x["base_origin"],x["source_origin"],x["instruction"]])),flush=True)
- print("===== ARGUMENT +0x50 WRITERS =====",flush=True)
- for x in arg_w50:print(",".join(map(str,[x["function_rva"],x["methods"],x["site_rva"],x["base_origin"],x["source_origin"],x["instruction"]])),flush=True)
+ print("===== OTHER OBJECT +0x50 WRITERS =====",flush=True)
+ for x in other_w50:print(",".join(map(str,[x["function_rva"],x["methods"],x["site_rva"],x["base_origin"],x["source_origin"],x["instruction"]])),flush=True)
  print("===== GENERATION BRANCH LINKS =====",flush=True)
  for x in branch_rows:print(",".join(map(str,[x["kind"],x["caller_rva"],x["caller_methods"],x["site_rva"],x["target_rva"],x["target_methods"],x["target_role"],x["arg0"],x["arg1"]])),flush=True)
  print("===== DIRECT CALLERS =====",flush=True)

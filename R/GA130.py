@@ -57,7 +57,8 @@ def field_scan_part(args):
  accesses=[];groups=[]
  for st,en,fo in part:
   methods=mids(lookup,st);local={}
-  for ins in md.disasm(m[fo:fo+en-st],BASE+st):
+  insns=list(md.disasm(m[fo:fo+en-st],BASE+st))
+  for ins in insns:
    for op in ins.operands:
     if op.type!=X86_OP_MEM:continue
     me=op.mem
@@ -82,11 +83,17 @@ def field_scan_part(args):
    resource_link=(0x50 in ofs)
    method_ids=lookup.get(st,[])
    gen_method=any(GEN_LO<=x<=GEN_HI for x in method_ids)
-   gc_barriers=0
-   ins_sites={int(x["site_rva"],16) for off in (0x140,0x148,0x50) for x in ofs.get(off,[]) if x["access"] in ("W","RW")}
-   for x in accesses[-max(1,len(ins_sites)*8):]:
-    if int(x["function_rva"],16)==st and x["instruction"].lower().startswith("lock or"):
-     gc_barriers+=1
+   store_indices=[]
+   for i,ins in enumerate(insns):
+    for op in ins.operands:
+     if op.type==X86_OP_MEM and op.mem.base not in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) and not op.mem.index and op.mem.disp in (0x50,0x140,0x148) and op.size==8 and ins.reg_name(op.mem.base)==br and g.access(op,ins) in ("W","RW"):
+      store_indices.append(i)
+   barrier_indices=set()
+   for i in store_indices:
+    for j in range(i+1,min(len(insns),i+10)):
+     if insns[j].mnemonic.lower()=="or" and insns[j].prefix[0]==0xf0:
+      barrier_indices.add(j);break
+   gc_barriers=len(barrier_indices)
    score=(12 if pair_write else 0)+(7 if pair_read else 0)+(4 if amount_pair else 0)+(3 if resource_link else 0)+(5 if gen_method else 0)+(min(gc_barriers,4))
    groups.append({"function_rva":hex(st),"methods":methods,"base_register":br,
     "offsets":",".join(hex(x) for x in sorted(ofs)),

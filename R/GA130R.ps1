@@ -92,19 +92,19 @@ $clip=@('ANIIMO GA130 - RECUPERACAO DOS RELATORIOS','BRANCH='+$pubBranch,'COMMIT
 foreach($n in @('01_direct_edges.csv','02_call_argument_lineage.csv','03_typed_field_accesses.csv','04_typed_object_groups.csv','05_pair_writer_candidates.csv','06_pair_writer_inbound.csv','09_static_pointer_cells.csv','10_method_map.csv','11_generator_groups.csv')){$clip+=($n+'='+$counts[$n])}
 $clip+=@('','===== GENERATOR GROUPS =====')
 foreach($x in @(Import-Csv -LiteralPath (Join-Path $out '11_generator_groups.csv')|Select-Object -First 80)){
- $clip+=(@($x.function_rva,$x.methods,$x.base_register,$x.offsets,$x.w50,$x.r30,$x.w30,$x.w3c,$x.score)|ForEach-Object{[string]$_}) -join ','
+ $line=@($x.function_rva,$x.methods,$x.base_register,$x.offsets,$x.w50,$x.r30,$x.w30,$x.w3c,$x.score)|ForEach-Object{[string]$_};$clip+=($line -join ',')
 }
 $clip+=@('','===== PAIR WRITERS =====')
 foreach($x in @(Import-Csv -LiteralPath (Join-Path $out '05_pair_writer_candidates.csv')|Select-Object -First 80)){
- $clip+=(@($x.function_rva,$x.methods,$x.base_register,$x.offsets,$x.w140_qword,$x.w148_qword,$x.r50,$x.w50,$x.score)|ForEach-Object{[string]$_}) -join ','
+ $line=@($x.function_rva,$x.methods,$x.base_register,$x.offsets,$x.w140_qword,$x.w148_qword,$x.r50,$x.w50,$x.score)|ForEach-Object{[string]$_};$clip+=($line -join ',')
 }
 $clip+=@('','===== CALL ARGUMENT LINEAGE =====')
 foreach($x in @(Import-Csv -LiteralPath (Join-Path $out '02_call_argument_lineage.csv')|Select-Object -First 180)){
- $clip+=(@($x.target_rva,$x.target_role,$x.caller_rva,$x.call_site_rva,$x.arg0_origin,$x.arg1_origin,$x.arg2_origin,$x.arg3_origin)|ForEach-Object{[string]$_}) -join ','
+ $line=@($x.target_rva,$x.target_role,$x.caller_rva,$x.call_site_rva,$x.arg0_origin,$x.arg1_origin,$x.arg2_origin,$x.arg3_origin)|ForEach-Object{[string]$_};$clip+=($line -join ',')
 }
 $clip+=@('','===== WRITER INBOUND =====')
 foreach($x in @(Import-Csv -LiteralPath (Join-Path $out '06_pair_writer_inbound.csv')|Select-Object -First 120)){
- $clip+=(@($x.target_rva,$x.caller_rva,$x.call_site_rva,$x.caller_size)|ForEach-Object{[string]$_}) -join ','
+ $line=@($x.target_rva,$x.caller_rva,$x.call_site_rva,$x.caller_size)|ForEach-Object{[string]$_};$clip+=($line -join ',')
 }
 $clip+=@('','REPORT_FILES='+$readback,'READ_ONLY=True','RESCAN_PERFORMED=FALSE')
 $clipText=$clip -join [Environment]::NewLine

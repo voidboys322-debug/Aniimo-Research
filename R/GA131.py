@@ -211,7 +211,7 @@ def main():
   "DIRECT_CALL_EDGES="+str(len(caller_rows)),"NEIGHBOR_DIRECT_BRANCH_ROWS="+str(len(branch_rows)),
   "RIP_REFERENCES_TO_METHOD_CELLS="+str(len(rip_rows)),"STATIC_METHOD_POINTER_CELLS="+str(len(ptr_rows)),
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
-  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=9",
+  "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True","REPORT_FILES=12",
   "GA131_TRACE_COMPLETE=True"]
  csvout(out/"01_method_map.csv",["method_index","method_token","function_rva","method_pointer_cell_rva","method_name"],method_rows)
  csvout(out/"02_field_accesses.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","size","access","source_origin","instruction"],field_rows)

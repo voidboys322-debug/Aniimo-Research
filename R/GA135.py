@@ -108,7 +108,7 @@ def main():
     if op.type!=X86_OP_MEM:continue
     me=op.mem
     if me.base in (0,X86_REG_RIP,X86_REG_RSP,X86_REG_RBP) or me.index or me.disp not in WATCH:continue
-    if op.size!=WATCH[me.disp]:continue
+    if op.size!=WATCH[me.disp] and not (me.disp in (0x40,0x50) and op.size==16):continue
     br,bor=origin_for_mem(op,z,regs);ac=g.access(op,z);src=""
     if ac in ("W","RW"):
      other=next((q for k,q in enumerate(z.operands) if k!=oi and q.type==X86_OP_REG),None)

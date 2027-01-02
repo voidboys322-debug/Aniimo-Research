@@ -259,7 +259,7 @@ def main():
  for st in sorted(chosen,key=lambda x:(0 if x in TARGETS else 1,x)):
   en,fo=funcs[st];size=en-st
   if size>budget:continue
-  dis.append("\\n"+"="*88+"\\nFUNCTION_RVA="+hex(st)+" METHODS="+mids(lookup,st)+" SIZE="+str(size))
+  dis.append("\n"+"="*88+"\nFUNCTION_RVA="+hex(st)+" METHODS="+mids(lookup,st)+" SIZE="+str(size))
   for z in md.disasm(m[fo:fo+size],BASE+st):dis.append("%08X %-8s %s"%(z.address-BASE,z.mnemonic,z.op_str))
   budget-=size;disn+=1
  # Method map around generator and candidate owners; retain useful local neighborhood.
@@ -283,18 +283,19 @@ def main():
   "PROCESS_MEMORY_ACCESSED=FALSE","PROCESS_MEMORY_WRITTEN=FALSE",
   "GAME_FILES_MODIFIED=FALSE","UAB_FILES_MODIFIED=FALSE","READ_ONLY=True",
   "REPORT_FILES=13","GA128_TRACE_COMPLETE=True"]
+ (out/"00_summary.txt").write_text("\n".join(summary)+"\n",encoding="utf-8")
  csvout(out/"01_direct_edges.csv",["caller_rva","methods","site_rva","target_rva","target_role","kind","arg0_origin","arg1_origin","arg2_origin","arg3_origin","instruction"],edges)
  csvout(out/"02_field_accesses.csv",["function_rva","methods","site_rva","base_register","base_origin","offset","operand_size","access","instruction"],fields)
  csvout(out/"03_field_groups.csv",["function_rva","methods","base_register","base_origin","offsets","r30","w30","r3c","w3c","r140","w140","r148","w148","r150","w150","r158","w158","collection_pair","amount_pair","score"],groups)
  csvout(out/"04_object_candidates.csv",["function_rva","methods","base_register","base_origin","offsets","r30","w30","r3c","w3c","r140","w140","r148","w148","r150","w150","r158","w158","collection_pair","amount_pair","score"],candidates)
- (out/"05_candidate_disasm.txt").write_text("\\n".join(dis)+"\\n",encoding="utf-8")
+ (out/"05_candidate_disasm.txt").write_text("\n".join(dis)+"\n",encoding="utf-8")
  csvout(out/"06_slot100_calls.csv",["function_rva","methods","load_site_rva","dispatch_site_rva","slot","register","vtable_base_register","vtable_base_origin","dispatch_kind","context"],slots)
  csvout(out/"07_slot100_vtables.csv",["section","table_start_rva","slot_index","slot_function_rva","slot_methodinfo_rva","neighbor_valid_pairs","slot_method_indices","neighbor_targets"],vt)
  csvout(out/"08_vtable_refs.csv",["section","ref_cell_rva","table_start_rva","slot_function_rva"],vrefs)
  csvout(out/"09_render_edges.csv",["caller_rva","methods","site_rva","target_rva","target_role","kind","arg0_origin","arg1_origin","arg2_origin","arg3_origin","instruction"],render_edges)
  csvout(out/"10_method_map.csv",["method_index","method_token","function_rva","target_role","pointer_cell_rva"],mrows)
  csvout(out/"11_register_flow.csv",["function_rva","site_rva","target_rva","target_role","arg0_origin","arg1_origin","arg2_origin","arg3_origin"],flows)
- (out/"12_notes.txt").write_text("\\n".join([
+ (out/"12_notes.txt").write_text("\n".join([
   "GA128 STATIC ANALYSIS NOTES",
   "The consumer at 0x39508C1 reads +0x30, writes +0x3C, iterates a collection at +0x148 and later another at +0x140, and calls each first-collection element through vtable slot +0x100.",
   "0x3950890 is a short entry block that conditionally jumps into 0x39508C1. The register-origin trace is linear and conservative; it is not full SSA or a proof of object identity across all branches.",
@@ -303,10 +304,13 @@ def main():
   "A missing static vtable candidate does not prove the virtual slot is unused. A slot implementation match alone does not prove vegetation relevance.",
   "Render direct edges are separate from collection/object candidates. No generation-to-render relationship is asserted unless a direct or register-flow edge supports it.",
   "All analysis is offline and read-only. Process memory is not accessed; no game, metadata, or UAB file is modified."
- ])+"\\n",encoding="utf-8")
+ ])+"\n",encoding="utf-8")
  for p in out.iterdir():
   if p.is_file() and p.stat().st_size>=100_000_000:raise SystemExit("FILE_OVER_100MB="+p.name)
- print("\\n".join(summary),flush=True)
+ expected={"00_summary.txt","01_direct_edges.csv","02_field_accesses.csv","03_field_groups.csv","04_object_candidates.csv","05_candidate_disasm.txt","06_slot100_calls.csv","07_slot100_vtables.csv","08_vtable_refs.csv","09_render_edges.csv","10_method_map.csv","11_register_flow.csv","12_notes.txt"}
+ actual={p.name for p in out.iterdir() if p.is_file()}
+ if actual!=expected:raise SystemExit("REPORT_SET_MISMATCH missing="+",".join(sorted(expected-actual))+" extra="+",".join(sorted(actual-expected)))
+ print("\n".join(summary),flush=True)
  print("===== OBJECT LAYOUT CANDIDATES TOP 80 =====",flush=True)
  for x in candidates[:80]:print(",".join([x["function_rva"],x["methods"],x["base_register"],x["offsets"],str(x["score"]),str(x["w140"]),str(x["w148"]),str(x["w30"]),str(x["w3c"])]),flush=True)
  print("===== SLOT 0x100 CALL SITES =====",flush=True)
